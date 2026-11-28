@@ -1,0 +1,21 @@
+--- /data/jpc/covalent-enzyme-design/src/nyl12_covalent/matched_original_boltz.py
++++ /data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/pipeline_source_snapshot/src/nyl12_covalent/matched_original_boltz.py
+@@ -216,6 +216,9 @@
+ 
+ def prepare(plan: dict[str, Any], output: Path, name: str) -> list[Path]:
+     """Stage both seeds from a validated exact-query precursor cache."""
++    from nyl12_covalent.matched_comparison_plan import matched_seeds
++
++    matched_seeds(plan)
+     item = candidate(plan, name)
+     if "precursor_a3m" in item:
+         source = Path(item["precursor_a3m"])
+@@ -251,8 +254,6 @@
+         alpha_query=item["sequences"]["alpha"],
+         beta_query=item["sequences"]["beta"],
+     )
+-    if plan["seeds"] != [20261126, 20261127]:
+-        raise ValueError("Fixed matched seed pair required")
+     cases = []
+     for seed in plan["seeds"]:
+         case_id = f"{name}_seed_{seed}"

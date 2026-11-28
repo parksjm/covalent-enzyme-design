@@ -15,11 +15,13 @@ import subprocess
 import time
 from typing import Any
 
-SEEDS = (20261126, 20261127)
-QUEUES = (
-    (("WT", SEEDS[0]), ("relay_prot101_06", SEEDS[0]), ("relay_prot101_03", SEEDS[1])),
-    (("WT", SEEDS[1]), ("relay_prot101_03", SEEDS[0]), ("relay_prot101_06", SEEDS[1])),
+from nyl12_covalent.matched_comparison_plan import (
+    LEGACY_SEEDS,
+    comparison_matrix,
+    worker_queues,
 )
+
+SEEDS = LEGACY_SEEDS
 
 
 def digest(path: Path) -> str:
@@ -73,9 +75,12 @@ def journal(config: dict[str, Any], phase: str, action: str) -> None:
 def wait_searches(config: dict[str, Any]) -> None:
     """Wait for both pre-existing search jobs, failing on nonzero exits."""
     root = Path(config["campaign_root"])
+    names, _, _ = comparison_matrix(
+        json.loads(Path(config["prediction_plan"]).read_text())
+    )
     while True:
         done = True
-        for name in ("relay_prot101_06", "relay_prot101_03"):
+        for name in (name for name in names if name != "WT"):
             path = root / "jobs" / f"msa_{name}" / "status.json"
             state = json.loads(path.read_text())
             code = state["exit_status"]
@@ -120,17 +125,10 @@ def make_plans(config: dict[str, Any]) -> tuple[list[Path], list[Path]]:
     root = Path(config["campaign_root"])
     pred = json.loads(Path(config["prediction_plan"]).read_text())
     template = json.loads(Path(config["amber_template"]).read_text())
-    candidates = {c["candidate"]: c for c in pred["candidates"]}
-    if set(candidates) != {"WT", "relay_prot101_03", "relay_prot101_06"}:
-        raise ValueError("Require exactly WT, relay_prot101_03 and relay_prot101_06")
-    if pred["seeds"] != list(SEEDS):
-        raise ValueError("Require fixed matched seeds")
-    gpus = [candidates[n]["gpu_uuid"] for n in ("relay_prot101_06", "relay_prot101_03")]
-    if len(set(gpus)) != 2:
-        raise ValueError("Require two distinct reserved GPU UUIDs")
+    candidates, seeds, gpus = comparison_matrix(pred)
     template["cases"] = []
     for candidate in candidates:
-        for seed in SEEDS:
+        for seed in seeds:
             name = case_name(candidate, seed)
             work = root / "prediction/cases" / name
             case = {
@@ -180,6 +178,10 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
         if not Path(config[key]).is_absolute():
             raise ValueError(f"Require absolute {key}")
     verify_pins(config["source_sha256"])
+    candidates, seeds, _ = comparison_matrix(
+        json.loads(Path(config["prediction_plan"]).read_text())
+    )
+    queues = worker_queues(candidates, seeds)
     journal(config, "intent", "Initialize controller and wait for existing searches")
     root = Path(config["campaign_root"])
     (root / "controller").mkdir(exist_ok=False)
@@ -188,7 +190,7 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
     script = Path(config["source_snapshot"]) / "scripts"
     prediction = str(root / "prediction")
     command = [config["python"], str(script / "run_matched_original_boltz.py")]
-    for candidate in ("WT", "relay_prot101_06", "relay_prot101_03"):
+    for candidate in candidates:
         if invoke(
             config,
             command
@@ -208,7 +210,7 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
 
     def native_worker(worker: int) -> dict[str, int]:
         codes = {}
-        for candidate, seed in QUEUES[worker]:
+        for candidate, seed in queues[worker]:
             name = case_name(candidate, seed)
             codes[name] = invoke(
                 config,
@@ -233,7 +235,7 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
 
     def amber_worker(worker: int) -> dict[str, Any]:
         results = {}
-        for candidate, seed in QUEUES[worker]:
+        for candidate, seed in queues[worker]:
             name = case_name(candidate, seed)
             if native[name]:
                 results[name] = {

@@ -1,0 +1,31 @@
+{
+  "status": "prepared_not_executed",
+  "argv": [
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/scripts/run_nyl12_job.py",
+    "launch",
+    "--session",
+    "nyl12_0507_postprocess_20261128",
+    "--output-dir",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/jobs/postprocess",
+    "--cwd",
+    "/data/jpc/covalent-enzyme-design",
+    "--env",
+    "PYTHONPATH=/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocess_source_snapshot/src",
+    "--env",
+    "NYL12_PROJECT_ROOT=/data/jpc/covalent-enzyme-design",
+    "--env",
+    "OMP_NUM_THREADS=2",
+    "--env",
+    "OPENBLAS_NUM_THREADS=1",
+    "--env",
+    "MKL_NUM_THREADS=2",
+    "--input",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocess_config.json",
+    "--",
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocess_source_snapshot/scripts/run_original_matched_postprocess.py",
+    "--config",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocess_config.json"
+  ]
+}

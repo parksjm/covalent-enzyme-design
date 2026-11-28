@@ -1,0 +1,30 @@
+--- /data/jpc/covalent-enzyme-design/src/nyl12_covalent/ipsae2_prepare.py
++++ /data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocess_source_snapshot/src/nyl12_covalent/ipsae2_prepare.py
+@@ -57,6 +57,7 @@
+     boltz_python: Path,
+     boltz_source_root: Path,
+     root: Path,
++    native_paths: list[Path] | None = None,
+ ) -> Path:
+     """Create explicit per-case manifests, native mapping and scoring config.
+ 
+@@ -67,11 +68,14 @@
+     runtime = read_json(runtime_path)
+     verify_runtime(runtime)
+     require_qualification(read_json(qualification_path), runtime)
+-    native_paths = sorted(
+-        (campaign / "prediction/cases").glob("*/native_prediction.json")
+-    )
+-    if len(native_paths) != 6:
+-        raise ValueError("Expected exactly six native prediction receipts")
++    if native_paths is None:
++        native_paths = sorted(
++            (campaign / "prediction/cases").glob("*/native_prediction.json")
++        )
++        if len(native_paths) != 6:
++            raise ValueError("Expected exactly six native prediction receipts")
++    elif not native_paths or len(set(native_paths)) != len(native_paths):
++        raise ValueError("Explicit distinct completed native receipt paths required")
+     for path in native_paths:
+         if read_json(path).get("status") != "native_prediction_completed":
+             raise ValueError(f"Native prediction is not completed: {path}")

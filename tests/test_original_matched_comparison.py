@@ -9,7 +9,7 @@ import pytest
 from scripts import run_original_matched_comparison as module
 
 
-def setup_config(tmp_path: Path) -> dict:
+def setup_config(tmp_path: Path, new_cohort: bool = False) -> dict:
     """Create synthetic immutable sources and completed search statuses."""
     source = tmp_path / "source"
     source.write_text("frozen")
@@ -39,6 +39,21 @@ def setup_config(tmp_path: Path) -> dict:
         folder = tmp_path / "jobs" / f"msa_{name}"
         folder.mkdir(parents=True)
         (folder / "status.json").write_text('{"exit_status":0}')
+    if new_cohort:
+        data = json.loads(prediction.read_text())
+        names = ["WT", "relay_prot101_05", "relay_prot101_07"]
+        for item, name in zip(data["candidates"], names, strict=True):
+            item["candidate"] = name
+        data["seeds"] = [2026112801, 2026112802]
+        data["matched_comparison"] = {
+            "candidate_names": names,
+            "previous_seeds": list(module.SEEDS),
+        }
+        prediction.write_text(json.dumps(data))
+        for name in names[1:]:
+            folder = tmp_path / "jobs" / f"msa_{name}"
+            folder.mkdir()
+            (folder / "status.json").write_text('{"exit_status":0}')
     return {
         "repository_root": str(tmp_path),
         "campaign_root": str(tmp_path),
@@ -50,12 +65,15 @@ def setup_config(tmp_path: Path) -> dict:
     }
 
 
+@pytest.mark.parametrize("new_cohort", [False, True])
 @pytest.mark.parametrize("failure", [None, "native", "amber", "missing"])
 def test_full_controller(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, failure: str
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, failure: str, new_cohort: bool
 ) -> None:
     """All native calls precede Amber; independent failures retain six-case census."""
-    config = setup_config(tmp_path)
+    config = setup_config(tmp_path, new_cohort)
+    plan = json.loads(Path(config["prediction_plan"]).read_text())
+    failed_case = module.case_name("WT", plan["seeds"][0])
     monkeypatch.setattr(module, "journal", lambda *args: None)
     calls = []
 
@@ -63,24 +81,20 @@ def test_full_controller(
         calls.append(name)
         if name.startswith("prepare_"):
             candidate = argv[argv.index("--candidate") + 1]
-            for seed in module.SEEDS:
+            for seed in plan["seeds"]:
                 work = tmp_path / "prediction/cases" / module.case_name(candidate, seed)
                 work.mkdir(parents=True)
                 (work / "case.json").write_text("{}")
-        if (
-            name.startswith("predict_")
-            and failure == "native"
-            and "WT_seed_20261126" in name
-        ):
+        if name.startswith("predict_") and failure == "native" and failed_case in name:
             return 1
         if name.startswith("amber_"):
             assert sum(x.startswith("predict_") for x in calls) == 6
             case = argv[-1]
-            if failure == "missing" and case == "WT_seed_20261126":
+            if failure == "missing" and case == failed_case:
                 return 1
             out = tmp_path / "relaxation"
             out.mkdir(exist_ok=True)
-            failed = failure == "amber" and case == "WT_seed_20261126"
+            failed = failure == "amber" and case == failed_case
             (out / f"failure_census_{case}.json").write_text(
                 json.dumps(
                     {
@@ -99,7 +113,11 @@ def test_full_controller(
 
     monkeypatch.setattr(module, "invoke", fake_invoke)
     report = module.run(config)
-    assert len(report["cases"]) == 6
+    assert set(report["cases"]) == {
+        module.case_name(item["candidate"], seed)
+        for item in plan["candidates"]
+        for seed in plan["seeds"]
+    }
     assert report["failure_count"] == int(failure is not None)
     assert (tmp_path / "controller/comparison.csv").is_file()
     for worker in range(2):
@@ -109,10 +127,14 @@ def test_full_controller(
         assert {x["gpu_uuid"] for x in p["candidates"]} == {f"gpu{worker}"}
 
 
-def test_search_wait_and_fail(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+@pytest.mark.parametrize("new_cohort", [False, True])
+def test_search_wait_and_fail(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, new_cohort: bool
+) -> None:
     """Pending statuses wait once; failed searches stop immediately."""
-    config = setup_config(tmp_path)
-    path = tmp_path / "jobs/msa_relay_prot101_03/status.json"
+    config = setup_config(tmp_path, new_cohort)
+    name = "relay_prot101_07" if new_cohort else "relay_prot101_03"
+    path = tmp_path / "jobs" / f"msa_{name}" / "status.json"
     path.write_text('{"exit_status":null}')
     monkeypatch.setattr(
         module.time, "sleep", lambda seconds: path.write_text('{"exit_status":0}')

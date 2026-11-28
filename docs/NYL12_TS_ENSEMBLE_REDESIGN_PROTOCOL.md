@@ -7,6 +7,26 @@ is improved PA6 cleavage, without prescribing a particular oligomer product.
 
 ## 1. Select chemically coherent ensemble representatives
 
+**PI clarification, 28 November:** include at least one actual sampled
+representative from the current PMF-maximum histogram bin. Select this as a
+required stratum; additional earlier-shoulder structures form a separate
+stratum. Broad-region population-weighted clustering must not allow more
+populated shoulders to replace the maximum-bin representative. At the frozen
+75 ps checkpoint the maximum bin is 0.675 ≤ s < 0.700 (center 0.6875).
+Use conditional weights and structural diversity within each stratum; preserve
+source times, native receipts, chemical/proton inventories and exact atom maps.
+The early shoulder selection remains exploratory and does not assign a TS.
+
+The original 30 ps/window analysis clustered 1,714 observations over
+0.65 ≤ s ≤ 0.75 after a fixed 5 ps discard and selected three actual medoids.
+Two original backbones (medoids 01/03, s=0.7253/0.6719) supplied six sequences
+each, giving the current 12-design pool. Medoid02 was outside that bounded
+cohort; there is no documented chemical rejection. Bracketing the current
+maximum was not a predeclared selection rule and is insufficient to establish
+TS representativeness. The 75 ps peak-bin/shoulder review is a new selection
+with explicit strata, not an overwrite of the earlier design provenance.
+The authorized WT/05/07 comparison remains a test of existing sequences.
+
 Use the relay PMF together with its physical coordinates, proton inventory,
 overlap, statistical support and temporal/initialization checks. Cluster
 decorrelated structures near the dominant free-energy maximum and retain

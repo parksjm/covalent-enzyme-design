@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-28T17:19:48.579612+00:00",
+  "runner_tests": 45,
+  "runner_new_core_coverage_percent": 98.18,
+  "postprocess_tests": 24,
+  "postprocess_new_core_coverage_percent": 94.44,
+  "launch_contract_tests": 2,
+  "ruff": "passed",
+  "canonical_preparation_sha256": "6a8d8ccf967536a9a34761096535341d85e52c450effd6974088d99dc0a69fdb",
+  "preparation_script_coverage": "unmeasured; explicit preparation acceptance and actualCLI smoke tests retained",
+  "full_test_suite_run": false,
+  "native_search_progress_verified": true,
+  "prediction_or_force_acceptance": "pending",
+  "TS_template_acceptance": "pending separate maximum-bin/shoulder extraction and exported-coordinate/proton checks",
+  "US_jobs_unchanged": true,
+  "msa_relay_prot101_05": {
+    "session": "nyl12_0507_msa_relay_prot101_05_20261128",
+    "started_utc": "2026-11-28T17:14:12.015052Z",
+    "exit_status": null
+  },
+  "msa_relay_prot101_07": {
+    "session": "nyl12_0507_msa_relay_prot101_07_20261128",
+    "started_utc": "2026-11-28T17:14:12.103852Z",
+    "exit_status": null
+  },
+  "controller": {
+    "session": "nyl12_0507_controller_20261128",
+    "started_utc": "2026-11-28T17:14:12.191334Z",
+    "exit_status": null
+  },
+  "postprocess": {
+    "session": "nyl12_0507_postprocess_20261128",
+    "started_utc": "2026-11-28T17:15:30.603902Z",
+    "exit_status": null
+  },
+  "whitespace_check": "Source/docs passed; two exact unified-diff artifacts retain required single-space context markers and are excluded from trailing-space checking."
+}

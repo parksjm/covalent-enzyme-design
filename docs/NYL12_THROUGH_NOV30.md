@@ -1,5 +1,26 @@
 # Nyl12: active plan through 30 November 2026
 
+**Matched follow-up launched and template correction, 28 November:**
+WT/relay_prot101_05/relay_prot101_07 use two fresh matched seeds
+2026112801/2026112802. Both exact-query local MSA searches are running on
+Violet; tmux `nyl12_0507_controller_20261128` waits, then owns all six native
+predictions and matched Amber follow-through. The independent
+`nyl12_0507_postprocess_20261128` watcher owns per-case native ipSAE2 and the
+all-four-site comparison, retaining mapping/native/MM failures separately.
+No new dependencies were added. All current relay US continues. Runner qualification passed 45 focused tests; new core coverage is
+98.18%. Preserve the globally pinned preparation module; new seed handling is
+an explicitly validated frozen-campaign source overlay. In parallel, select
+an actual representative from the current PMF-maximum bin (0.675 ≤ s < 0.700)
+as a required stratum, with separately selected earlier-shoulder representatives
+(0.40–0.55). The earlier broad-range medoids cannot substitute for this gate.
+These remain provisional TS-like templates rather than verified PES saddles.
+The persistent analysis `nyl12_peak_bin_review_20261128` is selecting actual
+maximum-bin/shoulder candidates from a frozen 75 ps pool. Exported coordinates,
+protons, source times and reaction-coordinate identities must pass independent
+verification before any new template is admitted to design. Original templates
+and the authorized existing-sequence comparison remain unchanged.
+The detailed selection correction is in NYL12_TS_ENSEMBLE_REDESIGN_PROTOCOL.md.
+
 **Next actions after the 28 November readiness audit:** the main relay
 collector has reached 75 ps/window (87,700 retained frames including the same
 43 supplemental histories); its provisional projected maximum is 26.366
@@ -21,13 +42,13 @@ keeps its original 70 ps baseline; it is separate from the evolving primary.
    neither whole-path convergence nor PES-saddle certification blocks the
    approved exploratory sequence pilot. Later publication claims retain the
    separate sampling, connectivity and stationary-point verification gates.
-3. **Recommended next redesign cohort, not launched:** WT plus
+3. **Approved cohort, now launched (historical planning rationale):** WT plus
    `relay_prot101_05` and `relay_prot101_07`, with two fresh matched seeds
    (six predictions). The already-tested 03/06 both derive from parent01;
    07 introduces the best-ranked untested parent03 design, while 05 is the
    next-ranked untested parent01 sequence. Review full-sequence diversity
-   before freezing selection. First replace the runner's hard-coded cohort/
-   seed restriction with an explicit validated configuration and retain the
+   before freezing selection. The completed preparation replaced the runner's hard-coded cohort/
+   seed restriction with an explicit validated configuration and retained the
    original entry point and immutable earlier plan. Then use the same paired
    MSAs, four unguided L4 substrates, native-clash checks, canonicalization,
    Amber relaxation, positive-phi all-four-site geometry and supplementary

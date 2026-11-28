@@ -2327,3 +2327,40 @@ two-CV biases, fixed-discard/global-MBAR analysis, ESS definitions and the
 the running 33-state activation supplement and four continuation checks from
 validated convergence; the original dated analyses above remain historical
 evidence. Initial TI1 minimum qualification and TS validation remain unresolved.
+
+### Transition-region template selection and pilot refinement (28 November 2026)
+
+The initial exploratory selection used the fixed 30 ps/window MBAR analysis,
+with a 5 ps discard once per history, and 1,714 retained observations over
+0.65 ≤ s ≤ 0.75. Population-weighted clustering used pair distances among
+five reactive heavy atoms and distances from a 6 Å pocket-heavy-atom set to
+that core; group scaling gave the two feature groups equal squared-norm
+importance. Greedy weighted three-medoid selection followed by actual-medoid
+refinement retained real source frames from distinct umbrella windows rather
+than averaged structures. The regional conditional weight ESS was 35.70;
+this is not an autocorrelation-corrected count of independent configurations.
+Hydrogens were excluded from clustering but their inventory and local ownership
+were retained in the chemical/provenance audit.
+
+Three medoids were identified; two original backbones, 01 and 03 at
+s=0.7253 and 0.6719, supplied six LigandMPNN sequences each in the bounded
+12-design baseline. The third was outside this cohort without a documented
+chemical rejection. Historical RFD3-derived sequences are excluded from the
+current original-backbone comparison. These are finite-temperature TS-like
+templates, not optimized or first-order-saddle-verified PES structures.
+
+To avoid population-weighted selection favoring shoulders over the bottleneck,
+the follow-up selection declares the current PMF-maximum histogram bin as a
+required stratum and considers earlier-shoulder representatives separately.
+For the frozen 75 ps checkpoint this required interval is 0.675 ≤ s < 0.700;
+the separate exploratory shoulder interval is 0.40–0.55. Conditional weights
+and actual geometric medoids are used within each stratum. Exact native frame,
+production time, chemical inventory, exported-coordinate mapping and all three
+reaction-coordinate identities must be verified before template acceptance.
+This selection protocol does not establish PMF convergence or a dynamical TS.
+
+WT and existing designs relay_prot101_05/07 entered a separate matched
+prediction/relaxation follow-up with seeds 2026112801/2026112802, otherwise
+retaining the previous paired-MSA, four unguided L4, native-clash, Amber and
+positive-phi all-four-site protocols. Their results remain pending and their
+sequences originate from the earlier two-template pool.

@@ -1,3 +1,23 @@
+## Focused update — matched redesign controls, 28 November 2026
+
+Violet's two GPUs are reserved for WT, relay_prot101_05 and
+relay_prot101_07 with matched fresh seeds 2026112801/2026112802. Both exact-
+precursor local searches are running; native MMseqs progress was verified.
+`nyl12_0507_controller_20261128` waits for their completion, then runs six
+Boltz predictions and permitted Amber relaxations using the same science
+settings as the previous comparison. `nyl12_0507_postprocess_20261128` waits
+for terminal controller status and performs independent per-native ipSAE2 and
+all-four-site geometry reporting, retaining individual failures. Configuration,
+source snapshots, overlay difference, selection/mutation/protection audits and
+launch evidence are under
+`design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/`.
+
+The separate CPU-only `nyl12_peak_bin_review_20261128` analysis selects
+TS-like candidates from the frozen 75 ps maximum bin and a separate shoulder
+stratum. Coordinate/proton/source verification remains a gate; no fresh
+sequence generation is authorized by a selected candidate alone. Original
+US jobs and analysis monitors remain running unchanged.
+
 ## Focused update — relay reactant coverage, 28 November 2026
 
 Six additional DFTB3/MM umbrella histories started on Geranium at 15:56 UTC
