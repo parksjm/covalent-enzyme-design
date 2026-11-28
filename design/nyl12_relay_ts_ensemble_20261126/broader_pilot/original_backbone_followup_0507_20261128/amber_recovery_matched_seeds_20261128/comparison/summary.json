@@ -1,0 +1,46 @@
+{
+  "target_phi_sign": 1,
+  "cases": {
+    "WT_seed_2026112801": {
+      "status": "failed_assembly_precheck",
+      "mm_result_available": false,
+      "measurement_status": "no_mm_result"
+    },
+    "WT_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "mm_result_available": false,
+      "measurement_status": "no_mm_result"
+    },
+    "relay_prot101_05_seed_2026112801": {
+      "status": "completed",
+      "mm_result_available": true,
+      "positive_ab_before": 0,
+      "positive_ab_after": 0
+    },
+    "relay_prot101_05_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "mm_result_available": false,
+      "measurement_status": "no_mm_result"
+    },
+    "relay_prot101_07_seed_2026112801": {
+      "status": "failed_assembly_precheck",
+      "mm_result_available": false,
+      "measurement_status": "no_mm_result"
+    },
+    "relay_prot101_07_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "mm_result_available": false,
+      "measurement_status": "no_mm_result"
+    }
+  },
+  "measured_mm_cases": 1,
+  "cases_without_mm_result": 5,
+  "measured_site_snapshot_rows": 8,
+  "all_amide_geometry_rows": 96,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/controller/summary.json": "6e451503bbe20914966afc209e899fa8f6cbf2066dc97bf7e4f6348c189fd5e7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/relaxation/relay_prot101_05_seed_2026112801/postprocess/pose_gate_before.json": "2090e9871e36e81675edb082ee9fa5220187db52d31377e92f6417181abd444d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/relaxation/relay_prot101_05_seed_2026112801/postprocess/pose_gate_after.json": "0eb8d93392892008a3007011613c5be01aaaf59342827e8b4cd0cb9b9ddd6200"
+  },
+  "native_thr_policy": "diagnostic only; no acceptance threshold added"
+}

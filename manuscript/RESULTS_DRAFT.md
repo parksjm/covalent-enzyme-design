@@ -1,3 +1,42 @@
+## Current sampling and matched design checkpoint — 28 November evening 2026
+
+## Matched supplemental-discard sensitivity — 28 November 2026
+
+With the same 80 ps original-window observations and initial 5 ps original-window
+discard, the prescribed 100-history profile A (97,100 frames) has maximum 26.505
+kcal/mol. Retaining all supplemental production gives B 101,400 frames/26.531;
+adding the six new targeted histories' exact first 5 ps gives C 102,000/26.543.
+All full global MBAR fits are connected and peak at s=0.6875. These are
+point-only discard diagnostics; A remains primary. The early feature below
+s≈0.23 changes little. At s=0.2375, B→C weight ESS improves 13.3→116.6; at
+s=0.2625, C remains ESS 2.04 with 69.5% weight on one frame, q_acyl=-2.297 Å
+and transverse distance 1.873 Å, beyond the new centers at q_acyl=-2 Å.
+Additional observations alter which tail/history dominates without resolving
+joint physical-coordinate support. This does not establish an isolated q_del
+problem or a converged intermediate. See [diagnostic plot/data](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_supplemental_discard_diagnostic_80ps_20261128.png) and [full audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/diagnostic_supplemental_no_discard_20261128/README.md).
+
+The frozen 100-history pool now contains 97,100 retained frames (main 57 at 80 ps,
+33 grid histories at 15 ps, old four plus six checks at 30 ps). Its provisional projected
+maximum is 26.505 kcal/mol at s=0.6875. Early bins s=0.2625/0.2875 remain weakly
+supported (weight ESS 1.71/2.72; largest-frame shares 74.2%/51.6%; weighted median
+transverse distances 1.670/1.864 Å). A prior corner-pileup contribution did not
+explain the full feature. The original 57-only 80 ps early/late maxima differ
+by 1.318 kcal/mol. Conditional pooled intervals are being computed; two retained
+5 ps blocks per grid history permit the calculation but do not establish
+stationarity, ergodicity or a validated barrier.
+
+The completed fresh two-seed WT/05/07 comparison rejects five native assemblies
+for actual clashes: both WT, 05 seed 2026112802 and both 07. Only 05
+seed 2026112801 enters Amber and force-converges (RMS force 0.04995 kcal mol⁻¹ Å⁻¹; 4,972 steps), with
+zero of four positive-phi Tier A/B sites both before and after relaxation.
+Invalid WT assemblies cannot establish WT inactivity; the result supports no
+improvement claim. Raw rejected native geometry is retained separately from
+unavailable MM measurements.
+
+Evidence: [support audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/README.md), [completed design comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md).
+
+**The analyses below retain their earlier dated checkpoints.**
+
 ## WHAM comparison and unresolved early projected-PMF structure — 28 November 2026
 
 Finite-bin WHAM reproduces the early jagged structure in the matched displayed

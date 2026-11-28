@@ -1,0 +1,2522 @@
+[
+  {
+    "s": -0.037500000000000006,
+    "n": 49,
+    "weight_ESS": 24.074335870573538,
+    "dominant_frame_index": 92031,
+    "dominant_fraction": 0.11853104409254649,
+    "dominant_row": {
+      "r_og1_hg1": 1.008938138057186,
+      "r_nleave_hg1": 3.5102392599636616,
+      "r_c_og1": 3.281028964868536,
+      "r_c_n": 1.358301312581658,
+      "r_nalpha_hg1": 2.224540082886784,
+      "time_ps": 16.600000381469727,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0360351688057978,
+      "r_nalpha_h2": 1.0454511537256834,
+      "q_acyl_A": -1.9227276522868777,
+      "q_act_A": -1.2156019448295978,
+      "q_del_A": -1.2856991770768778,
+      "state_index": 83,
+      "state_id": "activation_grid33/activation_support_3_01",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_01/05_production_5ps/raw_features.csv",
+      "source_frame": 32,
+      "production_time_ps": 11.6
+    },
+    "transverse_A": {
+      "mean_A": 0.7719744545478895,
+      "p10_A": 0.45085439375277825,
+      "median_A": 0.7782848288647273,
+      "p90_A": 1.1734808649252446
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": -0.0125,
+    "n": 1044,
+    "weight_ESS": 17.533725749206734,
+    "dominant_frame_index": 89771,
+    "dominant_fraction": 0.22604895931942925,
+    "dominant_row": {
+      "r_og1_hg1": 1.012460626921257,
+      "r_nleave_hg1": 3.0048642785315796,
+      "r_c_og1": 2.848939439859635,
+      "r_c_n": 1.3644266032283061,
+      "r_nalpha_hg1": 2.4459484848850446,
+      "time_ps": 13.600000381469727,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0356586742663485,
+      "r_nalpha_h2": 1.0273351924555352,
+      "q_acyl_A": -1.484512836631329,
+      "q_act_A": -1.4334878579637875,
+      "q_del_A": -0.558915793646535,
+      "state_index": 72,
+      "state_id": "activation_grid33/activation_support_2_01",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_2_01/04_production_5ps/raw_features.csv",
+      "source_frame": 72,
+      "production_time_ps": 8.6
+    },
+    "transverse_A": {
+      "mean_A": 0.6113227941911881,
+      "p10_A": 0.3633073764869423,
+      "median_A": 0.4986635573219015,
+      "p90_A": 1.022557022838407
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.0125,
+    "n": 2534,
+    "weight_ESS": 186.43233321957536,
+    "dominant_frame_index": 514,
+    "dominant_fraction": 0.06099047729985398,
+    "dominant_row": {
+      "r_og1_hg1": 0.9913808098126322,
+      "r_nleave_hg1": 2.898749291237916,
+      "r_c_og1": 2.7394804512612736,
+      "r_c_n": 1.368994044899984,
+      "r_nalpha_hg1": 2.3474044479401557,
+      "time_ps": 36.75,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0835597591825372,
+      "r_nalpha_h2": 1.075890192971399,
+      "q_acyl_A": -1.3704864063612896,
+      "q_act_A": -1.3560236381275235,
+      "q_del_A": -0.5513448432977603,
+      "state_index": 0,
+      "state_id": "main57/activation_full_001",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_001/09_production_5ps/raw_features.csv",
+      "source_frame": 15,
+      "production_time_ps": 30.75
+    },
+    "transverse_A": {
+      "mean_A": 0.711634454013637,
+      "p10_A": 0.38571776146694114,
+      "median_A": 0.7283624637185242,
+      "p90_A": 1.0008856259659118
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.037500000000000006,
+    "n": 1846,
+    "weight_ESS": 282.29912730702904,
+    "dominant_frame_index": 4835,
+    "dominant_fraction": 0.041577940875760076,
+    "dominant_row": {
+      "r_og1_hg1": 1.006568062207781,
+      "r_nleave_hg1": 3.0376197716915905,
+      "r_c_og1": 2.6202397797286556,
+      "r_c_n": 1.3579973242592969,
+      "r_nalpha_hg1": 2.2681301170198203,
+      "time_ps": 27.799999237060547,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0060225031352776,
+      "r_nalpha_h2": 1.0900977609359477,
+      "q_acyl_A": -1.2622424554693588,
+      "q_act_A": -1.2615620548120392,
+      "q_del_A": -0.7694896546717702,
+      "state_index": 3,
+      "state_id": "main57/activation_full_004",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_004/07_production_5ps/raw_features.csv",
+      "source_frame": 36,
+      "production_time_ps": 21.8
+    },
+    "transverse_A": {
+      "mean_A": 0.6405796204404194,
+      "p10_A": 0.39933556092821804,
+      "median_A": 0.6440854483767303,
+      "p90_A": 0.876083534243999
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.0625,
+    "n": 346,
+    "weight_ESS": 92.36860886145222,
+    "dominant_frame_index": 4500,
+    "dominant_fraction": 0.06034751351866787,
+    "dominant_row": {
+      "r_og1_hg1": 0.9906919933498538,
+      "r_nleave_hg1": 2.6858910337348028,
+      "r_c_og1": 2.4295509564908455,
+      "r_c_n": 1.3577790663149176,
+      "r_nalpha_hg1": 2.1258206813678426,
+      "time_ps": 11.050000190734863,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0026235162804122,
+      "r_nalpha_h2": 1.0720053708623718,
+      "q_acyl_A": -1.0717718901759279,
+      "q_act_A": -1.1351286880179887,
+      "q_del_A": -0.5600703523669601,
+      "state_index": 3,
+      "state_id": "main57/activation_full_004",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_004/04_production_5ps/raw_features.csv",
+      "source_frame": 1,
+      "production_time_ps": 5.05
+    },
+    "transverse_A": {
+      "mean_A": 0.41807531752014376,
+      "p10_A": 0.2937730144128272,
+      "median_A": 0.4365631470383808,
+      "p90_A": 0.5434066049671298
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.0875,
+    "n": 1019,
+    "weight_ESS": 196.3819927774601,
+    "dominant_frame_index": 8849,
+    "dominant_fraction": 0.038136300000489856,
+    "dominant_row": {
+      "r_og1_hg1": 0.9794016295737542,
+      "r_nleave_hg1": 3.426501573163971,
+      "r_c_og1": 2.5930895452537195,
+      "r_c_n": 1.402270390873572,
+      "r_nalpha_hg1": 2.1015033892639368,
+      "time_ps": 78.5,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0648235009772964,
+      "r_nalpha_h2": 1.0295552276233544,
+      "q_acyl_A": -1.1908191543801474,
+      "q_act_A": -1.1221017596901826,
+      "q_del_A": -1.3249981839000342,
+      "state_index": 5,
+      "state_id": "main57/activation_full_006",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_006/17_production_5ps/raw_features.csv",
+      "source_frame": 50,
+      "production_time_ps": 72.5
+    },
+    "transverse_A": {
+      "mean_A": 0.6178658090244711,
+      "p10_A": 0.4929916934933333,
+      "median_A": 0.6233880238008199,
+      "p90_A": 0.7385099554684882
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.1125,
+    "n": 457,
+    "weight_ESS": 114.90641720929655,
+    "dominant_frame_index": 7495,
+    "dominant_fraction": 0.02977549762174868,
+    "dominant_row": {
+      "r_og1_hg1": 0.965170597060059,
+      "r_nleave_hg1": 3.298142475816461,
+      "r_c_og1": 2.5170218075943476,
+      "r_c_n": 1.3426861982670577,
+      "r_nalpha_hg1": 1.9870701935656472,
+      "time_ps": 85.80000305175781,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0030286986234203,
+      "r_nalpha_h2": 1.102204034926138,
+      "q_acyl_A": -1.1743356093272899,
+      "q_act_A": -1.0218995965055881,
+      "q_del_A": -1.3110722822508136,
+      "state_index": 4,
+      "state_id": "main57/activation_full_005",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_005/18_production_5ps/raw_features.csv",
+      "source_frame": 96,
+      "production_time_ps": 79.8
+    },
+    "transverse_A": {
+      "mean_A": 0.6283712156136302,
+      "p10_A": 0.5283367334203183,
+      "median_A": 0.6387767726764539,
+      "p90_A": 0.7196988903255325
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.1375,
+    "n": 2393,
+    "weight_ESS": 345.6292659655655,
+    "dominant_frame_index": 1794,
+    "dominant_fraction": 0.011284463028761967,
+    "dominant_row": {
+      "r_og1_hg1": 0.9776395782805862,
+      "r_nleave_hg1": 3.5636968935378848,
+      "r_c_og1": 2.727021406495431,
+      "r_c_n": 1.380770867206615,
+      "r_nalpha_hg1": 2.0380805585557003,
+      "time_ps": 25.75,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9989363816840402,
+      "r_nalpha_h2": 1.043732293603301,
+      "q_acyl_A": -1.3462505392888158,
+      "q_act_A": -1.060440980275114,
+      "q_del_A": -1.5256163349821845,
+      "state_index": 1,
+      "state_id": "main57/activation_full_002",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_002/06_production_5ps/raw_features.csv",
+      "source_frame": 95,
+      "production_time_ps": 19.75
+    },
+    "transverse_A": {
+      "mean_A": 0.7889745799942413,
+      "p10_A": 0.6590642481647911,
+      "median_A": 0.794319243202665,
+      "p90_A": 0.9273156120249808
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.16249999999999998,
+    "n": 5662,
+    "weight_ESS": 696.0656914776278,
+    "dominant_frame_index": 92475,
+    "dominant_fraction": 0.005533957435779524,
+    "dominant_row": {
+      "r_og1_hg1": 1.0085157649924228,
+      "r_nleave_hg1": 3.6702525491558915,
+      "r_c_og1": 3.0929741035564198,
+      "r_c_n": 1.3645853379817823,
+      "r_nalpha_hg1": 1.923522166919685,
+      "time_ps": 18.799999237060547,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0057831595376752,
+      "r_nalpha_h2": 1.0826988065717338,
+      "q_acyl_A": -1.7283887655746375,
+      "q_act_A": -0.9150064019272621,
+      "q_del_A": -1.7467303822362066,
+      "state_index": 85,
+      "state_id": "activation_grid33/activation_support_3_03",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_03/05_production_5ps/raw_features.csv",
+      "source_frame": 76,
+      "production_time_ps": 13.8
+    },
+    "transverse_A": {
+      "mean_A": 1.0492911344778384,
+      "p10_A": 0.9005924604846733,
+      "median_A": 1.0531781336289576,
+      "p90_A": 1.1896940174485229
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.1875,
+    "n": 3629,
+    "weight_ESS": 132.02908201908332,
+    "dominant_frame_index": 962,
+    "dominant_fraction": 0.022819015482360077,
+    "dominant_row": {
+      "r_og1_hg1": 0.9555646403275166,
+      "r_nleave_hg1": 3.9287772402072973,
+      "r_c_og1": 3.116947404220042,
+      "r_c_n": 1.3546237622411714,
+      "r_nalpha_hg1": 1.960232723683788,
+      "time_ps": 59.150001525878906,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0048144140305668,
+      "r_nalpha_h2": 1.0536340359533038,
+      "q_acyl_A": -1.7623236419788706,
+      "q_act_A": -1.0046680833562713,
+      "q_del_A": -1.9685445165235094,
+      "state_index": 0,
+      "state_id": "main57/activation_full_001",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_001/13_production_5ps/raw_features.csv",
+      "source_frame": 63,
+      "production_time_ps": 53.15
+    },
+    "transverse_A": {
+      "mean_A": 1.2069108673475273,
+      "p10_A": 1.06458606160949,
+      "median_A": 1.212114438743337,
+      "p90_A": 1.338525541919056
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.21250000000000002,
+    "n": 2283,
+    "weight_ESS": 85.5951825784526,
+    "dominant_frame_index": 92310,
+    "dominant_fraction": 0.05322375972237532,
+    "dominant_row": {
+      "r_og1_hg1": 0.9458381669475746,
+      "r_nleave_hg1": 3.945235895420316,
+      "r_c_og1": 3.2817353103238225,
+      "r_c_n": 1.3714753017503394,
+      "r_nalpha_hg1": 1.9299519942446632,
+      "time_ps": 10.550000190734863,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0356820617192968,
+      "r_nalpha_h2": 1.033924726534582,
+      "q_acyl_A": -1.910260008573483,
+      "q_act_A": -0.9841138272970886,
+      "q_del_A": -2.0152839011756525,
+      "state_index": 85,
+      "state_id": "activation_grid33/activation_support_3_03",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_03/04_production_5ps/raw_features.csv",
+      "source_frame": 11,
+      "production_time_ps": 5.55
+    },
+    "transverse_A": {
+      "mean_A": 1.3303338486153904,
+      "p10_A": 1.1809843121989727,
+      "median_A": 1.326865915932747,
+      "p90_A": 1.5168735918797298
+    },
+    "owners": {
+      "hg1_owner": {
+        "13916": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.2375,
+    "n": 1474,
+    "weight_ESS": 21.180306557361643,
+    "dominant_frame_index": 92196,
+    "dominant_fraction": 0.14375759736209154,
+    "dominant_row": {
+      "r_og1_hg1": 0.9852761390252578,
+      "r_nleave_hg1": 4.025234894689493,
+      "r_c_og1": 3.296004747199459,
+      "r_c_n": 1.3417945660446498,
+      "r_nalpha_hg1": 1.905528153681718,
+      "time_ps": 14.850000381469727,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0061973152952386,
+      "r_nalpha_h2": 1.028976951554305,
+      "q_acyl_A": -1.9542101811548094,
+      "q_act_A": -0.9202520146564601,
+      "q_del_A": -2.1197067410077755,
+      "state_index": 84,
+      "state_id": "activation_grid33/activation_support_3_02",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_02/04_production_5ps/raw_features.csv",
+      "source_frame": 97,
+      "production_time_ps": 9.85
+    },
+    "transverse_A": {
+      "mean_A": 1.480130299026398,
+      "p10_A": 1.3517903861343576,
+      "median_A": 1.4939346007357202,
+      "p90_A": 1.5836669977345803
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.3305476813542242e-13,
+          "unweighted": 0.0006784260515603799
+        },
+        "13916": {
+          "weighted": 0.999999999999867,
+          "unweighted": 0.9993215739484396
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.2625,
+    "n": 1127,
+    "weight_ESS": 1.7149051764986516,
+    "dominant_frame_index": 92351,
+    "dominant_fraction": 0.7420143720302389,
+    "dominant_row": {
+      "r_og1_hg1": 0.9520674768668692,
+      "r_nleave_hg1": 4.148575507532636,
+      "r_c_og1": 3.3707212894580034,
+      "r_c_n": 1.3689586450856697,
+      "r_nalpha_hg1": 1.765843649142188,
+      "time_ps": 12.600000381469727,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0365863458776938,
+      "r_nalpha_h2": 1.0852857129926972,
+      "q_acyl_A": -2.0017626443723335,
+      "q_act_A": -0.8137761722753188,
+      "q_del_A": -2.3827318583904473,
+      "state_index": 85,
+      "state_id": "activation_grid33/activation_support_3_03",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_03/04_production_5ps/raw_features.csv",
+      "source_frame": 52,
+      "production_time_ps": 7.6
+    },
+    "transverse_A": {
+      "mean_A": 1.6464079721697265,
+      "p10_A": 1.6267522735703352,
+      "median_A": 1.6702020672836928,
+      "p90_A": 1.6702020672836928
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 2.5762241779964482e-11,
+          "unweighted": 0.019520851818988466
+        },
+        "13916": {
+          "weighted": 0.999999999974238,
+          "unweighted": 0.9804791481810116
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.2875,
+    "n": 11356,
+    "weight_ESS": 2.724481538715487,
+    "dominant_frame_index": 93033,
+    "dominant_fraction": 0.5162155061755578,
+    "dominant_row": {
+      "r_og1_hg1": 1.0647326133397823,
+      "r_nleave_hg1": 4.499548288846845,
+      "r_c_og1": 3.4530631796152833,
+      "r_c_n": 1.4289874358453019,
+      "r_nalpha_hg1": 1.659490869052717,
+      "time_ps": 16.700000762939453,
+      "hg1_owner": 13916,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0119456102856657,
+      "r_nalpha_h2": 1.0838077816740963,
+      "q_acyl_A": -2.0240757437699815,
+      "q_act_A": -0.5947582557129347,
+      "q_del_A": -2.840057419794128,
+      "state_index": 88,
+      "state_id": "activation_grid33/activation_support_3_06",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_06/05_production_5ps/raw_features.csv",
+      "source_frame": 34,
+      "production_time_ps": 11.7
+    },
+    "transverse_A": {
+      "mean_A": 1.737321660834118,
+      "p10_A": 1.538274955401542,
+      "median_A": 1.8637152936079289,
+      "p90_A": 1.8637152936079289
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 0.00011160041564786933,
+          "unweighted": 0.8913349771046143
+        },
+        "13916": {
+          "weighted": 0.9998883995843517,
+          "unweighted": 0.1086650228953857
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.3125,
+    "n": 7248,
+    "weight_ESS": 45.15741868019115,
+    "dominant_frame_index": 94070,
+    "dominant_fraction": 0.09275024901242819,
+    "dominant_row": {
+      "r_og1_hg1": 2.1909885126305206,
+      "r_nleave_hg1": 4.486622429907082,
+      "r_c_og1": 3.3350967539818366,
+      "r_c_n": 1.3393069471913257,
+      "r_nalpha_hg1": 1.0544937629782551,
+      "time_ps": 18.549999237060547,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9968680931094773,
+      "r_nalpha_h2": 1.0905695766351389,
+      "q_acyl_A": -1.9957898067905109,
+      "q_act_A": 1.1364947496522655,
+      "q_del_A": -3.432128666928827,
+      "state_index": 93,
+      "state_id": "activation_grid33/activation_support_3_11",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/activation_support_3_11/05_production_5ps/raw_features.csv",
+      "source_frame": 71,
+      "production_time_ps": 13.55
+    },
+    "transverse_A": {
+      "mean_A": 1.9753902302336812,
+      "p10_A": 1.5706603140533795,
+      "median_A": 2.028213813745177,
+      "p90_A": 2.2321186344706727
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.3375,
+    "n": 2706,
+    "weight_ESS": 41.9499697962096,
+    "dominant_frame_index": 31548,
+    "dominant_fraction": 0.14454581290884091,
+    "dominant_row": {
+      "r_og1_hg1": 1.989967908833177,
+      "r_nleave_hg1": 2.577129272381297,
+      "r_c_og1": 2.664515741041454,
+      "r_c_n": 1.3801267406918365,
+      "r_nalpha_hg1": 1.0589607346020709,
+      "time_ps": 13.449999809265137,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.054548201017034,
+      "r_nalpha_h2": 1.0793580227388557,
+      "q_acyl_A": -1.2843890003496177,
+      "q_act_A": 0.9310071742311061,
+      "q_del_A": -1.518168537779226,
+      "state_index": 21,
+      "state_id": "main57/activation_full_022",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_022/04_production_5ps/raw_features.csv",
+      "source_frame": 49,
+      "production_time_ps": 7.45
+    },
+    "transverse_A": {
+      "mean_A": 0.5838206363637265,
+      "p10_A": 0.21430504231373348,
+      "median_A": 0.4233830177789925,
+      "p90_A": 1.3495987712155617
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 0.9999696087059456,
+          "unweighted": 0.999630450849963
+        },
+        "14578": {
+          "weighted": 3.0391294054382644e-05,
+          "unweighted": 0.0003695491500369549
+        }
+      }
+    }
+  },
+  {
+    "s": 0.3625,
+    "n": 3039,
+    "weight_ESS": 206.8910694618645,
+    "dominant_frame_index": 31572,
+    "dominant_fraction": 0.04092972159437663,
+    "dominant_row": {
+      "r_og1_hg1": 1.8474425333493036,
+      "r_nleave_hg1": 2.333791053225698,
+      "r_c_og1": 2.461743763651353,
+      "r_c_n": 1.3461041097742992,
+      "r_nalpha_hg1": 1.0707302496859237,
+      "time_ps": 14.649999618530273,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0415707295268415,
+      "r_nalpha_h2": 1.0748338256585357,
+      "q_acyl_A": -1.1156396538770539,
+      "q_act_A": 0.77671228366338,
+      "q_del_A": -1.2630608035397741,
+      "state_index": 21,
+      "state_id": "main57/activation_full_022",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_022/04_production_5ps/raw_features.csv",
+      "source_frame": 73,
+      "production_time_ps": 8.65
+    },
+    "transverse_A": {
+      "mean_A": 0.8213252887716609,
+      "p10_A": 0.22558557094059487,
+      "median_A": 0.750511021145711,
+      "p90_A": 1.494390285387447
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.3875,
+    "n": 491,
+    "weight_ESS": 100.82309057283497,
+    "dominant_frame_index": 37023,
+    "dominant_fraction": 0.053553321853490564,
+    "dominant_row": {
+      "r_og1_hg1": 1.5986553003741766,
+      "r_nleave_hg1": 2.4246272203285044,
+      "r_c_og1": 2.0943469135606825,
+      "r_c_n": 1.4720001237163,
+      "r_nalpha_hg1": 1.0601604403533524,
+      "time_ps": 62.20000076293945,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0068730596189255,
+      "r_nalpha_h2": 1.0870069295980778,
+      "q_acyl_A": -0.6223467898443824,
+      "q_act_A": 0.5384948600208241,
+      "q_del_A": -1.364466779975152,
+      "state_index": 24,
+      "state_id": "main57/activation_full_025",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_025/14_production_5ps/raw_features.csv",
+      "source_frame": 24,
+      "production_time_ps": 56.2
+    },
+    "transverse_A": {
+      "mean_A": 0.28388680437387964,
+      "p10_A": 0.09301463956369081,
+      "median_A": 0.26004017792963374,
+      "p90_A": 0.5366907964677172
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.4125,
+    "n": 528,
+    "weight_ESS": 91.817937619514,
+    "dominant_frame_index": 39822,
+    "dominant_fraction": 0.05368531435084915,
+    "dominant_row": {
+      "r_og1_hg1": 2.2084438645492472,
+      "r_nleave_hg1": 2.4091927423888633,
+      "r_c_og1": 2.0851323111093003,
+      "r_c_n": 1.3467836407040867,
+      "r_nalpha_hg1": 1.0307520239778767,
+      "time_ps": 52.150001525878906,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.02015871535533,
+      "r_nalpha_h2": 1.0651870102479433,
+      "q_acyl_A": -0.7383486704052136,
+      "q_act_A": 1.1776918405713706,
+      "q_del_A": -1.3784407184109866,
+      "state_index": 26,
+      "state_id": "main57/activation_full_027",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_027/12_production_5ps/raw_features.csv",
+      "source_frame": 23,
+      "production_time_ps": 46.15
+    },
+    "transverse_A": {
+      "mean_A": 0.21841298802679493,
+      "p10_A": 0.0726568215271322,
+      "median_A": 0.20724127094519582,
+      "p90_A": 0.4596755201332586
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.4375,
+    "n": 1073,
+    "weight_ESS": 153.67839918248404,
+    "dominant_frame_index": 39228,
+    "dominant_fraction": 0.06046889158007279,
+    "dominant_row": {
+      "r_og1_hg1": 2.214336203413257,
+      "r_nleave_hg1": 2.039741677438843,
+      "r_c_og1": 2.1224352745403627,
+      "r_c_n": 1.4213533376991474,
+      "r_nalpha_hg1": 1.010847598698851,
+      "time_ps": 22.450000762939453,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.054950753024001,
+      "r_nalpha_h2": 1.0504493299519382,
+      "q_acyl_A": -0.7010819368412153,
+      "q_act_A": 1.2034886047144062,
+      "q_del_A": -1.028894078739992,
+      "state_index": 26,
+      "state_id": "main57/activation_full_027",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_027/06_production_5ps/raw_features.csv",
+      "source_frame": 29,
+      "production_time_ps": 16.45
+    },
+    "transverse_A": {
+      "mean_A": 0.20224791953850924,
+      "p10_A": 0.07174972885686519,
+      "median_A": 0.18304407497597242,
+      "p90_A": 0.351237151389249
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.4625,
+    "n": 1724,
+    "weight_ESS": 602.4384953891697,
+    "dominant_frame_index": 40782,
+    "dominant_fraction": 0.019315904451296568,
+    "dominant_row": {
+      "r_og1_hg1": 2.2804801879926377,
+      "r_nleave_hg1": 2.0297515531687007,
+      "r_c_og1": 2.0052372672386363,
+      "r_c_n": 1.4270605945846484,
+      "r_nalpha_hg1": 1.0091808847604398,
+      "time_ps": 25.149999618530273,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0241190140800507,
+      "r_nalpha_h2": 1.074275865038879,
+      "q_acyl_A": -0.5781766726539879,
+      "q_act_A": 1.271299303232198,
+      "q_del_A": -1.020570668408261,
+      "state_index": 27,
+      "state_id": "main57/activation_full_028",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_028/06_production_5ps/raw_features.csv",
+      "source_frame": 83,
+      "production_time_ps": 19.15
+    },
+    "transverse_A": {
+      "mean_A": 0.177770559404686,
+      "p10_A": 0.06435239109221139,
+      "median_A": 0.1682199760174434,
+      "p90_A": 0.31468671213836946
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.4875,
+    "n": 2153,
+    "weight_ESS": 795.8636786337077,
+    "dominant_frame_index": 43379,
+    "dominant_fraction": 0.012784498687186188,
+    "dominant_row": {
+      "r_og1_hg1": 2.3744082203552237,
+      "r_nleave_hg1": 2.3752467871028364,
+      "r_c_og1": 2.02238815144682,
+      "r_c_n": 1.4967017189304346,
+      "r_nalpha_hg1": 1.0631903666131917,
+      "time_ps": 80.0,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0760795619101629,
+      "r_nalpha_h2": 1.1059640912792195,
+      "q_acyl_A": -0.5256864325163852,
+      "q_act_A": 1.311217853742032,
+      "q_del_A": -1.3120564204896448,
+      "state_index": 28,
+      "state_id": "main57/activation_full_029",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_029/17_production_5ps/raw_features.csv",
+      "source_frame": 80,
+      "production_time_ps": 74.0
+    },
+    "transverse_A": {
+      "mean_A": 0.1894002131164562,
+      "p10_A": 0.0591331341510859,
+      "median_A": 0.1687271742817942,
+      "p90_A": 0.34222899651551747
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.5125,
+    "n": 1584,
+    "weight_ESS": 686.3211894506029,
+    "dominant_frame_index": 43427,
+    "dominant_fraction": 0.019009700744689082,
+    "dominant_row": {
+      "r_og1_hg1": 2.5012720505158494,
+      "r_nleave_hg1": 2.23588415946509,
+      "r_c_og1": 1.9477522461389032,
+      "r_c_n": 1.5048462132607219,
+      "r_nalpha_hg1": 1.0514705336819044,
+      "time_ps": 82.4000015258789,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0821281868430528,
+      "r_nalpha_h2": 1.056092588354957,
+      "q_acyl_A": -0.4429060328781813,
+      "q_act_A": 1.449801516833945,
+      "q_del_A": -1.1844136257831857,
+      "state_index": 28,
+      "state_id": "main57/activation_full_029",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_029/18_production_5ps/raw_features.csv",
+      "source_frame": 28,
+      "production_time_ps": 76.4
+    },
+    "transverse_A": {
+      "mean_A": 0.1697762234819285,
+      "p10_A": 0.0529108550622665,
+      "median_A": 0.1508935136717318,
+      "p90_A": 0.3116821259027915
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 0.9983155439231831,
+          "unweighted": 0.9981060606060606
+        },
+        "14559": {
+          "weighted": 0.0016844560768170512,
+          "unweighted": 0.001893939393939394
+        }
+      }
+    }
+  },
+  {
+    "s": 0.5375000000000001,
+    "n": 760,
+    "weight_ESS": 76.16645372728199,
+    "dominant_frame_index": 43548,
+    "dominant_fraction": 0.10669007106126903,
+    "dominant_row": {
+      "r_og1_hg1": 2.593151136777336,
+      "r_nleave_hg1": 1.9957395418319965,
+      "r_c_og1": 1.9365448407280992,
+      "r_c_n": 1.5174481956765422,
+      "r_nalpha_hg1": 0.9861658369263383,
+      "time_ps": 13.449999809265137,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9739231445758308,
+      "r_nalpha_h2": 1.185913768491779,
+      "q_acyl_A": -0.41909664505155697,
+      "q_act_A": 1.6069852998509977,
+      "q_del_A": -1.0095737049056583,
+      "state_index": 29,
+      "state_id": "main57/activation_full_030",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_030/04_production_5ps/raw_features.csv",
+      "source_frame": 49,
+      "production_time_ps": 7.45
+    },
+    "transverse_A": {
+      "mean_A": 0.17841634358371528,
+      "p10_A": 0.061863035894642725,
+      "median_A": 0.16025730391299794,
+      "p90_A": 0.3495871550944489
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 0.9961997199738823,
+          "unweighted": 0.9947368421052631
+        },
+        "14559": {
+          "weighted": 0.003800280026117698,
+          "unweighted": 0.005263157894736842
+        }
+      }
+    }
+  },
+  {
+    "s": 0.5625,
+    "n": 1656,
+    "weight_ESS": 1042.5805448763147,
+    "dominant_frame_index": 47455,
+    "dominant_fraction": 0.006271683845426249,
+    "dominant_row": {
+      "r_og1_hg1": 2.2358326830357993,
+      "r_nleave_hg1": 2.083995415153103,
+      "r_c_og1": 1.5558435246431406,
+      "r_c_n": 1.611205916236187,
+      "r_nalpha_hg1": 1.0299918054998054,
+      "time_ps": 58.79999923706055,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9894733905875871,
+      "r_nalpha_h2": 1.1443347144632066,
+      "q_acyl_A": 0.055362391593046345,
+      "q_act_A": 1.205840877535994,
+      "q_del_A": -1.0540036096532974,
+      "state_index": 31,
+      "state_id": "main57/delivery_full_001",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_001/13_production_5ps/raw_features.csv",
+      "source_frame": 56,
+      "production_time_ps": 52.8
+    },
+    "transverse_A": {
+      "mean_A": 0.12377740872095772,
+      "p10_A": 0.04063229447148568,
+      "median_A": 0.11412628701038692,
+      "p90_A": 0.22527012431249446
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.5874999999999999,
+    "n": 2476,
+    "weight_ESS": 1848.4173889764772,
+    "dominant_frame_index": 47628,
+    "dominant_fraction": 0.003555108724207613,
+    "dominant_row": {
+      "r_og1_hg1": 2.105679983137599,
+      "r_nleave_hg1": 2.0209032644581852,
+      "r_c_og1": 1.599388225184292,
+      "r_c_n": 1.7034261877391252,
+      "r_nalpha_hg1": 1.009714005431333,
+      "time_ps": 67.44999694824219,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0017945782831124,
+      "r_nalpha_h2": 1.0598994342153965,
+      "q_acyl_A": 0.10403796255483333,
+      "q_act_A": 1.0959659777062662,
+      "q_del_A": -1.0111892590268523,
+      "state_index": 31,
+      "state_id": "main57/delivery_full_001",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_001/15_production_5ps/raw_features.csv",
+      "source_frame": 29,
+      "production_time_ps": 61.45
+    },
+    "transverse_A": {
+      "mean_A": 0.14886032522202847,
+      "p10_A": 0.053591058775450305,
+      "median_A": 0.1352443209337371,
+      "p90_A": 0.2654832184732763
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.6125,
+    "n": 1976,
+    "weight_ESS": 1193.3686553760222,
+    "dominant_frame_index": 47467,
+    "dominant_fraction": 0.00628948690262404,
+    "dominant_row": {
+      "r_og1_hg1": 2.2540983883585657,
+      "r_nleave_hg1": 2.052352828846476,
+      "r_c_og1": 1.5470591956969775,
+      "r_c_n": 1.6625729859276823,
+      "r_nalpha_hg1": 1.0892651233642892,
+      "time_ps": 59.400001525878906,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0338400166309438,
+      "r_nalpha_h2": 1.087130879861227,
+      "q_acyl_A": 0.11551379023070485,
+      "q_act_A": 1.1648332649942765,
+      "q_del_A": -0.9630877054821867,
+      "state_index": 31,
+      "state_id": "main57/delivery_full_001",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_001/13_production_5ps/raw_features.csv",
+      "source_frame": 68,
+      "production_time_ps": 53.4
+    },
+    "transverse_A": {
+      "mean_A": 0.14435879320099748,
+      "p10_A": 0.053601638356794934,
+      "median_A": 0.13312703043105872,
+      "p90_A": 0.2536998717020217
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.6375,
+    "n": 2612,
+    "weight_ESS": 505.04545266679315,
+    "dominant_frame_index": 52578,
+    "dominant_fraction": 0.02144500257997102,
+    "dominant_row": {
+      "r_og1_hg1": 2.1421645851285325,
+      "r_nleave_hg1": 1.9579611881884251,
+      "r_c_og1": 1.4431490294448244,
+      "r_c_n": 1.641471423971786,
+      "r_nalpha_hg1": 1.0196378992690616,
+      "time_ps": 14.949999809265137,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9996887328522261,
+      "r_nalpha_h2": 1.1739207800362843,
+      "q_acyl_A": 0.19832239452696165,
+      "q_act_A": 1.122526685859471,
+      "q_del_A": -0.9383232889193636,
+      "state_index": 35,
+      "state_id": "main57/delivery_full_005",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_005/04_production_5ps/raw_features.csv",
+      "source_frame": 79,
+      "production_time_ps": 8.95
+    },
+    "transverse_A": {
+      "mean_A": 0.1795789016194425,
+      "p10_A": 0.07239900875111896,
+      "median_A": 0.1804194454991205,
+      "p90_A": 0.27882903251815505
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 0.9992271133926737,
+          "unweighted": 0.9996171516079633
+        },
+        "14559": {
+          "weighted": 0.0007728866073263481,
+          "unweighted": 0.00038284839203675346
+        }
+      }
+    }
+  },
+  {
+    "s": 0.6625000000000001,
+    "n": 2263,
+    "weight_ESS": 486.0400058372993,
+    "dominant_frame_index": 55993,
+    "dominant_fraction": 0.02504104317017202,
+    "dominant_row": {
+      "r_og1_hg1": 2.449156071857141,
+      "r_nleave_hg1": 1.811629207991397,
+      "r_c_og1": 1.4124049596939732,
+      "r_c_n": 1.8778834942349172,
+      "r_nalpha_hg1": 1.055255844303036,
+      "time_ps": 35.70000076293945,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0129816307432493,
+      "r_nalpha_h2": 1.0607695237419985,
+      "q_acyl_A": 0.465478534540944,
+      "q_act_A": 1.393900227554105,
+      "q_del_A": -0.756373363688361,
+      "state_index": 37,
+      "state_id": "main57/delivery_full_007",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_007/08_production_5ps/raw_features.csv",
+      "source_frame": 94,
+      "production_time_ps": 29.7
+    },
+    "transverse_A": {
+      "mean_A": 0.1627811075462708,
+      "p10_A": 0.05916902517282385,
+      "median_A": 0.15121042907412782,
+      "p90_A": 0.29465769526870894
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.6875,
+    "n": 1496,
+    "weight_ESS": 450.088647772568,
+    "dominant_frame_index": 96492,
+    "dominant_fraction": 0.025212567286064913,
+    "dominant_row": {
+      "r_og1_hg1": 2.210088518846805,
+      "r_nleave_hg1": 1.450540394523,
+      "r_c_og1": 1.4858190380085936,
+      "r_c_n": 1.5361984313695032,
+      "r_nalpha_hg1": 1.1489607588724933,
+      "time_ps": 29.649999618530273,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0089091656553772,
+      "r_nalpha_h2": 1.114221937683814,
+      "q_acyl_A": 0.050379393360909575,
+      "q_act_A": 1.0611277599743116,
+      "q_del_A": -0.3015796356505067,
+      "state_index": 98,
+      "state_id": "geranium_mixing6/D008_from_D010",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/final_candidate_20261127/geranium_derived/mixing_checks_20261127/D008_from_D010/07_production_5ps/raw_features.csv",
+      "source_frame": 93,
+      "production_time_ps": 24.65
+    },
+    "transverse_A": {
+      "mean_A": 0.16020058181814426,
+      "p10_A": 0.05616985317988678,
+      "median_A": 0.14808531345746903,
+      "p90_A": 0.27812841886144574
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.7124999999999999,
+    "n": 1164,
+    "weight_ESS": 447.8310607168962,
+    "dominant_frame_index": 61159,
+    "dominant_fraction": 0.0133651588270584,
+    "dominant_row": {
+      "r_og1_hg1": 2.4617937609377774,
+      "r_nleave_hg1": 1.3846983517741975,
+      "r_c_og1": 1.3401612278661224,
+      "r_c_n": 2.008319592122595,
+      "r_nalpha_hg1": 1.2440410074627408,
+      "time_ps": 69.0,
+      "hg1_owner": 13905,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0034261255907302,
+      "r_nalpha_h2": 1.0736504490534542,
+      "q_acyl_A": 0.6681583642564728,
+      "q_act_A": 1.2177527534750365,
+      "q_del_A": -0.1406573443114567,
+      "state_index": 40,
+      "state_id": "main57/delivery_full_010",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_010/15_production_5ps/raw_features.csv",
+      "source_frame": 60,
+      "production_time_ps": 63.0
+    },
+    "transverse_A": {
+      "mean_A": 0.16001698888226362,
+      "p10_A": 0.060585561752190285,
+      "median_A": 0.15345726459983672,
+      "p90_A": 0.27821075837256
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 0.9707042918262054,
+          "unweighted": 0.9957044673539519
+        },
+        "19929": {
+          "weighted": 0.029295708173794458,
+          "unweighted": 0.00429553264604811
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.7375,
+    "n": 1165,
+    "weight_ESS": 80.94836479108194,
+    "dominant_frame_index": 60617,
+    "dominant_fraction": 0.05803926251985938,
+    "dominant_row": {
+      "r_og1_hg1": 2.6248783908327655,
+      "r_nleave_hg1": 1.2443906224428984,
+      "r_c_og1": 1.4396175307072092,
+      "r_c_n": 2.1289876767301514,
+      "r_nalpha_hg1": 1.3840081844721914,
+      "time_ps": 41.900001525878906,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0021019270909306,
+      "r_nalpha_h2": 1.0412871466186073,
+      "q_acyl_A": 0.6893701460229422,
+      "q_act_A": 1.240870206360574,
+      "q_del_A": 0.13961756202929299,
+      "state_index": 40,
+      "state_id": "main57/delivery_full_010",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_010/10_production_5ps/raw_features.csv",
+      "source_frame": 18,
+      "production_time_ps": 35.9
+    },
+    "transverse_A": {
+      "mean_A": 0.2069359048345544,
+      "p10_A": 0.08779124555836089,
+      "median_A": 0.21044700007816458,
+      "p90_A": 0.3162358504531681
+    },
+    "owners": {
+      "hg1_owner": {
+        "13905": {
+          "weighted": 0.06769349174284242,
+          "unweighted": 0.39399141630901285
+        },
+        "19929": {
+          "weighted": 0.9323065082571577,
+          "unweighted": 0.6060085836909871
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.7625,
+    "n": 1195,
+    "weight_ESS": 2.511265888596923,
+    "dominant_frame_index": 65862,
+    "dominant_fraction": 0.6195575734165316,
+    "dominant_row": {
+      "r_og1_hg1": 2.903995601849004,
+      "r_nleave_hg1": 1.1404232199448825,
+      "r_c_og1": 1.426218151421734,
+      "r_c_n": 2.179484138258701,
+      "r_nalpha_hg1": 1.5658358380958477,
+      "time_ps": 79.1500015258789,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.071080868911829,
+      "r_nalpha_h2": 1.0404636947482977,
+      "q_acyl_A": 0.7532659868369669,
+      "q_act_A": 1.3381597637531564,
+      "q_del_A": 0.4254126181509652,
+      "state_index": 43,
+      "state_id": "main57/delivery_full_013",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_013/17_production_5ps/raw_features.csv",
+      "source_frame": 63,
+      "production_time_ps": 73.15
+    },
+    "transverse_A": {
+      "mean_A": 0.4472305635941921,
+      "p10_A": 0.2828450024598483,
+      "median_A": 0.5068011364780021,
+      "p90_A": 0.5068011364780021
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.7875000000000001,
+    "n": 1259,
+    "weight_ESS": 17.774230411975555,
+    "dominant_frame_index": 65111,
+    "dominant_fraction": 0.15263132642561178,
+    "dominant_row": {
+      "r_og1_hg1": 2.696034084144089,
+      "r_nleave_hg1": 1.1148935359236933,
+      "r_c_og1": 1.3863693291436825,
+      "r_c_n": 2.256194459614881,
+      "r_nalpha_hg1": 1.602529150318621,
+      "time_ps": 41.599998474121094,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0346311367417083,
+      "r_nalpha_h2": 1.03994833625785,
+      "q_acyl_A": 0.8698251304711986,
+      "q_act_A": 1.093504933825468,
+      "q_del_A": 0.48763561439492764,
+      "state_index": 43,
+      "state_id": "main57/delivery_full_013",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_013/10_production_5ps/raw_features.csv",
+      "source_frame": 12,
+      "production_time_ps": 35.6
+    },
+    "transverse_A": {
+      "mean_A": 0.37798024036166616,
+      "p10_A": 0.2947601364650123,
+      "median_A": 0.3998273271750462,
+      "p90_A": 0.42808087923377064
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.8125,
+    "n": 1585,
+    "weight_ESS": 49.44919488702035,
+    "dominant_frame_index": 64530,
+    "dominant_fraction": 0.07728480040641132,
+    "dominant_row": {
+      "r_og1_hg1": 2.749202826790053,
+      "r_nleave_hg1": 1.0708400907633628,
+      "r_c_og1": 1.3751890368363533,
+      "r_c_n": 2.2730490141780946,
+      "r_nalpha_hg1": 1.6224695355227463,
+      "time_ps": 12.550000190734863,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0135742942409824,
+      "r_nalpha_h2": 1.052586889632022,
+      "q_acyl_A": 0.8978599773417413,
+      "q_act_A": 1.1267332912673065,
+      "q_del_A": 0.5516294447593835,
+      "state_index": 43,
+      "state_id": "main57/delivery_full_013",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_013/04_production_5ps/raw_features.csv",
+      "source_frame": 31,
+      "production_time_ps": 6.55
+    },
+    "transverse_A": {
+      "mean_A": 0.3243073373148972,
+      "p10_A": 0.15536336433653472,
+      "median_A": 0.3349035816966789,
+      "p90_A": 0.48061700119155837
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.8374999999999999,
+    "n": 2562,
+    "weight_ESS": 278.8022675012771,
+    "dominant_frame_index": 71336,
+    "dominant_fraction": 0.01888707655500814,
+    "dominant_row": {
+      "r_og1_hg1": 2.9628801437335484,
+      "r_nleave_hg1": 1.0597052752647416,
+      "r_c_og1": 1.3980716492456249,
+      "r_c_n": 2.2109410456573797,
+      "r_nalpha_hg1": 1.8571959030896006,
+      "time_ps": 52.849998474121094,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0561753730816543,
+      "r_nalpha_h2": 1.009128638541042,
+      "q_acyl_A": 0.8128693964117548,
+      "q_act_A": 1.1056842406439478,
+      "q_del_A": 0.797490627824859,
+      "state_index": 47,
+      "state_id": "main57/delivery_full_017",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_017/12_production_5ps/raw_features.csv",
+      "source_frame": 37,
+      "production_time_ps": 46.85
+    },
+    "transverse_A": {
+      "mean_A": 0.2278016142457785,
+      "p10_A": 0.08847031792965995,
+      "median_A": 0.2274458295234862,
+      "p90_A": 0.3909245053674506
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.8625,
+    "n": 4177,
+    "weight_ESS": 142.1706122901131,
+    "dominant_frame_index": 73676,
+    "dominant_fraction": 0.059008820912707725,
+    "dominant_row": {
+      "r_og1_hg1": 2.83022324594539,
+      "r_nleave_hg1": 1.0623873642465593,
+      "r_c_og1": 1.3080999428048377,
+      "r_c_n": 2.1267714181094335,
+      "r_nalpha_hg1": 2.146816942723995,
+      "time_ps": 19.850000381469727,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0207579986019277,
+      "r_nalpha_h2": 1.0718698019220412,
+      "q_acyl_A": 0.8186714753045958,
+      "q_act_A": 0.6834063032213948,
+      "q_del_A": 1.0844295784774358,
+      "state_index": 49,
+      "state_id": "main57/delivery_full_019",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_019/05_production_5ps/raw_features.csv",
+      "source_frame": 77,
+      "production_time_ps": 13.85
+    },
+    "transverse_A": {
+      "mean_A": 0.24929772967012112,
+      "p10_A": 0.11757843614082725,
+      "median_A": 0.24251998714863926,
+      "p90_A": 0.38618551828835895
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.8875,
+    "n": 3152,
+    "weight_ESS": 585.3492547470763,
+    "dominant_frame_index": 72128,
+    "dominant_fraction": 0.021633801097158775,
+    "dominant_row": {
+      "r_og1_hg1": 2.6582481820864117,
+      "r_nleave_hg1": 1.0778618168120813,
+      "r_c_og1": 1.3426759080471815,
+      "r_c_n": 2.1377672277013042,
+      "r_nalpha_hg1": 2.2256988351183375,
+      "time_ps": 17.450000762939453,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0552478485688006,
+      "r_nalpha_h2": 1.023966455062467,
+      "q_acyl_A": 0.7950913196541227,
+      "q_act_A": 0.4325493469680741,
+      "q_del_A": 1.1478370183062563,
+      "state_index": 48,
+      "state_id": "main57/delivery_full_018",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_018/05_production_5ps/raw_features.csv",
+      "source_frame": 29,
+      "production_time_ps": 11.45
+    },
+    "transverse_A": {
+      "mean_A": 0.22978745551864024,
+      "p10_A": 0.09214403210051494,
+      "median_A": 0.22402996424951538,
+      "p90_A": 0.37875267241065497
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.9125000000000001,
+    "n": 2891,
+    "weight_ESS": 661.7651713731722,
+    "dominant_frame_index": 76646,
+    "dominant_fraction": 0.01408549167458037,
+    "dominant_row": {
+      "r_og1_hg1": 3.113288668789936,
+      "r_nleave_hg1": 1.0777713102790618,
+      "r_c_og1": 1.3979993552670182,
+      "r_c_n": 2.491519850990942,
+      "r_nalpha_hg1": 2.2884943213825615,
+      "time_ps": 18.350000381469727,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0162792538919898,
+      "r_nalpha_h2": 1.037317289690954,
+      "q_acyl_A": 1.0935204957239237,
+      "q_act_A": 0.8247943474073747,
+      "q_del_A": 1.2107230111034997,
+      "state_index": 51,
+      "state_id": "main57/delivery_full_021",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_021/05_production_5ps/raw_features.csv",
+      "source_frame": 47,
+      "production_time_ps": 12.35
+    },
+    "transverse_A": {
+      "mean_A": 0.25131016990803334,
+      "p10_A": 0.09273120209571113,
+      "median_A": 0.23561575543079413,
+      "p90_A": 0.43097390548109266
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.9375,
+    "n": 2565,
+    "weight_ESS": 420.11062809394167,
+    "dominant_frame_index": 80715,
+    "dominant_fraction": 0.029947638083350946,
+    "dominant_row": {
+      "r_og1_hg1": 2.989433790700689,
+      "r_nleave_hg1": 0.9960702533454612,
+      "r_c_og1": 1.3809952711078208,
+      "r_c_n": 2.550727744899879,
+      "r_nalpha_hg1": 2.3364883099644844,
+      "time_ps": 71.80000305175781,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9902854540622713,
+      "r_nalpha_h2": 1.0012164222567745,
+      "q_acyl_A": 1.169732473792058,
+      "q_act_A": 0.6529454807362045,
+      "q_del_A": 1.3404180566190234,
+      "state_index": 53,
+      "state_id": "main57/delivery_full_023",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_023/16_production_5ps/raw_features.csv",
+      "source_frame": 16,
+      "production_time_ps": 65.8
+    },
+    "transverse_A": {
+      "mean_A": 0.283856127363936,
+      "p10_A": 0.11498536748204906,
+      "median_A": 0.27488580425150194,
+      "p90_A": 0.4767016025656383
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.9624999999999999,
+    "n": 2200,
+    "weight_ESS": 146.95486626387705,
+    "dominant_frame_index": 80225,
+    "dominant_fraction": 0.052200571721522225,
+    "dominant_row": {
+      "r_og1_hg1": 2.4048958004904457,
+      "r_nleave_hg1": 1.0255913069520934,
+      "r_c_og1": 1.3504330011381442,
+      "r_c_n": 2.5693358718097223,
+      "r_nalpha_hg1": 2.453454452377767,
+      "time_ps": 47.29999923706055,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.016603611336028,
+      "r_nalpha_h2": 1.0025551182190502,
+      "q_acyl_A": 1.218902870671578,
+      "q_act_A": -0.048558651887321336,
+      "q_del_A": 1.4278631454256736,
+      "state_index": 53,
+      "state_id": "main57/delivery_full_023",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_023/11_production_5ps/raw_features.csv",
+      "source_frame": 26,
+      "production_time_ps": 41.3
+    },
+    "transverse_A": {
+      "mean_A": 0.31281096301946576,
+      "p10_A": 0.12241626091789724,
+      "median_A": 0.2941664511234864,
+      "p90_A": 0.5758982773297052
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 0.9875,
+    "n": 1987,
+    "weight_ESS": 159.99339387410998,
+    "dominant_frame_index": 83091,
+    "dominant_fraction": 0.05069903675110569,
+    "dominant_row": {
+      "r_og1_hg1": 2.706010681496492,
+      "r_nleave_hg1": 0.9926743120442607,
+      "r_c_og1": 1.3711412214811383,
+      "r_c_n": 2.7186210081264486,
+      "r_nalpha_hg1": 2.5029760476499847,
+      "time_ps": 40.599998474121094,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0003192941886174,
+      "r_nalpha_h2": 1.049028754899449,
+      "q_acyl_A": 1.3474797866453103,
+      "q_act_A": 0.20303463384650744,
+      "q_del_A": 1.510301735605724,
+      "state_index": 55,
+      "state_id": "main57/delivery_full_025",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_025/09_production_5ps/raw_features.csv",
+      "source_frame": 92,
+      "production_time_ps": 34.6
+    },
+    "transverse_A": {
+      "mean_A": 0.3217888964345748,
+      "p10_A": 0.12952344414738662,
+      "median_A": 0.30529387295799604,
+      "p90_A": 0.5074643264026393
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 1.0125,
+    "n": 1238,
+    "weight_ESS": 22.816894686873148,
+    "dominant_frame_index": 87419,
+    "dominant_fraction": 0.1371358767956402,
+    "dominant_row": {
+      "r_og1_hg1": 2.947218886248579,
+      "r_nleave_hg1": 1.0024884197555124,
+      "r_c_og1": 1.3775993884501068,
+      "r_c_n": 2.8332165723625033,
+      "r_nalpha_hg1": 2.842642735773238,
+      "time_ps": 31.0,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9756191517198598,
+      "r_nalpha_h2": 0.9903176038118404,
+      "q_acyl_A": 1.4556171839123966,
+      "q_act_A": 0.10457615047534086,
+      "q_del_A": 1.8401543160177256,
+      "state_index": 60,
+      "state_id": "old_targets4/delivery_028_qdel_1p75",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_028_qdel_1p75/08_production_5ps/raw_features.csv",
+      "source_frame": 20,
+      "production_time_ps": 26.0
+    },
+    "transverse_A": {
+      "mean_A": 0.487182023245889,
+      "p10_A": 0.20736813198478876,
+      "median_A": 0.5291526644867611,
+      "p90_A": 0.6599523284494814
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 1.0375,
+    "n": 648,
+    "weight_ESS": 62.477282021790586,
+    "dominant_frame_index": 86634,
+    "dominant_fraction": 0.07431795100804259,
+    "dominant_row": {
+      "r_og1_hg1": 3.4860127563577175,
+      "r_nleave_hg1": 1.054490870921005,
+      "r_c_og1": 1.283244747702225,
+      "r_c_n": 3.3811860888769174,
+      "r_nalpha_hg1": 2.5933295929063136,
+      "time_ps": 16.75,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.086226082340325,
+      "r_nalpha_h2": 1.0199684614309095,
+      "q_acyl_A": 2.0979413411746926,
+      "q_act_A": 0.8926831634514039,
+      "q_del_A": 1.5388387219853086,
+      "state_index": 59,
+      "state_id": "old_targets4/delivery_027_qdel_1p50",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_027_qdel_1p50/05_production_5ps/raw_features.csv",
+      "source_frame": 35,
+      "production_time_ps": 11.75
+    },
+    "transverse_A": {
+      "mean_A": 0.4978161189566934,
+      "p10_A": 0.19322163704299422,
+      "median_A": 0.4873208519989999,
+      "p90_A": 0.7858893059538427
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 1.0625,
+    "n": 289,
+    "weight_ESS": 50.44496203270406,
+    "dominant_frame_index": 87420,
+    "dominant_fraction": 0.08835601602372226,
+    "dominant_row": {
+      "r_og1_hg1": 3.2150711747986045,
+      "r_nleave_hg1": 1.035726853057836,
+      "r_c_og1": 1.3508709623660116,
+      "r_c_n": 3.0552560065291487,
+      "r_nalpha_hg1": 3.1140361542686423,
+      "time_ps": 31.049999237060547,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 0.9804228776464444,
+      "r_nalpha_h2": 1.0697154676766547,
+      "q_acyl_A": 1.7043850441631372,
+      "q_act_A": 0.10103502052996216,
+      "q_del_A": 2.0783093012108065,
+      "state_index": 60,
+      "state_id": "old_targets4/delivery_028_qdel_1p75",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_028_qdel_1p75/08_production_5ps/raw_features.csv",
+      "source_frame": 21,
+      "production_time_ps": 26.05
+    },
+    "transverse_A": {
+      "mean_A": 0.5764066883187404,
+      "p10_A": 0.24510980051303366,
+      "median_A": 0.5618691215937386,
+      "p90_A": 0.9123181595850876
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  },
+  {
+    "s": 1.0875,
+    "n": 19,
+    "weight_ESS": 8.439804558229596,
+    "dominant_frame_index": 87189,
+    "dominant_fraction": 0.21859811321453873,
+    "dominant_row": {
+      "r_og1_hg1": 3.0090292674966457,
+      "r_nleave_hg1": 1.0085480921560883,
+      "r_c_og1": 1.325118785278218,
+      "r_c_n": 3.232282124139859,
+      "r_nalpha_hg1": 3.05427362161666,
+      "time_ps": 19.5,
+      "hg1_owner": 19929,
+      "nalpha_h1_owner": 13905,
+      "nalpha_h2_owner": 13905,
+      "r_nalpha_h1": 1.0622158037916367,
+      "r_nalpha_h2": 1.028761145951261,
+      "q_acyl_A": 1.907163338861641,
+      "q_act_A": -0.045244354120014485,
+      "q_del_A": 2.045725529460572,
+      "state_index": 60,
+      "state_id": "old_targets4/delivery_028_qdel_1p75",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_028_qdel_1p75/05_production_5ps/raw_features.csv",
+      "source_frame": 90,
+      "production_time_ps": 14.5
+    },
+    "transverse_A": {
+      "mean_A": 0.6011133346336095,
+      "p10_A": 0.46013081587457755,
+      "median_A": 0.6195190650489695,
+      "p90_A": 0.7919603258731739
+    },
+    "owners": {
+      "hg1_owner": {
+        "19929": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h1_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      },
+      "nalpha_h2_owner": {
+        "13905": {
+          "weighted": 1.0,
+          "unweighted": 1.0
+        }
+      }
+    }
+  }
+]

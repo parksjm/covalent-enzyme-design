@@ -1,0 +1,101 @@
+--- baseline/relay_pooled_estimator.py
++++ warmstart/relay_pooled_estimator.py
+@@ -88,9 +88,26 @@
+     return result
+ 
+ 
+-def fit_logweights(reduced: np.ndarray, counts: np.ndarray) -> tuple[np.ndarray, dict]:
++def validated_initial_f_k(
++    counts: np.ndarray, initial_f_k: np.ndarray | None
++) -> np.ndarray | None:
++    """Validate and copy numerical offsets without carrying statistical samples."""
++    if initial_f_k is None:
++        return None
++    initial = np.asarray(initial_f_k, dtype=float)
++    if initial.shape != (len(counts),) or not np.isfinite(initial).all():
++        raise ValueError("Point-offset initialization must have one finite value/state")
++    return initial.copy()
++
++
++def fit_logweights(
++    reduced: np.ndarray, counts: np.ndarray, initial_f_k: np.ndarray | None = None
++) -> tuple[np.ndarray, dict]:
+     """Fit all biased states jointly; equal biases retain independent counts."""
+-    fit = MBAR(reduced, counts, verbose=False, solver_protocol="robust")
++    initial = validated_initial_f_k(counts, initial_f_k)
++    fit = MBAR(
++        reduced, counts, verbose=False, solver_protocol="robust", initial_f_k=initial
++    )
+     overlap = fit.compute_overlap()["matrix"]
+     lw = -logsumexp(np.log(counts)[:, None] + fit.f_k[:, None] - reduced, axis=0)
+     lw -= logsumexp(lw)
+@@ -131,10 +148,15 @@
+     return result
+ 
+ 
+-def initialize(reduced: np.ndarray, counts: np.ndarray, projections: dict) -> None:
++def initialize(
++    reduced: np.ndarray,
++    counts: np.ndarray,
++    projections: dict,
++    initial_f_k: np.ndarray | None = None,
++) -> None:
+     """Load large immutable arrays once per bootstrapworker, not every task."""
+     global _WORK
+-    _WORK = (reduced, counts, projections)
++    _WORK = (reduced, counts, projections, validated_initial_f_k(counts, initial_f_k))
+ 
+ 
+ def resampled_indices(counts: np.ndarray, chunk: int, seed: int) -> np.ndarray:
+@@ -156,10 +178,10 @@
+     """Return all paired projected PMFs from exactly one resampled global fit."""
+     if _WORK is None:
+         raise RuntimeError("Bootstrapworkernotinitialized")
+-    reduced, counts, projections = _WORK
++    reduced, counts, projections, initial_f_k = _WORK
+     chunk, seed = task
+     ids = resampled_indices(counts, chunk, seed)
+-    lw, fit = fit_logweights(reduced[:, ids], counts)
++    lw, fit = fit_logweights(reduced[:, ids], counts, initial_f_k=initial_f_k)
+     estimates = evaluate(lw, projections, ids, support_stats=False)
+     return {
+         k: v["pmf"] if fit["connected"] else np.full_like(v["pmf"], np.nan)
+@@ -174,6 +196,7 @@
+     chunk: int,
+     replicates: int = 200,
+     workers: int = 4,
++    initial_f_k: np.ndarray | None = None,
+ ) -> dict:
+     """Use existing contiguous-block protocol, with paired physical/BGP outputs.
+ 
+@@ -184,26 +207,28 @@
+         chunk:100frames(5ps)or50frames(2.5ps).
+         replicates: Exactly200full globalrefits.
+         workers: Between1and4CPUworkers.
++        initial_f_k: Full-point offsets used only to initialize each independent refit.
+ 
+     Returns:
+         Pointwise conditional95% intervals only where every replicate has support.
+     """
+     if replicates != 200 or not 1 <= workers <= 4 or chunk not in (50, 100):
+         raise ValueError("Unapprovedbootstrapprotocol")
++    initial_f_k = validated_initial_f_k(counts, initial_f_k)
+     resampled_indices(counts, chunk, 0)
+     tasks = [
+         (chunk, int(s))
+         for s in np.random.SeedSequence(20261127).generate_state(replicates)
+     ]
+     if workers == 1:
+-        initialize(reduced, counts, projections)
++        initialize(reduced, counts, projections, initial_f_k)
+         draws = [draw(t) for t in tasks]
+     else:
+         with ProcessPoolExecutor(
+             max_workers=workers,
+             mp_context=get_context("spawn"),
+             initializer=initialize,
+-            initargs=(reduced, counts, projections),
++            initargs=(reduced, counts, projections, initial_f_k),
+         ) as pool:
+             draws = list(pool.map(draw, tasks))
+     result = {}

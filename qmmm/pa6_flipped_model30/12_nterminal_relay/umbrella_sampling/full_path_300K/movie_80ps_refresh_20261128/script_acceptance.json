@@ -1,0 +1,37 @@
+{
+  "tests": {
+    "movie_policy_loading_endpoints": 45,
+    "current_supplement_hydration_pull": 10,
+    "pull_bash_syntax": "passed"
+  },
+  "production_script_changes": false,
+  "new_dependencies": false,
+  "graphical_VMD_render_verified": false,
+  "frozen_module_comparison": {
+    "vmd_movie_policy.py": {
+      "current_sha256": "8a93377586a15709ef01aa3915ec51b1e46ba26260e461748b761a656e269f27",
+      "frozen_sha256": "8a93377586a15709ef01aa3915ec51b1e46ba26260e461748b761a656e269f27",
+      "same": true
+    },
+    "neb_us_movie.py": {
+      "current_sha256": "0a2fbe325931a8a41211cade8a6dd1935a772b5dbb3f94bf3c98b65d0b42d639",
+      "frozen_sha256": "0a2fbe325931a8a41211cade8a6dd1935a772b5dbb3f94bf3c98b65d0b42d639",
+      "same": true
+    },
+    "neb_us_movie_vmd.py": {
+      "current_sha256": "27843555ece6d10ec37f4523ee4f556b05241d815a073a7d9f1cf7d10cda24ff",
+      "frozen_sha256": "27843555ece6d10ec37f4523ee4f556b05241d815a073a7d9f1cf7d10cda24ff",
+      "same": true
+    },
+    "neb_us_movie_scope.py": {
+      "current_sha256": "277548f6f9d188d7177a88cd8a760547603581da417096e2886cc345cb9fd7d8",
+      "frozen_sha256": "277548f6f9d188d7177a88cd8a760547603581da417096e2886cc345cb9fd7d8",
+      "same": true
+    },
+    "vmd_chain_groups.py": {
+      "current_sha256": "e8b0bb9467d9cf2588254f50dbf11448071e7d0f03693bc23519050c77e0b2c8",
+      "frozen_sha256": "e8b0bb9467d9cf2588254f50dbf11448071e7d0f03693bc23519050c77e0b2c8",
+      "same": true
+    }
+  }
+}

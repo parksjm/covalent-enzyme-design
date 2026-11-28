@@ -1,0 +1,175 @@
+{
+  "activation_support_boundary_20261128": {
+    "histories": 6,
+    "median_hours_per5ps": 2.6791210295833334,
+    "min_hours_per5ps": 2.6742207375,
+    "max_hours_per5ps": 2.682686768611111,
+    "windows": [
+      {
+        "window": "activation_boundary_01_dominant_es",
+        "hours": 2.6742207375
+      },
+      {
+        "window": "activation_boundary_01_original_es",
+        "hours": 2.6781444949999997
+      },
+      {
+        "window": "activation_boundary_02_dominant_es",
+        "hours": 2.676379540277778
+      },
+      {
+        "window": "activation_boundary_02_original_es",
+        "hours": 2.6800975641666667
+      },
+      {
+        "window": "activation_boundary_03_dominant_es",
+        "hours": 2.682686768611111
+      },
+      {
+        "window": "activation_boundary_03_original_es",
+        "hours": 2.6808711394444447
+      }
+    ]
+  },
+  "activation_support_20261127": {
+    "histories": 33,
+    "median_hours_per5ps": 6.919441825277778,
+    "min_hours_per5ps": 6.1964398166666665,
+    "max_hours_per5ps": 7.462698708333333,
+    "windows": [
+      {
+        "window": "activation_support_1_01",
+        "hours": 7.362644010833333
+      },
+      {
+        "window": "activation_support_1_02",
+        "hours": 6.1964398166666665
+      },
+      {
+        "window": "activation_support_1_03",
+        "hours": 7.3452436866666675
+      },
+      {
+        "window": "activation_support_1_04",
+        "hours": 6.928300643055556
+      },
+      {
+        "window": "activation_support_1_05",
+        "hours": 7.195357720277777
+      },
+      {
+        "window": "activation_support_1_06",
+        "hours": 6.444664547777777
+      },
+      {
+        "window": "activation_support_1_07",
+        "hours": 7.414205971388889
+      },
+      {
+        "window": "activation_support_1_08",
+        "hours": 6.691589255555556
+      },
+      {
+        "window": "activation_support_1_09",
+        "hours": 6.9858659875
+      },
+      {
+        "window": "activation_support_1_10",
+        "hours": 6.664309781944445
+      },
+      {
+        "window": "activation_support_1_11",
+        "hours": 6.906096358611111
+      },
+      {
+        "window": "activation_support_2_01",
+        "hours": 7.048801854444445
+      },
+      {
+        "window": "activation_support_2_02",
+        "hours": 6.919441825277778
+      },
+      {
+        "window": "activation_support_2_03",
+        "hours": 7.141551821666666
+      },
+      {
+        "window": "activation_support_2_04",
+        "hours": 6.5581665919444445
+      },
+      {
+        "window": "activation_support_2_05",
+        "hours": 6.762402850277778
+      },
+      {
+        "window": "activation_support_2_06",
+        "hours": 7.258925469444444
+      },
+      {
+        "window": "activation_support_2_07",
+        "hours": 6.602673174444444
+      },
+      {
+        "window": "activation_support_2_08",
+        "hours": 7.281982317222223
+      },
+      {
+        "window": "activation_support_2_09",
+        "hours": 6.495838775
+      },
+      {
+        "window": "activation_support_2_10",
+        "hours": 6.768455844722221
+      },
+      {
+        "window": "activation_support_2_11",
+        "hours": 6.376164829722222
+      },
+      {
+        "window": "activation_support_3_01",
+        "hours": 7.462698708333333
+      },
+      {
+        "window": "activation_support_3_02",
+        "hours": 7.193456238611112
+      },
+      {
+        "window": "activation_support_3_03",
+        "hours": 6.696579794444444
+      },
+      {
+        "window": "activation_support_3_04",
+        "hours": 6.790744565833333
+      },
+      {
+        "window": "activation_support_3_05",
+        "hours": 7.409615908611111
+      },
+      {
+        "window": "activation_support_3_06",
+        "hours": 7.460742478055556
+      },
+      {
+        "window": "activation_support_3_07",
+        "hours": 7.080058968333334
+      },
+      {
+        "window": "activation_support_3_08",
+        "hours": 6.858562843333334
+      },
+      {
+        "window": "activation_support_3_09",
+        "hours": 6.7636867941666665
+      },
+      {
+        "window": "activation_support_3_10",
+        "hours": 6.246580847500001
+      },
+      {
+        "window": "activation_support_3_11",
+        "hours": 6.927106525833333
+      }
+    ]
+  },
+  "scope": "Observed complete first5ps stages, same nominal duration. Different bias geometry/start configurations, engine environment/host, concurrency and transient contention; not a controlled machine benchmark."
+}

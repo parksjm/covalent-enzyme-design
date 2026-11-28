@@ -1,0 +1,2323 @@
+{
+  "target_phi_sign": 1,
+  "cases": {
+    "WT_seed_2026112801": {
+      "status": "failed_assembly_precheck",
+      "amber_launched": false,
+      "force_converged": null,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "WT_seed_2026112801",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "L",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.783473099582607,
+          "diagnostic_nearest_d1_d2": 4.637192342150582,
+          "diagnostic_nearest_d1_d3": 4.830824134751753,
+          "diagnostic_nearest_d1_a_bd": 101.24790480966467,
+          "diagnostic_nearest_d1_herschlag_phi": 86.55433510213354
+        },
+        {
+          "case": "WT_seed_2026112801",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.3995409070278417,
+          "diagnostic_nearest_d1_d2": 1.709688407078904,
+          "diagnostic_nearest_d1_d3": 2.2588398379035195,
+          "diagnostic_nearest_d1_a_bd": 50.00725997093138,
+          "diagnostic_nearest_d1_herschlag_phi": 77.82482810979623
+        },
+        {
+          "case": "WT_seed_2026112801",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.037719105809489,
+          "diagnostic_nearest_d1_d2": 4.29273810071148,
+          "diagnostic_nearest_d1_d3": 4.689180258136809,
+          "diagnostic_nearest_d1_a_bd": 107.26295017732188,
+          "diagnostic_nearest_d1_herschlag_phi": 83.20982098024913
+        },
+        {
+          "case": "WT_seed_2026112801",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "L",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.5013941849696546,
+          "diagnostic_nearest_d1_d2": 1.8771982815089088,
+          "diagnostic_nearest_d1_d3": 2.468855309936167,
+          "diagnostic_nearest_d1_a_bd": 37.917457606192244,
+          "diagnostic_nearest_d1_herschlag_phi": 77.89887780029481
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 541,
+        "examples": [
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "C"
+              ],
+              [
+                "B",
+                7,
+                "OD1"
+              ]
+            ],
+            "distance_A": 0.9193432438431263
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CB"
+              ],
+              [
+                "B",
+                11,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8064527264508448
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CG"
+              ],
+              [
+                "B",
+                11,
+                "O"
+              ]
+            ],
+            "distance_A": 0.7591554518015393
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CG"
+              ],
+              [
+                "B",
+                11,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9284847871667025
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "N"
+              ],
+              [
+                "B",
+                13,
+                "N"
+              ]
+            ],
+            "distance_A": 0.9466519951914728
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "CA"
+              ],
+              [
+                "B",
+                13,
+                "N"
+              ]
+            ],
+            "distance_A": 0.7694868419927674
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "CA"
+              ],
+              [
+                "B",
+                13,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9535790475886088
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "CG"
+              ],
+              [
+                "B",
+                13,
+                "OD1"
+              ]
+            ],
+            "distance_A": 0.7535807853176734
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "CD"
+              ],
+              [
+                "B",
+                13,
+                "CG"
+              ]
+            ],
+            "distance_A": 0.6850642305652807
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                16,
+                "CA"
+              ],
+              [
+                "B",
+                15,
+                "N"
+              ]
+            ],
+            "distance_A": 0.7241664173378922
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                16,
+                "C"
+              ],
+              [
+                "B",
+                14,
+                "O"
+              ]
+            ],
+            "distance_A": 0.7910973391435488
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                16,
+                "C"
+              ],
+              [
+                "B",
+                14,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9115684285888807
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "N"
+              ],
+              [
+                "B",
+                14,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8339706229838082
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "C"
+              ],
+              [
+                "B",
+                137,
+                "O"
+              ]
+            ],
+            "distance_A": 0.7871302306480188
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                24,
+                "O"
+              ],
+              [
+                "B",
+                25,
+                "CD"
+              ]
+            ],
+            "distance_A": 0.13718964975536646
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                27,
+                "CA"
+              ],
+              [
+                "B",
+                26,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6672166065079614
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                28,
+                "N"
+              ],
+              [
+                "B",
+                25,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8716013997235197
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                28,
+                "N"
+              ],
+              [
+                "B",
+                25,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9427253046354493
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                28,
+                "CA"
+              ],
+              [
+                "B",
+                25,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.7430410486642031
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                29,
+                "O"
+              ],
+              [
+                "B",
+                23,
+                "C"
+              ]
+            ],
+            "distance_A": 0.7861889085964003
+          }
+        ],
+        "accepted": false
+      },
+      "native_gate_sha256": "fc33b5fcbf4c6b4fa208e7c14a7881fe2ac4526542be56ac5d75e2544704ca6c"
+    },
+    "WT_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "amber_launched": false,
+      "force_converged": null,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "WT_seed_2026112802",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.104394017807662,
+          "diagnostic_nearest_d1_d2": 3.9663815420102986,
+          "diagnostic_nearest_d1_d3": 4.886418270932196,
+          "diagnostic_nearest_d1_a_bd": 108.94918678133773,
+          "diagnostic_nearest_d1_herschlag_phi": 93.49865382396646
+        },
+        {
+          "case": "WT_seed_2026112802",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "J",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.928250575565554,
+          "diagnostic_nearest_d1_d2": 1.5445468053445308,
+          "diagnostic_nearest_d1_d3": 2.7577520058192326,
+          "diagnostic_nearest_d1_a_bd": 51.477153610986555,
+          "diagnostic_nearest_d1_herschlag_phi": 120.2179223525164
+        },
+        {
+          "case": "WT_seed_2026112802",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.5447343379810787,
+          "diagnostic_nearest_d1_d2": 2.06656312669127,
+          "diagnostic_nearest_d1_d3": 1.920942877365176,
+          "diagnostic_nearest_d1_a_bd": 56.06004370707958,
+          "diagnostic_nearest_d1_herschlag_phi": 110.45467844777949
+        },
+        {
+          "case": "WT_seed_2026112802",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "J",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.5390834322180083,
+          "diagnostic_nearest_d1_d2": 4.240215089131681,
+          "diagnostic_nearest_d1_d3": 5.498887761665989,
+          "diagnostic_nearest_d1_a_bd": 105.46741402548136,
+          "diagnostic_nearest_d1_herschlag_phi": 118.81081731601165
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 572,
+        "examples": [
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "C"
+              ],
+              [
+                "A",
+                143,
+                "N"
+              ]
+            ],
+            "distance_A": 0.7812541199891361
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "O"
+              ],
+              [
+                "A",
+                143,
+                "N"
+              ]
+            ],
+            "distance_A": 0.7329965893508631
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "C"
+              ],
+              [
+                "A",
+                141,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8892367513772699
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                10,
+                "CD1"
+              ],
+              [
+                "A",
+                10,
+                "CD2"
+              ]
+            ],
+            "distance_A": 0.9527901132988313
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "C"
+              ],
+              [
+                "A",
+                12,
+                "CD1"
+              ]
+            ],
+            "distance_A": 0.5406375865586871
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "ND1"
+              ],
+              [
+                "A",
+                140,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9332486271085529
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "ND1"
+              ],
+              [
+                "A",
+                140,
+                "CB"
+              ]
+            ],
+            "distance_A": 0.8643685556520417
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "CE1"
+              ],
+              [
+                "A",
+                140,
+                "CB"
+              ]
+            ],
+            "distance_A": 0.8273270211953684
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CA"
+              ],
+              [
+                "A",
+                12,
+                "CD2"
+              ]
+            ],
+            "distance_A": 0.20615043051131463
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "CA"
+              ],
+              [
+                "A",
+                14,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9164305756575343
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "CB"
+              ],
+              [
+                "A",
+                14,
+                "N"
+              ]
+            ],
+            "distance_A": 0.931839578468313
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "OD1"
+              ],
+              [
+                "A",
+                15,
+                "CD"
+              ]
+            ],
+            "distance_A": 0.9304950295407283
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "C"
+              ],
+              [
+                "A",
+                17,
+                "N"
+              ]
+            ],
+            "distance_A": 0.9205270229602152
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "A",
+                17,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6330284353802776
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "CD"
+              ],
+              [
+                "A",
+                16,
+                "N"
+              ]
+            ],
+            "distance_A": 0.5496198686364967
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "C"
+              ],
+              [
+                "A",
+                35,
+                "O"
+              ]
+            ],
+            "distance_A": 0.6159399321362422
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "C"
+              ],
+              [
+                "A",
+                35,
+                "N"
+              ]
+            ],
+            "distance_A": 0.9346598311685393
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "CB"
+              ],
+              [
+                "A",
+                35,
+                "CB"
+              ]
+            ],
+            "distance_A": 0.6175483786716621
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "CD"
+              ],
+              [
+                "A",
+                35,
+                "CD2"
+              ]
+            ],
+            "distance_A": 0.9218600761503876
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "NE2"
+              ],
+              [
+                "A",
+                35,
+                "CE2"
+              ]
+            ],
+            "distance_A": 0.8352305071056729
+          }
+        ],
+        "accepted": false
+      },
+      "native_gate_sha256": "f17cab6509641f79b2996afac2812d5ebad18ec57ed36d041a5c320d9f6398be"
+    },
+    "relay_prot101_05_seed_2026112801": {
+      "status": "completed",
+      "amber_launched": true,
+      "force_converged": true,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "relay_prot101_05_seed_2026112801",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.8946483181208738,
+          "diagnostic_nearest_d1_d2": 2.9281750596062377,
+          "diagnostic_nearest_d1_d3": 4.706665064873429,
+          "diagnostic_nearest_d1_a_bd": 63.517050539309906,
+          "diagnostic_nearest_d1_herschlag_phi": 121.98590885475974
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112801",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "J",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.6485825715087685,
+          "diagnostic_nearest_d1_d2": 2.891325303334093,
+          "diagnostic_nearest_d1_d3": 4.544566279525472,
+          "diagnostic_nearest_d1_a_bd": 67.66923977890212,
+          "diagnostic_nearest_d1_herschlag_phi": 119.2874126759173
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112801",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.641546534153809,
+          "diagnostic_nearest_d1_d2": 2.963481210822839,
+          "diagnostic_nearest_d1_d3": 4.460377930018934,
+          "diagnostic_nearest_d1_a_bd": 64.92862877975277,
+          "diagnostic_nearest_d1_herschlag_phi": 115.14145441356752
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112801",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "L",
+          "diagnostic_nearest_d1_carbonyl_c": "C55",
+          "diagnostic_nearest_d1_carbonyl_o": "O50",
+          "diagnostic_nearest_d1_leaving_n": "N57",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 2.5733878581745118,
+          "diagnostic_nearest_d1_d2": 3.018736933636318,
+          "diagnostic_nearest_d1_d3": 4.456624864670576,
+          "diagnostic_nearest_d1_a_bd": 61.520159307693866,
+          "diagnostic_nearest_d1_herschlag_phi": 116.20918375999703
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 0,
+        "examples": [],
+        "accepted": true
+      },
+      "native_gate_sha256": "0698572e2bfaf7ce4836deebbcdf70cfc03ec0d7fb4db5c48b61a672ce345e01"
+    },
+    "relay_prot101_05_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "amber_launched": false,
+      "force_converged": null,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "relay_prot101_05_seed_2026112802",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.384877210032884,
+          "diagnostic_nearest_d1_d2": 5.89167631447112,
+          "diagnostic_nearest_d1_d3": 7.1870720941215,
+          "diagnostic_nearest_d1_a_bd": 55.12001765660042,
+          "diagnostic_nearest_d1_herschlag_phi": -52.13414158711315
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112802",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "J",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.330055692642391,
+          "diagnostic_nearest_d1_d2": 3.1045194825286573,
+          "diagnostic_nearest_d1_d3": 4.19828499847259,
+          "diagnostic_nearest_d1_a_bd": 22.66071097925751,
+          "diagnostic_nearest_d1_herschlag_phi": 80.51129657896334
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112802",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.236608722876462,
+          "diagnostic_nearest_d1_d2": 2.5821439723028603,
+          "diagnostic_nearest_d1_d3": 4.176695707194863,
+          "diagnostic_nearest_d1_a_bd": 25.983440395844053,
+          "diagnostic_nearest_d1_herschlag_phi": 16.009725885782665
+        },
+        {
+          "case": "relay_prot101_05_seed_2026112802",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "J",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 3.31314566167864,
+          "diagnostic_nearest_d1_d2": 6.24836010560371,
+          "diagnostic_nearest_d1_d3": 7.275611881498352,
+          "diagnostic_nearest_d1_a_bd": 31.29963892366117,
+          "diagnostic_nearest_d1_herschlag_phi": -57.87359330212227
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 560,
+        "examples": [
+          {
+            "atoms": [
+              [
+                "C",
+                4,
+                "C"
+              ],
+              [
+                "A",
+                10,
+                "CD1"
+              ]
+            ],
+            "distance_A": 0.8083718203896038
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                4,
+                "O"
+              ],
+              [
+                "A",
+                10,
+                "CD1"
+              ]
+            ],
+            "distance_A": 0.8545466634420842
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                6,
+                "CA"
+              ],
+              [
+                "A",
+                9,
+                "O"
+              ]
+            ],
+            "distance_A": 0.5872827257803519
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                6,
+                "O"
+              ],
+              [
+                "A",
+                9,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.7465192562821137
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                7,
+                "C"
+              ],
+              [
+                "A",
+                8,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9437801650808303
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "N"
+              ],
+              [
+                "A",
+                8,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8178104914954322
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "N"
+              ],
+              [
+                "A",
+                8,
+                "C"
+              ]
+            ],
+            "distance_A": 0.7870863993234799
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "O"
+              ],
+              [
+                "A",
+                142,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9720010288060408
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "CA"
+              ],
+              [
+                "A",
+                141,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9758637199937282
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "CA"
+              ],
+              [
+                "A",
+                141,
+                "O"
+              ]
+            ],
+            "distance_A": 0.33025747531282623
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "O"
+              ],
+              [
+                "A",
+                12,
+                "CG"
+              ]
+            ],
+            "distance_A": 0.7079223121218879
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "N"
+              ],
+              [
+                "A",
+                14,
+                "N"
+              ]
+            ],
+            "distance_A": 0.8082128432535581
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "C"
+              ],
+              [
+                "A",
+                14,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9975515024298237
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "A",
+                16,
+                "C"
+              ]
+            ],
+            "distance_A": 0.6754265319041001
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "A",
+                17,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6573058648757059
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "N"
+              ],
+              [
+                "A",
+                16,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9957831089147868
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "C"
+              ],
+              [
+                "A",
+                35,
+                "O"
+              ]
+            ],
+            "distance_A": 0.6324073054606499
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "N"
+              ],
+              [
+                "A",
+                35,
+                "C"
+              ]
+            ],
+            "distance_A": 0.42963821990135037
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "N"
+              ],
+              [
+                "A",
+                35,
+                "O"
+              ]
+            ],
+            "distance_A": 0.866275937562622
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "C"
+              ],
+              [
+                "A",
+                35,
+                "N"
+              ]
+            ],
+            "distance_A": 0.894486444838598
+          }
+        ],
+        "accepted": false
+      },
+      "native_gate_sha256": "2946639d9b2ff40c9360002bdc2503da92024ce32a84673fb6195b06203074df"
+    },
+    "relay_prot101_07_seed_2026112801": {
+      "status": "failed_assembly_precheck",
+      "amber_launched": false,
+      "force_converged": null,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "relay_prot101_07_seed_2026112801",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 9.058951844540294,
+          "diagnostic_nearest_d1_d2": 8.0066844850225,
+          "diagnostic_nearest_d1_d3": 10.7401083982472,
+          "diagnostic_nearest_d1_a_bd": 97.5793354890937,
+          "diagnostic_nearest_d1_herschlag_phi": -165.09514356320153
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112801",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 7.856496995283585,
+          "diagnostic_nearest_d1_d2": 5.95005066960778,
+          "diagnostic_nearest_d1_d3": 9.466701557839457,
+          "diagnostic_nearest_d1_a_bd": 103.71810325136087,
+          "diagnostic_nearest_d1_herschlag_phi": -152.6743107130747
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112801",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "K",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 8.827935164363181,
+          "diagnostic_nearest_d1_d2": 7.5518444743850495,
+          "diagnostic_nearest_d1_d3": 10.543452535075975,
+          "diagnostic_nearest_d1_a_bd": 109.00785800925817,
+          "diagnostic_nearest_d1_herschlag_phi": -171.190563715975
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112801",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 8.291846305534131,
+          "diagnostic_nearest_d1_d2": 6.261101377529356,
+          "diagnostic_nearest_d1_d3": 9.58256535510716,
+          "diagnostic_nearest_d1_a_bd": 88.79322469149058,
+          "diagnostic_nearest_d1_herschlag_phi": -148.53973260424243
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 536,
+        "examples": [
+          {
+            "atoms": [
+              [
+                "C",
+                3,
+                "CA"
+              ],
+              [
+                "B",
+                2,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8038513544182152
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "C"
+              ],
+              [
+                "B",
+                6,
+                "N"
+              ]
+            ],
+            "distance_A": 0.9216864976769485
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                10,
+                "C"
+              ],
+              [
+                "B",
+                4,
+                "O"
+              ]
+            ],
+            "distance_A": 0.7526506493719369
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CE1"
+              ],
+              [
+                "B",
+                12,
+                "CB"
+              ]
+            ],
+            "distance_A": 0.7081899462714796
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "O"
+              ],
+              [
+                "B",
+                173,
+                "OE1"
+              ]
+            ],
+            "distance_A": 0.699121591713486
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "C"
+              ],
+              [
+                "B",
+                13,
+                "C"
+              ]
+            ],
+            "distance_A": 0.9279127114120164
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "C"
+              ],
+              [
+                "B",
+                13,
+                "O"
+              ]
+            ],
+            "distance_A": 0.6000449983126263
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "B",
+                13,
+                "C"
+              ]
+            ],
+            "distance_A": 0.515842999370933
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "B",
+                14,
+                "N"
+              ]
+            ],
+            "distance_A": 0.9228260941260832
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "C"
+              ],
+              [
+                "B",
+                15,
+                "CD"
+              ]
+            ],
+            "distance_A": 0.9642209290406436
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                15,
+                "O"
+              ],
+              [
+                "B",
+                15,
+                "CD"
+              ]
+            ],
+            "distance_A": 0.7227454600341703
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "N"
+              ],
+              [
+                "B",
+                14,
+                "C"
+              ]
+            ],
+            "distance_A": 0.8094078082153644
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "CA"
+              ],
+              [
+                "B",
+                14,
+                "O"
+              ]
+            ],
+            "distance_A": 0.9648139717064624
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "CB"
+              ],
+              [
+                "B",
+                138,
+                "OG"
+              ]
+            ],
+            "distance_A": 0.69485681978376
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                27,
+                "C"
+              ],
+              [
+                "B",
+                25,
+                "C"
+              ]
+            ],
+            "distance_A": 0.6860495608919223
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                27,
+                "O"
+              ],
+              [
+                "B",
+                25,
+                "O"
+              ]
+            ],
+            "distance_A": 0.46758635566064244
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                29,
+                "C"
+              ],
+              [
+                "B",
+                23,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9397898701305537
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                29,
+                "O"
+              ],
+              [
+                "B",
+                23,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9166667878787798
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                29,
+                "CB"
+              ],
+              [
+                "B",
+                29,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8425728455154495
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                29,
+                "OG1"
+              ],
+              [
+                "B",
+                29,
+                "O"
+              ]
+            ],
+            "distance_A": 0.6492657391238187
+          }
+        ],
+        "accepted": false
+      },
+      "native_gate_sha256": "a8d2a1c931ccaf6a97a7eb6d130358ca3402b5c5eda8c0a6e2d3ed9dcfb0519d"
+    },
+    "relay_prot101_07_seed_2026112802": {
+      "status": "failed_assembly_precheck",
+      "amber_launched": false,
+      "force_converged": null,
+      "native_positive_ab": 0,
+      "native_site_assignments": [
+        {
+          "case": "relay_prot101_07_seed_2026112802",
+          "snapshot": "native",
+          "site": "AE",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 9.390057308137155,
+          "diagnostic_nearest_d1_d2": 10.78600782815403,
+          "diagnostic_nearest_d1_d3": 13.364704112115614,
+          "diagnostic_nearest_d1_a_bd": 159.76892791241613,
+          "diagnostic_nearest_d1_herschlag_phi": 64.75376558263707
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112802",
+          "snapshot": "native",
+          "site": "BF",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "L",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 7.756239887800016,
+          "diagnostic_nearest_d1_d2": 5.534569519429672,
+          "diagnostic_nearest_d1_d3": 9.369775880510696,
+          "diagnostic_nearest_d1_a_bd": 125.22869796587496,
+          "diagnostic_nearest_d1_herschlag_phi": 29.42413412533253
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112802",
+          "snapshot": "native",
+          "site": "CG",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "I",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 9.605874706563688,
+          "diagnostic_nearest_d1_d2": 8.096400441393694,
+          "diagnostic_nearest_d1_d3": 11.6488808198642,
+          "diagnostic_nearest_d1_a_bd": 153.01229074133934,
+          "diagnostic_nearest_d1_herschlag_phi": 25.4662653994597
+        },
+        {
+          "case": "relay_prot101_07_seed_2026112802",
+          "snapshot": "native",
+          "site": "DH",
+          "measurement_status": "measured",
+          "positive_ab_assigned": false,
+          "assignment_status": "reject_no_passing_amide",
+          "eligible_positive_ab_count": 0,
+          "selection_policy": "explicit_signed_phi_AB_before_max_cardinality_then_tier_total_d1",
+          "selected_ligand": null,
+          "selected_carbonyl_c": null,
+          "selected_carbonyl_o": null,
+          "selected_leaving_n": null,
+          "selected_tier": null,
+          "selected_d1": null,
+          "selected_d2": null,
+          "selected_d3": null,
+          "selected_a_bd": null,
+          "selected_herschlag_phi": null,
+          "diagnostic_nearest_d1_ligand": "L",
+          "diagnostic_nearest_d1_carbonyl_c": "C52",
+          "diagnostic_nearest_d1_carbonyl_o": "O47",
+          "diagnostic_nearest_d1_leaving_n": "N58",
+          "diagnostic_nearest_d1_tier": "reject",
+          "diagnostic_nearest_d1_d1": 7.966762845177455,
+          "diagnostic_nearest_d1_d2": 8.232132301414987,
+          "diagnostic_nearest_d1_d3": 10.975634345599346,
+          "diagnostic_nearest_d1_a_bd": 133.13439672800766,
+          "diagnostic_nearest_d1_herschlag_phi": 53.800034229109
+        }
+      ],
+      "assembly": {
+        "threshold_A": 1.0,
+        "interchain_heavy_pairs_below_threshold": 537,
+        "examples": [
+          {
+            "atoms": [
+              [
+                "C",
+                1,
+                "CB"
+              ],
+              [
+                "A",
+                173,
+                "O"
+              ]
+            ],
+            "distance_A": 0.9365222901778685
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                1,
+                "CE"
+              ],
+              [
+                "A",
+                174,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6276766683572046
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                6,
+                "N"
+              ],
+              [
+                "A",
+                9,
+                "C"
+              ]
+            ],
+            "distance_A": 0.7231721786683999
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "C"
+              ],
+              [
+                "A",
+                143,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6639796683634239
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "O"
+              ],
+              [
+                "A",
+                142,
+                "C"
+              ]
+            ],
+            "distance_A": 0.6681594121166001
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                8,
+                "O"
+              ],
+              [
+                "A",
+                143,
+                "N"
+              ]
+            ],
+            "distance_A": 0.8439342391442598
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                9,
+                "C"
+              ],
+              [
+                "A",
+                141,
+                "O"
+              ]
+            ],
+            "distance_A": 0.3971057793585979
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                11,
+                "CG"
+              ],
+              [
+                "A",
+                140,
+                "CB"
+              ]
+            ],
+            "distance_A": 0.8461512867094174
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                12,
+                "CB"
+              ],
+              [
+                "A",
+                12,
+                "CE1"
+              ]
+            ],
+            "distance_A": 0.8654397726011894
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "C"
+              ],
+              [
+                "A",
+                14,
+                "O"
+              ]
+            ],
+            "distance_A": 0.7681341028752726
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                13,
+                "C"
+              ],
+              [
+                "A",
+                14,
+                "C"
+              ]
+            ],
+            "distance_A": 0.578153958734177
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "N"
+              ],
+              [
+                "A",
+                14,
+                "O"
+              ]
+            ],
+            "distance_A": 0.8380847212543607
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "C"
+              ],
+              [
+                "A",
+                17,
+                "N"
+              ]
+            ],
+            "distance_A": 0.6575728096568467
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                14,
+                "O"
+              ],
+              [
+                "A",
+                17,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9456220175101675
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                16,
+                "O"
+              ],
+              [
+                "A",
+                36,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.9418380964900496
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                17,
+                "C"
+              ],
+              [
+                "A",
+                35,
+                "O"
+              ]
+            ],
+            "distance_A": 0.5428029108249142
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "N"
+              ],
+              [
+                "A",
+                35,
+                "CA"
+              ]
+            ],
+            "distance_A": 0.8666556409555063
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                18,
+                "CG"
+              ],
+              [
+                "A",
+                35,
+                "CD2"
+              ]
+            ],
+            "distance_A": 0.9021917756220132
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                19,
+                "CB"
+              ],
+              [
+                "A",
+                33,
+                "O"
+              ]
+            ],
+            "distance_A": 0.574639887233735
+          },
+          {
+            "atoms": [
+              [
+                "C",
+                19,
+                "CE"
+              ],
+              [
+                "A",
+                34,
+                "CD1"
+              ]
+            ],
+            "distance_A": 0.8667260236083839
+          }
+        ],
+        "accepted": false
+      },
+      "native_gate_sha256": "79cf472aefbd473a12e32f1a402b704e03cd23881a38dc6e450456072beb9efb"
+    }
+  },
+  "native_geometry_rows": 288,
+  "native_site_rows": 24,
+  "original_ipsae2_reused": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocessing/ipsae2"
+}

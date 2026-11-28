@@ -1,5 +1,48 @@
 # Methods — working draft
 
+## Supplemental production-discard diagnostic — 28 November 2026
+
+Three matched profiles hold original 57 histories at 80 ps with their prescribed
+initial 5 ps production discard. A retains each supplement's initial 5 ps discard;
+B retains all production from the same 43 supplements; C adds the six new
+histories' exact first 5 ps production. That production follows actual native
+equilibration. An isolated loader overlay changes only the supplemental
+analysis cut, preserving accepted source/hash, native bias/CV parity, all
+independent state identities, cross-bias energies, bins and E–S reference.
+B/C undergo complete global MBAR refits; no frame censoring, smoothing or
+confidence interval is introduced. Equilibration is neither established nor
+rejected by this sensitivity test; the prescribed primary remains unchanged.
+Source snapshots, acceptance records and data are in [diagnostic plot/data](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_supplemental_discard_diagnostic_80ps_20261128.png) and [full audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/diagnostic_supplemental_no_discard_20261128/README.md).
+
+## Latest pooled checkpoint and failure-aware validation — 28 November 2026
+
+An analysis snapshot fixes the data cutoff and input hashes for reproducible
+comparison while simulations continue. Historical references to a “frozen”
+dataset denote this selection, not additional immobilization of atoms.
+
+The frozen 80 ps analysis retains each independent history separately, applies
+one initial 5 ps production discard, and verifies native source hashes, direct
+three-CV identities and exact pooled frame order. All 33 corrective histories
+now retain two complete 5 ps chunks. Conditional pointwise uncertainty uses
+200 paired global-MBAR refits with 5 ps blocks and a 2.5 ps block sensitivity;
+results remain pending and cannot exclude unvisited states or slow modes.
+Five-distance bands denote weighted empirical 10–90% spreads, not CIs. The
+six new boundary histories' first 600 production frames are an explicitly
+excluded, unweighted initialization diagnostic. Dynamic latest 106 point
+checkpoints occur at common boundary 10/15/20/25/30 ps, with actual main horizons
+recorded and eligible uncertainty queued only at 15/30 ps.
+
+Fresh WT/05/07 predictions use matched seeds 2026112801/2026112802. Actual native
+assembly/clash screening precedes Amber. Raw native geometry from rejected
+assemblies remains diagnostic; missing MM measurements remain unavailable.
+The second hardcoded Amber seed validator was corrected in the retained
+recovery source (29 focused tests, 97% coverage). Force convergence and all-four
+positive-phi Tier A/B acceptance remain separate from activity inference.
+
+Evidence: [support audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/README.md), [completed design comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md).
+
+**Earlier cohort descriptions below retain their original evidence dates.**
+
 ## Prespecified TS-ensemble redesign and validation workflow
 
 For the initial matched sequence-validation cohort, the two highest-ranked

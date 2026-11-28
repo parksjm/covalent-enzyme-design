@@ -1,0 +1,32 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "15",
+    "taskset",
+    "-c",
+    "0,1",
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/ci_queue_warm.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "ended_utc": null,
+  "env_overrides": {
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/source_snapshot:/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/latest106/source:/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/latest106/source/src"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/latest106/source_manifest.json": "9b7437ee91ec843df4d6a4375b085016490366cb9ca7c1874bb3af4af788be26",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/ci_queue_warm.py": "ea7d34522071a050df6b58aa71c3f583ad72f023376af59338363718cc25711d",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/source_hashes.json": "fac7387c373722bc479189913e09327f84117f145bde4648df8e834381e15ea5",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/upstream_config.json": "02e3f90e37e477bffbea2acb39c6607f31c14c714315e5d964a0d1f4d38619fb",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/upstream_handshake.py": "21b868100fbcb39c8a8b8da09c142551390c3244672ec8fb318b4ffd1292ee38"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/pooled80_uncertainty/warmstart_overlay_001/queue_job/job.log",
+  "session_name": "relay_latest106_warm_ci_queue_20261128",
+  "started_utc": null
+}

@@ -1,0 +1,1485 @@
+{
+  "baseline70": {
+    "inventory": {
+      "activation_grid33": {
+        "histories": 33,
+        "horizons_ps": {
+          "10": 33
+        },
+        "retained_frames": 3300
+      },
+      "geranium_mixing6": {
+        "histories": 6,
+        "horizons_ps": {
+          "30": 6
+        },
+        "retained_frames": 3000
+      },
+      "main57": {
+        "histories": 57,
+        "horizons_ps": {
+          "70": 57
+        },
+        "retained_frames": 74100
+      },
+      "old_targets4": {
+        "histories": 4,
+        "horizons_ps": {
+          "25": 4
+        },
+        "retained_frames": 1600
+      }
+    },
+    "connected_reported": true,
+    "local_bins": [
+      {
+        "s": 0.16249999999999998,
+        "n": 4658,
+        "weight_ESS": 508.26667417179544,
+        "max_frame_fraction": 0.007422544089056324,
+        "history_weight_ESS": 5.019059313782233,
+        "top_histories": [
+          {
+            "state": "main57/activation_full_003",
+            "fraction": 0.3196551083279418
+          },
+          {
+            "state": "main57/activation_full_002",
+            "fraction": 0.2751095027626355
+          },
+          {
+            "state": "main57/activation_full_001",
+            "fraction": 0.1135304076925342
+          },
+          {
+            "state": "activation_grid33/activation_support_2_03",
+            "fraction": 0.056237724272472686
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.22280572637686213,
+          "geranium_mixing6": 0.0,
+          "main57": 0.7771942736231382,
+          "old_targets4": 0.0
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -1.6460807067503405,
+            -1.532200126920033,
+            -1.4074834072477254
+          ],
+          "q_act": [
+            -1.0086027164024012,
+            -0.9278636196554311,
+            -0.8446043187716603
+          ],
+          "q_del": [
+            -1.7664957152309262,
+            -1.6370517141433418,
+            -1.4887016695076458
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.8995069352051083,
+          1.0559273305749908,
+          1.191780734280085
+        ],
+        "pmf_kcal_mol": 1.2944599330366349
+      },
+      {
+        "s": 0.2625,
+        "n": 864,
+        "weight_ESS": 1.066235307438574,
+        "max_frame_fraction": 0.9683888774690661,
+        "history_weight_ESS": 1.0604366277391786,
+        "top_histories": [
+          {
+            "state": "activation_grid33/activation_support_3_03",
+            "fraction": 0.9709256884425349
+          },
+          {
+            "state": "activation_grid33/activation_support_3_05",
+            "fraction": 0.013669051607456377
+          },
+          {
+            "state": "activation_grid33/activation_support_3_04",
+            "fraction": 0.0105870486414487
+          },
+          {
+            "state": "activation_grid33/activation_support_3_06",
+            "fraction": 0.0030226019515135786
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.9999897725190748,
+          "geranium_mixing6": 0.0,
+          "main57": 1.0227478560088905e-05,
+          "old_targets4": 2.365044846475488e-12
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -2.0017626443723335,
+            -2.0017626443723335,
+            -2.0017626443723335
+          ],
+          "q_act": [
+            -0.8137761722753188,
+            -0.8137761722753188,
+            -0.8137761722753188
+          ],
+          "q_del": [
+            -2.3827318583904473,
+            -2.3827318583904473,
+            -2.3827318583904473
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          1.6702020672836928,
+          1.6702020672836928,
+          1.6702020672836928
+        ],
+        "pmf_kcal_mol": 2.89979387045983
+      },
+      {
+        "s": 0.2875,
+        "n": 8808,
+        "weight_ESS": 5.880761227011441,
+        "max_frame_fraction": 0.2775086796717903,
+        "history_weight_ESS": 2.143177519147863,
+        "top_histories": [
+          {
+            "state": "activation_grid33/activation_support_3_05",
+            "fraction": 0.5442698451558994
+          },
+          {
+            "state": "activation_grid33/activation_support_3_06",
+            "fraction": 0.4111945717136352
+          },
+          {
+            "state": "activation_grid33/activation_support_2_06",
+            "fraction": 0.03546167980208554
+          },
+          {
+            "state": "activation_grid33/activation_support_2_05",
+            "fraction": 0.005127891596945356
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.9995064165319056,
+          "geranium_mixing6": 0.0,
+          "main57": 0.0004935373765448442,
+          "old_targets4": 4.6091549845879955e-08
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -1.9226175531960146,
+            -1.9042214712938832,
+            -1.786326157031071
+          ],
+          "q_act": [
+            -0.5366039686819295,
+            -0.5280803678479422,
+            -0.4055503752570644
+          ],
+          "q_del": [
+            -2.581721411005178,
+            -2.4816536273615672,
+            -2.346553851019479
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          1.414897577186773,
+          1.492692798700392,
+          1.5802010701449902
+        ],
+        "pmf_kcal_mol": 6.728975918771495
+      },
+      {
+        "s": 0.6875,
+        "n": 1331,
+        "weight_ESS": 426.9306569677381,
+        "max_frame_fraction": 0.028677911573053178,
+        "history_weight_ESS": 4.555991358049949,
+        "top_histories": [
+          {
+            "state": "main57/delivery_full_008",
+            "fraction": 0.3380363189223837
+          },
+          {
+            "state": "main57/delivery_full_009",
+            "fraction": 0.228894512796365
+          },
+          {
+            "state": "geranium_mixing6/D008_from_D010",
+            "fraction": 0.15625352838376103
+          },
+          {
+            "state": "main57/delivery_full_007",
+            "fraction": 0.14955043770672977
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.21789205594754438,
+          "main57": 0.7821079440524553,
+          "old_targets4": 0.0
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            0.14938085388962663,
+            0.3518734897258391,
+            0.5081871479431168
+          ],
+          "q_act": [
+            1.0533001282608192,
+            1.1924548683781906,
+            1.3397125440345825
+          ],
+          "q_del": [
+            -0.43018778822187875,
+            -0.34130480482556114,
+            -0.25588808764192517
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.05494049534762661,
+          0.14585026078757565,
+          0.27611151686917873
+        ],
+        "pmf_kcal_mol": 26.280034298428617
+      },
+      {
+        "s": 1.0125,
+        "n": 1070,
+        "weight_ESS": 65.03324941708155,
+        "max_frame_fraction": 0.06629692055542742,
+        "history_weight_ESS": 3.225297671526789,
+        "top_histories": [
+          {
+            "state": "main57/delivery_full_026",
+            "fraction": 0.44815502017220543
+          },
+          {
+            "state": "old_targets4/delivery_028_qdel_1p75",
+            "fraction": 0.2564188804045161
+          },
+          {
+            "state": "old_targets4/delivery_027_qdel_1p50",
+            "fraction": 0.17482954816490917
+          },
+          {
+            "state": "main57/delivery_full_025",
+            "fraction": 0.1132992291413541
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.0,
+          "main57": 0.5687515714305748,
+          "old_targets4": 0.43124842856942525
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            1.4838630092761587,
+            1.6571969807562568,
+            1.9096448659047442
+          ],
+          "q_act": [
+            -0.0003240045606607289,
+            0.3908420801315007,
+            0.8693543789960616
+          ],
+          "q_del": [
+            1.2710970615042774,
+            1.5201886253208725,
+            1.7514865962112298
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.17780840031302814,
+          0.42904340328981455,
+          0.6524747448875922
+        ],
+        "pmf_kcal_mol": -1.1543550781313572
+      },
+      {
+        "s": 1.0875,
+        "n": 15,
+        "weight_ESS": 7.410695473467403,
+        "max_frame_fraction": 0.23501064160474922,
+        "history_weight_ESS": 0.9999999999999991,
+        "top_histories": [
+          {
+            "state": "old_targets4/delivery_028_qdel_1p75",
+            "fraction": 1.0000000000000004
+          },
+          {
+            "state": "main57/activation_full_027",
+            "fraction": 0.0
+          },
+          {
+            "state": "main57/activation_full_028",
+            "fraction": 0.0
+          },
+          {
+            "state": "main57/activation_full_029",
+            "fraction": 0.0
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.0,
+          "main57": 0.0,
+          "old_targets4": 1.0000000000000004
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            1.774567690226113,
+            1.907163338861641,
+            2.0347798196795184
+          ],
+          "q_act": [
+            -0.3547778556587269,
+            -0.045244354120014485,
+            0.3437139011322943
+          ],
+          "q_del": [
+            1.8817820967351098,
+            2.036153535659503,
+            2.0534856403710973
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.46013081587457755,
+          0.5324870351701879,
+          0.7919603258731739
+        ],
+        "pmf_kcal_mol": -1.5878697595015936
+      }
+    ],
+    "weakest_maximum_spanning_tree_edges": [
+      {
+        "strength_min_direction": 0.048747170257224595,
+        "left": "activation_grid33/activation_support_1_04",
+        "right": "activation_grid33/activation_support_1_03"
+      },
+      {
+        "strength_min_direction": 0.04129171115115645,
+        "left": "activation_grid33/activation_support_3_01",
+        "right": "main57/activation_full_001"
+      },
+      {
+        "strength_min_direction": 0.034132626753217134,
+        "left": "activation_grid33/activation_support_1_07",
+        "right": "main57/activation_full_015"
+      },
+      {
+        "strength_min_direction": 0.028885857202021113,
+        "left": "activation_grid33/activation_support_2_01",
+        "right": "main57/activation_full_001"
+      },
+      {
+        "strength_min_direction": 0.021972963521479788,
+        "left": "activation_grid33/activation_support_1_01",
+        "right": "main57/activation_full_003"
+      },
+      {
+        "strength_min_direction": 0.02096776419922361,
+        "left": "activation_grid33/activation_support_1_08",
+        "right": "main57/activation_full_016"
+      },
+      {
+        "strength_min_direction": 0.01877210011083689,
+        "left": "activation_grid33/activation_support_1_03",
+        "right": "activation_grid33/activation_support_1_02"
+      },
+      {
+        "strength_min_direction": 0.017746538900109972,
+        "left": "activation_grid33/activation_support_1_09",
+        "right": "main57/activation_full_019"
+      }
+    ],
+    "conditional_weight_warning": "Group weights describe contribution in this fit; they are not leave-group-out sensitivity or independent sample counts.",
+    "inherited_CI_gate_metadata": "POINTONLY-one5pschunk/newlineage",
+    "actual_two_5ps_block_count_gate": false
+  },
+  "current80": {
+    "inventory": {
+      "activation_grid33": {
+        "histories": 33,
+        "horizons_ps": {
+          "15": 33
+        },
+        "retained_frames": 6600
+      },
+      "geranium_mixing6": {
+        "histories": 6,
+        "horizons_ps": {
+          "30": 6
+        },
+        "retained_frames": 3000
+      },
+      "main57": {
+        "histories": 57,
+        "horizons_ps": {
+          "80": 57
+        },
+        "retained_frames": 85500
+      },
+      "old_targets4": {
+        "histories": 4,
+        "horizons_ps": {
+          "30": 4
+        },
+        "retained_frames": 2000
+      }
+    },
+    "connected_reported": true,
+    "local_bins": [
+      {
+        "s": 0.16249999999999998,
+        "n": 5662,
+        "weight_ESS": 696.0656914776276,
+        "max_frame_fraction": 0.005533957435779524,
+        "history_weight_ESS": 5.9323892829767555,
+        "top_histories": [
+          {
+            "state": "main57/activation_full_003",
+            "fraction": 0.2940005351826346
+          },
+          {
+            "state": "main57/activation_full_002",
+            "fraction": 0.23977703790920651
+          },
+          {
+            "state": "main57/activation_full_001",
+            "fraction": 0.09613592027816693
+          },
+          {
+            "state": "activation_grid33/activation_support_2_02",
+            "fraction": 0.07677250903331147
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.30796314480630466,
+          "geranium_mixing6": 0.0,
+          "main57": 0.6920368551936954,
+          "old_targets4": 0.0
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -1.6466552727485932,
+            -1.5324372206139254,
+            -1.408966121488109
+          ],
+          "q_act": [
+            -1.006054883004592,
+            -0.9249247187521874,
+            -0.8448026826255688
+          ],
+          "q_del": [
+            -1.7566992468572664,
+            -1.635496417854738,
+            -1.487354537681426
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.9005924604846733,
+          1.0531781336289576,
+          1.1896940174485229
+        ],
+        "pmf_kcal_mol": 1.2700007215993958
+      },
+      {
+        "s": 0.2625,
+        "n": 1127,
+        "weight_ESS": 1.714905176498651,
+        "max_frame_fraction": 0.7420143720302389,
+        "history_weight_ESS": 1.700876385425323,
+        "top_histories": [
+          {
+            "state": "activation_grid33/activation_support_3_03",
+            "fraction": 0.7440513123761897
+          },
+          {
+            "state": "activation_grid33/activation_support_3_02",
+            "fraction": 0.17944758418483672
+          },
+          {
+            "state": "activation_grid33/activation_support_3_04",
+            "fraction": 0.03846898171559834
+          },
+          {
+            "state": "activation_grid33/activation_support_3_05",
+            "fraction": 0.022953018683480743
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.9999902106535112,
+          "geranium_mixing6": 0.0,
+          "main57": 9.789344264304324e-06,
+          "old_targets4": 2.2247002755830478e-12
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -2.0017626443723335,
+            -2.0017626443723335,
+            -1.9760112834203707
+          ],
+          "q_act": [
+            -0.8137761722753188,
+            -0.8137761722753188,
+            -0.7612365551749355
+          ],
+          "q_del": [
+            -2.3841675889819207,
+            -2.3827318583904473,
+            -2.3827318583904473
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          1.6267522735703352,
+          1.6702020672836928,
+          1.6702020672836928
+        ],
+        "pmf_kcal_mol": 3.0660189543899983
+      },
+      {
+        "s": 0.2875,
+        "n": 11356,
+        "weight_ESS": 2.724481538715486,
+        "max_frame_fraction": 0.5162155061755578,
+        "history_weight_ESS": 2.317413939544873,
+        "top_histories": [
+          {
+            "state": "activation_grid33/activation_support_3_06",
+            "fraction": 0.5644037745001135
+          },
+          {
+            "state": "activation_grid33/activation_support_3_04",
+            "fraction": 0.31536422236417233
+          },
+          {
+            "state": "activation_grid33/activation_support_3_05",
+            "fraction": 0.11620003934739866
+          },
+          {
+            "state": "activation_grid33/activation_support_2_05",
+            "fraction": 0.0018594495758054868
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.9999706890605345,
+          "geranium_mixing6": 0.0,
+          "main57": 2.930741081115377e-05,
+          "old_targets4": 3.52865384264529e-09
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            -2.0240757437699815,
+            -2.0240757437699815,
+            -1.9408153755742552
+          ],
+          "q_act": [
+            -0.5972804118616766,
+            -0.5947582557129347,
+            -0.5176863207463418
+          ],
+          "q_del": [
+            -2.840057419794128,
+            -2.840057419794128,
+            -2.524580711453143
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          1.538274955401542,
+          1.8637152936079289,
+          1.8637152936079289
+        ],
+        "pmf_kcal_mol": 5.300319666066183
+      },
+      {
+        "s": 0.6875,
+        "n": 1496,
+        "weight_ESS": 450.0886477725681,
+        "max_frame_fraction": 0.025212567286064913,
+        "history_weight_ESS": 4.48274848609087,
+        "top_histories": [
+          {
+            "state": "main57/delivery_full_008",
+            "fraction": 0.3311257578387071
+          },
+          {
+            "state": "main57/delivery_full_009",
+            "fraction": 0.25504508649759117
+          },
+          {
+            "state": "main57/delivery_full_007",
+            "fraction": 0.15505961932428733
+          },
+          {
+            "state": "geranium_mixing6/D008_from_D010",
+            "fraction": 0.13731783822419508
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.19142728388475116,
+          "main57": 0.8085727161152491,
+          "old_targets4": 0.0
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            0.13826931459396263,
+            0.34693568233338534,
+            0.49688641542764866
+          ],
+          "q_act": [
+            1.052461561501529,
+            1.18488340706857,
+            1.3389029497476839
+          ],
+          "q_del": [
+            -0.4318697512180327,
+            -0.34046300328973245,
+            -0.2579449608363804
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.05616985317988678,
+          0.14808531345746903,
+          0.27812841886144574
+        ],
+        "pmf_kcal_mol": 26.50533579122606
+      },
+      {
+        "s": 1.0125,
+        "n": 1238,
+        "weight_ESS": 22.816894686873145,
+        "max_frame_fraction": 0.1371358767956402,
+        "history_weight_ESS": 3.0779870270509035,
+        "top_histories": [
+          {
+            "state": "old_targets4/delivery_028_qdel_1p75",
+            "fraction": 0.44630897902891
+          },
+          {
+            "state": "main57/delivery_full_026",
+            "fraction": 0.31889904031646865
+          },
+          {
+            "state": "old_targets4/delivery_027_qdel_1p50",
+            "fraction": 0.13288683514931043
+          },
+          {
+            "state": "main57/delivery_full_025",
+            "fraction": 0.07491208172700636
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.0,
+          "main57": 0.4208041858217796,
+          "old_targets4": 0.5791958141782204
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            1.4349215115532095,
+            1.5689224652856106,
+            1.8728938004561249
+          ],
+          "q_act": [
+            -0.0003240045606607289,
+            0.22267595028208031,
+            0.7921118707192867
+          ],
+          "q_del": [
+            1.3225380035425844,
+            1.594011513164963,
+            1.8401543160177256
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.20736813198478876,
+          0.5291526644867611,
+          0.6599523284494814
+        ],
+        "pmf_kcal_mol": -1.2336016507550098
+      },
+      {
+        "s": 1.0875,
+        "n": 19,
+        "weight_ESS": 8.439804558229596,
+        "max_frame_fraction": 0.21859811321453873,
+        "history_weight_ESS": 1.043679704655585,
+        "top_histories": [
+          {
+            "state": "old_targets4/delivery_028_qdel_1p75",
+            "fraction": 0.9786169462677636
+          },
+          {
+            "state": "old_targets4/delivery_027_qdel_1p50",
+            "fraction": 0.02138305373223628
+          },
+          {
+            "state": "main57/activation_full_028",
+            "fraction": 0.0
+          },
+          {
+            "state": "main57/activation_full_029",
+            "fraction": 0.0
+          }
+        ],
+        "group_weight_fraction": {
+          "activation_grid33": 0.0,
+          "geranium_mixing6": 0.0,
+          "main57": 0.0,
+          "old_targets4": 0.9999999999999999
+        },
+        "physical_q_A_p10_p50_p90": {
+          "q_acyl": [
+            1.795935489230993,
+            1.907163338861641,
+            2.0347798196795184
+          ],
+          "q_act": [
+            -0.3547778556587269,
+            -0.045244354120014485,
+            0.3437139011322943
+          ],
+          "q_del": [
+            1.8817820967351098,
+            2.0021222926323503,
+            2.045725529460572
+          ]
+        },
+        "transverse_A_p10_p50_p90": [
+          0.46013081587457755,
+          0.6195190650489695,
+          0.7919603258731739
+        ],
+        "pmf_kcal_mol": -1.403537115121414
+      }
+    ],
+    "weakest_maximum_spanning_tree_edges": [
+      {
+        "strength_min_direction": 0.0650596873039963,
+        "left": "activation_grid33/activation_support_1_04",
+        "right": "activation_grid33/activation_support_1_03"
+      },
+      {
+        "strength_min_direction": 0.061147247625781005,
+        "left": "activation_grid33/activation_support_3_01",
+        "right": "main57/activation_full_001"
+      },
+      {
+        "strength_min_direction": 0.055869335497659114,
+        "left": "activation_grid33/activation_support_1_07",
+        "right": "main57/activation_full_015"
+      },
+      {
+        "strength_min_direction": 0.046706940936402055,
+        "left": "activation_grid33/activation_support_2_01",
+        "right": "main57/activation_full_001"
+      },
+      {
+        "strength_min_direction": 0.03559282545211564,
+        "left": "activation_grid33/activation_support_1_01",
+        "right": "main57/activation_full_003"
+      },
+      {
+        "strength_min_direction": 0.03520191433148604,
+        "left": "activation_grid33/activation_support_1_08",
+        "right": "main57/activation_full_016"
+      },
+      {
+        "strength_min_direction": 0.029598436332973842,
+        "left": "activation_grid33/activation_support_1_02",
+        "right": "main57/activation_full_003"
+      },
+      {
+        "strength_min_direction": 0.02933063938617324,
+        "left": "activation_grid33/activation_support_1_09",
+        "right": "main57/activation_full_019"
+      }
+    ],
+    "conditional_weight_warning": "Group weights describe contribution in this fit; they are not leave-group-out sensitivity or independent sample counts.",
+    "inherited_CI_gate_metadata": "POINTONLY-one5pschunk/newlineage",
+    "actual_two_5ps_block_count_gate": true,
+    "CI_status": "Inherited POINTONLY gate is stale; actual counts permit conditional bootstrap. Persistent 200x5ps +200x2.5ps fit launched separately, not yet completed."
+  },
+  "original57_temporal": {
+    "65": {
+      "main_only_maximum_kcal_mol": 26.0717691021258,
+      "sensitivity": {
+        "burn_0ps": {
+          "maximum_kcal_mol": 25.866263482400587
+        },
+        "burn_2.5ps": {
+          "maximum_kcal_mol": 25.941766610341173
+        },
+        "burn_10ps": {
+          "maximum_kcal_mol": 26.347562182321795
+        },
+        "early_half": {
+          "maximum_kcal_mol": 25.44535011633624
+        },
+        "late_half": {
+          "maximum_kcal_mol": 26.770572867895353
+        }
+      },
+      "bootstrap": {
+        "5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 100,
+          "chunks_per_window": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 5.0,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.619507906085953,
+            26.537501654816253
+          ]
+        },
+        "2.5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 50,
+          "chunks_per_window": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 2.5,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.68128561276741,
+            26.430831576523136
+          ]
+        }
+      }
+    },
+    "70": {
+      "main_only_maximum_kcal_mol": 26.12387800854688,
+      "sensitivity": {
+        "burn_0ps": {
+          "maximum_kcal_mol": 25.931717131610302
+        },
+        "burn_2.5ps": {
+          "maximum_kcal_mol": 26.002647488811032
+        },
+        "burn_10ps": {
+          "maximum_kcal_mol": 26.379183014433053
+        },
+        "early_half": {
+          "maximum_kcal_mol": 25.534941129253834
+        },
+        "late_half": {
+          "maximum_kcal_mol": 26.777680172413543
+        }
+      },
+      "bootstrap": {
+        "5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 100,
+          "chunks_per_window": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 5.0,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.69102837675578,
+            26.60239988396758
+          ]
+        },
+        "2.5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 50,
+          "chunks_per_window": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            26
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 2.5,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.728180511210322,
+            26.50817987810807
+          ]
+        }
+      }
+    },
+    "75": {
+      "main_only_maximum_kcal_mol": 26.23875384533426,
+      "sensitivity": {
+        "burn_0ps": {
+          "maximum_kcal_mol": 26.0572943694595
+        },
+        "burn_2.5ps": {
+          "maximum_kcal_mol": 26.12513226953906
+        },
+        "burn_10ps": {
+          "maximum_kcal_mol": 26.478149052137034
+        },
+        "early_half": {
+          "maximum_kcal_mol": 25.614581567772817
+        },
+        "late_half": {
+          "maximum_kcal_mol": 26.899563512314543
+        }
+      },
+      "bootstrap": {
+        "5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 100,
+          "chunks_per_window": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 5.0,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.758880292848616,
+            26.671626194203416
+          ]
+        },
+        "2.5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 50,
+          "chunks_per_window": [
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 2.5,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.82809831087126,
+            26.538736614438307
+          ]
+        }
+      }
+    },
+    "80": {
+      "main_only_maximum_kcal_mol": 26.326110253165727,
+      "sensitivity": {
+        "burn_0ps": {
+          "maximum_kcal_mol": 26.151673216226012
+        },
+        "burn_2.5ps": {
+          "maximum_kcal_mol": 26.21744157053064
+        },
+        "burn_10ps": {
+          "maximum_kcal_mol": 26.55470121864859
+        },
+        "early_half": {
+          "maximum_kcal_mol": 25.69001993029771
+        },
+        "late_half": {
+          "maximum_kcal_mol": 27.008063917084336
+        }
+      },
+      "bootstrap": {
+        "5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 100,
+          "chunks_per_window": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 5.0,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.891564321261825,
+            26.72768147119388
+          ]
+        },
+        "2.5ps": {
+          "method": "Within-window nonoverlapping contiguous-block bootstrap; full MBAR refit",
+          "chunk_frames": 50,
+          "chunks_per_window": [
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30
+          ],
+          "replicates": 200,
+          "workers": 4,
+          "seed": 20261126,
+          "disconnected_replicates": 0,
+          "interval_scope": "Original57 pointwise conditional block bootstrap at primary peak, not pooled or global barrier CI",
+          "chunk_ps": 2.5,
+          "pointwise95_at_primary_peak_kcal_mol": [
+            25.953485596617046,
+            26.661761065779462
+          ]
+        }
+      }
+    }
+  }
+}

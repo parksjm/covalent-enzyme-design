@@ -74,14 +74,19 @@ def validate_plan(plan: dict[str, Any]) -> None:
         raise ValueError("Require schema 1 and explicit target_phi_sign=+1")
     cases = plan["cases"]
     candidates = {c["candidate"] for c in cases}
-    expected = {(c, s) for c in candidates for s in (20261126, 20261127)}
+    seeds = {c["seed"] for c in cases}
+    expected = {(c, s) for c in candidates for s in seeds}
     if (
-        len(candidates) != 3
+        len(seeds) != 2
+        or any(type(seed) is not int or not 0 <= seed < 2**32 for seed in seeds)
+        or len(candidates) != 3
         or "WT" not in candidates
         or len(cases) != 6
         or {(c["candidate"], c["seed"]) for c in cases} != expected
     ):
-        raise ValueError("Require two designs plus WT, each with seeds 20261126/27")
+        raise ValueError(
+            "Require two designs plus WT, each with the same two uint32 seeds"
+        )
     names = [c["case"] for c in cases]
     if len(set(names)) != 6 or any(
         not n or Path(n).name != n or n in {".", ".."} for n in names

@@ -1,5 +1,69 @@
 # Nyl12: active plan through 30 November 2026
 
+**Discard-sensitivity diagnostic, 28 November evening:** prescribed analysis A
+is unchanged (97,100 frames; maximum 26.505 kcal/mol). Full global connected
+MBAR refits retaining all production from the existing 43 supplements give B
+101,400 frames/26.531 kcal/mol; adding exact first 5 ps production from the six
+new targeted histories gives C 102,000/26.543. All maxima remain at s=0.6875;
+no CIs were computed for these diagnostic curves. Production follows actual
+equilibration; these tests neither prove nor reject early-frame equilibration.
+The early profile below s≈0.23 is essentially unchanged. The new six improve support
+at s=0.2375 (B→C weight ESS 13.3→116.6), but s=0.2625 remains ESS 2.04 with
+69.5% on one frame: q_acyl=-2.297 Å, beyond the new centers at -2 Å, transverse
+1.873 Å. Joint three-coordinate/tail support remains unresolved; do not assign
+the problem to q_del alone. Continue the existing six to the planned 10/15 ps
+paired-start comparisons, then use the physical three-CV/transverse audit to decide
+whether and where additional reactant coverage is justified. This diagnostic
+does not justify another uniform extension without identifying the missing
+coordinate coverage.
+Evidence: [diagnostic plot/data](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_supplemental_discard_diagnostic_80ps_20261128.png) and [full audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/diagnostic_supplemental_no_discard_20261128/README.md).
+
+**Current checkpoint, 28 November evening (supersedes execution status below):**
+Here, a saved or historically “frozen” analysis snapshot means a fixed data
+selection for reproducible comparison. The MD continues; this term does not
+mean that additional atoms were immobilized. The PI requested a separately
+labelled sensitivity analysis retaining the initial 5 ps of supplemental
+production, including the six new boundary histories; the primary protocol
+remains unchanged.
+
+The frozen main 80 ps + 43-supplement pool contains **97,100 retained frames from
+100 histories**; its provisional maximum is **26.505 kcal/mol at s=0.6875**.
+All 57 main histories reach common 80 ps; all 33 grid histories reach 15 ps;
+old four targets and old six mixing checks reach 30 ps. At s=0.2625/0.2875, weight ESS
+is 1.71/2.72 and largest-frame weight 74.2%/51.6%, with weighted median transverse
+separations 1.670/1.864 Å. Earlier corner-pileup checks did not explain the
+whole early feature; projection mixtures and off-path configurations remain
+unresolved. No sampling convergence or validated activation barrier is claimed.
+Pooled conditional intervals are **in progress**. The inherited one-chunk gate
+is stale: each grid history now retains two complete 5 ps chunks. Conditional
+pointwise block-bootstrap intervals cannot establish ergodicity.
+
+The six NEW Geranium boundary histories have accepted first 5 ps production
+blocks, which remain excluded by the unchanged initial 5 ps discard. Their
+600 raw frames contain 25 visits near the influential three-coordinate
+configuration (±0.15 Å per coordinate), across four histories/all three centers,
+versus two retained visits from one frozen-baseline history. This is initial
+geometric coverage, not equilibrium support or initialization agreement.
+Observed first 5 ps median walltimes are 2.679 h on Geranium versus 6.919 h for
+Violet's 33 grid histories; different geometries/workloads prevent a controlled
+hardware comparison. New dynamic latest100+6 monitors wait for common boundary
+10/15/20/25/30 ps checkpoints, recording actual main horizons; conditional CI
+is queued only at eligible 15/30 ps milestones. The separate frozen 70 ps
+sensitivity monitor and all scientific MD remain unchanged.
+
+All six WT/05/07 native predictions are complete. Actual native assembly/clash
+screening rejects five (both WT, 05 seed 2026112802, both 07). The sole accepted
+native assembly, 05 seed 2026112801, force-converged in Amber (RMS force 0.04995 kcal mol⁻¹ Å⁻¹,
+4,972 steps), but has **0/4 positive-phi Tier A/B sites before and after**.
+Invalid WT predictions are not evidence of WT inactivity. Preserve raw failed
+native geometry separately from unavailable MM results. A second hardcoded
+Amber seed validator was corrected; 29 focused tests passed with 97% coverage.
+No candidate from this cohort establishes improved activity.
+
+Evidence: [support audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/README.md), [completed design comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md).
+
+**Historical checkpoints below retain their original evidence dates.**
+
 **Verified template exports and matched-prediction progress, 28 November
 12:35 EST:** the corrected extraction and independent restart checks completed
 with exit 0. Three actual maximum-bin representatives have s=0.687461,

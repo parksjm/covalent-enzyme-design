@@ -1,5 +1,55 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Supplemental-discard sensitivity receipt — 28 November evening 2026
+
+Prescribed A: 97,100 frames/100 histories/26.505 kcal/mol. Diagnostic B retains
+all existing supplemental production: 101,400/100/26.531. Diagnostic C additionally
+includes exact first 5 ps production from new six: 102,000/106/26.543. Both new
+full global fits are connected; same bins, E–S reference and original 80 ps
+initial 5 ps discard apply. No diagnostic CIs are claimed and A remains primary.
+Seven immutable-native loader tests pass; modified receipt/cohort functions
+have 100%/86.1% coverage. Output hashes and accepted source identities are retained.
+
+The s=0.1125−0.1625 feature remains 3.514/3.504/3.504 kcal/mol across A/B/C.
+At s=0.2375, B/C weight ESS is 13.3/116.6. At s=0.2625, C has 1,331 raw frames
+but ESS 2.04; one new history supplies 77.3% and one frame 69.5%, with q_acyl
+-2.297 Å and transverse 1.873 Å. The physical initial-branch q_act projection
+conditions on -2≤q_acyl<-0.8 Å and excludes that dominant frame; its smoother
+appearance cannot prove repair of the full ensemble. Retain the planned new six
+common 10/15 ps paired-start check, then interpret all three physical coordinates
+and transverse support before choosing additional reactant coverage.
+See [diagnostic plot/data](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_supplemental_discard_diagnostic_80ps_20261128.png) and [full audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/diagnostic_supplemental_no_discard_20261128/README.md).
+
+## Current evidence supplement — 28 November evening 2026
+
+The current 97,100-frame/100-history 80 ps sampling checkpoint supersedes the
+older evidence cutoff below for execution status only. The provisional
+maximum is 26.505 kcal/mol at s=0.6875; early s=0.2625/0.2875 weight ESS is
+1.71/2.72 and weighted median transverse distances are 1.670/1.864 Å.
+Pooled conditional 200-refit 5/2.5 ps bootstrap calculations are in progress;
+the inherited one-chunk gate is stale because all 33 grid histories now retain
+two 5 ps blocks. No pooled CI is reported before calculation completes.
+
+New Geranium first 5 ps data remain excluded: 25/600 raw frames across four
+histories/all three centers visit ±0.15 Å in each coordinate around
+q†=(-2.001763,-0.813776,-2.382732) Å. The frozen 70 ps retained pool supplies
+2/82,000 visits from one history. Paired delivery-coordinate means still differ
+by up to 0.446 Å; initial coverage does not establish mixing. Accepted first 5 ps
+production medians are 2.679 h (Geranium six) and 6.919 h (Violet 33), with differing
+geometries/workloads. Latest 106 point milestones are 10/15/20/25/30 ps; eligible
+conditional-CI requests are queued at 15/30 ps.
+
+The completed WT/05/07 matched cohort has five actual native assembly/clash
+rejections (both WT, 05 seed 2026112802, both 07) and one force-converged Amber
+case (05 seed 2026112801; RMS force 0.04995 kcal mol⁻¹ Å⁻¹; 4,972 steps), with 0/4 positive-phi Tier A/B
+sites before and after. Failed native geometry and unavailable MM records are
+explicitly separate; invalid WT predictions do not imply inactivity. The
+second Amber seed-validator correction passed 29 tests with 97% coverage.
+
+Evidence: [support audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/support_refresh_20261128_evening/README.md), [completed design comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md).
+
+**Historical trajectory evidence cutoff follows; later supplements are separately dated.**
+
 Evidence cutoff: 27 November 2026; the detailed geometry/support audit uses
 45 ps/window, with a separately identified later 50 ps main PMF checkpoint
 and the first completed 10 ps supplemental checks. This is a methods and diagnostic record;

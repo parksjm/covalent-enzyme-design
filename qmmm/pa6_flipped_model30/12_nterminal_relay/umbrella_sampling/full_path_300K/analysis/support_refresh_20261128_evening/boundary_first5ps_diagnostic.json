@@ -1,0 +1,334 @@
+{
+  "scope": "Unweighted first 5 ps production initialization diagnostic. All 600 frames remain excluded from PMF under unchanged once-only 5 ps discard. Not equilibrium probability, independent sampling or convergence evidence.",
+  "target_q_A": [
+    -2.0017626443723335,
+    -0.8137761722753188,
+    -2.3827318583904473
+  ],
+  "box_half_width_each_q_A": 0.15,
+  "new600_near_target_frames": 25,
+  "new_histories_visiting_target": 4,
+  "new_centers_visiting_target": 3,
+  "old82000_near_target_frames": 2,
+  "old_histories_visiting_target": [
+    "activation_grid33/activation_support_3_03"
+  ],
+  "histories": [
+    {
+      "window": "activation_boundary_01_dominant_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 1,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.9418639456560607,
+          "std_population": 0.09578663726183037,
+          "min": -2.18057303361105,
+          "p10_p50_p90": [
+            -2.058512385002355,
+            -1.943573620444715,
+            -1.8076917729986823
+          ],
+          "max": -1.704029071696773
+        },
+        "q_act_A": {
+          "mean": -1.0745514386221697,
+          "std_population": 0.09097069146570982,
+          "min": -1.3107986228491049,
+          "p10_p50_p90": [
+            -1.1807888492443037,
+            -1.079864241490181,
+            -0.9558926233301065
+          ],
+          "max": -0.8440463876651061
+        },
+        "q_del_A": {
+          "mean": -1.6795413741448646,
+          "std_population": 0.29319967834579164,
+          "min": -2.5811897885569293,
+          "p10_p50_p90": [
+            -2.129443486111868,
+            -1.634856453685801,
+            -1.3143836201306003
+          ],
+          "max": -1.1277155961747942
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    },
+    {
+      "window": "activation_boundary_01_original_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 0,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.9300018839508775,
+          "std_population": 0.10579489165013074,
+          "min": -2.1758169198576045,
+          "p10_p50_p90": [
+            -2.08743115775586,
+            -1.9042729447249263,
+            -1.7868315770915246
+          ],
+          "max": -1.712173094603533
+        },
+        "q_act_A": {
+          "mean": -1.0579882918843826,
+          "std_population": 0.09299879112678094,
+          "min": -1.273508735788256,
+          "p10_p50_p90": [
+            -1.1723057720057835,
+            -1.057728710587146,
+            -0.9289110802474098
+          ],
+          "max": -0.8385669357578867
+        },
+        "q_del_A": {
+          "mean": -1.4230578164487988,
+          "std_population": 0.23774339635793093,
+          "min": -2.0769911134639463,
+          "p10_p50_p90": [
+            -1.7264440108818007,
+            -1.4315114222991174,
+            -1.107204480729819
+          ],
+          "max": -0.8773103470044181
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    },
+    {
+      "window": "activation_boundary_02_dominant_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 10,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.956121826647896,
+          "std_population": 0.11081252817291506,
+          "min": -2.297192572080876,
+          "p10_p50_p90": [
+            -2.0824904409331757,
+            -1.9501351182572368,
+            -1.8111789795799673
+          ],
+          "max": -1.5993784290207111
+        },
+        "q_act_A": {
+          "mean": -0.9171080111012097,
+          "std_population": 0.09476056730646859,
+          "min": -1.1675490348514628,
+          "p10_p50_p90": [
+            -1.0370283186303793,
+            -0.9141918379805725,
+            -0.7969647724005046
+          ],
+          "max": -0.6859121091550127
+        },
+        "q_del_A": {
+          "mean": -1.967851255805494,
+          "std_population": 0.3025453884163452,
+          "min": -2.6845033899701383,
+          "p10_p50_p90": [
+            -2.351892557503637,
+            -1.996585024790073,
+            -1.5791708134027351
+          ],
+          "max": -1.238667992811723
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    },
+    {
+      "window": "activation_boundary_02_original_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 0,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.9447750497278096,
+          "std_population": 0.09811658968705812,
+          "min": -2.1956026731087617,
+          "p10_p50_p90": [
+            -2.0649705193229457,
+            -1.9476397726549486,
+            -1.8229373017644346
+          ],
+          "max": -1.6574403857306639
+        },
+        "q_act_A": {
+          "mean": -0.9412235292574695,
+          "std_population": 0.08229727192352136,
+          "min": -1.1342258723586236,
+          "p10_p50_p90": [
+            -1.0450084750816668,
+            -0.947714722198373,
+            -0.8228157203415336
+          ],
+          "max": -0.6918185264204089
+        },
+        "q_del_A": {
+          "mean": -1.5215989787378326,
+          "std_population": 0.1921328434699689,
+          "min": -2.13062011337075,
+          "p10_p50_p90": [
+            -1.727406467677666,
+            -1.5244901050942445,
+            -1.293259614719588
+          ],
+          "max": -0.881873754620953
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    },
+    {
+      "window": "activation_boundary_03_dominant_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 9,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.9271212684951575,
+          "std_population": 0.09974046099443788,
+          "min": -2.208172955184403,
+          "p10_p50_p90": [
+            -2.0508215708247355,
+            -1.9301206135531221,
+            -1.8072066526309434
+          ],
+          "max": -1.6806399646157366
+        },
+        "q_act_A": {
+          "mean": -0.8364662537645277,
+          "std_population": 0.08602591199665925,
+          "min": -1.0370679747942897,
+          "p10_p50_p90": [
+            -0.9360623533704452,
+            -0.843629450825174,
+            -0.7235946990009524
+          ],
+          "max": -0.6291559351785991
+        },
+        "q_del_A": {
+          "mean": -1.9698157654118196,
+          "std_population": 0.29044673981250774,
+          "min": -2.8461128999124243,
+          "p10_p50_p90": [
+            -2.3069428489496175,
+            -1.9581929289051898,
+            -1.637826774938679
+          ],
+          "max": -1.3342968839102956
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    },
+    {
+      "window": "activation_boundary_03_original_es",
+      "n_excluded_frames": 100,
+      "near_target_frames": 5,
+      "hg1_owner_fractions": {
+        "13916": 1.0
+      },
+      "q_statistics_A": {
+        "q_acyl_A": {
+          "mean": -1.9687996594389703,
+          "std_population": 0.10554561626248153,
+          "min": -2.2443757258513104,
+          "p10_p50_p90": [
+            -2.097394566340454,
+            -1.9665414200056364,
+            -1.8351384003110807
+          ],
+          "max": -1.7331392020563736
+        },
+        "q_act_A": {
+          "mean": -0.7916788327600108,
+          "std_population": 0.08920779583575401,
+          "min": -1.0706553899938511,
+          "p10_p50_p90": [
+            -0.9163042424166576,
+            -0.7819901705020209,
+            -0.6970407247726688
+          ],
+          "max": -0.5589716741165565
+        },
+        "q_del_A": {
+          "mean": -1.8973821170654435,
+          "std_population": 0.2541746285830523,
+          "min": -2.5973756174430616,
+          "p10_p50_p90": [
+            -2.1918656070003166,
+            -1.9174958703418765,
+            -1.5801925402658927
+          ],
+          "max": -1.2225786673895105
+        }
+      },
+      "SCC_passed": true,
+      "csv_hash_verified": true,
+      "three_direct_CV_identities_verified": true
+    }
+  ],
+  "paired_starts": [
+    {
+      "center": "01",
+      "dominant_minus_original_mean_q_A": {
+        "q_acyl_A": -0.011862061705183224,
+        "q_act_A": -0.016563146737787138,
+        "q_del_A": -0.2564835576960658
+      }
+    },
+    {
+      "center": "02",
+      "dominant_minus_original_mean_q_A": {
+        "q_acyl_A": -0.011346776920086343,
+        "q_act_A": 0.024115518156259896,
+        "q_del_A": -0.44625227706766135
+      }
+    },
+    {
+      "center": "03",
+      "dominant_minus_original_mean_q_A": {
+        "q_acyl_A": 0.04167839094381276,
+        "q_act_A": -0.044787421004516825,
+        "q_del_A": -0.07243364834637611
+      }
+    }
+  ],
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_01_dominant_es/03_production_5ps/analysis_acceptance.json": "7ee3bc5d0f65fca3c8d253368c352342e72a261fed22665cdacf50701186e11c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_01_dominant_es/03_production_5ps/raw_features.csv": "c4177ceb877bf61d861078f2298ad516a0146e959b99100393dee78f90adb0b9",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_01_original_es/03_production_5ps/analysis_acceptance.json": "bbbb86df5ea94c76f108449477a0225fa9377b5e76a01c8c848e346c0c1c3db6",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_01_original_es/03_production_5ps/raw_features.csv": "f55d26a7e7e49bd1a1e4919c388f5cf98a82692e79a3751b2d24bc01b361bc3b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_02_dominant_es/03_production_5ps/analysis_acceptance.json": "46b2d819c5ac0fc5cba4b79a6f40e0a065911c8934c6fb34f5ccfee029620a3e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_02_dominant_es/03_production_5ps/raw_features.csv": "11e572ed9ee8e5bcf573546183d9cbf5e1db16a8d7261d6c3bd17aa4d8d274b2",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_02_original_es/03_production_5ps/analysis_acceptance.json": "e84bb4b18996957d01a656c358954b7c45e30f180212d8a5516ba7647972080b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_02_original_es/03_production_5ps/raw_features.csv": "58d63eafa2dc9d018d5b56b4599aa22013ba14e5febfb185297543da597b923c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_03_dominant_es/03_production_5ps/analysis_acceptance.json": "13d932e84af324f105dcba1af39273f1bd8dd560975a7fd45c8a90d68519082a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_03_dominant_es/03_production_5ps/raw_features.csv": "cc3238d10def3de2375b9d3cd2eac4516990545f30ce1b3afd7dd4a8f9cd04bf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_03_original_es/03_production_5ps/analysis_acceptance.json": "3718081157f3507faac659dd57c3c15dc0e8bd73241ac2b2cafb9728cd149dfb",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/activation_boundary_03_original_es/03_production_5ps/raw_features.csv": "0a1fc7525f9884761c9797fc88e0d28d4c8bf1b5a0c363a1941d315e791d49fc"
+  }
+}

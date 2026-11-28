@@ -95,6 +95,19 @@ def test_exact_six_case_protocol(plan: dict[str, Any]) -> None:
     }
 
 
+def test_fresh_matched_seeds_are_accepted(plan: dict[str, Any]) -> None:
+    for case in plan["cases"]:
+        case["seed"] = {20261126: 2026112801, 20261127: 2026112802}[case["seed"]]
+    target.validate_plan(plan)
+
+
+@pytest.mark.parametrize("seed", [True, -1, 2**32, "2026112801", 20261128])
+def test_unmatched_or_invalid_seeds_fail(plan: dict[str, Any], seed: Any) -> None:
+    plan["cases"][0]["seed"] = seed
+    with pytest.raises(ValueError, match="same two uint32 seeds"):
+        target.validate_plan(plan)
+
+
 @pytest.mark.parametrize(
     "fault",
     [
