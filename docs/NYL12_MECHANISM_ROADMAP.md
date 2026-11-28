@@ -1,5 +1,15 @@
 ## PRIMARY OBJECTIVE — qualify relay sampling for TS-based redesign, 27 November 2026
 
+**Confidence/activity interpretation, 28 November:** current whole-L4 ipSAE2
+values are low and uncalibrated for Nyl12. Do not infer enhanced activity from
+confidence, a best-seed geometric pass or substrate persistence. The running
+six-model WT/05/07 campaign is a bounded calibration step. Before expanding,
+assess cross-seed assembly/geometry reproducibility and distinguish local
+reactive-amide uncertainty from flexible-tail uncertainty using native PAE.
+A few selected candidates may proceed to experiments with explicit uncertainty;
+matched QM/MM is informative but not mandatory before testing. See the current
+redesign protocol and ipSAE2 guide for the validation limits and control plan.
+
 **Matched follow-up launched and template correction, 28 November:**
 WT/relay_prot101_05/relay_prot101_07 use two fresh matched seeds
 2026112801/2026112802. Both exact-query local MSA searches are running on

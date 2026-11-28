@@ -209,6 +209,34 @@ topology/force settings and rerun matched WT/design controls if adopting it.
 
 ## 7. Filter geometry, then validate only a few sequences dynamically
 
+**Interpretation/calibration gate, 28 November:** the predictor/minimization/
+geometry/MD sequence is an exploratory candidate-enrichment strategy. No
+Nyl12-specific probability of enhanced activity has been established. Multiple
+seeds test model variability, minimization tests local physical compatibility,
+and finite replicate MD tests persistence under a particular Hamiltonian.
+Persistent binding can reflect kinetic trapping; it does not establish the
+native pose, binding affinity, correct protonation, a lower chemical barrier or
+faster turnover. Favorable E–S binding alone does not demonstrate preferential
+stabilization of the reaction transition state.
+
+Use equal prediction budgets and report valid-assembly fractions, all-four-site
+geometry distributions and initialization sensitivity, rather than comparing
+single best models. Four sites in one tetramer remain correlated. Calibrate
+against WT and reliable known-active variants with held-out checks; do not tune
+filters to noisy activity rankings or silently classify a failed prediction as
+an inactive sequence. Preserve K59E assay uncertainty. A matched QM/MM comparison
+can strengthen a small shortlist but remains optional before experiments.
+Prospective testing should include expression/maturation controls and purified
+WT plus a few candidates where feasible; ligand-placement confidence is not
+calibrated against those biological outcomes.
+
+The [Boltz-2 report](https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/) supports
+structural hypothesis generation on diverse complexes; it does not validate
+catalytic-activity ranking for Nyl12/polyamides. Our flexible substrate, novel
+sequences and multi-subunit system require their own calibration. Current
+WT/05/07 predictions continue as the bounded pipeline test, without an automatic
+large-scale prediction or MD expansion.
+
 Apply explicit positive signed Herschlag phi and Tier A/B criteria to all
 candidate site/ligand/amide rows before selecting assignments. Report all four
 sites before and after relaxation. Native-Thr similarity remains diagnostic,

@@ -87,6 +87,26 @@ confidence is not binding affinity, transition-state stabilization, a reduced
 barrier or improved hydrolysis. Whole flexible-ligand scores and amide-specific
 geometry answer different questions.
 
+## Confidence interpretation and biological calibration
+
+The [2026 ipSAE2 preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13780657/)
+reported a Boltz-2 cutoff of 0.8 in its held-out ligand-placement benchmark,
+using a 5 Å ligand-RMSD classification boundary. This is benchmark-specific
+and does not validate catalytic-amide geometry or transfer as a Nyl12 cutoff.
+Our accepted WT whole-L4 values, 0.014–0.026, indicate low predicted confidence
+in the complete ligand placement. Flexible termini can lower a whole-ligand
+score, but their contribution has not been separated from uncertainty in the
+reactive amide. Numerical/mapping qualification establishes correct score
+calculation, not predictive calibration for nylon hydrolysis. Differences among
+similarly low scores do not establish a useful design activity ordering.
+
+The next diagnostic is local PAE/pLDDT for the mapped reactive amide relative
+to catalytic protein frames, reported separately from the unchanged whole-L4
+ipSAE2 definition. It must retain the native mapping and a consistent alignment
+frame; independently maximizing each atom against a different protein frame
+would not establish one coherent ligand pose. Any amide-restricted statistic
+is exploratory and must not inherit the published whole-ligand thresholds.
+
 ## Production execution and checks
 
 **Completed:** all six matched models scored successfully; the postprocessing
