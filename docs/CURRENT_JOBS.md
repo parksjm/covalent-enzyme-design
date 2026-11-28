@@ -1,3 +1,14 @@
+## Status checkpoint — 28 November 2026, 12:35 EST
+
+WT/05/07 follow-up: both WT native predictions complete, both05 running,
+both07 queued. Amber and all-four-site comparison follow automatically; no
+failure identified in current campaign. Both exact-query MSA jobs finished0.
+Corrected peak-bin template extraction and independent restart verification
+finished0: three maximum-bin plus one shoulder export are coordinate-verified.
+Chemical/sampling/PES limitations and native design-parser gate remain explicit.
+The relay US main and supplementary campaigns continue unchanged. See the
+mechanism roadmap for current artifact paths and scientific interpretation.
+
 ## Focused update — matched redesign controls, 28 November 2026
 
 Violet's two GPUs are reserved for WT, relay_prot101_05 and

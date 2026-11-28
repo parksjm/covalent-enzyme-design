@@ -1,5 +1,12 @@
 # Provisional peak-bin TS-like structure review, 28 November 2026
 
+**Completed update, 28 November:** corrected extraction and independent
+exported-restart checks finished with exit0. Current four candidates and the
+lead chemical-plausibility review are in `retry_native_hosts/README.md` and
+`retry_native_hosts/lead_template_review_20261128.json`. Original attempts below
+remain provenance; provisional status concerns TS/sampling/design-input
+qualification rather than an unfinished coordinate check.
+
 The mandatory stratum is the registered projected-PMF maximum bin 37:
 0.675 <= s < 0.700, center 0.6875. Inputs freeze the 75 ps main + 43
 supplemental-history checkpoint (87,700 retained observations); no MBAR refit.

@@ -1,0 +1,119 @@
+{
+  "selected_restarts_verified": true,
+  "all_selected_3CVs_match_native_CSV": true,
+  "all_five_distances_recomputed_with_native_periodic_box": true,
+  "no_severe_heavy_contacts": true,
+  "status": "Selected-coordinate gate passed; chemistry review and sampling limitations remain explicit",
+  "records": [
+    {
+      "stratum": "maximum_bin",
+      "role": "primary",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/mixing_checks_20261127/D008_from_D010/06_production_5ps/trajectory.nc",
+      "source_frame1based": 72,
+      "native_receipt_sha256": "c420e41c210e51e08ae664b89c0fca9e4df8ec1d544e9c40701aab43e6a660c1",
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_primary_01/full_protonated_source.ncrst",
+      "restart_sha256": "95156505ac6d0b8297806900b185106c78c6903461e535f0a784a7b2d4ae8589",
+      "audit": {
+        "five_distances_A": {
+          "C_N": 1.8488658118948085,
+          "C_OG1": 1.4826735829762525,
+          "OG1_HG1": 2.4174176553529967,
+          "Nalpha_HG1": 1.1675753450255388,
+          "Nleave_HG1": 1.490114350653247
+        },
+        "q3cv_A": [
+          0.36619222891855596,
+          1.2498423103274579,
+          -0.3225390056277082
+        ],
+        "max_CV_error_A": 2.220446049250313e-16,
+        "native_time_ps": 23.600000381469727,
+        "exact_restart_source_coordinate_identity": true
+      }
+    },
+    {
+      "stratum": "maximum_bin",
+      "role": "validation",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_009/09_production_5ps/trajectory.nc",
+      "source_frame1based": 80,
+      "native_receipt_sha256": "60c1ecedbccf844643240c4a3d5ac82e07b79e755b2544441e536eafc846c33b",
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_02/full_protonated_source.ncrst",
+      "restart_sha256": "e22c27da669041e0303511954259810aefacda37832111e17d3abe456ea18464",
+      "audit": {
+        "five_distances_A": {
+          "C_N": 1.846051563223296,
+          "C_OG1": 1.4531339647482582,
+          "OG1_HG1": 2.3332454151187147,
+          "Nalpha_HG1": 1.2097763829828585,
+          "Nleave_HG1": 1.499304414284433
+        },
+        "q3cv_A": [
+          0.39291759847503793,
+          1.1234690321358562,
+          -0.28952803130157445
+        ],
+        "max_CV_error_A": 2.220446049250313e-16,
+        "native_time_ps": 40.0,
+        "exact_restart_source_coordinate_identity": true
+      }
+    },
+    {
+      "stratum": "maximum_bin",
+      "role": "validation",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_008/13_production_5ps/trajectory.nc",
+      "source_frame1based": 63,
+      "native_receipt_sha256": "7414e0644bbaac611e65577337cedc088d935a40f61c2addef87ba71db34e314",
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_03/full_protonated_source.ncrst",
+      "restart_sha256": "1fbb626b0875690ba0438d3b69df49c6f93a4e0d601caf39aba23523bf4925b1",
+      "audit": {
+        "five_distances_A": {
+          "C_N": 1.7825420098065141,
+          "C_OG1": 1.483134633672729,
+          "OG1_HG1": 2.2595585049931715,
+          "Nalpha_HG1": 1.173327254086373,
+          "Nleave_HG1": 1.516878061074711
+        },
+        "q3cv_A": [
+          0.2994073761337852,
+          1.0862312509067984,
+          -0.34355080698833795
+        ],
+        "max_CV_error_A": 2.220446049250313e-16,
+        "native_time_ps": 59.150001525878906,
+        "exact_restart_source_coordinate_identity": true
+      }
+    },
+    {
+      "stratum": "earlier_shoulder",
+      "role": "primary",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_full_025/11_production_5ps/trajectory.nc",
+      "source_frame1based": 71,
+      "native_receipt_sha256": "3494596139acea358fdf1245e87debee2de596693eeddcd513cb98618c112780",
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/earlier_shoulder_primary_04/full_protonated_source.ncrst",
+      "restart_sha256": "67b39aa1643d0e08bac3a9e55712551d15235c5fe0a0e285ffe485e351be5f82",
+      "audit": {
+        "five_distances_A": {
+          "C_N": 1.4400291223232566,
+          "C_OG1": 2.049664416533244,
+          "OG1_HG1": 1.8827585592999416,
+          "Nalpha_HG1": 1.1022978525186151,
+          "Nleave_HG1": 2.101896386313657
+        },
+        "q3cv_A": [
+          -0.6096352942099872,
+          0.7804607067813265,
+          -0.9995985337950419
+        ],
+        "max_CV_error_A": 0.0,
+        "native_time_ps": 49.54999923706055,
+        "exact_restart_source_coordinate_identity": true
+      }
+    }
+  ],
+  "source_hashes": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/verify_restarts.py": "d9666f4fafd6db1c6f364137fd948121aeb949659bd2880710d4823e610f2160",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/restart_checks.py": "0bb73a789bf249d5da34d755674bc0e5666311a09e757838269d434d5066c55f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/selection.json": "f130d89facf800ceb24ae124f1e71a40f1cf4384a7f340e543d3a3ccc2a29b9e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/acceptance.json": "96bfa0136915bd19f4c71010e7d79dbed9b6212daaf3cd117c2a83e4ff9c4f9f"
+  }
+}

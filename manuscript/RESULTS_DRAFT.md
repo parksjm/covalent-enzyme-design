@@ -1441,3 +1441,23 @@ two-CV biases, fixed-discard/global-MBAR analysis, ESS definitions and the
 the running 33-state activation supplement and four continuation checks from
 validated convergence; the original dated analyses above remain historical
 evidence. Initial TI1 minimum qualification and TS validation remain unresolved.
+
+### Provisional templates from the PMF-maximum bin and earlier shoulder
+
+Stratified selection from the frozen75 ps/window analysis produced three actual
+maximum-bin snapshots (s=0.687461,0.695998,0.688329; required interval
+0.675 ≤ s < 0.700) and one independently selected shoulder snapshot
+(s=0.420246). Native source coordinates/cell, frame/time, five reaction distances,
+three CVs and proton inventory passed independent exported-restart checks.
+No severe nonbonded heavy contacts were detected by the specified audit.
+
+The peak representatives have OG1–C=1.453–1.483 Å, scissile C–N=1.783–1.849 Å,
+Nalpha–HG1=1.168–1.210 Å and Nleave–HG1=1.490–1.517 Å. These geometries are
+consistent with an acylation transition region involving C–N cleavage and
+proton delivery from the N terminus toward the leaving nitrogen. The earlier
+shoulder representative has OG1–C=2.050 Å and C–N=1.440 Å, corresponding to an
+earlier approach/addition-like configuration rather than a conventional fully
+formed tetrahedral adduct. Distances alone assign neither electronic bond order
+nor a first-order saddle point. These are provisional US-derived design-input
+candidates; native design-parser qualification and sampling/TS validation are
+separate acceptance gates. No new sequences were generated from these exports.

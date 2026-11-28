@@ -1,0 +1,155 @@
+{
+  "utc": "2026-11-28T17:34:16.264868+00:00",
+  "coordinate_export_gate_passed": true,
+  "maximum_bin": [
+    0.675,
+    0.7
+  ],
+  "templates": [
+    {
+      "stratum": "maximum_bin",
+      "role": "primary",
+      "s": 0.6874614768645806,
+      "window": "D008_from_D010",
+      "source_frame1based": 72,
+      "five_distances_A": {
+        "C_N": 1.8488658118948085,
+        "C_OG1": 1.4826735829762525,
+        "OG1_HG1": 2.4174176553529967,
+        "Nalpha_HG1": 1.1675753450255388,
+        "Nleave_HG1": 1.490114350653247
+      },
+      "heavy_pdb": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_primary_01/complex_heavy.pdb",
+        "sha256": "2643308d43a44c521c9a2179a3650d16344f6d11aa3a3ef534b65d4c7a1d46c8",
+        "atoms": 9961,
+        "residues": 1316,
+        "chain_residue_counts": {
+          "A": 232,
+          "B": 232,
+          "C": 232,
+          "D": 232,
+          "E": 96,
+          "F": 96,
+          "G": 96,
+          "H": 96,
+          "I": 4
+        },
+        "ter_records": 9,
+        "max_coordinate_roundtrip_error_A": 0.0005000000000023874
+      },
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_primary_01/full_protonated_source.ncrst",
+      "H1_H2_retained_on_Nalpha": true
+    },
+    {
+      "stratum": "maximum_bin",
+      "role": "validation",
+      "s": 0.6959983623502555,
+      "window": "delivery_full_009",
+      "source_frame1based": 80,
+      "five_distances_A": {
+        "C_N": 1.846051563223296,
+        "C_OG1": 1.4531339647482582,
+        "OG1_HG1": 2.3332454151187147,
+        "Nalpha_HG1": 1.2097763829828585,
+        "Nleave_HG1": 1.499304414284433
+      },
+      "heavy_pdb": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_02/complex_heavy.pdb",
+        "sha256": "bce4327b7d6f647648e2f906481b40edd53a9ce30acc9782263374af4a88d439",
+        "atoms": 9961,
+        "residues": 1316,
+        "chain_residue_counts": {
+          "A": 232,
+          "B": 232,
+          "C": 232,
+          "D": 232,
+          "E": 96,
+          "F": 96,
+          "G": 96,
+          "H": 96,
+          "I": 4
+        },
+        "ter_records": 9,
+        "max_coordinate_roundtrip_error_A": 0.0005000000000023874
+      },
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_02/full_protonated_source.ncrst",
+      "H1_H2_retained_on_Nalpha": true
+    },
+    {
+      "stratum": "maximum_bin",
+      "role": "validation",
+      "s": 0.6883286782800911,
+      "window": "delivery_full_008",
+      "source_frame1based": 63,
+      "five_distances_A": {
+        "C_N": 1.7825420098065141,
+        "C_OG1": 1.483134633672729,
+        "OG1_HG1": 2.2595585049931715,
+        "Nalpha_HG1": 1.173327254086373,
+        "Nleave_HG1": 1.516878061074711
+      },
+      "heavy_pdb": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_03/complex_heavy.pdb",
+        "sha256": "99f2c83865827b2c5d27b3d362605373ffc3390384d936afff9e7ec6bac1fc31",
+        "atoms": 9961,
+        "residues": 1316,
+        "chain_residue_counts": {
+          "A": 232,
+          "B": 232,
+          "C": 232,
+          "D": 232,
+          "E": 96,
+          "F": 96,
+          "G": 96,
+          "H": 96,
+          "I": 4
+        },
+        "ter_records": 9,
+        "max_coordinate_roundtrip_error_A": 0.0005000000000023874
+      },
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/maximum_bin_validation_03/full_protonated_source.ncrst",
+      "H1_H2_retained_on_Nalpha": true
+    },
+    {
+      "stratum": "earlier_shoulder",
+      "role": "primary",
+      "s": 0.42024583104470387,
+      "window": "activation_full_025",
+      "source_frame1based": 71,
+      "five_distances_A": {
+        "C_N": 1.4400291223232566,
+        "C_OG1": 2.049664416533244,
+        "OG1_HG1": 1.8827585592999416,
+        "Nalpha_HG1": 1.1022978525186151,
+        "Nleave_HG1": 2.101896386313657
+      },
+      "heavy_pdb": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/earlier_shoulder_primary_04/complex_heavy.pdb",
+        "sha256": "af2eda4abad92a5e657d6774d36ed6e4ca734ff55a2dde72fa112954b44aaccf",
+        "atoms": 9961,
+        "residues": 1316,
+        "chain_residue_counts": {
+          "A": 232,
+          "B": 232,
+          "C": 232,
+          "D": 232,
+          "E": 96,
+          "F": 96,
+          "G": 96,
+          "H": 96,
+          "I": 4
+        },
+        "ter_records": 9,
+        "max_coordinate_roundtrip_error_A": 0.0005000000000023874
+      },
+      "restart": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/earlier_shoulder_primary_04/full_protonated_source.ncrst",
+      "H1_H2_retained_on_Nalpha": true
+    }
+  ],
+  "lead_geometry_interpretation": "Peak3 have short formingOG1-C,elongatedscissileC-N,andHG1closertoNalpha thanNleave consistentwithprotonrelay/acylationtransitionregion. ShoulderhasOG1-C2.05AandC-N1.44A;earlierapproach/addition-like,notconventionalfullyformedTI1.",
+  "acceptance_scope": "Chemically plausible, coordinate-verified US TS-like candidates ready for design-input parser/protection qualification; no new sequence generation performed.",
+  "PES_saddle_verified": false,
+  "committor_verified": false,
+  "PMF_convergence_accepted": false
+}

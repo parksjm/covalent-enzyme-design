@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-28T17:35:11.795325+00:00",
+  "cases": [
+    {
+      "case": "WT_seed_2026112801",
+      "predict": "completed",
+      "predict_exit_status": 0,
+      "amber": "queued"
+    },
+    {
+      "case": "WT_seed_2026112802",
+      "predict": "completed",
+      "predict_exit_status": 0,
+      "amber": "queued"
+    },
+    {
+      "case": "relay_prot101_05_seed_2026112801",
+      "predict": "running",
+      "amber": "queued"
+    },
+    {
+      "case": "relay_prot101_05_seed_2026112802",
+      "predict": "running",
+      "amber": "queued"
+    },
+    {
+      "case": "relay_prot101_07_seed_2026112801",
+      "predict": "queued",
+      "amber": "queued"
+    },
+    {
+      "case": "relay_prot101_07_seed_2026112802",
+      "predict": "queued",
+      "amber": "queued"
+    }
+  ],
+  "four_site_report": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/postprocessing/geometry/active_site_comparison.csv",
+  "automatic_reporting_queued": true,
+  "current_US_unchanged": true
+}

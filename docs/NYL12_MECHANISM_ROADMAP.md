@@ -1,5 +1,27 @@
 ## PRIMARY OBJECTIVE — qualify relay sampling for TS-based redesign, 27 November 2026
 
+**Verified template exports and matched-prediction progress, 28 November
+12:35 EST:** the corrected extraction and independent restart checks completed
+with exit 0. Three actual maximum-bin representatives have s=0.687461,
+0.695998 and 0.688329; the separately selected shoulder has s=0.420246.
+Source coordinates/cell/frame/time, all five distances, three CVs and proton
+inventory were verified, with no severe heavy contacts. They are chemically
+plausible US TS-like candidates ready for native design-input parser/protection
+qualification; they are not PES-saddle or sampling-convergence validations.
+Artifacts and lead review are in
+`templates/peak_bin_review_20261128/retry_native_hosts/` under the relay design
+campaign. Peak OG1–C is 1.453–1.483 Å and scissile C–N is 1.783–1.849 Å;
+HG1 lies between Nalpha (1.168–1.210 Å) and Nleave (1.490–1.517 Å). The shoulder
+has OG1–C=2.050 Å and C–N=1.440 Å; do not label it a verified TI1 minimum.
+
+Both WT native predictions completed; both design05 predictions are running and
+both design07 predictions are queued. Amber begins after the native queue. Automatic reporting
+will retain AE/BF/CG/DH before/after positive-phi Tier A/B and all48 raw
+site/ligand/amide combinations. No such final comparison is ready yet. Controller
+and reporting hashes are unchanged; no deterministic workflow failure was found.
+Current relay US and both boundary monitors continue; first common10 ps new
+boundary production remains pending.
+
 **Confidence/activity interpretation, 28 November:** current whole-L4 ipSAE2
 values are low and uncalibrated for Nyl12. Do not infer enhanced activity from
 confidence, a best-seed geometric pass or substrate persistence. The running
