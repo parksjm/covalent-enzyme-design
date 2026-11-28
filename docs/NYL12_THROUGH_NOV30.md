@@ -1,5 +1,42 @@
 # Nyl12: active plan through 30 November 2026
 
+**Next actions after the 28 November readiness audit:** the main relay
+collector has reached 75 ps/window (87,700 retained frames including the same
+43 supplemental histories); its provisional projected maximum is 26.366
+kcal/mol at s=0.6875. Peak-bin Kish weight ESS is 465.9, which does not count
+autocorrelation-corrected independent samples. All six new Geranium histories
+are running and the accepted-stage return/106-history monitors are waiting
+normally for common 10 ps production. The controlled new-boundary comparison
+keeps its original 70 ps baseline; it is separate from the evolving primary.
+
+1. Preserve the active sampling. At the first 10/15 ps boundary checkpoints,
+   compare the two E–S starting geometries at each center in the three physical
+   coordinates, proton ownership, transverse distance, overlap, weight ESS and
+   largest-frame/history contributions. Escalate persistent disagreement to a
+   targeted coordinate/bias decision; do not add more windows speculatively.
+2. In parallel, review the provisional TS-like ensemble against the updated
+   dominant maximum and earlier competing region. Existing accepted parents
+   01/03 originate at s=0.7253/0.6719 and bracket that maximum. Their geometry
+   and representativeness should be checked before refreshing templates;
+   neither whole-path convergence nor PES-saddle certification blocks the
+   approved exploratory sequence pilot. Later publication claims retain the
+   separate sampling, connectivity and stationary-point verification gates.
+3. **Recommended next redesign cohort, not launched:** WT plus
+   `relay_prot101_05` and `relay_prot101_07`, with two fresh matched seeds
+   (six predictions). The already-tested 03/06 both derive from parent01;
+   07 introduces the best-ranked untested parent03 design, while 05 is the
+   next-ranked untested parent01 sequence. Review full-sequence diversity
+   before freezing selection. First replace the runner's hard-coded cohort/
+   seed restriction with an explicit validated configuration and retain the
+   original entry point and immutable earlier plan. Then use the same paired
+   MSAs, four unguided L4 substrates, native-clash checks, canonicalization,
+   Amber relaxation, positive-phi all-four-site geometry and supplementary
+   ipSAE2 reporting. More seeds measure prediction sensitivity, not activity.
+   No new candidates yet justify long MD or expensive QM/MM. Advance only a
+   small structurally supported shortlist with matched WT controls. Preserve
+   all 101 protections (including K156/L235), four-copy sequence ties and the
+   current exclusion of RFD3; do not add an AF3/loop-indel branch now.
+
 **WHAM/early-region diagnosis, 28 November:** finite-bin 3D WHAM and MBAR
 reproduce the same early jaggedness (finest-grid maxima 26.284/26.280 kcal/mol).
 Changing the estimator is not a remedy. The s≈0.26 bin is dominated 96.84%

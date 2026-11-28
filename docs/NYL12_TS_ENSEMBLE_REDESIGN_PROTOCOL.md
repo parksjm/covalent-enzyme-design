@@ -1,6 +1,6 @@
 # Nyl12 TS-ensemble redesign protocol
 
-Updated 27 November 2026. This is the authoritative prospective protocol for
+Updated 28 November 2026. This is the authoritative prospective protocol for
 the bounded pilot. JSON acceptance receipts establish what has actually run;
 the mechanism roadmap retains results and superseded approaches. The objective
 is improved PA6 cleavage, without prescribing a particular oligomer product.
@@ -152,15 +152,20 @@ confidence estimates for Amber-relaxed structures. Retain positive-phi Tier
 A/B, graph, clash and force checks independently. See
 [the accepted qualification and integration record](IPSAE2_QUALIFICATION.md).
 
-**Matched cohort queued, 27 November:** the two highest-ranked original-only
+**Initial matched cohort completed, 28 November:** the two highest-ranked original-only
 designs, `relay_prot101_06` and `relay_prot101_03`, have 92/99 substitutions
 and differ at 41 precursor positions. All 101 protections and sequence ties
 pass. Fresh WT/design predictions use the same Violet executable, checkpoint,
 two seeds, query-specific paired MSAs and four unguided L4 molecules. The
-existing WT MSA is reused; old DGX predictions remain calibration references.
-The persistent controller waits for the two new MSA searches and automatically
-runs the six predictions, canonical audits, clash screening, matched Amber and
-all-four-site comparisons. See the
+existing WT MSA was reused; old DGX predictions remain separate calibration references.
+The persistent controller completed all six predictions and the permitted
+canonical audits, clash screening, matched Amber and all-four-site comparisons.
+WT seed26 retained four Tier A sites; design03 seed26 retained three Tier B
+sites and its second seed had no A/B sites. WT seed27 and both design06 seeds
+failed the native assembly-clash precheck. Neither design demonstrated an
+improvement over the accepted WT model. The recommended follow-up in the
+roadmap is not yet launched; the current runner's fixed candidate/seed policy
+must first be generalized and qualified without editing this completed plan. See the
 [campaign](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/README.md).
 
 Canonicalize raw predictions; verify sequence symmetry, chain/residue identity,
