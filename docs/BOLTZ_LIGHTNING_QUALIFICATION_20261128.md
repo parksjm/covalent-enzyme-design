@@ -9,8 +9,10 @@ Lightning/local); all other models yield none. Design ipSAE2 is lower with
 Lightning/local, and local paired MSAs contain only the query row. The complete
 local workflow is therefore not yet a qualified replacement. Two completed
 Lightning/server-MSA WT crossovers closely reproduce standard/server confidence
-and site counts, supporting inference comparability with identical MSAs;
-the two reverse crossovers continue. See the
+and site counts for those inputs. All four crossovers are now complete, and
+the reverse local-MSA cases diverge despite identical saved alignment and
+processed payloads. General equivalence is therefore unresolved; a bounded
+feature/RNG audit follows without further predictions. See the
 [29 November checkpoint](NYL12_UPDATE_20261129.md) for tables and limitations.
 
 Can LightningBoltz with local MSAs replace standard upstream Boltz with

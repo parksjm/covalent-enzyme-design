@@ -17,7 +17,9 @@ designs 03/07 have no assigned Tier A/B sites. Design ipSAE2 is consistently
 lower with Lightning/local, whereas WT depends on seed. Native local MSAs
 contain only paired query rows, in contrast to thousands in server MSAs;
 this confounds inference-code and MSA effects. Four WT cached-MSA crossover
-controls are therefore running. Lightning is not yet qualified as a complete
+controls completed: server-MSA cases agree closely, but local-MSA cases diverge
+despite identical saved alignment/processed payloads. Effective feature/RNG
+handling remains under investigation. Lightning is not yet qualified as a complete
 replacement for standard/server; no design activity ranking follows. PA6
 pLDDT alone is not a rejection criterion. See the
 [full tables, source records and support interpretation](../docs/NYL12_UPDATE_20261129.md).
