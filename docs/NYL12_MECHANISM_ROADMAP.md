@@ -1,5 +1,9 @@
 ## PRIMARY OBJECTIVE — qualify relay sampling for TS-based redesign, 27 November 2026
 
+**Current runs, tests and next checkpoints:** [canonical job register](CURRENT_JOBS.md).
+Use its dated inventory for execution status; the scientific priorities and
+historical decisions are retained below.
+
 **Latest whole-path sampling decision, 28 November evening (supersedes earlier execution status):**
 The 12 new E–S attack-tail histories are running in Geranium tmux
 `nyl12_attack_tail12_20261128`; four late-delivery histories are running in

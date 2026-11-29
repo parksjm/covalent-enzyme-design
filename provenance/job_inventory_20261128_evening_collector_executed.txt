@@ -1,0 +1,24 @@
+import os,json,subprocess,pathlib,collections,datetime
+root=pathlib.Path('/data/jpc/covalent-enzyme-design')
+processes=[]; external=collections.Counter()
+for p in pathlib.Path('/proc').glob('[0-9]*'):
+ try:
+  uid=p.stat().st_uid
+  stat=(p/'stat').read_text().split(); name=(p/'comm').read_text().strip(); state=stat[2]
+  if state=='Z': continue
+  if uid != os.getuid():
+   external['non_z_processes']+=1; continue
+  if not any(x in name.lower() for x in ('sander','pmemd','g16','python','pytest','vllm','ollama')): continue
+  cwd=os.readlink(p/'cwd')
+  if not cwd.startswith(str(root)): continue
+  processes.append(dict(pid=int(p.name),name=name,state=state,cwd=cwd,threads=len(list((p/'task').iterdir()))))
+ except (OSError,ValueError,IndexError): pass
+statuses=[]
+base=root/'qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K'
+for branch in ['activation_support_boundary_20261128','additional_sampling_20261126','analysis']:
+ for p in (base/branch).rglob('*status.json'):
+  if 'source' in p.parts or 'snapshot' in p.parts: continue
+  if branch=='analysis' and not any(x in str(p) for x in ['support_refresh_20261128_evening/pooled80_uncertainty','attack_tail_extension_20261128','boundary','latest106','main100_continuation']): continue
+  try: statuses.append(dict(path=str(p.relative_to(root)),data=json.loads(p.read_text())))
+  except (OSError,ValueError): pass
+print(json.dumps(dict(host=os.uname().nodename,time=datetime.datetime.now(datetime.timezone.utc).isoformat(),processes=processes,external_aggregate=dict(external),tmux=subprocess.run(['tmux','list-sessions','-F','#{session_name}'],capture_output=True,text=True).stdout.splitlines(),gpu=subprocess.run(['nvidia-smi','--query-gpu=index,utilization.gpu,memory.used','--format=csv,noheader'],capture_output=True,text=True).stdout.splitlines(),statuses=statuses)))
