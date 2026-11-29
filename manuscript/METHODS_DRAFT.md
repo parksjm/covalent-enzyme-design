@@ -1,5 +1,26 @@
 # Methods — working draft
 
+## Inference implementation and MSA-provider qualification — 28 November 2026
+
+Installation metadata revealed that the earlier Pixi executable reporting
+Boltz 2.2.1 was a Git-installed LightningBoltz dev-test fork (849ac3e), rather
+than the official upstream distribution. Those predictions, using custom
+precursor-derived paired local MSAs, remain a distinct historical dataset.
+A separate comparison was specified for official stable Boltz 2.2.1 with
+native ColabFold-server MSAs and dedicated LightningBoltz (cf37c3e) with native
+local searches. It comprises WT and designs03/07, two matched seeds and two
+workflows, with identical mature eight-chain/four-L4 input representation,
+weights, physicality settings and sampling schedule. Software/dependency
+versions, query/pairing construction, MSA depth and commands are retained.
+This end-to-end comparison changes implementation and MSA provider together;
+an identical-MSA crossover is required to attribute any difference to either
+factor. Confidence, chemical validity and all four catalytic-site geometries
+are separate outcomes. Both workflows include the qualified native ipSAE2
+sidecar, retaining explicit protein-aligned and reverse scores. No rejection
+or design-activity ordering is based on PA6 pLDDT alone; no uncalibrated PA6
+ipSAE2 cutoff is adopted. Full protocol and source-bound tables are in the
+[qualification record](../docs/BOLTZ_LIGHTNING_QUALIFICATION_20261128.md).
+
 ## Superseding Boltz protocol audit and parent qualification — 28 November late evening 2026
 
 The established working mature eight-chain/four-copy Boltz protocol used both

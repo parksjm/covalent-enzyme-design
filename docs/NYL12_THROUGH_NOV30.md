@@ -4,6 +4,17 @@
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
 
+**Predictor quality qualification — 28 November:** the PI requires a genuine
+standard upstream Boltz/ColabFold-server baseline versus dedicated
+LightningBoltz/local-MSA predictions. The older Pixi fork/custom precursor-MSA
+cohort is a separate historical reference. A bounded WT/design03/design07 × two
+matched seeds × two workflows comparison is released for isolated preparation
+and tmux execution on idle Violet GPUs, preserving relay US and current packages.
+Historical PA6 atom pLDDT is 13–28, retained as a diagnostic rather than a
+rejection criterion. Both workflows require native ipSAE2 interface scoring
+alongside chemical and catalytic-geometry assessment. No workflow substitution or design promotion is
+qualified yet. See [protocol, confidence table and acceptance criteria](BOLTZ_LIGHTNING_QUALIFICATION_20261128.md).
+
 **Matched WT/design03/design07 comparison complete — 28 November:** both WT
 controls and both design03 predictions passed native/endpoint chemical checks
 and force-converged. Each WT retains two positive-phi Tier A sites plus one

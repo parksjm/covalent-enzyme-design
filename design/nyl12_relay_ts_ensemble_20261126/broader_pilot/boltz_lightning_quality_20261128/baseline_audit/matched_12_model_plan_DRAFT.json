@@ -1,0 +1,124 @@
+{
+  "status": "DRAFT_NO_QUERY_NO_PREDICTION_NO_INSTALL_AUTHORIZED",
+  "primary_model_count": 12,
+  "primary_models": [
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112801,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112801,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112802,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112802,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112801,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112801,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112802,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112802,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112801,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112801,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112802,
+      "workflow": "standard_Boltz_ColabFold_server_MSA",
+      "status": "draft_unreleased"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112802,
+      "workflow": "LightningBoltz_local_MSA",
+      "status": "draft_unreleased"
+    }
+  ],
+  "common_invariants": [
+    "Exactsame3sequencequeries,8matureproteinchainsand4PA6L4ligands",
+    "Sameconformationcheckpoint090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1",
+    "Matchedtwoactualseedsandexplicitmatchednative/defaultsamplingsettings afterbothruntimesaudited",
+    "Freshnativepreprocessingforbothworkflowarms; nocopiedprocessedpredictiontensors",
+    "No crystaltemplate,substratecoordinatesorcontactrestraints; unchangedatommapandpositivephi assessment",
+    "Nativeidentity+strictcovalent/stereoQC prerequisite,confidence/QC/pose separate",
+    "No Amber/MD productionexpansion until rootmethod/gates authorized"
+  ],
+  "root_decisions_required": [
+    "VerifyactualstandardupstreamvsinstalledLightningcode/source/environmentandallCLIdefaults; cannotcallinstalledLightningstockupstream",
+    "Decideprecursor328MSAqueryandsourcehomologpairingsplit232|233versusnativepublicservermultichainbehavior; noquerysubmittedyet",
+    "AuditMSAdepth/filter/pairingoptions andmatchorrecordintendedMSAfactordifferences",
+    "Chooseandexplicitlyrecordcommonsamplingdefaults; existingbaseline1.0+potentialsON isnotautomaticallynewdefaultprotocol",
+    "Approvepublicserverquerysubmission,URLandcachepolicy afterprotocolreview"
+  ],
+  "MSA_cache_policy": "Reuseoneserversearchperexactuniqueapprovedsequenceandserver/db/settingsversionacrossbothseedsandidenticalcopies. Do notinventpairingbetweenindependentalpha/betahomologrows. ExistinglocalMSAs/provenanceavailable. No serverqueriesperformed.",
+  "optional_crossover_if_difference": {
+    "maximum_additional_models": 4,
+    "status": "rootdecisiononly",
+    "proposal": "WTand07atonefixedmatchedseed,eachwithMSAswappedbetweenimplementations toseparateimplementationfactorfromMSAsourcefactor, preservingquery/pairingsemantics. Noautolaunch."
+  },
+  "resource_checkpoint": {
+    "timestamp_EST": "2026-11-28T22:47:20.557971-05:00",
+    "Violet_GPU0": {
+      "utilization_percent": 0,
+      "used_MiB": 38
+    },
+    "Violet_GPU1": {
+      "utilization_percent": 0,
+      "used_MiB": 15
+    },
+    "GPU_compute_processes": [],
+    "own_prediction_MSA_minimization_queues": [],
+    "jpc_CPU_core_equivalents": 45.756,
+    "root_CPU_core_equivalents": 0.355,
+    "data_disk_available_GiB_approx": 659,
+    "tmp_available_TiB_approx": 1.7,
+    "CPU_policy": "KeepallrelayUS/hydrationjobs; caps1foranalysis/predictionfeeds,nojobstopped"
+  },
+  "confidence_reporting": [
+    "Globalrawconfidencejson+tokenPLDDTNPZ+atomCIFPLDDT0\u2013100",
+    "Directedprotein\u2013ligandpairipTMandproteinchainpTM; nostructuralaccuracyclaimfromproteinconfidence",
+    "ExistingipSAE2withqualifiedmappingonly; nativechemicalinvalidstopsadditionalgeometryinterpretation",
+    "Per4physicalsitecanonicalAE/BF/CG/DHligandassignmentlabelacceptedvsnearestdiagnostic"
+  ]
+}

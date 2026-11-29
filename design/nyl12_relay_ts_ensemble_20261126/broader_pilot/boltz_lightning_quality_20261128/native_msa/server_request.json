@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "provider": "server",
+  "targets": {
+    "WT": {
+      "WT_0": "MAASSTDNILHFDFPEVQIGTAINPEGPTGITLFYFPKGVQASVDIQGGSVGTFFTQEKMQQGEAYLDGVAFTGGGILGLEAVAGAVSSLFADQTKNEVQFRRMPLISGAVIFDYTPRQNMIYPDKALGQKAFAALSAGQFVQGRHGAGVSASVGKLLRDGFQLAGQGGAFAQIGKTKIAVFTVVNAVGVILDEKGEVIYGLPKGATKQTLNQQVTELLQQPKKPFWPEPKN",
+      "WT_1": "TTLTIVITNEKLAPRHLKQLGRQVHHALSQVIHPYATILDGDVLYTVSTRSIESDLYAPGADIESDLNAKFIYLGMVAGELAKQAVWSAVGYSHRP"
+    },
+    "relay_prot101_03": {
+      "relay_prot101_03_0": "MKASSENGTLLFDFPEIQVGDAVDESGPIGITVFYFPKGVQAAVVIQGGSVGTFFTQEKLQQGEGYLDGFVITGGAILGLEAVAGVVSAAFAAQKKNEVQFRNMILFTGAVIFDYIPRNNMLYPNKEMGVAAFQNLSSGSFKQGRQGAGVSAVVGKLFYEGYQLSGQGAAYMEMGELKVFVATVVNSIGVVLDEKGEVVWGRPPGFTKENLNKVVEELLKQPKKPFWPEPKN",
+      "relay_prot101_03_1": "TTLAIVVVNQEMDPRHLKQLGRQVHHAASQVIHPFATILDGDVLQTATTRLVKSDIYAPGADIESDLNAKFIYLGMVAGELLKEAIWNAVGYHHHH"
+    },
+    "relay_prot101_07": {
+      "relay_prot101_07_0": "MKAKSENGVLKFDFPEIKMGDAVDPSGPTGITILYFPKGVQCSVVIQGGSVGTFFTQEKMQQGEYYLDGIAFTGGGILGLEALAGIISAYFASLKKNEVQFRNMPLITGAVLFDYIARNNMKYPTKEMGVEAFKNLSSGSFKQGRHGAGVSAVVGKLLGEGYQLSGVGAAYMEMGELKVLVVTVVNPVGLITDEKGEIVWGRPEGFTKENLNKVVLELLKQPKKPFWPEPKN",
+      "relay_prot101_07_1": "TTLAVVVTNQKMNPRHLKQLARQVHHAMSQVIHPFATILDGDVLYTCTTREVTSDIYAEGADIESDLNAKFIYLGMVAGELAHEAIWNAVGWKYEP"
+    }
+  },
+  "inputs": {
+    "WT": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/WT.yaml",
+      "sha256": "bcd9ebeb335fc75d6744bc388516380190eec32db2c1d22704e53f46e7d3dfdf"
+    },
+    "relay_prot101_03": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/relay_prot101_03.yaml",
+      "sha256": "6ca7bacceb71d8aeef763f6de30e473b36d6f29cbf6310204dc072bf59910abb"
+    },
+    "relay_prot101_07": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/relay_prot101_07.yaml",
+      "sha256": "30d5ea9f91bec6bc72e10985d2e46645b76070fc71f72a16b603486a5bdde3a2"
+    }
+  },
+  "source_inputs_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/WT_seed_2026112801/WT_seed_2026112801.yaml": "f4e243ed736cf695a84d906cae80cb55439374a6f64c5ef620c1d6a8be09452d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126.yaml": "52983df74e9ae26c176106d3b8334cf15029e72bc321d28a80ca4b8ddd058e62",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801.yaml": "728d966dd3ff1493252fdbec4f6099d092a3c5865267fd8eff9a7cf98988d285"
+  },
+  "seeds": [
+    2026112801,
+    2026112802
+  ],
+  "settings": {
+    "msa_pairing_strategy": "greedy",
+    "use_env": true,
+    "use_filter": true,
+    "query_representation": "native distinct mature alpha232 beta96; four identical copies/entity",
+    "server_url": "https://api.colabfold.com"
+  },
+  "expected_module_sha256": {
+    "main.py": "b5ded4dac1552af2e079c335d56e64ea580b4d5ca0202a9542385ce3e318c3b3",
+    "data/msa/mmseqs2.py": "7537c23ca2d6863639187b8815011d592ee433bb145e6fdc86082ca836d3a6e7",
+    "data/const.py": "d4cfbcf19e8791f298e8c90db6a723ddbf4ffa85fdc445e5ba1dea33fbbc74d5"
+  },
+  "output_directory": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/server/attempt01",
+  "prediction_inputs_directory": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/server/inputs",
+  "db_release": "provider managed; unknown until response",
+  "search_rng": "not exposed by native provider; not inferred from prediction seed",
+  "upstream_runtime_gate_sha256": "368ddca7ce29867e507129acc3d768ccff53a70539b375b2af03707abd980a1a"
+}

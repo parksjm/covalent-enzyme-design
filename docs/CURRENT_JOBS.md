@@ -1,5 +1,26 @@
 # Current jobs and tests
 
+**Predictor qualification update — 28 November 2026, 23:03 EST:** two fixed-seed
+queues and an automatic collector launched on Violet for the new 12-model
+standard upstream Boltz/server versus dedicated LightningBoltz/local comparison.
+GPU0 first runs the native local MSA batch; GPU1 starts standard/server WT.
+Both primary workflows use step scale 1.5 and their own native MSAs; the
+completed 1.0 historical fork/precursor-MSA comparison below remains separate.
+An independent CPU-only ipSAE2 sidecar waits for the primary workers, verifies
+each arm's native token/PAE mapping and scores physically accepted cases.
+PA6 pLDDT is not a rejection criterion. No Amber/MD expansion is part of this
+native-prediction qualification, and no ongoing relay sampling was stopped.
+
+| Violet session | Purpose / next milestone |
+| --- | --- |
+| `nyl12_primary_seed_2026112801_20261128` | GPU0: one local MSA batch, then six fixed-seed workflow cases |
+| `nyl12_primary_seed_2026112802_20261128` | GPU1: six fixed-seed workflow cases |
+| `nyl12_primary_collector_20261128` | Automatic confidence, raw chemical/assembly checks and all-four-site positive-phi comparison |
+| `primary_ipsae2_sidecar_20261128` | CPU-only qualified interface scoring; explicit rejected-case records |
+
+See [protocol and confidence interpretation](BOLTZ_LIGHTNING_QUALIFICATION_20261128.md)
+and [source-pinned execution config](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/config.json).
+
 **Sampling snapshot: 28 November 2026, 19:11 EST (00:11 UTC November 29).**
 **Design correction update: 28 November 2026, 21:19 EST.**
 This register supersedes earlier running/queued snapshots. Scientific sampling,

@@ -1,0 +1,16 @@
+{
+  "sessions": [
+    "nyl12_primary_seed_2026112801_20261128",
+    "nyl12_primary_seed_2026112802_20261128",
+    "nyl12_primary_collector_20261128",
+    "primary_ipsae2_sidecar_20261128"
+  ],
+  "config_sha256": "0582e5a00608b4accfa36bfd6d817de4ef618df31215e2ce7abbc6fa0e0b451c",
+  "release_manifest_sha256": "1e12fff5369de7687ae8f27a2938f89e5a6b36e7b5f87294988c9bd50114b33d",
+  "startup_evidence": "Actual native local MMseqs expandaln executing with threads2 and GPU0allocation; official-server WT seed2802 native log reached Running structure prediction for1input onGPU1.",
+  "ETA": "About6independent predictions\u00d76\u201310min perGPU plus one native local MSA batch and CPU assessments; capacity-dependent, no acceptance/convergence promise.",
+  "provider_timing_files": {
+    "upstream_server": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/server/attempt01/native_timings.json",
+    "lightning_local": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/local/attempt01/native_timings.json"
+  }
+}

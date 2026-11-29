@@ -1,0 +1,230 @@
+{
+  "generated_utc": "2026-11-29T03:46:04.538874+00:00",
+  "scope": "Local bounded read-only metadata audit; no fetch/pull/install/inference",
+  "environments": [
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz",
+      "exists": true,
+      "distributions": [
+        {
+          "path": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/lib/python3.10/site-packages/boltz-2.2.1.dist-info",
+          "files": {
+            "INSTALLER": {
+              "sha256": "2ced07f1d68f58c1d988e2890e0e85f91b445e8dd1931bf087963d3f4990b915",
+              "text": "uv-pixi"
+            },
+            "direct_url.json": {
+              "sha256": "8c2f08988b36899d392c11047540f0c0cd3bcccf8d0468fcbfa48cfa0c24a7a2",
+              "text": "{\"url\":\"https://github.com/RomeroLab/lightning-boltz\",\"vcs_info\":{\"vcs\":\"git\",\"commit_id\":\"849ac3e77a4189ff8d8384da5f76dc10f010115e\",\"requested_revision\":\"dev-test\"}}"
+            },
+            "entry_points.txt": {
+              "sha256": "9f96b9237e67b6ef659b2af5ea86601cf158d1bd18c638a2c58ee6ee76cc4cb7",
+              "text": "[console_scripts]\nboltz = boltz.main:cli\n"
+            },
+            "METADATA": {
+              "sha256": "db72ae85f644c3c9e4ac167787e0c1958a2cc9cdc4c3eb009bd904448cfd4683",
+              "text": "Name: boltz\nVersion: 2.2.1"
+            }
+          }
+        }
+      ],
+      "bin/boltz": {
+        "resolved": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "sha256": "3a6358e6b3e8303ae2202a7bd47ba6499ae1cba4449f4d8790ef8556a88fa0dd"
+      },
+      "bin/python": {
+        "resolved": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/python3.10",
+        "sha256": "74b8b7d9594be0b4234c62e5b80f124a0aefb92702cd55e6cf0ca875fa616228"
+      }
+    },
+    {
+      "path": "/data/jpc/code/lboltz-env",
+      "exists": true,
+      "distributions": [
+        {
+          "path": "/data/jpc/code/lboltz-env/lib/python3.12/site-packages/boltz-2.2.1.dist-info",
+          "files": {
+            "INSTALLER": {
+              "sha256": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9",
+              "text": "uv"
+            },
+            "direct_url.json": {
+              "sha256": "addb2b28c3ccc0b71ff0de18dcf860fc7de0aa10993049ce409d8c96106ce689",
+              "text": "{\"url\":\"file:///data/jpc/code/lightning-boltz\",\"dir_info\":{\"editable\":true}}"
+            },
+            "entry_points.txt": {
+              "sha256": "9f96b9237e67b6ef659b2af5ea86601cf158d1bd18c638a2c58ee6ee76cc4cb7",
+              "text": "[console_scripts]\nboltz = boltz.main:cli\n"
+            },
+            "METADATA": {
+              "sha256": "db72ae85f644c3c9e4ac167787e0c1958a2cc9cdc4c3eb009bd904448cfd4683",
+              "text": "Name: boltz\nVersion: 2.2.1"
+            }
+          }
+        }
+      ],
+      "bin/boltz": {
+        "resolved": "/data/jpc/code/lboltz-env/bin/boltz",
+        "sha256": "240b2c8bc0b96164ddf47be396d35f7115e872d3d3685452cf58fcfe87bd3c44"
+      },
+      "bin/python": {
+        "resolved": "/data/jpc/code/miniforge3/bin/python3.12",
+        "sha256": "5ed67a71dd6835ae971d547a628b0d676f14b7bd524403be257a8617a30e647c"
+      },
+      "pyvenv.cfg": {
+        "resolved": "/data/jpc/code/lboltz-env/pyvenv.cfg",
+        "sha256": "3e49b6ed52ea180c03c58a88eb261d878d2e20998833807007eee44390101336"
+      }
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/.venv",
+      "exists": true,
+      "distributions": [],
+      "bin/python": {
+        "resolved": "/data/jpc/code/miniforge3/bin/python3.12",
+        "sha256": "5ed67a71dd6835ae971d547a628b0d676f14b7bd524403be257a8617a30e647c"
+      },
+      "pyvenv.cfg": {
+        "resolved": "/data/jpc/code/redesigner-agent/.venv/pyvenv.cfg",
+        "sha256": "b897db11c05ebc7fc3906a49875e9875251594738ab945b5f2c24c6343f26c95"
+      }
+    },
+    {
+      "path": "/data/jpc/code/boltz",
+      "exists": true,
+      "distributions": []
+    },
+    {
+      "path": "/data/jpc/code/boltz-env",
+      "exists": false,
+      "distributions": []
+    }
+  ],
+  "git": [
+    {
+      "path": "/data/jpc/code/lightning-boltz",
+      "remote": {
+        "returncode": 0,
+        "stdout": "origin\thttps://github.com/RomeroLab/lightning-boltz.git (fetch)\norigin\thttps://github.com/RomeroLab/lightning-boltz.git (push)\n",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "cf37c3ee92398a43c43aa019df4e8e2bbaa26fa3\n",
+        "stderr": ""
+      },
+      "tracked_status": {
+        "returncode": 0,
+        "stdout": " M scripts/install_lightning_boltz.sh\n",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "main\n",
+        "stderr": ""
+      },
+      "source_hashes": {
+        "scripts/install_lightning_boltz.sh": "3dd3b9f8df934006eff7efd6c8115e0551ec6a628ae4a801d950419185f064db",
+        "README.md": "79a1e2e3f4725cc5608fca4665504aa97567ce762cdacb7474437422e0e206cc",
+        "src/boltz/main.py": "47bbe0745a919577fe823767c8d4e6c159ea9ad2a9f90d947839240e64cce836",
+        "src/boltz/model/modules/diffusion.py": "61d13ffd2314fd0520f311c1e63b73fe64b77b86556eba83476fa6e828a6dcbb"
+      }
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent",
+      "remote": {
+        "returncode": 0,
+        "stdout": "origin\thttps://github.com/generative-protein-design/redesigner-agent.git (fetch)\norigin\thttps://github.com/generative-protein-design/redesigner-agent.git (push)\nornl-origin\thttps://github.com/jpc_ornlghcp/redesigner-agent.git (fetch)\nornl-origin\thttps://github.com/jpc_ornlghcp/redesigner-agent.git (push)\n",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "c1fe30a1c5b2f68d26e6168ab965c8674368fd57\n",
+        "stderr": ""
+      },
+      "tracked_status": {
+        "returncode": 0,
+        "stdout": " M configs/agentic_lessons.yaml\n M references/key_references.yaml\n",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "main\n",
+        "stderr": ""
+      }
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling",
+      "remote": {
+        "returncode": 0,
+        "stdout": "jpc_ornlghcp\thttps://github.com/jpc_ornlghcp/enzyme-substrate-modeling.git (fetch)\njpc_ornlghcp\thttps://github.com/jpc_ornlghcp/enzyme-substrate-modeling.git (push)\norigin\thttps://github.com/generative-protein-design/enzyme-substrate-modeling.git (fetch)\norigin\thttps://github.com/generative-protein-design/enzyme-substrate-modeling.git (push)\n",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "1fd7ce93a48c63fddb1c36148600940b79b59f38\n",
+        "stderr": ""
+      },
+      "tracked_status": {
+        "returncode": 0,
+        "stdout": " M manuscript_nyl12_wt_vs_mutants/NYL12_COMPLEMENTARY_CAPPED_CAMPAIGN_20260923.md\n M manuscript_nyl12_wt_vs_mutants/NYL12_CURRENT_CONTEXT_20260928.md\n M manuscript_nyl12_wt_vs_mutants/NYL12_MUTANT_STRUCTURE_PREDICTION_LITERATURE_20260923.md\n M manuscript_nyl12_wt_vs_mutants/NYL12_SUBSTRATE_REGISTER_SENSITIVITY_PLAN_20260923.md\n M scripts/nyl12_md_build_inspection_packet.py\n D scripts/rsync_md_compact_vmd_to_laptop.sh\n M src/run_incremental_boltz_models.py\n M src/run_incremental_models.sh\n",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "codex/nyl12-pa6-pa66-benchmark\n",
+        "stderr": ""
+      }
+    }
+  ],
+  "bounded_directory_inventory": {
+    "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz": [
+      "x86_64-conda-linux-gnu",
+      "CACHEDIR.TAG",
+      "ssl",
+      "lib",
+      "etc",
+      "conda-meta",
+      "compiler_compat",
+      "util",
+      "man",
+      "include",
+      "bin",
+      "libexec",
+      "share"
+    ],
+    "/data/jpc/code/lboltz-env": [
+      "CACHEDIR.TAG",
+      "lib",
+      "pyvenv.cfg",
+      ".lock",
+      "bin",
+      "lib64",
+      "share",
+      ".gitignore"
+    ],
+    "/data/jpc/code/redesigner-agent/.venv": [
+      "CACHEDIR.TAG",
+      "lib",
+      "pyvenv.cfg",
+      ".lock",
+      "bin",
+      "lib64",
+      ".gitignore"
+    ],
+    "/data/jpc/code/boltz": [
+      "mols",
+      "boltz2_aff.ckpt",
+      "boltz2_conf.ckpt",
+      "mols.tar"
+    ]
+  },
+  "help_returncode": 0,
+  "verdict": {
+    "pixi": "LightningBoltz dev-test fork, NOT upstream standard",
+    "lboltz_env": "uv editable LightningBoltz checkout cf37c3e; CLI --use_colabfold_search for local MSA",
+    "upstream_runtime": "No genuine standard upstream runtime identified among inspected paths. /data/jpc/code/boltz contains only checkpoints/molecule cache, not source/environment. Old redesigner .venv has neither boltz CLI nor boltz dist-info.",
+    "readme_mismatch": "README --use_mmseqs_gpu absent in actual CLI; actual flag --use_colabfold_search",
+    "local_msa_doc_error": "docs/LOCAL_MSA_WORKFLOW.md calls Pixi native prediction stock Boltz incorrectly"
+  }
+}

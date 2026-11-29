@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112801,
+      "prediction_exit_status": 0,
+      "chemical_QC_accepted": false,
+      "actual_tensor_count": 78,
+      "changed_actual_tensors": [],
+      "changed_serialized_NPZ_members": {
+        "relay_prot101_07_seed_2026112801.npz": []
+      },
+      "report": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/baseline_audit/fresh_comparison_rescue/relay_prot101_07_seed_2026112801.json"
+    },
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112802,
+      "prediction_exit_status": 0,
+      "chemical_QC_accepted": true,
+      "actual_tensor_count": 78,
+      "changed_actual_tensors": [],
+      "changed_serialized_NPZ_members": {
+        "WT_seed_2026112802.npz": []
+      },
+      "report": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/baseline_audit/fresh_comparison_rescue/WT_seed_2026112802.json"
+    }
+  ],
+  "interpretation": "Freshsame-global-seedcontrolsretainWTpass/07reject; actualreseededdatasetfeaturesandserializedprocessedstructuresmatch. Inferenceinitialnoiseidentityunproven; cachecausalitynotestablished. Failedoriginalcomparatorjobsareunchanged; rescueCPUonly.",
+  "rescue_tests_passed": 3,
+  "rescue_core_coverage_percent": 97
+}

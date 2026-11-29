@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "root": "/data/jpc/covalent-enzyme-design",
+  "primary": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison",
+  "output": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar",
+  "runtime": "/data/jpc/covalent-enzyme-design/analysis/ipsae2_qualification_20261128/runtime.json",
+  "qualification": "/data/jpc/covalent-enzyme-design/analysis/ipsae2_qualification_20261128/numerical_attempt01/qualification_acceptance.json",
+  "scope": "Twelve independent primary cases; native per-arm representation; valid cases scored; raw native confidence never gated by ligand pLDDT",
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/analysis/ipsae2_qualification_20261128/runtime.json": "2a4c5ef6555ea019f1c8ec0b1c3492a6531b8863d853387eb74fa363d1dd5848",
+    "/data/jpc/covalent-enzyme-design/analysis/ipsae2_qualification_20261128/numerical_attempt01/qualification_acceptance.json": "ceb7ecacbf8c7dba552152fcd627299c23a8e139775c6836a1263dc65359a56e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar/test_sidecar.py": "51a63e5c40a7436710b208aa8bfebe30c91e686fff7f73b04d103c4759c3b71a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar/contracts.py": "b3ad83f2f7fb8ae60b897f19b14575086cb653b51e840e944c2ae143a0cc958b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar/run_sidecar.py": "e3acdd3e1e45e06f7585fbacb16ea479af984f2c10042c7da0d7c8e91f4916fc",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/ipsae2_scoring.py": "f2e3d314a22d83045d350b5fa234d4d2b7f138c2781779f3b80c2e23793d7a48",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/ipsae2_native_mapping.py": "ee772a7bff70b904f10022e316fe48054e468770710a82b4973a9152f7b56bc0",
+    "/data/jpc/covalent-enzyme-design/scripts/verify_ipsae2_native_mapping.py": "043de0b61a310aac41cf50acd67a94efe7994d290c10ed8d358f835026db057f"
+  }
+}

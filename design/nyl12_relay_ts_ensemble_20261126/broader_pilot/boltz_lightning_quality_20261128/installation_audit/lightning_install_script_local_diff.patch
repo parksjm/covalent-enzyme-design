@@ -1,0 +1,14 @@
+diff --git a/scripts/install_lightning_boltz.sh b/scripts/install_lightning_boltz.sh
+index baa8632..091f75c 100755
+--- a/scripts/install_lightning_boltz.sh
++++ b/scripts/install_lightning_boltz.sh
+@@ -189,7 +189,8 @@ if [ "$SKIP_BOLTZ" = false ]; then
+     info "Installing Boltz with CUDA extras..."
+ 
+     if [ "$SKIP_VENV" = false ]; then
+-        VENV_DIR="${HOME}/boltz-env"
++        #VENV_DIR="${HOME}/boltz-env"
++        VENV_DIR="/data/jpc/code/boltz-env"
+         if [ ! -d "$VENV_DIR" ]; then
+             info "Creating virtual environment at ${VENV_DIR}..."
+             uv venv "$VENV_DIR"

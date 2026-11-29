@@ -1,0 +1,34 @@
+{
+  "status": "frozen_inputs_and_sources_before_provider_completion",
+  "sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/WT.yaml": "bcd9ebeb335fc75d6744bc388516380190eec32db2c1d22704e53f46e7d3dfdf",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/relay_prot101_07.yaml": "30d5ea9f91bec6bc72e10985d2e46645b76070fc71f72a16b603486a5bdde3a2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/inputs/relay_prot101_03.yaml": "6ca7bacceb71d8aeef763f6de30e473b36d6f29cbf6310204dc072bf59910abb",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/local_request.json": "0f1527b9a4c4fe2bf9ba17781c9eb85568f73d59a70c2b403cfb4f69dca20fa8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/server_request.json": "6a2d1304ded96e4992d0ddc58cca847fec01bd6115b1ce59fe744f68417bcc9a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/prepare_native_msas.py": "505960bf33951800fa6af20cd4bd97d90e381870b54dbab3d247748f34aae571",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/start_server_when_ready.py": "5ffc7aa26383ca45c1566eddef7caf9f10c379e3bbf0de94854837491f805ea6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/test_prepare_native_msas.py": "7d55286620658315a2b37155005a5e81df3057c5d21f34ab5bc2609f1f332ccc",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/local/main.py": "47bbe0745a919577fe823767c8d4e6c159ea9ad2a9f90d947839240e64cce836",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/server/main.py": "b5ded4dac1552af2e079c335d56e64ea580b4d5ca0202a9542385ce3e318c3b3",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/local/data/const.py": "d4cfbcf19e8791f298e8c90db6a723ddbf4ffa85fdc445e5ba1dea33fbbc74d5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/local/data/msa/_colabfold_search.py": "1a2695297ff02a3563d56b065c9275a1317deb64cb51342ca3d8fe319e546478",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/local/data/msa/mmseqs_local.py": "8564db81d930a57ed55b7fea25be2456740a815201b009b8f1121780ac9d7e88",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/local/data/msa/colabfold_local.py": "2b1d8460e6c71735631a8287d5849cab7fef16547b5f7b1c5e1025303fca1a9b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/server/data/const.py": "d4cfbcf19e8791f298e8c90db6a723ddbf4ffa85fdc445e5ba1dea33fbbc74d5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/native_msa/source_snapshot/server/data/msa/mmseqs2.py": "7537c23ca2d6863639187b8815011d592ee433bb145e6fdc86082ca836d3a6e7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/software/lightning/runtime_ready.json": "a37384dba57219c1f06cb7d529b3d76b5f070b5e951765f6d9a208ce0aed1d03",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/software/upstream/runtime_ready.json": "368ddca7ce29867e507129acc3d768ccff53a70539b375b2af03707abd980a1a"
+  },
+  "hash_type": "sha256 file bytes; database files separately pinned by bytes/mtime in local request",
+  "coverage": {
+    "method": "Python standard-library trace --count --missing --summary with pytest",
+    "runner_executable_lines": 217,
+    "runner_percent": 82,
+    "focused_tests": 14,
+    "scope": "prepare_native_msas.py and start_server_when_ready.py",
+    "waiter_executable_lines": 76,
+    "waiter_percent": 97
+  },
+  "protocol": "Parent PI decision: primary native mature-chain server/upstream versus native mature-chain local/Lightning; historical precursor route third reference only"
+}

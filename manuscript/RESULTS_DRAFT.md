@@ -1,3 +1,19 @@
+## Predictor confidence limits PA6 pose interpretation — 28 November
+
+The historical six-model Lightning-fork/local-MSA cohort had atom-weighted
+protein pLDDT of 70.9–71.5 (WT), 69.6–70.4 (design03) and 51.6–53.1 (design07).
+Corresponding PA6 values were 21.3–28.1, 19.9–20.3 and 13.0–14.1 on the
+0–100 scale. Global ipTM ranges were 0.453–0.460, 0.471–0.472 and
+0.314–0.320, respectively. PA6 pLDDT is descriptive and is not a rejection
+criterion. Interface-specific ipSAE2, chemical validity and mapped reactive-amide
+geometry are assessed together; whole-ligand uncertainty need not imply an
+incorrect reactive-amide pose. No experimental bound-PA6 reference is available. Design07
+also failed raw chemical QC. WT's geometric passes therefore establish
+plausibility in these samples, not demonstrated prediction accuracy or
+catalytic improvement. The requested upstream/server versus Lightning/local
+comparison is a new qualification, with results pending. See the
+[confidence and protocol table](../docs/BOLTZ_LIGHTNING_QUALIFICATION_20261128.md).
+
 ## Completed matched structure-prediction comparison — 28 November
 
 All six predictions finished under the same installed LightningBoltz dev-test

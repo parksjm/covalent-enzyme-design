@@ -1,0 +1,95 @@
+{
+  "lock_sha256": "ac5d00962a978d8fd6d2cbba42fae0d24f466919c2d7defd0c4d04ca091e8e56",
+  "boltz_lock_entry": {
+    "name": "boltz",
+    "version": "2.2.1",
+    "source": {
+      "registry": "https://pypi.org/simple"
+    },
+    "dependencies": [
+      {
+        "name": "biopython"
+      },
+      {
+        "name": "chembl-structure-pipeline"
+      },
+      {
+        "name": "click"
+      },
+      {
+        "name": "dm-tree"
+      },
+      {
+        "name": "einops"
+      },
+      {
+        "name": "einx"
+      },
+      {
+        "name": "fairscale"
+      },
+      {
+        "name": "gemmi"
+      },
+      {
+        "name": "hydra-core"
+      },
+      {
+        "name": "mashumaro"
+      },
+      {
+        "name": "modelcif"
+      },
+      {
+        "name": "numba"
+      },
+      {
+        "name": "numpy"
+      },
+      {
+        "name": "pandas"
+      },
+      {
+        "name": "pytorch-lightning"
+      },
+      {
+        "name": "pyyaml"
+      },
+      {
+        "name": "rdkit"
+      },
+      {
+        "name": "requests"
+      },
+      {
+        "name": "scikit-learn"
+      },
+      {
+        "name": "scipy"
+      },
+      {
+        "name": "torch"
+      },
+      {
+        "name": "types-requests"
+      },
+      {
+        "name": "wandb"
+      }
+    ],
+    "sdist": {
+      "url": "https://files.pythonhosted.org/packages/73/78/c6c7c4f3a05749fb26c5446b7413d11f7094ea36bf11a9eba671f73f03d2/boltz-2.2.1.tar.gz",
+      "hash": "sha256:355a033ce2b49543a927470d585136794521d8639b2eeb5a1818d74dc3e513c3",
+      "size": 219969,
+      "upload-time": "2025-09-08T15:59:34.799Z"
+    },
+    "wheels": [
+      {
+        "url": "https://files.pythonhosted.org/packages/98/55/3eb80fdcf250a0d7bcfcccb584cae200d820fcc158dcdf3f2dbfa4662811/boltz-2.2.1-py3-none-any.whl",
+        "hash": "sha256:b8c62bbdede1922931d9203118f62c858f11aa699bf91fd4c05a5ed6a6d8b4fc",
+        "size": 268390,
+        "upload-time": "2025-09-08T15:59:32.803Z"
+      }
+    ]
+  }
+}

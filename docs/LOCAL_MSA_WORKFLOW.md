@@ -1,5 +1,12 @@
 # Local MSA workflow on Violet — verified 27 November 2026
 
+**28 November source correction:** the Pixi `boltz` executable used below is
+RomeroLab/lightning-boltz `dev-test` commit849ac3e, despite reporting 2.2.1;
+it is not a standard upstream installation. The dedicated Lightning checkout
+and its environment are separate installations. The historical custom
+precursor-pairing workflow below must not be confused with either arm of the
+new [standard/server versus Lightning/local qualification](BOLTZ_LIGHTNING_QUALIFICATION_20261128.md).
+
 Read this before proposing a new installation or a public-server request.
 The working setup was recovered from the enzyme-substrate-modeling project.
 The earlier conclusion that local search was unavailable checked the wrong
@@ -68,7 +75,7 @@ rerunning the search. The original failed wrapper receipt remains unchanged;
 `source_acceptance.json` and `source_acceptance_job01/` establish recovery.
 The future search entry point and regression tests use native query naming.
 
-Native prediction is stock Boltz, with fresh output directories and no crystal
+Native prediction used the installed LightningBoltz fork, with fresh output directories and no crystal
 templates, substrate coordinates or contact restraints. The two matched seeds
 are 20261126/20261127; four zwitterionic PA6 L4 molecules and eight mature protein
 chains remain. Canonical all 48 geometry audits, identical Amber relaxation,

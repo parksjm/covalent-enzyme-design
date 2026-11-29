@@ -1,0 +1,85 @@
+{
+  "pypi_latest": {
+    "url": "https://pypi.org/pypi/boltz/json",
+    "data": {
+      "version": "2.2.1",
+      "files": [
+        {
+          "filename": "boltz-2.2.1-py3-none-any.whl",
+          "sha256": "b8c62bbdede1922931d9203118f62c858f11aa699bf91fd4c05a5ed6a6d8b4fc",
+          "upload_time": "2025-09-08T15:59:32.803731Z"
+        },
+        {
+          "filename": "boltz-2.2.1.tar.gz",
+          "sha256": "355a033ce2b49543a927470d585136794521d8639b2eeb5a1818d74dc3e513c3",
+          "upload_time": "2025-09-08T15:59:34.799558Z"
+        }
+      ]
+    }
+  },
+  "pypi_2_2_1": {
+    "url": "https://pypi.org/pypi/boltz/2.2.1/json",
+    "data": {
+      "version": "2.2.1",
+      "files": [
+        {
+          "filename": "boltz-2.2.1-py3-none-any.whl",
+          "sha256": "b8c62bbdede1922931d9203118f62c858f11aa699bf91fd4c05a5ed6a6d8b4fc",
+          "upload_time": "2025-09-08T15:59:32.803731Z"
+        },
+        {
+          "filename": "boltz-2.2.1.tar.gz",
+          "sha256": "355a033ce2b49543a927470d585136794521d8639b2eeb5a1818d74dc3e513c3",
+          "upload_time": "2025-09-08T15:59:34.799558Z"
+        }
+      ]
+    }
+  },
+  "upstream_latest_release": {
+    "url": "https://api.github.com/repos/jwohlwend/boltz/releases/latest",
+    "data": {
+      "tag_name": "v2.2.1",
+      "published_at": "2025-09-08T16:00:36Z",
+      "html_url": "https://github.com/jwohlwend/boltz/releases/tag/v2.2.1",
+      "name": "Boltz v2.2.1: Minor bug fixes",
+      "body": "## What's Changed\r\n* fix: redundant PoseBustersPotential bounds by @simonlevine in https://github.com/jwohlwend/boltz/pull/478\r\n* Fix help message in --use_potentials flag by @Alberto024 in https://github.com/jwohlwend/boltz/pull/487\r\n* Minor simplification of Diffusion Loss by @shenoynikhil in https://github.com/jwohlwend/boltz/pull/486\r\n* Fix: update filter_inputs_affinity to only filter records if override=False by @tobiasploetz in https://github.com/jwohlwend/boltz/pull/483\r\n* Allow case-insensitive input suffixes and correct docstring mismatch by @Jnelen in https://github.com/jwohlwend/boltz/pull/481\r\n* Minor guidance_update renaming cleanup by @JoshuaMeyers in https://github.com/jwohlwend/boltz/pull/489\r\n* bugfix: NoneType not iterable when inference_pocket_constraints is None by @JoshuaMeyers in https://github.com/jwohlwend/boltz/pull/493\r\n* Bug fix in bias repeat when multiplicity > 1 by @shenoynikhil in https://github.com/jwohlwend/boltz/pull/524\r\n* Pad cyclic_period to ensure tensors passed to forward have a static size by @Adam27X in https://github.com/jwohlwend/boltz/pull/546\r\n* Fix bf16 dropout by @tlitfin-unsw in https://github.com/jwohlwend/boltz/pull/554\r\n* Minor tweaks to the documentation by @timholy in https://github.com/jwohlwend/boltz/pull/561\r\n* Minor bugfix to potentials by @JoshuaMeyers in https://github.com/jwohlwend/boltz/pull/548\r\n\r\n## New Contributors\r\n* @Alberto024 made their first contribution in https://github.com/jwohlwend/boltz/pull/487\r\n* @Jnelen made their first contribution in https://github.com/jwohlwend/boltz/pull/481\r\n* @JoshuaMeyers made their first contribution in https://github.com/jwohlwend/boltz/pull/489\r\n* @Adam27X made their first contribution in https://github.com/jwohlwend/boltz/pull/546\r\n* @tlitfin-unsw made their first contribution in https://github.com/jwohlwend/boltz/pull/554\r\n* @timholy made their first contribution in https://github.com/jwohlwend/boltz/pull/561\r\n\r\n**Full Changelog**: https://github.com/jwohlwend/boltz/compare/v2.2.0...v2.2.1"
+    }
+  },
+  "lightning_commit": {
+    "url": "https://api.github.com/repos/RomeroLab/lightning-boltz/commits/main",
+    "data": {
+      "sha": "b25d8efcb8a313446d2b522c2803c8f5c48ebd50",
+      "html_url": "https://github.com/RomeroLab/lightning-boltz/commit/b25d8efcb8a313446d2b522c2803c8f5c48ebd50",
+      "commit": {
+        "author": {
+          "name": "jasonkim8652",
+          "email": "jk661@coltrane.egr.duke.edu",
+          "date": "2026-05-29T18:57:29Z"
+        },
+        "committer": {
+          "name": "jasonkim8652",
+          "email": "jk661@coltrane.egr.duke.edu",
+          "date": "2026-05-29T19:01:48Z"
+        },
+        "message": "docs: switch usage to --use_colabfold_search (README + run_multigpu.sh)",
+        "tree": {
+          "sha": "aa7783147688dc35a93c92d173896f789d79cc05",
+          "url": "https://api.github.com/repos/RomeroLab/lightning-boltz/git/trees/aa7783147688dc35a93c92d173896f789d79cc05"
+        },
+        "url": "https://api.github.com/repos/RomeroLab/lightning-boltz/git/commits/b25d8efcb8a313446d2b522c2803c8f5c48ebd50",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      }
+    }
+  },
+  "lightning_remote_refs": {
+    "stdout": "b25d8efcb8a313446d2b522c2803c8f5c48ebd50\tHEAD\n849ac3e77a4189ff8d8384da5f76dc10f010115e\trefs/heads/dev-test\nb25d8efcb8a313446d2b522c2803c8f5c48ebd50\trefs/heads/main\n",
+    "returncode": 0
+  }
+}
