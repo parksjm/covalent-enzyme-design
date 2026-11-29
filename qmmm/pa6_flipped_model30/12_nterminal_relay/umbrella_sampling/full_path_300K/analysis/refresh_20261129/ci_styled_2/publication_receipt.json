@@ -1,0 +1,43 @@
+{
+  "published_utc": "2026-11-29T15:28:58.903040+00:00",
+  "style_generation": "ci_styled_2",
+  "new_fits": 0,
+  "statistics_unchanged": true,
+  "protected_statistics_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/point.json": "afb98e3848620acc0c3f0fb39f44cfdc4c203f5501f8b9ed6293e333145e67e0",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/bootstrap_100frames.json": "906507dba3ff0e3f773aba0c949983b86c6f981eaa83fb8275d297a679a0d79e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/uncertainty_acceptance.json": "395e24ee70a26cac1426ab7db4b3bd031bb2ddcb86bd16f34418f8e79ded89e1",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/weights.npz": "7a1c9fb7168a54129655649aa930390b0259cdbe2fc25d9f82b3baf63447deca",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/sources.json": "631ef0364cae45311df0dcfceb052db9fd39430d82caf786e050c2ad3432ae0f",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/dataset.npz": "44c66059d4997d390908504251472c6fee31777a344918e4484c693823cacbb9"
+  },
+  "statistics": {
+    "replicates": 200,
+    "connected_global_refits": 200,
+    "disconnected_replicates": 0,
+    "failed_process_refits": 0,
+    "block_ps": 5,
+    "peak_s": 0.6875,
+    "point_maximum_kcal_mol": 26.671827151824246,
+    "peak_lower_95": 26.35092150503138,
+    "peak_upper_95": 27.004277359124874,
+    "peak_support_fraction": 1.0,
+    "hard_bins": 60,
+    "hard_supported_all200_bins": 50,
+    "hard_unsupported_bins": 10,
+    "hard_lower_null_bins": 10,
+    "scope": "Conditional pointwise95%; not simultaneous/maximum-barrier interval or convergence proof"
+  },
+  "canonical_stem": "relay_pmf_all_supplemental_conditional_ci_20261129",
+  "current_alias_stem": "relay_pmf_all_supplemental_20261129",
+  "publications": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_conditional_ci_20261129.png": "8f7ba820595b3287a9e247af3385837376e312e9348f3cfc0c0c9a2c8f4859cd",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_conditional_ci_20261129.pdf": "74c0e2d999a7f722e7036ff3b3f628e130fb6bbf848ca26d3d63b268b931f2ba",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_conditional_ci_20261129.json": "82d8ab29a35219c866f8e01a1eb318ff8a1b888b56608ff79bff113c2822e9a4",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_20261129.png": "8f7ba820595b3287a9e247af3385837376e312e9348f3cfc0c0c9a2c8f4859cd",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_20261129.pdf": "74c0e2d999a7f722e7036ff3b3f628e130fb6bbf848ca26d3d63b268b931f2ba",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_pmf_all_supplemental_20261129.json": "9120e1b1de3dccfe8a3b3405928c14916e79ba18ee0e37a86b995a430ef79783"
+  },
+  "original_CI_publication": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/ci_styled_2/original_publication",
+  "original_point_publication": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/ci_styled_2/original_point_publication"
+}

@@ -6,7 +6,8 @@ and completed checks; earlier execution-status entries below are retained histor
 
 **29 November checkpoint:** [current results and next actions](NYL12_UPDATE_20261129.md).
 The updated relay pool includes all 122 histories and 135,200 retained observations;
-projected maximum 26.672 kcal/mol, with matching bootstrap intervals being calculated.
+projected maximum 26.672 kcal/mol, with matching conditional pointwise bootstrap
+interval 26.351–27.004 at the peak bin (200 successful refits).
 Support at s=0.2625 improved to weight ESS 259; late delivery at s=0.7625/0.8125
 remains at ESS 3.36/2.14. A complete 2,704-frame movie is verified and published.
 After PI inspection, all frames were globally reordered by actual measured s

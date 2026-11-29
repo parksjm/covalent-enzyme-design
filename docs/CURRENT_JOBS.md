@@ -3,9 +3,10 @@
 **29 November update:** [results, exact horizons and next actions](NYL12_UPDATE_20261129.md).
 The original 57 histories reached 100 ps; remaining grid and new targeted
 histories continue within their authorized budgets. The all-122 pooled point
-estimate and 2,704-frame movie are published. Exact-source 200-refit conditional
-bootstrap is active in `relay_complete122_ci_retry_20261129`, with automatic
-plot publication in `relay_complete122_ci_publication_20261129`.
+estimate and 2,704-frame movie are published. The matching 200-refit conditional
+bootstrap and its publication completed successfully in
+`relay_complete122_ci_retry_20261129` and `relay_complete122_ci_publication_20261129`.
+The current dated PMF includes the new pointwise 95% band.
 The repaired delivery return is active in `relay_delivery_return_repair_20261129`.
 Primary predictor workers/collector/ipSAE2 are complete (12/12 physically valid).
 All four WT cached-MSA crossovers and their scoring are complete. Server-MSA

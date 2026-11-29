@@ -6,9 +6,11 @@ Weight ESS at s=0.2625 increased to 259, while late-delivery bins s=0.7625 and
 0.8125 remain dominated by few configurations (ESS 3.36 and 2.14; largest-frame
 weights 53.15% and 68.20%). The new delivery histories mostly sample downstream
 (median s=0.893–0.909), so additional time with their current centers cannot be
-assumed to repair the missing delivery-coordinate support. Exact-dataset
-bootstrap intervals are in progress; equilibrium and a converged barrier are
-not established. The complete movie contains 2,704 snapshots from all 122 histories.
+assumed to repair the missing delivery-coordinate support. All 200 matching
+bootstrap refits completed and remained connected. At the fixed peak bin,
+the conditional pointwise 95% interval is 26.351–27.004 kcal/mol; equilibrium
+and a converged barrier are not established. The complete movie contains
+2,704 snapshots from all 122 histories.
 Within-history chronological-half refits gave projected maxima of 26.331 and
 26.992 kcal/mol at the same progress bin. Reordering the diagnostic displays
 and movie did not change the full-pool PMF or weights; the temporal difference
