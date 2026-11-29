@@ -141,6 +141,14 @@ The continuous-window watcher replaces the blockwise figure watcher for
   their numerical thresholds are different. Compare histogram-overlap trends
   across time on a fixed physical-CV grid; pooled-data-dependent grids are
   valid within a checkpoint but are not a matched-grid trend analysis.
+  For combined original/supplemental relay diagnostics, rank histories by
+  **median measured s of their retained observations**, with deterministic
+  ties and an explicit old-index/state-ID/order map. Apply the same permutation
+  to both axes of a directed overlap matrix. Recompute ranked-neighbor pairs;
+  never merely relabel values calculated for a different adjacency list.
+  PMF/support bins remain in ascending s. Preserve each history's native time
+  order for autocorrelation, trajectory halves and block bootstrapping; the
+  globally sorted movie is a visualization, not the statistical time series.
 - Use support and overlap together to plan sampling: sparse bins motivate
   targeted extensions of the windows visiting them; low weight ESS despite
   many frames motivates improved sampling/reweighting support and inspection

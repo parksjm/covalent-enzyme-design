@@ -9,6 +9,9 @@ The updated relay pool includes all 122 histories and 135,200 retained observati
 projected maximum 26.672 kcal/mol, with matching bootstrap intervals being calculated.
 Support at s=0.2625 improved to weight ESS 259; late delivery at s=0.7625/0.8125
 remains at ESS 3.36/2.14. A complete 2,704-frame movie is verified and published.
+After PI inspection, all frames were globally reordered by actual measured s
+(zero backward steps); window diagnostics use median measured s, preserving
+native time order for statistical resampling. The point PMF is unchanged.
 The failed delivery-data return monitor was repaired without changing MD.
 All 12 primary standard/server versus Lightning/local models are physically
 valid. WT seed 2802 gives two versus four Tier B sites; all other models give zero;

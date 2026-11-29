@@ -9,6 +9,10 @@ weights 53.15% and 68.20%). The new delivery histories mostly sample downstream
 assumed to repair the missing delivery-coordinate support. Exact-dataset
 bootstrap intervals are in progress; equilibrium and a converged barrier are
 not established. The complete movie contains 2,704 snapshots from all 122 histories.
+Within-history chronological-half refits gave projected maxima of 26.331 and
+26.992 kcal/mol at the same progress bin. Reordering the diagnostic displays
+and movie did not change the full-pool PMF or weights; the temporal difference
+and remaining poorly supported delivery bins preclude a convergence claim.
 
 Both predictor workflows completed six of six physically valid models. No
 native Tier A site was found. WT seed 2026112802 has two Tier B sites with

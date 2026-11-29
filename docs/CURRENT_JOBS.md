@@ -13,6 +13,12 @@ cases agree closely; local-MSA cases diverge despite identical saved payloads.
 A bounded CPU feature/RNG audit follows; no further predictions are launched.
 No US worker was stopped for this work.
 
+The corrected current movie is `verified_all122_sordered_20261129_002`, with
+nondecreasing measured s. All 34 progress-ordered diagnostic artifacts are
+complete, including overlap, histograms, support, reactive distances/CVs and
+chronological-half profiles from the same frozen pool. These display changes
+do not reorder native time series or alter MBAR energies/weights.
+
 **Predictor qualification update — 28 November 2026, 23:03 EST:** two fixed-seed
 queues and an automatic collector launched on Violet for the new 12-model
 standard upstream Boltz/server versus dedicated LightningBoltz/local comparison.

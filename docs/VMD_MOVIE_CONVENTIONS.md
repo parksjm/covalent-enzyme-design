@@ -82,6 +82,22 @@ atom selections. The helper does not rewrite native topology chain attributes.
 
 ## Verification and maintenance
 
+**US reaction-progress ordering — PI correction, 29 November 2026:** combine
+the original and supplemental snapshots in globally nondecreasing **measured
+per-frame s**. Do not concatenate cohorts or sort by window IDs, restraint
+centers or mean s. Compute each frame's physical CVs from its decoded coordinates
+and use the exact frozen PMF projection/reference/scales. Cross-check against
+the accepted source observations. Use a deterministic stable sort for equal s,
+retain original source/frame/time and prior movie index, and verify a bijective
+permutation with zero decreases in recomputed s. No coordinates or intervening
+frames may be fabricated. This ordering applies to progress-oriented US viewers;
+optimization and ordinary MD movies retain their chronological iteration/time
+order. Independent windows can differ in coordinates orthogonal to s.
+Reuse the [verified ordering helper](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_sordered_20261129/ordering.py)
+and its decoder tests; the associated `run.py` retains exact per-frame source
+mapping and publication checks. It must be applied before final checksums and
+atomic current-pointer publication.
+
 1. Execute the strict Tcl fixture: C–C repair without duplicates, CA/CB inclusion,
    effective per-atom colors using VMD's first-character Type lookup, radii,
    hidden cartoons, molecule scoping and repeated use. Include a regression

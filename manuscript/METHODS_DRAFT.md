@@ -12,6 +12,12 @@ Intervals from 200 within-history, 5 ps block-bootstrap refits are computed
 separately; older intervals are not transferred to the new point estimate.
 The 2,704-frame inspection movie draws two frames per retained accepted 5 ps block
 from the same frozen selection; it is not continuous reactive dynamics.
+Movie frames are globally ordered by measured per-frame progress, recomputed
+from decoded coordinates with the frozen PMF projection. Window-based display
+axes use median measured progress, with the same permutation on both axes of
+directed overlap matrices and recalculated ranked-neighbor pairs. Statistical
+analysis preserves within-history chronology; no progress sorting is applied
+before autocorrelation, temporal splitting or block resampling.
 
 All 12 predictions in the two-workflow qualification were assessed before
 relaxation. Native chemical/stereochemical/assembly checks, all 576 amide/site
