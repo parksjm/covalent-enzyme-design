@@ -1,0 +1,108 @@
+{
+  "maximum_kcal_mol": 26.68113529136267,
+  "maximum_s": 0.6875,
+  "reference_s": 0.0125,
+  "connected": true,
+  "support": [
+    {
+      "requested_s": 0.16,
+      "bin_center": 0.16249999999999998,
+      "pmf_kcal_mol": 1.2208601150171479,
+      "weight_ess": 1201.334772090824,
+      "raw_frames": 7821,
+      "maximum_frame_weight_fraction": 0.0027553886430189867
+    },
+    {
+      "requested_s": 0.26,
+      "bin_center": 0.2625,
+      "pmf_kcal_mol": 2.55025279445405,
+      "weight_ess": 432.6849843792738,
+      "raw_frames": 2693,
+      "maximum_frame_weight_fraction": 0.007955647436951178
+    },
+    {
+      "requested_s": 0.5375,
+      "bin_center": 0.5375000000000001,
+      "pmf_kcal_mol": 23.57920370629465,
+      "weight_ess": 112.38297149749125,
+      "raw_frames": 990,
+      "maximum_frame_weight_fraction": 0.07980674119296242
+    },
+    {
+      "requested_s": 0.6875,
+      "bin_center": 0.6875,
+      "pmf_kcal_mol": 26.68113529136267,
+      "weight_ess": 594.6034284824441,
+      "raw_frames": 1826,
+      "maximum_frame_weight_fraction": 0.020763487560384215
+    },
+    {
+      "requested_s": 0.76,
+      "bin_center": 0.7625,
+      "pmf_kcal_mol": 19.567289104029737,
+      "weight_ess": 3.36080498833012,
+      "raw_frames": 1531,
+      "maximum_frame_weight_fraction": 0.5314849803770765
+    }
+  ],
+  "groups": {
+    "main57": {
+      "histories": 57,
+      "production_ps": 5700,
+      "retained_ps": 5415,
+      "horizon_counts": {
+        "100": 57
+      }
+    },
+    "old_targets4": {
+      "histories": 4,
+      "production_ps": 120,
+      "retained_ps": 100,
+      "horizon_counts": {
+        "30": 4
+      }
+    },
+    "activation_grid33": {
+      "histories": 33,
+      "production_ps": 990,
+      "retained_ps": 825,
+      "horizon_counts": {
+        "30": 33
+      }
+    },
+    "geranium_mixing6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "reactant_boundary6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "attack_tail": {
+      "histories": 12,
+      "production_ps": 300,
+      "retained_ps": 240,
+      "horizon_counts": {
+        "25": 12
+      }
+    },
+    "delivery_support_extension": {
+      "histories": 4,
+      "production_ps": 100,
+      "retained_ps": 80,
+      "horizon_counts": {
+        "25": 4
+      }
+    }
+  },
+  "sampling_converged": false,
+  "conditional_ci": "pending for this exact frozen dataset"
+}

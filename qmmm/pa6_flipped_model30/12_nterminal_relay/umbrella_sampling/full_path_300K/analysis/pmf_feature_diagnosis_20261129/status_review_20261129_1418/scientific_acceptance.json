@@ -1,0 +1,41 @@
+{
+  "process_passed": true,
+  "native_process_checks_passed": true,
+  "accepted_equil_geometry_hashes_passed": true,
+  "production_accepted_ps": 0,
+  "common_accepted_equil_ps": 5,
+  "independent_mixing_accepted": false,
+  "pmf_update_eligible": false,
+  "coverage_measured": false,
+  "checks": "Ruff lint and format pass; source hashes/frame counts/stage counts/owners asserted; diagnostic figure visually inspected",
+  "limitations": "Equilibration only, 20 frames in final-ps histograms; no stationary convergence claim. Heavy N-N not present.",
+  "conditional_all24_total_production_milestones_utc": {
+    "5": {
+      "min": "2026-11-29T20:39:59.989597+00:00",
+      "median": "2026-11-29T20:40:55.763475+00:00",
+      "max": "2026-11-29T20:45:53.389282+00:00"
+    },
+    "10": {
+      "min": "2026-11-29T22:37:19.015392+00:00",
+      "median": "2026-11-29T22:39:36.809680+00:00",
+      "max": "2026-11-29T22:51:52.120497+00:00"
+    },
+    "15": {
+      "min": "2026-11-30T00:34:38.041187+00:00",
+      "median": "2026-11-30T00:38:17.855885+00:00",
+      "max": "2026-11-30T00:57:50.851712+00:00"
+    }
+  },
+  "eta_assumption": "Current slowest partial production1.6ps plus measured accepted equil 1ps walltimes; assumes unchanged throughput. Not convergence ETA.",
+  "source_sha256": {
+    "README.md": "b6625297762d1027f67b715a7cb1246ea875f1bfc6fc153bf9902d8c0ab876f1",
+    "native_progress.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bridge_equilibration_timeseries.png": "a975de6c40b37297ab90f7d4118a4b8dbc5ca4d10a7f341f13af903234e824f2",
+    "review.py": "e5a9dfe3b6bef87644862e64de1c122e1dce6e12d325be9d9ae1d982d1ab367e",
+    "geometry_snapshot.json": "17e9a4f81e00220c98a7ba01a39a4bd2fffe006b45037557c67b00bfb7a15c23",
+    "summary.json": "9dedf175d1af6c531472e21cdd8053fab4980e3e4df51ec36a507b2d2c041bc6",
+    "equilibration_pair_overlap.png": "e32d77d203dc6172c66bfd299cc2f85da4b94ceddb5c9887665a8d7f75209771",
+    "native_progress_retry.json": "c6bb19663d44011598a9b135cb865ee4fd8fe9f5ac4330f5d566670d10e15751",
+    "executed_source.py": "0bcc50d1b4db4e023f506c44807687a6b6178204a79ea816464be6ee4bcc6756"
+  }
+}

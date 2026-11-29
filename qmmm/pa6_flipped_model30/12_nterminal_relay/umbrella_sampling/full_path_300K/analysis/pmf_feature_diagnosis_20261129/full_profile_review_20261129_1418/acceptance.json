@@ -1,0 +1,67 @@
+{
+  "process_complete": true,
+  "no_new_mbar_fit": true,
+  "no_new_bootstrap": true,
+  "original_artifacts_unchanged": true,
+  "states": 122,
+  "frames": 135200,
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/results.json": "d2d2f8f3302b80275f5aa19fb43370928f22a459e156b80c0f5a583fc417961c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/support_by_bin.json": "b565885353cd454ef94d150006b80a143abfdb388505fd7a801ba74ab832721a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/projected_frames.npz": "36e7e65890ec4d1911526fa5d6123f155c0b1b547c0a33b24378523646c9baa0",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/point.json": "afb98e3848620acc0c3f0fb39f44cfdc4c203f5501f8b9ed6293e333145e67e0",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/bootstrap_100frames.json": "906507dba3ff0e3f773aba0c949983b86c6f981eaa83fb8275d297a679a0d79e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/weights.npz": "7a1c9fb7168a54129655649aa930390b0259cdbe2fc25d9f82b3baf63447deca",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/analysis_request.json": "c4dbf879177f39ae19a4292d67cb6052f9de84d9c00741d1ee5c31e2bf46ed02",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_progress_ordered_overlap_20261129.png": "ecdf2dc99195dc17105e063f8aaf157d2301d2fd4c09a2558dfd5bb05fda9626",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_progress_ordered_overlap_20261129.json": "d1e106ed0a48f477c845fd8aff55a4aa6c45cbbaf923d838bf54c5c77b7e1556",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/full_profile_review_20261129_1418/plot_full.py": "fb0c09354c3b43e4178c57d0a02d16d52069235ebcac42265616a561283cb05c"
+  },
+  "checks": {
+    "hard": {
+      "bins": 60,
+      "occupied_bins": 50,
+      "zero_probability_centers": [
+        -0.2375,
+        -0.21250000000000002,
+        -0.1875,
+        -0.16249999999999998,
+        1.1125,
+        1.1375,
+        1.1625,
+        1.1875,
+        1.2125,
+        1.2375
+      ],
+      "low_ess_centers": [
+        -0.1375,
+        -0.1125,
+        -0.0875,
+        -0.0625,
+        0.7625,
+        0.8125,
+        1.0875
+      ],
+      "maximum_kcal_mol": 26.671827151824242,
+      "maximum_center": 0.6875,
+      "fixed_peak_lower_95": 26.35092150503138,
+      "fixed_peak_upper_95": 27.004277359124874
+    },
+    "BGP": {
+      "bins": 40,
+      "occupied_bins": 40,
+      "zero_probability_centers": [],
+      "low_ess_centers": [
+        0.7625,
+        0.8125
+      ],
+      "maximum_kcal_mol": 27.74791620127187,
+      "maximum_center": 0.6875,
+      "fixed_peak_lower_95": 27.391433978096053,
+      "fixed_peak_upper_95": 28.077572711497645
+    }
+  },
+  "sampling_converged": false,
+  "interval_scope": "Existing paired 200-refit conditional pointwise 95%; no uncertainty for selected maximum",
+  "verification": "Exact point/CI array equality; raw count equality; weighted mass/ESS recomputed from cached weights"
+}

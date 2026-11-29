@@ -1,5 +1,32 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Afternoon targeted-window and full-profile checkpoint — 29 November 2026
+
+The refreshed older-122-history pool contains 139,200 post-discard frames,
+200 ps more accepted production than the morning freeze. Every original
+retained observation is preserved as a per-history prefix, with identical
+state IDs, bias parameters and reconstruction settings. The hard-coordinate
+point maximum is 26.6811 kcal/mol at s=0.6875; matching conditional intervals
+are calculated from this exact pool, without transferring previous bands.
+
+At 14:20 EST all 24 new controls had accepted 5 ps equilibration and were
+1.6–2.7 ps into production. Their first complete production blocks had not yet
+been accepted, and none provided samples beyond the fixed 5 ps production
+discard. Diagnostics of the last accepted 1 ps equilibration (20 observations
+per history) show zero q_act histogram intersection for four bridge pairs,
+despite similar restrained q_del. Several original-start histories retain
+HG1 on N_term while corresponding late starts place HG1 on OG1. H1/H2 remain
+on N_term in all 2,400 accepted equilibration observations. Proton ownership
+differs without changing the total proton inventory.
+
+The k25 late controls have q_del means 0.731/0.753 and 0.808/0.816 Å;
+the confined k100 controls give 0.483/0.517 and 0.593/0.615 Å, within the
+intended late-support region. These are unweighted biased-equilibration
+statistics, not equilibrium populations or MBAR overlap. They support the
+restraint-efficacy correction but do not establish mixing. Accepted production
+will determine whether joint sampling of all three distance differences is
+needed. No three-CV campaign is claimed to have started.
+
 ## PMF feature diagnosis and corrective acceptance — 29 November 2026
 
 The hard nearest-segment progress map contains a 155.33° path reversal at

@@ -1,5 +1,21 @@
 # Current jobs and tests
 
+**29 November, 14:20 EST update:** all 24 corrective engines are healthy,
+each has accepted 5 ps equilibration, and first production blocks are
+1.6–2.7 ps underway. None yet supplies data beyond the fixed initial 5 ps
+production discard. Confined late windows reach q_del≈0.48–0.62 Å; four bridge
+pairs still occupy distinct unrestrained proton-transfer states. Agreement
+in restrained q_del is not a mixing certificate. Common 10/15 ps production
+is estimated near 17:40–18:00 / 19:35–20:00 EST at current throughput.
+
+The latest accepted older-122 pool has been refreshed to 139,200 frames,
+including 200 additional ps since the morning freeze; all sources/native
+parities and per-history prefix identities pass. Point maximum 26.6811
+kcal/mol; matching 200-refit conditional intervals run in tmux. Full BGP/hard
+and overlap publications are tied to this dataset, with point-only and later
+matching-CI figures distinguished. Existing simulations continue unchanged.
+See the [afternoon interpretation](NYL12_UPDATE_20261129.md#afternoon-update-full-bgp-profile-and-targeted-window-response).
+
 **29 November corrective launch; 11:27 EST native audit:** root launched **20 CPU-only
 Sander workers on Azalea** in separate `relay_qdel_*_20261129` tmux sessions;
 immediate native-process count is 20. Existing US/QM/MM processes were not

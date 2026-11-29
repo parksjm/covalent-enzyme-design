@@ -2,6 +2,17 @@
 
 ## Coordinate and orthogonal-sampling diagnosis — 29 November 2026
 
+BGP denotes Branduardi–Gervasio–Parrinello, after the authors of the smooth
+path collective variable. For each snapshot, its three distance differences
+were mapped to a Gaussian distance-weighted average of reference-node progress
+values. These geometric weights define the progress coordinate; the unchanged
+global MBAR weights remove the native umbrella biases. Both coordinate
+histograms therefore use MBAR, and the free-energy values are recomputed as
+−k_BT ln p(s)+C. No fit or interpolation of the energy curve is involved.
+Reference nodes and the locality parameter were fixed from path geometry
+before the latest diagnostics. A smoother coordinate can remove mapping
+artifacts while leaving equilibration and orthogonal-state mixing unresolved.
+
 We evaluated reference-path turning angles, exact-vertex probability mass and
 the fixed differentiable path coordinate [Branduardi et al., J. Chem. Phys.
 2007, 126, 054103](https://doi.org/10.1063/1.2432340) using the same global
