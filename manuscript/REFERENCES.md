@@ -480,3 +480,10 @@ a joint multistate optimization objective.
   calculations using the weighted histogram analysis method*. J. Comput. Chem.
   **2012**, 33, 453–465. https://doi.org/10.1002/jcc.21989 . WHAM likelihood,
   uncertainty and histogram-consistency diagnostics; primary full text reviewed.
+
+- **R67.** Branduardi, D.; Gervasio, F. L.; Parrinello, M. *From A to B in
+  free energy space*. J. Chem. Phys. **2007**, 126, 054103.
+  https://doi.org/10.1063/1.2432340 . Differentiable path collective variables.
+  Bibliographic record verified; publisher full-text access was unavailable
+  during the 29 November audit. The exact formula, parameters and original
+  implementation used here are retained with the projection diagnostics.

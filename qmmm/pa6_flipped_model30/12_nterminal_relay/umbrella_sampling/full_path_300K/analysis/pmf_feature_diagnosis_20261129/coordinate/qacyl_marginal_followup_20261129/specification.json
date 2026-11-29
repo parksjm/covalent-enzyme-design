@@ -1,0 +1,17 @@
+{
+  "frozen_before_execution": true,
+  "coordinate": "q_acyl=d(C,Nsub)-d(C,OG1),Angstrom",
+  "edges": "-3.0 to2.2 Angstrom,spacing0.10A; all-observation overflow must be zero",
+  "reference": "same operational ES_contact mass;F=-kTln[p(q)*.10A/P_ES]",
+  "owners": "native closest heteroatom to exact HG1=13917; labels13916OG1,13905Nterm,19929Nsub; additionally report1.3A/.15A resolved-owner sensitivity",
+  "spread": "weighted p10,p50,p90 in qact andqdel for each qacyl bin and native owner",
+  "support": "counts,frame-weightESS,maxframefraction,effectivehistorycount,allhistoryfractions",
+  "peak": "descriptive maximum between observed modal ES_contact and delivered_acyl_contact bins; never a verified kinetic barrier",
+  "uncertainty": "point-only;zeroMBARrefits;no borrowedCI",
+  "branch_flag": "two native owners each>10percent within an acyl bin;descriptive,not metastability",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

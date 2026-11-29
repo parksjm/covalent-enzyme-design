@@ -1,5 +1,109 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## PMF feature diagnosis and corrective acceptance — 29 November 2026
+
+The hard nearest-segment progress map contains a 155.33° path reversal at
+s=0.537776 and a 93.45° turn at s=0.587501. Of observations within ±0.0125
+of each vertex, exactly projected corner frames contribute 20.9% and 37.9%
+of the MBAR weight, respectively. The resulting local density contains a
+coordinate artifact that cannot be repaired merely by adding frames.
+The fixed smooth path coordinate averages normalized node arclengths with
+weights proportional to exp[−λ‖q−q_i‖²], where q=(q_acyl,q_act,q_del), the
+153 nodes are uniformly spaced in the original path arclength and
+λ=56.36835607868901 Å⁻². It is evaluated with 40 width-0.025 bins. These
+parameters predate the present diagnosis and are not optimized for smoothness
+or a lower maximum. Nearest-segment and differentiable-coordinate PMFs have
+different density measures; changing a progress coordinate is not evidence
+of a change in the physical barrier. Finite endpoint resolution and chemical
+state specificity must also be assessed before a final reporting choice.
+
+The endpoint audit assigns 5.64% of global unbiased weight to hard s<0 and
+89.46% to s>1. A bounded smooth coordinate therefore compresses substantial
+basin populations and is not promoted as a globally qualified replacement.
+At hard s=0.1125, 95.6% of the weighted configurations have a nonadjacent-segment
+distance ambiguity margin below 0.02 Å; at s=0.2625 the median transverse
+distance is 1.807 Å. These findings explain why a one-dimensional display is
+not a reliable sole test of chemical progress. Full-observed-coverage physical
+two-coordinate maps are generated without the previous restricted early
+q_acyl interval. All raw cell probabilities/support remain available, with
+zero-support cells blank and low-ESS cells identified. These are additional
+diagnostics, not a newly validated rate coordinate or a lowered barrier.
+
+The early feature is separated from pronounced same-bias hysteresis later in
+the path. A026 restrains (q_acyl,q_act) to (−0.483817485445,0.926468473459) Å;
+A028 uses (−0.331986949726,1.075969507336) Å. Original/late-start q_del medians
+are −1.089/−2.636 Å and −0.955/−2.808 Å, respectively. Histogram intersections
+using fixed 0.1 Å bins are 0.032 and 0.000. The restrained q_act coordinate
+does not control this structural rearrangement. Estimated correlation times
+of 6–13 ps in the original histories exceed the bootstrap block duration;
+these potentially nonstationary estimates diagnose uncertainty limitations
+rather than establish a reliable equilibration time.
+
+Inspection of the original chronological records shows one-way q_del changes
+near 20 ps (A026) and 35 ps (A028). Their large autocorrelations therefore
+include nonstationary relaxation; the 6–13 ps values are not trusted estimates
+of an equilibrium correlation time. The original fixed 5 ps discard does not
+establish equilibration in these histories. Separately labelled full-MBAR
+initialization/transient sensitivity fits must retain their exact selections;
+they are diagnostics, not an invitation to select a favorable cutoff.
+
+Exactly three full-MBAR stress fits were then performed, preserving the
+physical Hamiltonian and fixed reporting grids: remove both original-start
+A026/A028 supplemental histories (120 states, 134,200 observations); remove
+both late-start partners (120 states, 134,200 observations); or remove
+5.05–35.00 ps from the two original histories (122 states, 134,000
+observations). Zero-count state rows were removed with their observations.
+The frozen baseline was reproduced exactly before fitting. All graphs remained
+connected. The fixed s=0.6875 values shifted by +0.230199, −0.147586 and
++0.111926 kcal/mol; early/mid local contrasts shifted by at most 0.003745.
+The 35 ps cut was an explicitly postinspection stress test, not a newly
+validated equilibration rule. No favorable case was selected. Exact frame
+permutations/counts, full weights, overlaps, source hashes and selections are
+retained in `coordinate/initialization_stressfits_20261129/` under the diagnosis.
+
+Corrective sampling must preserve the QM/MM Hamiltonian, proton inventory,
+300 K temperature and 12 Å movable region. A change to `(q_acyl,q_del)`
+biases requires native energy/force parity, explicit seed provenance and
+cross-evaluation of every old and new bias in the pooled MBAR fit. All existing
+workers and original profiles are retained. New histories remain separate
+until the same fixed initial 5 ps production discard and native acceptance
+gates apply. Assess q_del overlap, both starting lineages, labile-H ownership,
+regional populations, block-length sensitivity and chronological stability;
+neither visual smoothness nor a target barrier is an acceptance criterion.
+
+Scripts, immutable-source hashes, diagnostic figures and process/scientific
+receipts are retained under `analysis/pmf_feature_diagnosis_20261129/` in the
+relay umbrella campaign. Native-parity qualification and actual MD launch
+are recorded separately; this methodological description does not assert
+that the proposed new sampling has already succeeded.
+
+The first corrective release launched 16 original/late-start bridge histories
+at q_acyl=−0.50 Å, with q_del=−2.65,−2.40,−2.15,−1.90,−1.65,−1.40,−1.15,
+−0.90 Å, and four bracketing late-delivery histories at (0.75,0.45) and
+(0.85,0.60) Å. These use coefficients (25,25) kcal mol⁻¹ Å⁻². Five 1 ps
+equilibration segments precede 15 ps planned production; explicitly identified
+approach ramps, where needed, are excluded. The first 5 ps of production is
+discarded once. Sampling on q_act is unrestrained and monitored.
+
+Earlier k25 delivery restraints showed mean/median offsets of approximately
++0.30/+0.40 Å from their centers. A separately qualified confined-support
+arm is therefore planned at (q_acyl,q_del)=(0.75,0.35)/(0.85,0.50) Å with
+coefficients (25,100) and two starts each. Under E=kΔq² at 300 K, the ideal
+one-coordinate harmonic widths are sqrt(k_BT/(2k))=0.109 and 0.0546 Å.
+The estimated stronger-restraint offset is approximately one quarter as large
+at the same physical mean force; measured positions/overlap must verify this.
+Both centers and force coefficients differ, so this is targeted support,
+not an isolated causal comparison of force constants. Cross-bias MBAR must
+use each actual coefficient. These biases change sampling, not the physical
+QM/MM Hamiltonian. Launch and convergence of this separate arm are not
+asserted until their respective receipts exist.
+
+The confined arm subsequently passed actual-host energy/Cartesian-force
+checks, a 146-bias cross-energy comparison, 12 focused tests and exact seed
+frozen-exterior/proton-inventory gates, then launched. The 29 November
+11:27 EST native audit records 24 running corrective Sander engines; this
+establishes execution, not accepted production or sampling convergence.
+
 ## Superseding protocol and parent-input receipts — 28 November late evening 2026
 
 [Historical input/argv audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/known_good_input_audit.json) records the

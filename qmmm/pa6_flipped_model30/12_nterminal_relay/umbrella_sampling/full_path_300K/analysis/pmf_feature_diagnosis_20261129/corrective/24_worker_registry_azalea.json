@@ -1,0 +1,5315 @@
+{
+  "host": "azalea",
+  "workers": [
+    {
+      "group": "late4",
+      "label": "late_center1_before",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "session": "relay_qdel_late4_late_center1_before_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/late_center1_before/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290000,
+          "input": "late_center1_before/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290001,
+          "input": "late_center1_before/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290002,
+          "input": "late_center1_before/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290003,
+          "input": "late_center1_before/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290004,
+          "input": "late_center1_before/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290005,
+          "input": "late_center1_before/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290006,
+          "input": "late_center1_before/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290007,
+          "input": "late_center1_before/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.75,
+          0.45
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_seed_gate.json"
+    },
+    {
+      "group": "late4",
+      "label": "late_center1_after",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "session": "relay_qdel_late4_late_center1_after_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/late_center1_after/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290100,
+          "input": "late_center1_after/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290101,
+          "input": "late_center1_after/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290102,
+          "input": "late_center1_after/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290103,
+          "input": "late_center1_after/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290104,
+          "input": "late_center1_after/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290105,
+          "input": "late_center1_after/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290106,
+          "input": "late_center1_after/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.45
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290107,
+          "input": "late_center1_after/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.75,
+          0.45
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_seed_gate.json"
+    },
+    {
+      "group": "late4",
+      "label": "late_center2_before",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "session": "relay_qdel_late4_late_center2_before_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/late_center2_before/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290200,
+          "input": "late_center2_before/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290201,
+          "input": "late_center2_before/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290202,
+          "input": "late_center2_before/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290203,
+          "input": "late_center2_before/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290204,
+          "input": "late_center2_before/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290205,
+          "input": "late_center2_before/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290206,
+          "input": "late_center2_before/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290207,
+          "input": "late_center2_before/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.85,
+          0.6
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_seed_gate.json"
+    },
+    {
+      "group": "late4",
+      "label": "late_center2_after",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "session": "relay_qdel_late4_late_center2_after_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/late_center2_after/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290300,
+          "input": "late_center2_after/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290301,
+          "input": "late_center2_after/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290302,
+          "input": "late_center2_after/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290303,
+          "input": "late_center2_after/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290304,
+          "input": "late_center2_after/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290305,
+          "input": "late_center2_after/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290306,
+          "input": "late_center2_after/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.6
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031290307,
+          "input": "late_center2_after/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.85,
+          0.6
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m265",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m265_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m265/job",
+      "stages": [
+        {
+          "label": "01_approach_ramp_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "approach_ramp_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5503544223063219,
+              -2.3815217506393176
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291000,
+          "input": "bridge_original_d_m265/01_approach_ramp_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291001,
+          "input": "bridge_original_d_m265/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291002,
+          "input": "bridge_original_d_m265/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291003,
+          "input": "bridge_original_d_m265/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291004,
+          "input": "bridge_original_d_m265/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291005,
+          "input": "bridge_original_d_m265/06_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291006,
+          "input": "bridge_original_d_m265/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291007,
+          "input": "bridge_original_d_m265/08_production/run.mdin"
+        },
+        {
+          "label": "09_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291008,
+          "input": "bridge_original_d_m265/09_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.65
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m240",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m240_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m240/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291100,
+          "input": "bridge_original_d_m240/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291101,
+          "input": "bridge_original_d_m240/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291102,
+          "input": "bridge_original_d_m240/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291103,
+          "input": "bridge_original_d_m240/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291104,
+          "input": "bridge_original_d_m240/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291105,
+          "input": "bridge_original_d_m240/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291106,
+          "input": "bridge_original_d_m240/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291107,
+          "input": "bridge_original_d_m240/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.4
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m215",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m215_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m215/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291200,
+          "input": "bridge_original_d_m215/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291201,
+          "input": "bridge_original_d_m215/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291202,
+          "input": "bridge_original_d_m215/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291203,
+          "input": "bridge_original_d_m215/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291204,
+          "input": "bridge_original_d_m215/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291205,
+          "input": "bridge_original_d_m215/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291206,
+          "input": "bridge_original_d_m215/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291207,
+          "input": "bridge_original_d_m215/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.15
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m190",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m190_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m190/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291300,
+          "input": "bridge_original_d_m190/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291301,
+          "input": "bridge_original_d_m190/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291302,
+          "input": "bridge_original_d_m190/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291303,
+          "input": "bridge_original_d_m190/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291304,
+          "input": "bridge_original_d_m190/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291305,
+          "input": "bridge_original_d_m190/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291306,
+          "input": "bridge_original_d_m190/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291307,
+          "input": "bridge_original_d_m190/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.9
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m165",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m165_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m165/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291400,
+          "input": "bridge_original_d_m165/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291401,
+          "input": "bridge_original_d_m165/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291402,
+          "input": "bridge_original_d_m165/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291403,
+          "input": "bridge_original_d_m165/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291404,
+          "input": "bridge_original_d_m165/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291405,
+          "input": "bridge_original_d_m165/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291406,
+          "input": "bridge_original_d_m165/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291407,
+          "input": "bridge_original_d_m165/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.65
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m140",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m140_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m140/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291500,
+          "input": "bridge_original_d_m140/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291501,
+          "input": "bridge_original_d_m140/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291502,
+          "input": "bridge_original_d_m140/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291503,
+          "input": "bridge_original_d_m140/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291504,
+          "input": "bridge_original_d_m140/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291505,
+          "input": "bridge_original_d_m140/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291506,
+          "input": "bridge_original_d_m140/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291507,
+          "input": "bridge_original_d_m140/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.4
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m115",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m115_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m115/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291600,
+          "input": "bridge_original_d_m115/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291601,
+          "input": "bridge_original_d_m115/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291602,
+          "input": "bridge_original_d_m115/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291603,
+          "input": "bridge_original_d_m115/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291604,
+          "input": "bridge_original_d_m115/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291605,
+          "input": "bridge_original_d_m115/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291606,
+          "input": "bridge_original_d_m115/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291607,
+          "input": "bridge_original_d_m115/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.15
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_original_d_m090",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_original_d_m090_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m090/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291700,
+          "input": "bridge_original_d_m090/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291701,
+          "input": "bridge_original_d_m090/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291702,
+          "input": "bridge_original_d_m090/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291703,
+          "input": "bridge_original_d_m090/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291704,
+          "input": "bridge_original_d_m090/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291705,
+          "input": "bridge_original_d_m090/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291706,
+          "input": "bridge_original_d_m090/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291707,
+          "input": "bridge_original_d_m090/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -0.9
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m265",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m265_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m265/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291800,
+          "input": "bridge_late_d_m265/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291801,
+          "input": "bridge_late_d_m265/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291802,
+          "input": "bridge_late_d_m265/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291803,
+          "input": "bridge_late_d_m265/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291804,
+          "input": "bridge_late_d_m265/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291805,
+          "input": "bridge_late_d_m265/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291806,
+          "input": "bridge_late_d_m265/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291807,
+          "input": "bridge_late_d_m265/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.65
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m240",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m240_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m240/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291900,
+          "input": "bridge_late_d_m240/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291901,
+          "input": "bridge_late_d_m240/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291902,
+          "input": "bridge_late_d_m240/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291903,
+          "input": "bridge_late_d_m240/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291904,
+          "input": "bridge_late_d_m240/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291905,
+          "input": "bridge_late_d_m240/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291906,
+          "input": "bridge_late_d_m240/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031291907,
+          "input": "bridge_late_d_m240/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.4
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m215",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m215_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m215/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292000,
+          "input": "bridge_late_d_m215/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292001,
+          "input": "bridge_late_d_m215/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292002,
+          "input": "bridge_late_d_m215/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292003,
+          "input": "bridge_late_d_m215/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292004,
+          "input": "bridge_late_d_m215/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292005,
+          "input": "bridge_late_d_m215/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292006,
+          "input": "bridge_late_d_m215/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -2.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292007,
+          "input": "bridge_late_d_m215/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -2.15
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m190",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m190_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m190/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292100,
+          "input": "bridge_late_d_m190/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292101,
+          "input": "bridge_late_d_m190/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292102,
+          "input": "bridge_late_d_m190/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292103,
+          "input": "bridge_late_d_m190/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292104,
+          "input": "bridge_late_d_m190/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292105,
+          "input": "bridge_late_d_m190/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292106,
+          "input": "bridge_late_d_m190/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292107,
+          "input": "bridge_late_d_m190/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.9
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m165",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m165_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m165/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292200,
+          "input": "bridge_late_d_m165/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292201,
+          "input": "bridge_late_d_m165/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292202,
+          "input": "bridge_late_d_m165/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292203,
+          "input": "bridge_late_d_m165/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292204,
+          "input": "bridge_late_d_m165/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292205,
+          "input": "bridge_late_d_m165/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292206,
+          "input": "bridge_late_d_m165/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.65
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292207,
+          "input": "bridge_late_d_m165/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.65
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m140",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m140_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m140/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292300,
+          "input": "bridge_late_d_m140/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292301,
+          "input": "bridge_late_d_m140/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292302,
+          "input": "bridge_late_d_m140/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292303,
+          "input": "bridge_late_d_m140/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292304,
+          "input": "bridge_late_d_m140/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292305,
+          "input": "bridge_late_d_m140/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292306,
+          "input": "bridge_late_d_m140/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.4
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292307,
+          "input": "bridge_late_d_m140/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.4
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m115",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m115_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m115/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292400,
+          "input": "bridge_late_d_m115/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292401,
+          "input": "bridge_late_d_m115/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292402,
+          "input": "bridge_late_d_m115/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292403,
+          "input": "bridge_late_d_m115/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292404,
+          "input": "bridge_late_d_m115/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292405,
+          "input": "bridge_late_d_m115/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292406,
+          "input": "bridge_late_d_m115/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -1.15
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292407,
+          "input": "bridge_late_d_m115/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -1.15
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "bridge16",
+      "label": "bridge_late_d_m090",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "session": "relay_qdel_bridge16_bridge_late_d_m090_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m090/job",
+      "stages": [
+        {
+          "label": "01_approach_ramp_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "approach_ramp_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5036180605750423,
+              -1.1352629843025124
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292500,
+          "input": "bridge_late_d_m090/01_approach_ramp_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292501,
+          "input": "bridge_late_d_m090/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292502,
+          "input": "bridge_late_d_m090/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292503,
+          "input": "bridge_late_d_m090/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292504,
+          "input": "bridge_late_d_m090/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292505,
+          "input": "bridge_late_d_m090/06_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292506,
+          "input": "bridge_late_d_m090/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292507,
+          "input": "bridge_late_d_m090/08_production/run.mdin"
+        },
+        {
+          "label": "09_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              -0.5,
+              -0.9
+            ],
+            "force_constants": [
+              25.0,
+              25.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031292508,
+          "input": "bridge_late_d_m090/09_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          -0.5,
+          -0.9
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_seed_gate.json"
+    },
+    {
+      "group": "confined4",
+      "label": "confined_center1_before",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "session": "relay_qdel_confined4_confined_center1_before_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/confined_center1_before/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293000,
+          "input": "confined_center1_before/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293001,
+          "input": "confined_center1_before/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293002,
+          "input": "confined_center1_before/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293003,
+          "input": "confined_center1_before/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293004,
+          "input": "confined_center1_before/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293005,
+          "input": "confined_center1_before/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293006,
+          "input": "confined_center1_before/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293007,
+          "input": "confined_center1_before/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.75,
+          0.35
+        ],
+        "force_constants": [
+          25.0,
+          100.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_seed_gate.json",
+      "source_adapter": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/direct_runtime.py",
+      "source_adapter_sha256": "5e70c3ae930928fb9fb244489dc9511c5343856cbb1aeca85651bdc05a126057",
+      "source_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_snapshot_v2"
+    },
+    {
+      "group": "confined4",
+      "label": "confined_center1_after",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "session": "relay_qdel_confined4_confined_center1_after_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/confined_center1_after/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293100,
+          "input": "confined_center1_after/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293101,
+          "input": "confined_center1_after/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293102,
+          "input": "confined_center1_after/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293103,
+          "input": "confined_center1_after/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293104,
+          "input": "confined_center1_after/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293105,
+          "input": "confined_center1_after/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293106,
+          "input": "confined_center1_after/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.75,
+              0.35
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293107,
+          "input": "confined_center1_after/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.75,
+          0.35
+        ],
+        "force_constants": [
+          25.0,
+          100.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_seed_gate.json",
+      "source_adapter": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/direct_runtime.py",
+      "source_adapter_sha256": "5e70c3ae930928fb9fb244489dc9511c5343856cbb1aeca85651bdc05a126057",
+      "source_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_snapshot_v2"
+    },
+    {
+      "group": "confined4",
+      "label": "confined_center2_before",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "session": "relay_qdel_confined4_confined_center2_before_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/confined_center2_before/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293200,
+          "input": "confined_center2_before/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293201,
+          "input": "confined_center2_before/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293202,
+          "input": "confined_center2_before/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293203,
+          "input": "confined_center2_before/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293204,
+          "input": "confined_center2_before/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293205,
+          "input": "confined_center2_before/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293206,
+          "input": "confined_center2_before/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293207,
+          "input": "confined_center2_before/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.85,
+          0.5
+        ],
+        "force_constants": [
+          25.0,
+          100.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_seed_gate.json",
+      "source_adapter": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/direct_runtime.py",
+      "source_adapter_sha256": "5e70c3ae930928fb9fb244489dc9511c5343856cbb1aeca85651bdc05a126057",
+      "source_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_snapshot_v2"
+    },
+    {
+      "group": "confined4",
+      "label": "confined_center2_after",
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "prepared_sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "session": "relay_qdel_confined4_confined_center2_after_20261129",
+      "job": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/confined_center2_after/job",
+      "stages": [
+        {
+          "label": "01_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293300,
+          "input": "confined_center2_after/01_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "02_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293301,
+          "input": "confined_center2_after/02_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "03_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293302,
+          "input": "confined_center2_after/03_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "04_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293303,
+          "input": "confined_center2_after/04_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "05_equilibration_1ps_excluded",
+          "kind": "equil",
+          "steps": 2000,
+          "pmf_included": false,
+          "sampling_role": "equilibration_1ps_excluded",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293304,
+          "input": "confined_center2_after/05_equilibration_1ps_excluded/run.mdin"
+        },
+        {
+          "label": "06_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293305,
+          "input": "confined_center2_after/06_production/run.mdin"
+        },
+        {
+          "label": "07_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293306,
+          "input": "confined_center2_after/07_production/run.mdin"
+        },
+        {
+          "label": "08_production",
+          "kind": "production",
+          "steps": 10000,
+          "pmf_included": true,
+          "sampling_role": "production",
+          "bias": {
+            "feature_names": [
+              "q_acyl",
+              "q_del"
+            ],
+            "centers_A": [
+              0.85,
+              0.5
+            ],
+            "force_constants": [
+              25.0,
+              100.0
+            ],
+            "outer_extent_A": 10.0
+          },
+          "seed": 2031293307,
+          "input": "confined_center2_after/08_production/run.mdin"
+        }
+      ],
+      "bias": {
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "centers_A": [
+          0.85,
+          0.5
+        ],
+        "force_constants": [
+          25.0,
+          100.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "seed_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_seed_gate.json",
+      "source_adapter": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/direct_runtime.py",
+      "source_adapter_sha256": "5e70c3ae930928fb9fb244489dc9511c5343856cbb1aeca85651bdc05a126057",
+      "source_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_snapshot_v2"
+    }
+  ],
+  "total_workers": 24,
+  "threads_per_worker": 1,
+  "nice": 5,
+  "production_ps": 15,
+  "discard_once_production_ps": 5,
+  "source_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_snapshot",
+  "source_adapter": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source/direct_runtime.py",
+  "source_adapter_sha256": "5e70c3ae930928fb9fb244489dc9511c5343856cbb1aeca85651bdc05a126057",
+  "sampling_converged": false,
+  "source_adapters": [
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source/direct_runtime.py",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/direct_runtime.py"
+  ],
+  "cohorts": {
+    "late4": 4,
+    "bridge16": 16,
+    "confined4": 4
+  }
+}

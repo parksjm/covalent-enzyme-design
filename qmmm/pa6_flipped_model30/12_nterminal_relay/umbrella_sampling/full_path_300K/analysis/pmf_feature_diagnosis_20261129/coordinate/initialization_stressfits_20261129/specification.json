@@ -1,0 +1,36 @@
+{
+  "frozen_before_execution": true,
+  "cases": {
+    "drop_original_starts": [
+      "geranium_mixing6/A026_original",
+      "geranium_mixing6/A028_original"
+    ],
+    "drop_late_starts": [
+      "geranium_mixing6/A026_late",
+      "geranium_mixing6/A028_late"
+    ],
+    "trim_main_first35ps": [
+      "main57/activation_full_026",
+      "main57/activation_full_028"
+    ]
+  },
+  "trim": "600 retained frames5.05..35.00ps from each of the two main histories; both retain1300 frames35.05..100ps; all other observations untouched",
+  "estimator": "Existing frozen relay_pooled_estimator.fit_logweights, robust global MBAR; native cross_bias_energies on every retained state/frame; positive-count states only; no invented zero-count overlap row",
+  "projection": "Previously computed exact hard and fixed153-node/lambda56.36835607868901 BGP values for same frozen observations; unchanged bins/references; no refit of coordinates",
+  "physical_marginal": "Fixedqacyl0.10A bins\u22123..2.2; shared contact/proton ES reference mass recomputed within each global fit",
+  "scope": "Exactly3 serial fullMBAR refits; initialization/transient diagnostic, never choose best case, no primaryreplacement/no MD/no CI",
+  "interpretation": "Observed one-way20/35ps qdel changes cannot justify equilibrium autocorrelation times or stationary block uncertainty",
+  "python": "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+  "versions": {
+    "python": "3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:45:31) [GCC 13.3.0]",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pymbar": "4.0.3"
+  },
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}

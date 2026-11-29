@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "frozen_source_and_input_hashes": true,
+    "native_weight_dataset_q_exact": true,
+    "all122_counts_135200frames": true,
+    "both_jobs_exit0": true,
+    "native_hard_and_BGP_reproduced": true,
+    "all_frame_physical_charts": true,
+    "normalized_weights": true,
+    "common_ES_mask_mass_parity": true,
+    "numerical_analysis_coverage_ge80": true,
+    "figures_nonempty": true
+  },
+  "coverage_instrumented_scope": {
+    "covered_lines": 239,
+    "num_statements": 241,
+    "percent_covered": 99.1701244813278,
+    "percent_covered_display": "99",
+    "missing_lines": 2,
+    "excluded_lines": 0,
+    "percent_statements_covered": 99.1701244813278,
+    "percent_statements_covered_display": "99"
+  },
+  "scientific_status": {
+    "coordinate_artifact_diagnosis": "supported",
+    "hard_early_or_mid_feature_verified_chemical_intermediate": false,
+    "BGP_qualified_primary_replacement": false,
+    "sampling_converged": false,
+    "validated_kinetic_barrier": false
+  },
+  "recommendation": "Primary mechanistic presentation in matched physical activation/addition and delivery charts, same ES mask; preserve old 1D profiles; address independent sampling deficits with reviewed two-CV pilot before quantitative barrier acceptance."
+}

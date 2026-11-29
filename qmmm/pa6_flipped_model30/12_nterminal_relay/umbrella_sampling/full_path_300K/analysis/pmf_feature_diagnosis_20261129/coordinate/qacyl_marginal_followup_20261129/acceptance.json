@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "pinned_source_and_inputs_unchanged": true,
+    "two_jobs_exit0": true,
+    "all_frames_retained": true,
+    "probability_normalized": true,
+    "owner_partition_mass_parity": true,
+    "common_reference_formula": true,
+    "native_three_donor_owner_parity": true,
+    "native_bias_errors_within_recorded_bounds": true,
+    "instrumented_analysis_coverage_ge80": true,
+    "unsupported_cells_null": true
+  },
+  "coverage_actual_analysis": {
+    "covered_lines": 79,
+    "num_statements": 83,
+    "percent_covered": 95.18072289156626,
+    "percent_covered_display": "95",
+    "missing_lines": 4,
+    "excluded_lines": 0,
+    "percent_statements_covered": 95.18072289156626,
+    "percent_statements_covered_display": "95"
+  },
+  "status": "Direct physical point marginal, not a converged kinetic barrier or sufficient reaction coordinate",
+  "new_MBAR_fits": 0,
+  "new_uncertainty_intervals": 0,
+  "MD_launched": false
+}

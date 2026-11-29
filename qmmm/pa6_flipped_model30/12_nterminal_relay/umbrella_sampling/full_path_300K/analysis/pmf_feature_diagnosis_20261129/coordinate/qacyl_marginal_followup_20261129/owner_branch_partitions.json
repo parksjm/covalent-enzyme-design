@@ -1,0 +1,2168 @@
+{
+  "reference": "F(q)=-kT ln[p(q)*0.10A/P_ES]=-kT ln[P(bin)/P_ES]; 300K",
+  "semantics": "Unconditional owner partition F_j(q)=-kTln[P(q_bin AND HG1_owner=j)/P_ES]. The total is the log-sum of branches, not the sum or average of their free energies. Native nearest ownership is not a metastable-basin certification.",
+  "records": [
+    {
+      "q_acyl_A": -0.95,
+      "total_free_energy_kcal_mol": 7.482263790139265,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.9999999893361737,
+          "frames": 493,
+          "mass": 2.595083845046701e-07,
+          "ess": 19.877522191956928,
+          "maximum_frame_fraction": 0.1950135610007101,
+          "source_history_effective_count": 3.40888848273996,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_006",
+              "fraction": 0.3428416046951293
+            },
+            {
+              "state_id": "main57/activation_full_007",
+              "fraction": 0.30437167299126827
+            },
+            {
+              "state_id": "main57/activation_full_008",
+              "fraction": 0.2853682433582522
+            },
+            {
+              "state_id": "main57/activation_full_009",
+              "fraction": 0.03049582931404435
+            },
+            {
+              "state_id": "main57/activation_full_005",
+              "fraction": 0.027400800735317716
+            },
+            {
+              "state_id": "main57/activation_full_010",
+              "fraction": 0.007090648258786876
+            },
+            {
+              "state_id": "main57/activation_full_004",
+              "fraction": 0.00103160110070686
+            },
+            {
+              "state_id": "main57/activation_full_011",
+              "fraction": 0.0009453219624325601
+            },
+            {
+              "state_id": "main57/activation_full_012",
+              "fraction": 0.0004492716389272835
+            },
+            {
+              "state_id": "main57/activation_full_013",
+              "fraction": 5.00594513457814e-06
+            }
+          ]
+        },
+        "Nterm": {
+          "conditional_fraction": 1.0663821626556458e-08,
+          "frames": 1712,
+          "mass": 2.767351152464182e-15,
+          "ess": 74.95653883019433,
+          "maximum_frame_fraction": 0.08053983188981277,
+          "source_history_effective_count": 4.54930953220269,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_022",
+              "fraction": 0.2854569327253194
+            },
+            {
+              "state_id": "main57/activation_full_023",
+              "fraction": 0.268089986275455
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.2069654676293499
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.1427816762210101
+            },
+            {
+              "state_id": "old_targets4/activation_022_from_021",
+              "fraction": 0.047270240813259916
+            },
+            {
+              "state_id": "main57/activation_full_021",
+              "fraction": 0.028008493149738172
+            },
+            {
+              "state_id": "old_targets4/activation_021_from_022",
+              "fraction": 0.01341687981350016
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.00578974324853342
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.001130090922109212
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.0006038707534492867
+            },
+            {
+              "state_id": "main57/activation_full_020",
+              "fraction": 0.00048661844827553125
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "OG1": {
+          "q_act_p10_p50_p90_A": [
+            -1.0661496699021793,
+            -0.9521557106789228,
+            -0.8453281514500398
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.3593634097391538,
+            -1.1878361987527672,
+            -0.9910515643919346
+          ]
+        },
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.4492735181522415,
+            0.7578126842254835,
+            1.1333418009863008
+          ],
+          "q_del_p10_p50_p90_A": [
+            -3.082595783506948,
+            -2.523638823630087,
+            -1.8536185479714054
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.8500000000000001,
+      "total_free_energy_kcal_mol": 11.163047842954454,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.9999985468025409,
+          "frames": 22,
+          "mass": 5.404496088987961e-10,
+          "ess": 4.825991148732271,
+          "maximum_frame_fraction": 0.3762979848923671,
+          "source_history_effective_count": 2.7361892414313735,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_008",
+              "fraction": 0.44856701002775595
+            },
+            {
+              "state_id": "main57/activation_full_010",
+              "fraction": 0.3924005245262718
+            },
+            {
+              "state_id": "main57/activation_full_009",
+              "fraction": 0.07843612381218615
+            },
+            {
+              "state_id": "main57/activation_full_007",
+              "fraction": 0.061883388673126045
+            },
+            {
+              "state_id": "main57/activation_full_006",
+              "fraction": 0.01724335752853642
+            },
+            {
+              "state_id": "main57/activation_full_012",
+              "fraction": 0.0014664690555781382
+            },
+            {
+              "state_id": "main57/activation_full_013",
+              "fraction": 3.126376545416133e-06
+            }
+          ]
+        },
+        "Nterm": {
+          "conditional_fraction": 1.4531974605903153e-06,
+          "frames": 1916,
+          "mass": 7.853811405426375e-16,
+          "ess": 95.09598446630115,
+          "maximum_frame_fraction": 0.08202699777855446,
+          "source_history_effective_count": 5.816112537969023,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_023",
+              "fraction": 0.2261754878729284
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.21930096888662923
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.21341842246158726
+            },
+            {
+              "state_id": "main57/activation_full_022",
+              "fraction": 0.12643118103697554
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.08432815519699992
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.042855268350919434
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.032068946299632396
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.03110096626965568
+            },
+            {
+              "state_id": "old_targets4/activation_022_from_021",
+              "fraction": 0.010869869997532462
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.009234689957582762
+            },
+            {
+              "state_id": "main57/activation_full_021",
+              "fraction": 0.002575900558727038
+            },
+            {
+              "state_id": "old_targets4/activation_021_from_022",
+              "fraction": 0.001413560947255493
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.00022658216357436645
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "OG1": {
+          "q_act_p10_p50_p90_A": [
+            -0.8241619663043201,
+            -0.7982472801454781,
+            -0.7283481671009584
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.6175162546242692,
+            -1.4165348222005112,
+            -1.1105385409277613
+          ]
+        },
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.5280821743436288,
+            0.8663869257705399,
+            1.1879141125617139
+          ],
+          "q_del_p10_p50_p90_A": [
+            -3.2343975798466422,
+            -2.6702341641790683,
+            -1.9666484649003724
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.75,
+      "total_free_energy_kcal_mol": 19.91263591957934,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999979,
+          "frames": 2282,
+          "mass": 2.2846156243765236e-16,
+          "ess": 349.991147181474,
+          "maximum_frame_fraction": 0.02031121863373714,
+          "source_history_effective_count": 7.101818327656369,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.1979187924751219
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.1864010952351233
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.148470151354917
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.12886715787091324
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.1035813494515911
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.09358862312832983
+            },
+            {
+              "state_id": "main57/activation_full_023",
+              "fraction": 0.07959105154885925
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.04831930746256055
+            },
+            {
+              "state_id": "main57/activation_full_022",
+              "fraction": 0.008287289051829943
+            },
+            {
+              "state_id": "old_targets4/activation_022_from_021",
+              "fraction": 0.0037503799850970776
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.001224802435657059
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.6658902075874668,
+            0.9672577742641656,
+            1.212511051519318
+          ],
+          "q_del_p10_p50_p90_A": [
+            -3.0601319790226205,
+            -2.7067772495372315,
+            -1.9892869181628676
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.6499999999999999,
+      "total_free_energy_kcal_mol": 20.70464301505498,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999966,
+          "frames": 2892,
+          "mass": 6.051289657836708e-17,
+          "ess": 523.0189567026239,
+          "maximum_frame_fraction": 0.026882087042658404,
+          "source_history_effective_count": 6.617153690004381,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.20066748238680537
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.1867850931540657
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.17974730946499723
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.15813623196004792
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.08628345544472864
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.07713493980944988
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.06035495062363582
+            },
+            {
+              "state_id": "main57/activation_full_023",
+              "fraction": 0.038242553411780726
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.012251590833900216
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.00039639291058853504
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.6623424265706757,
+            0.9610054974125142,
+            1.2155358240519656
+          ],
+          "q_del_p10_p50_p90_A": [
+            -3.0061184796680367,
+            -2.613692339179879,
+            -1.4251319173916295
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.55,
+      "total_free_energy_kcal_mol": 21.57127448293214,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999984,
+          "frames": 2334,
+          "mass": 1.4142298952607725e-17,
+          "ess": 527.3458266412808,
+          "maximum_frame_fraction": 0.018301587766274472,
+          "source_history_effective_count": 5.8749074644499295,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.23251600390560415
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.22752416146636012
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.1830229404981826
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.13330608786756487
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.08152528769308173
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.060456668637891973
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.04292694263576611
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.030661029368931888
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.004870642526110654
+            },
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.002934266523855803
+            },
+            {
+              "state_id": "main57/activation_full_023",
+              "fraction": 0.00025596887664995844
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.6564072022885623,
+            0.931874739929599,
+            1.2130653243016907
+          ],
+          "q_del_p10_p50_p90_A": [
+            -2.9571130796438174,
+            -2.216306814389584,
+            -1.0930909408223843
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.45,
+      "total_free_energy_kcal_mol": 22.516645303684516,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999999,
+          "frames": 1475,
+          "mass": 2.89622072156283e-18,
+          "ess": 611.6072503290977,
+          "maximum_frame_fraction": 0.012270593525136177,
+          "source_history_effective_count": 7.264902218128021,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.19560452986710208
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.18256830466783136
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.16559524364423137
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.12531017068926162
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.12053156508763341
+            },
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.06550613694903834
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.04262095358995873
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.037001737280608245
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.017611793818932443
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.016516405391604677
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.016012392365323397
+            },
+            {
+              "state_id": "geranium_mixing6/A026_late",
+              "fraction": 0.007132514215813408
+            },
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.0058491918773839165
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.0012047682652521017
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.0009342922900247016
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.7492748247190099,
+            0.9285234924400484,
+            1.1948895659555243
+          ],
+          "q_del_p10_p50_p90_A": [
+            -2.628232246838663,
+            -1.2218530568460522,
+            -0.9300276362638552
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.35,
+      "total_free_energy_kcal_mol": 23.039988878634098,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 1.0000000000000013,
+          "frames": 1900,
+          "mass": 1.203881582698782e-18,
+          "ess": 639.2666181619685,
+          "maximum_frame_fraction": 0.020447736392233472,
+          "source_history_effective_count": 8.536320223075352,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.22315133207678334
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.13749569054720243
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.09557913787662813
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.0953477058034912
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.09068323309307882
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.08098603906782012
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.07972954051538743
+            },
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.060150605962660565
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.05858388089767265
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.03673743473983614
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.019679111364128823
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.016519607494544633
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.004267796185242438
+            },
+            {
+              "state_id": "main57/activation_full_024",
+              "fraction": 0.0010888843755233635
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.812645718961612,
+            1.0504875229847654,
+            1.2860686906649315
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.4064579386541989,
+            -1.0366129706250795,
+            -0.8318130455165262
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.25,
+      "total_free_energy_kcal_mol": 23.21366260962207,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 1.000000000000001,
+          "frames": 3402,
+          "mass": 8.996323874519156e-19,
+          "ess": 1780.2044135245992,
+          "maximum_frame_fraction": 0.008386499141466944,
+          "source_history_effective_count": 6.971636676975273,
+          "histories": [
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.23583655156248656
+            },
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.17787096936227126
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.1569523529582318
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.12494647726908967
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.07142331419001542
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.06179474886680771
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.052986321710661755
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.05024277906466487
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.038016112374032116
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.010478447510242786
+            },
+            {
+              "state_id": "main57/activation_full_026",
+              "fraction": 0.008509292505810933
+            },
+            {
+              "state_id": "geranium_mixing6/A026_original",
+              "fraction": 0.006222555607505698
+            },
+            {
+              "state_id": "main57/activation_full_025",
+              "fraction": 0.004184682391526249
+            },
+            {
+              "state_id": "geranium_mixing6/A028_late",
+              "fraction": 0.0005353946266528853
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.9052013086606869,
+            1.1151792002111356,
+            1.3327137017015365
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.2412533925171478,
+            -0.9828258934788922,
+            -0.8007762991866857
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.15000000000000002,
+      "total_free_energy_kcal_mol": 23.421827774829893,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999977,
+          "frames": 4363,
+          "mass": 6.344828750249227e-19,
+          "ess": 2050.3640448580145,
+          "maximum_frame_fraction": 0.006080644539032321,
+          "source_history_effective_count": 6.4149319685256545,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.25031412778129625
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.16350311184729158
+            },
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.14231694300853906
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.13633828232605963
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.134329304641251
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.08220073190696493
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.04663574028410712
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.019390379632233008
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.016404875331752822
+            },
+            {
+              "state_id": "main57/activation_full_027",
+              "fraction": 0.004151642050754559
+            },
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.0038604799171418507
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.00036190878398239553
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.0001924724886256398
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.9497638183819918,
+            1.1441464230361058,
+            1.3488055063526556
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.1502137268903163,
+            -0.943682939991302,
+            -0.7637863578517761
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": -0.05,
+      "total_free_energy_kcal_mol": 23.797146597992455,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999989,
+          "frames": 3272,
+          "mass": 3.380693617551578e-19,
+          "ess": 1280.323640833983,
+          "maximum_frame_fraction": 0.010862320931025042,
+          "source_history_effective_count": 6.338740408366819,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.2689362830209416
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.15605898101286544
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.1502228760944991
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.11191561750305126
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.10383613959021075
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.10256044198313631
+            },
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.05945421741961885
+            },
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.03300442699750398
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.006532951805783717
+            },
+            {
+              "state_id": "main57/activation_full_028",
+              "fraction": 0.0038313114242682885
+            },
+            {
+              "state_id": "geranium_mixing6/A028_original",
+              "fraction": 0.0019840482819868848
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.0005760910556440328
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.0005524882250520624
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.0005341255854376647
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.983436308380171,
+            1.1766465287405357,
+            1.3748952301916963
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.0988872333742443,
+            -0.9067511654293278,
+            -0.7337275604905429
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.05,
+      "total_free_energy_kcal_mol": 24.3179776844795,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9999999999999997,
+          "frames": 2156,
+          "mass": 1.4111989273273186e-19,
+          "ess": 348.4064281835695,
+          "maximum_frame_fraction": 0.037579125675188674,
+          "source_history_effective_count": 5.9539354015552455,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.2734493045211335
+            },
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.2002264933479496
+            },
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.15188584049489565
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.10932694161727571
+            },
+            {
+              "state_id": "main57/activation_full_030",
+              "fraction": 0.09380955302608882
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.08192217518733645
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.040505950507167474
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.02734107845135956
+            },
+            {
+              "state_id": "main57/activation_full_029",
+              "fraction": 0.010762564849723716
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.0067324665893318475
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.002670201474918577
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.0010966576534224407
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.00020382599987820734
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 6.694627951876272e-05
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0104125924420477,
+            1.199308635779091,
+            1.4015697669504332
+          ],
+          "q_del_p10_p50_p90_A": [
+            -1.0547816870623623,
+            -0.8806359147213999,
+            -0.7055541809861066
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.15000000000000002,
+      "total_free_energy_kcal_mol": 24.99242804816957,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 1.0000000000000016,
+          "frames": 2256,
+          "mass": 4.552619346490071e-20,
+          "ess": 196.59883400891786,
+          "maximum_frame_fraction": 0.030287558849702807,
+          "source_history_effective_count": 4.582262292494164,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.32288389525349925
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.2601876877153694
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.1713453756500719
+            },
+            {
+              "state_id": "main57/delivery_full_001",
+              "fraction": 0.09215996748415466
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.08437029772608672
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.02785648027982501
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.01914295384974762
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.010104251343305537
+            },
+            {
+              "state_id": "main57/delivery_full_002",
+              "fraction": 0.007506012529115178
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.0027016556587258884
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.001371478711406532
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.00024583095326955395
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.0001241128454231279
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0222413158277264,
+            1.2105329444344877,
+            1.4097954313042071
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.9665366857536891,
+            -0.8291535200369755,
+            -0.6641758687922209
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.25,
+      "total_free_energy_kcal_mol": 25.61771605724762,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.9816845015905493,
+          "frames": 2773,
+          "mass": 1.5657427468655086e-20,
+          "ess": 37.965259585971026,
+          "maximum_frame_fraction": 0.1447108794416633,
+          "source_history_effective_count": 3.8451854398035517,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.32469943990456873
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.2828238862881549
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.26034128496571096
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.07596480177229774
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.030683395562804038
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.007990189701042389
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.007777848090386287
+            },
+            {
+              "state_id": "main57/delivery_full_003",
+              "fraction": 0.004911943367968356
+            },
+            {
+              "state_id": "main57/activation_full_031",
+              "fraction": 0.0021874004242032736
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.0013983218596851257
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.0012214880631780832
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.018315498409452437,
+          "frames": 11,
+          "mass": 2.921239842674826e-22,
+          "ess": 2.3662694539953875,
+          "maximum_frame_fraction": 0.6242463459171667,
+          "source_history_effective_count": 1.9685211933871323,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.6822852849302655
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.16173350918869497
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.12591741345842009
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.017989762202512735
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.012074030220106642
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0562685131659102,
+            1.2575839857573652,
+            1.434629887524471
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.9985136442224101,
+            -0.8044839781928537,
+            -0.6199666499929755
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.8371059122118809,
+            0.8371059122118809,
+            0.999507987339697
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.044158812198544645,
+            0.14060602315004705,
+            0.15928684320257636
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.35,
+      "total_free_energy_kcal_mol": 23.756773966717766,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 0.008207348733118213,
+          "frames": 2526,
+          "mass": 2.969063955264899e-21,
+          "ess": 142.59476317207145,
+          "maximum_frame_fraction": 0.03617975596738296,
+          "source_history_effective_count": 3.954759100554263,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.4089008639700712
+            },
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.20752072627580526
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.17643602321233756
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.08707974222662522
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.04968044474305301
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.02641561550306264
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.02280598471641798
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.01089338824679783
+            },
+            {
+              "state_id": "main57/delivery_full_004",
+              "fraction": 0.008680729790692702
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.0015864813151358502
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.9917926512668824,
+          "frames": 186,
+          "mass": 3.5878770449837263e-19,
+          "ess": 1.3774644399760474,
+          "maximum_frame_fraction": 0.8496822345171583,
+          "source_history_effective_count": 1.108073210226881,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.9488477135750306
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.046219778360500126
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.004361668525332412
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.000346401183231962
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.00022443835590507002
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0245289468684282,
+            1.2339387024364274,
+            1.4091350616180893
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.8312416082120113,
+            -0.6941588567715726,
+            -0.383220058308266
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.7641147154227833,
+            0.7669574369817811,
+            0.8987625502777241
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.3124888709226689,
+            0.3700426055153932,
+            0.4022817739993865
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.45,
+      "total_free_energy_kcal_mol": 15.702110995805267,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 4.478874255981118e-09,
+          "frames": 1550,
+          "mass": 1.1947740807861388e-21,
+          "ess": 80.10056818015526,
+          "maximum_frame_fraction": 0.06904638253278315,
+          "source_history_effective_count": 6.7016514241534395,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.18991204079833407
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.18518305660758275
+            },
+            {
+              "state_id": "main57/delivery_full_006",
+              "fraction": 0.17295484392271412
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.15727401046424944
+            },
+            {
+              "state_id": "main57/delivery_full_005",
+              "fraction": 0.10956535710631614
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.09317667244803984
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.04842485003005274
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.03320227174711077
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.00848356039116993
+            },
+            {
+              "state_id": "main57/delivery_full_012",
+              "fraction": 0.0018233364844301122
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.9999999955211266,
+          "frames": 891,
+          "mass": 2.667576732790361e-13,
+          "ess": 1.724191100486001,
+          "maximum_frame_fraction": 0.7494762777359743,
+          "source_history_effective_count": 1.5218270161177392,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_012",
+              "fraction": 0.7988391738283275
+            },
+            {
+              "state_id": "main57/delivery_full_015",
+              "fraction": 0.11191285327792229
+            },
+            {
+              "state_id": "main57/delivery_full_014",
+              "fraction": 0.07969075971335692
+            },
+            {
+              "state_id": "main57/delivery_full_013",
+              "fraction": 0.009258187616132845
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.0002468555860048363
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 5.034033789403172e-05
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 1.806137085667826e-06
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 1.644629950718127e-08
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 6.951462097678682e-09
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 9.175530353946177e-11
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 1.3759061503463727e-11
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0375122140163435,
+            1.2251815238853239,
+            1.4263148418311562
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.7602538098998723,
+            -0.48310150897394694,
+            -0.02028466709775685
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.4199738844438157,
+            0.5186818884185582,
+            0.5926542816497774
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.6873210530351357,
+            0.7287875766305403,
+            0.7580562650370434
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.55,
+      "total_free_energy_kcal_mol": 12.619902605757368,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 1.503786959229372e-11,
+          "frames": 465,
+          "mass": 7.05741201891541e-22,
+          "ess": 219.82557255978855,
+          "maximum_frame_fraction": 0.02722335107304142,
+          "source_history_effective_count": 3.55943894176704,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.37072399085291285
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.35411059746229706
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.0846961609427827
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.08139468801193708
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.04398820313550147
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.043965669891631094
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.02112068970293772
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.9999999999849626,
+          "frames": 2069,
+          "mass": 4.693092978027895e-11,
+          "ess": 8.029178517392381,
+          "maximum_frame_fraction": 0.2912484682755484,
+          "source_history_effective_count": 2.025453706889122,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_015",
+              "fraction": 0.6658213035316887
+            },
+            {
+              "state_id": "main57/delivery_full_016",
+              "fraction": 0.20736026239807465
+            },
+            {
+              "state_id": "main57/delivery_full_017",
+              "fraction": 0.0802277853006816
+            },
+            {
+              "state_id": "main57/delivery_full_013",
+              "fraction": 0.02475407709933737
+            },
+            {
+              "state_id": "main57/delivery_full_014",
+              "fraction": 0.01844638270564736
+            },
+            {
+              "state_id": "main57/delivery_full_012",
+              "fraction": 0.003272785105153646
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.00011506345203569932
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 2.2654462805283267e-06
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 6.832047053172971e-08
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 6.171258235588835e-09
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 4.680223931608871e-10
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 1.2456439374167528e-12
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 1.0363233378068463e-13
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            1.0197480814703241,
+            1.14094394814839,
+            1.3035025635624151
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.26718871718953613,
+            -0.04568838494705731,
+            -0.009202214555883645
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.26461579699579807,
+            0.48239654736049753,
+            0.7602765089150584
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.7996238234088315,
+            0.8634692557587806,
+            0.8952746583245828
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.6499999999999999,
+      "total_free_energy_kcal_mol": 10.432489779024504,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 3.1802333863175337e-13,
+          "frames": 59,
+          "mass": 5.853496194760217e-22,
+          "ess": 25.960978904394,
+          "maximum_frame_fraction": 0.0966659642335281,
+          "source_history_effective_count": 3.056993463476585,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.5086692886330542
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.18454717569549442
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 0.1282217591799812
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 0.12752243727917173
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.03899276503370296
+            },
+            {
+              "state_id": "geranium_mixing6/D008_from_D010",
+              "fraction": 0.009255669222577891
+            },
+            {
+              "state_id": "main57/delivery_full_007",
+              "fraction": 0.0027909049560177787
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.9999999999996826,
+          "frames": 3186,
+          "mass": 1.8405869896033822e-09,
+          "ess": 7.284814691081606,
+          "maximum_frame_fraction": 0.3515722136801833,
+          "source_history_effective_count": 2.922811267869319,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_017",
+              "fraction": 0.47826678608681766
+            },
+            {
+              "state_id": "main57/delivery_full_016",
+              "fraction": 0.283048054657842
+            },
+            {
+              "state_id": "main57/delivery_full_015",
+              "fraction": 0.1766016489556166
+            },
+            {
+              "state_id": "main57/delivery_full_018",
+              "fraction": 0.04326778886846044
+            },
+            {
+              "state_id": "main57/delivery_full_014",
+              "fraction": 0.014493301407817377
+            },
+            {
+              "state_id": "main57/delivery_full_013",
+              "fraction": 0.0030095011898919467
+            },
+            {
+              "state_id": "main57/delivery_full_012",
+              "fraction": 0.0012962115785517228
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 1.658970101690839e-05
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 1.0478995878175846e-07
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 6.80968071519186e-09
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 5.95265444919103e-09
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 1.6913081627747564e-12
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.9733989703099348,
+            1.1520727073368473,
+            1.2212047405336768
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.11851692337898631,
+            -0.0135863316151275,
+            -0.004625305681857481
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.3527054184355777,
+            0.45060094920835375,
+            0.6115958361991027
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.8466097609669282,
+            0.9420874874839592,
+            1.0136470334459844
+          ]
+        }
+      }
+    },
+    {
+      "q_acyl_A": 0.75,
+      "total_free_energy_kcal_mol": 8.08606783667425,
+      "owner_support": {
+        "OG1": {
+          "conditional_fraction": 0.0,
+          "frames": 0,
+          "mass": 0.0,
+          "ess": null
+        },
+        "Nterm": {
+          "conditional_fraction": 3.524608326894936e-15,
+          "frames": 3,
+          "mass": 3.3220039007334565e-22,
+          "ess": 2.5393224983767633,
+          "maximum_frame_fraction": 0.5336815771502845,
+          "source_history_effective_count": 2.539322498376763,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 0.5336815771502845
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 0.24463455122269814
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 0.22168387162701733
+            }
+          ]
+        },
+        "Nsub": {
+          "conditional_fraction": 0.9999999999999957,
+          "frames": 4172,
+          "mass": 9.425171799613883e-08,
+          "ess": 3.614830970105783,
+          "maximum_frame_fraction": 0.5072254607300053,
+          "source_history_effective_count": 2.401660069905593,
+          "histories": [
+            {
+              "state_id": "main57/delivery_full_018",
+              "fraction": 0.5968726457066305
+            },
+            {
+              "state_id": "main57/delivery_full_019",
+              "fraction": 0.21472503906814613
+            },
+            {
+              "state_id": "main57/delivery_full_017",
+              "fraction": 0.09563839708140406
+            },
+            {
+              "state_id": "main57/delivery_full_016",
+              "fraction": 0.06726642279913642
+            },
+            {
+              "state_id": "main57/delivery_full_015",
+              "fraction": 0.017830856946455437
+            },
+            {
+              "state_id": "delivery_support_extension/delivery_support_c1_d012",
+              "fraction": 0.004037449871465374
+            },
+            {
+              "state_id": "main57/delivery_full_014",
+              "fraction": 0.002977377183869546
+            },
+            {
+              "state_id": "main57/delivery_full_013",
+              "fraction": 0.0005157707284224189
+            },
+            {
+              "state_id": "main57/delivery_full_012",
+              "fraction": 0.00012543957979219288
+            },
+            {
+              "state_id": "delivery_support_extension/delivery_support_c1_d013",
+              "fraction": 8.813789445533216e-06
+            },
+            {
+              "state_id": "main57/delivery_full_011",
+              "fraction": 1.7767686854892016e-06
+            },
+            {
+              "state_id": "main57/delivery_full_010",
+              "fraction": 1.0468107485873908e-08
+            },
+            {
+              "state_id": "main57/delivery_full_009",
+              "fraction": 8.10147413743785e-12
+            },
+            {
+              "state_id": "main57/delivery_full_008",
+              "fraction": 1.8097198573293382e-13
+            },
+            {
+              "state_id": "geranium_mixing6/D009_from_D007",
+              "fraction": 1.572992953944273e-13
+            }
+          ]
+        }
+      },
+      "conditional_q_by_owner": {
+        "Nterm": {
+          "q_act_p10_p50_p90_A": [
+            0.9563506135944744,
+            0.9563506135944744,
+            1.143419211937069
+          ],
+          "q_del_p10_p50_p90_A": [
+            -0.10254043131078383,
+            -0.05351736999566912,
+            -0.027588329776533114
+          ]
+        },
+        "Nsub": {
+          "q_act_p10_p50_p90_A": [
+            0.12867881425674477,
+            0.4324354867943701,
+            0.6329515365678035
+          ],
+          "q_del_p10_p50_p90_A": [
+            0.9499568622256336,
+            1.1027338392336512,
+            1.1388163824917352
+          ]
+        }
+      }
+    }
+  ],
+  "OG1": [
+    5.844332968335795,
+    6.015521556305868,
+    5.025646213132323,
+    4.443790671390925,
+    4.29659344258023,
+    3.0456987220907172,
+    2.732990188901608,
+    2.813582532148789,
+    1.9865061917107811,
+    1.8595818420285353,
+    1.0855034299614301,
+    1.1818434682873546,
+    1.2740717846132705,
+    1.0568953194554631,
+    1.1635696181308968,
+    1.2161971379395626,
+    2.1956992289167037,
+    2.9623154708526083,
+    3.869359095846273,
+    5.245801344872994,
+    7.482263796496625,
+    11.163048709295138,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "Nterm": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    12.917307881506243,
+    12.618331054677638,
+    12.483136755812042,
+    12.503182267275506,
+    12.801732260074347,
+    13.278043372975464,
+    13.998039223827575,
+    14.705686231674715,
+    15.487045899679062,
+    16.283287158783512,
+    17.104090025663513,
+    17.754771850738564,
+    18.425644020199574,
+    19.176495288408837,
+    19.91263591957934,
+    20.70464301505498,
+    21.57127448293214,
+    22.516645303684516,
+    23.039988878634098,
+    23.21366260962207,
+    23.421827774829897,
+    23.797146597992455,
+    24.3179776844795,
+    24.99242804816957,
+    25.62873627953338,
+    26.619972840789597,
+    27.16265226528902,
+    27.476509592149167,
+    27.58801517535952,
+    27.925723213151695,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "Nsub": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    28.00236574013684,
+    23.761687059650505,
+    15.702110998475398,
+    12.619902605766333,
+    10.432489779024694,
+    8.086067836674253,
+    6.673537828289593,
+    5.806117368705523,
+    4.618998083995552,
+    3.2656037482703537,
+    2.231797198666406,
+    1.6353847521704832,
+    -0.02711752578031965,
+    -0.015553378007689425,
+    -0.41899867800656326,
+    -0.42323391228390767,
+    -0.5464685679411636,
+    -0.495662856773297,
+    -0.2925606431360768,
+    null
+  ]
+}

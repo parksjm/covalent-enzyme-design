@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "full_native_atoms": 104922,
+  "max_full_physical_force_error_kcal_mol_A": 0.0,
+  "physical_potential_energy_error_kcal_mol": 0.0,
+  "coordinate_max_error_A": 0.0,
+  "force_tolerance": 1e-05,
+  "energy_tolerance": 0.0001,
+  "energy_precision": "Native EPtot printed4decimals",
+  "evaluations": [
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/native_probe_attempt01/base_zero",
+      "physical_potential_kcal_mol": -1634398.0069,
+      "files_sha256": {
+        "forces.nc": "d0ab49ceac51beadb7a82cc418f3fa80624af277880b67a99c6a13f33e8712af",
+        "run.mdout": "6cbe431a7a334ac23108c329f004b8e0562a9e4aafbdfaadbab2d820dc225309",
+        "input.ncrst": "c6916aa316c75608ebb9d207c321def923d1338ad3fdb85f1874e5abc27872c4"
+      }
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/native_probe_azalea_attempt01/base_zero",
+      "physical_potential_kcal_mol": -1634398.0069,
+      "files_sha256": {
+        "forces.nc": "d0ab49ceac51beadb7a82cc418f3fa80624af277880b67a99c6a13f33e8712af",
+        "run.mdout": "20c75a59eb8015094a4e24b0e0dc8be633bb1ade42d170f1af948c2b24ec64d9",
+        "input.ncrst": "0800bf4b1b53f7639a4cbb2933b9ce22ee965b20f6f736e1d52a6dcaa7491a93"
+      }
+    }
+  ],
+  "new_engine_calls": 0
+}

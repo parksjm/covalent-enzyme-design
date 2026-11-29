@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "19",
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "owner_branches.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/qacyl_marginal_followup_20261129",
+  "ended_utc": "2026-11-29T15:50:57.713405Z",
+  "env_overrides": {
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/qacyl_marginal_followup_20261129/owner_branches.py": "10f3c397428c7d72b09bc547ebde9c2d1782ce0dfd282bb7e21c9f6af27165a5",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/qacyl_marginal_followup_20261129/physical_qacyl_marginal.json": "11903f87457f010cef5e109f63ef998c1cda090e2228132d051c812d1e9f30e1",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/qacyl_marginal_followup_20261129/source/geometry.py": "b27189d7b81b4a80dd5d3d3b13f78cab31a5acc4d14c350807388b53c0f0ed1c"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/qacyl_marginal_followup_20261129/owner_branch_job/job.log",
+  "session_name": "relay_qacyl_owner_partition_20261129",
+  "started_utc": "2026-11-29T15:50:56.136339Z"
+}

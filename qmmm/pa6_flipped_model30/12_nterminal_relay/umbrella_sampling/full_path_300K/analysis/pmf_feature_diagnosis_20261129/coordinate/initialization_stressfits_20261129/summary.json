@@ -1,0 +1,74 @@
+{
+  "baseline_reproduction_errors": {
+    "hard": 0.0,
+    "BGP": 0.0
+  },
+  "cases": {
+    "drop_original_starts": {
+      "connected": true,
+      "frames": 134200,
+      "states": 120,
+      "changes_from_frozen": {
+        "hard": {
+          "fixed_s_06875_delta_kcal_mol": 0.23019928603105555,
+          "contrast_deltas": {
+            "early": 0.0037447062682711696,
+            "mid": -0.0022551542326247898
+          }
+        },
+        "BGP": {
+          "fixed_s_06875_delta_kcal_mol": 0.2310163985897873,
+          "contrast_deltas": {
+            "early": -0.0003739115606880006,
+            "mid": 0.003381345259693802
+          }
+        }
+      }
+    },
+    "drop_late_starts": {
+      "connected": true,
+      "frames": 134200,
+      "states": 120,
+      "changes_from_frozen": {
+        "hard": {
+          "fixed_s_06875_delta_kcal_mol": -0.14758615748166193,
+          "contrast_deltas": {
+            "early": -0.002209019653056643,
+            "mid": 7.869483950173617e-05
+          }
+        },
+        "BGP": {
+          "fixed_s_06875_delta_kcal_mol": -0.1480632207082273,
+          "contrast_deltas": {
+            "early": 0.0002165764002417525,
+            "mid": 0.00033654188759513204
+          }
+        }
+      }
+    },
+    "trim_main_first35ps": {
+      "connected": true,
+      "frames": 134000,
+      "states": 122,
+      "changes_from_frozen": {
+        "hard": {
+          "fixed_s_06875_delta_kcal_mol": 0.11192648357247137,
+          "contrast_deltas": {
+            "early": 0.001765532402549841,
+            "mid": -0.0008620923602862263
+          }
+        },
+        "BGP": {
+          "fixed_s_06875_delta_kcal_mol": 0.11230939467120749,
+          "contrast_deltas": {
+            "early": -0.00017466133080779045,
+            "mid": -0.0024078369495512675
+          }
+        }
+      }
+    }
+  },
+  "primary_replacement": false,
+  "sampling_converged": false,
+  "scope": "Exactly three predeclared full-MBAR sensitivity fits; positive-count states only; unchanged native Hamiltonian and fixed reporting maps; no MD/bootstrap/coordinate tuning"
+}

@@ -1,0 +1,41 @@
+{
+  "physical_Hamiltonian_changed": false,
+  "phase": "prospective confined support;not causal force-only comparison",
+  "host": "azalea",
+  "max_new_workers_total": 24,
+  "features": [
+    "q_acyl",
+    "q_del"
+  ],
+  "force_constants": [
+    25,
+    100
+  ],
+  "centers_A": [
+    [
+      0.75,
+      0.35
+    ],
+    [
+      0.85,
+      0.5
+    ]
+  ],
+  "histories": 4,
+  "starts_per_center": 2,
+  "reason": "Observed qdel center-to-median shifts+.30/.40\u00c5 at k25; estimated restoring slope predicts+.075/.10\u00c5 at k100, targeting measured physicalgap~.43\u2013.64\u00c5",
+  "thermal_sigma_qdel_A": 0.0546,
+  "actual_overlap_and_mean_must_be_measured": true,
+  "qualification": [
+    "actualAzalea native energy and fullCartesian force parity at k100",
+    "mixedforce cross-biasmatrix parity",
+    "bounded20ps+approach schedule and explicit schema tests",
+    "same topology,frozen exterior,QMcharge\u22122,12\u00c5shell,T300K",
+    "sourcehashes,independent seed/proton gate"
+  ],
+  "production_discard_once_ps": 5,
+  "equilibration_ps": 5,
+  "production_ps": 15,
+  "changes_existing20_workers": false,
+  "root_release": "conditional on all declared gates; no further ping required if all pass"
+}

@@ -1,0 +1,41 @@
+{
+  "rows": {
+    "base": {
+      "native_bias_energy": 37.0356,
+      "predicted_bias_energy": 37.03563010033771
+    },
+    "plus": {
+      "native_bias_energy": 36.9746,
+      "predicted_bias_energy": 36.97460689673309
+    },
+    "minus": {
+      "native_bias_energy": 37.0968,
+      "predicted_bias_energy": 37.0967595252316
+    }
+  },
+  "native_force_max_error": 2.51288020436391e-06,
+  "native_energy_max_error": 4.0474768404408223e-05,
+  "finite_difference_error": 0.023670455733565632,
+  "finite_difference_step_A": 0.001,
+  "atom_1based": 13917,
+  "axis": 0,
+  "tolerances": {
+    "energy_kcal_mol": 0.00011,
+    "force_kcal_mol_A": 0.003,
+    "native_energy_finite_difference": 0.051
+  },
+  "passed": true,
+  "integration_steps": 0,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib"
+  },
+  "inputs_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_026/07_production_5ps/restart.ncrst": "1a28cd261872d24698da5d551aff9e227145192ca8ca2e75451d28ca97cd341b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_026/07_production_5ps/run.mdin": "98d6673b25828cd7d5949d54f7d008b5b8371080b34704855fcf24cb159a6190",
+    "/data/jpc/code/ambertools26/venv/bin/sander": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source/native_bias_probe.py": "2a08481b1f9435ae3036316dcb9f7ca017d98364f83b37b275e19b6dc39bd4f8"
+  }
+}

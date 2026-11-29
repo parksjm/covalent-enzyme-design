@@ -1,0 +1,19 @@
+{
+  "launched_by": "root",
+  "root_reported_shell_exit_status": 0,
+  "registry_sha256": "a9c6c5a27e240787d213f6b3586fbe9e402d3a0be89a01fea4c20fc92cbad893",
+  "native_health_observed_utc": "2026-11-29T16:19:35.516887+00:00",
+  "registered": 20,
+  "observed_live_native": 20,
+  "per_worker_health": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/20_worker_native_health_01.json",
+  "subsequent_one_worker_mdinfo": {
+    "label": "late_center1_before",
+    "step": 200,
+    "time_ps": 0.1,
+    "temperature_K": 294.99
+  },
+  "process_acceptance": "live native integration observed; stage exit/completion pending",
+  "chemical_acceptance": "seed gates passed; completed-stage chemistry and SCC acceptance pending",
+  "sampling_acceptance": "not converged",
+  "existing_other_workers": "No processes signaled, stopped or replaced"
+}

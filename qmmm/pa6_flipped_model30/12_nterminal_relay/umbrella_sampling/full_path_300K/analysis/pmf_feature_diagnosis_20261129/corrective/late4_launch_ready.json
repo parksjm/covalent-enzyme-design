@@ -1,0 +1,40 @@
+{
+  "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls/prepared.json",
+  "prepared_sha256": "b6292dc482902394057c7975787b59db4c1b2d5590cd5d9785e04423b2c8d731",
+  "seed_gate_sha256": "edd1f4f24305aabe3c012d55b5892a12d8a54cacab7837beec84143d5ec97997",
+  "native_parity_passed": true,
+  "full122_cross_bias_passed": true,
+  "tests_passed": 34,
+  "adapter_coverage_percent": 90.57591623036649,
+  "workers": 4,
+  "threads_per_worker": 1,
+  "nice": 5,
+  "gpu": false,
+  "centers_A": [
+    [
+      0.75,
+      0.45
+    ],
+    [
+      0.85,
+      0.6
+    ]
+  ],
+  "features": [
+    "q_acyl",
+    "q_del"
+  ],
+  "q_act_restrained": false,
+  "equilibration_ps": 5,
+  "production_ps": 15,
+  "production_discard_once_ps": 5,
+  "approach_ramp_ps": 0,
+  "first_geometry_checkpoint_after_ps": 1,
+  "full_sampling_converged": false,
+  "launch_authorized": false,
+  "md_launched": false,
+  "seed_max_frozen_exterior_A": 0.0,
+  "launch_script": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/launch_late4_azalea.sh",
+  "launch_script_sha256": "22d89474e85f158e4c6199bb69476c4bf250182b186286727c2405a58f997084",
+  "source_manifest_sha256": "145fd7fa0938c48aff7fe70a4b71b214c61dd8e8041f5e5f50b4d1bbf085b17c"
+}

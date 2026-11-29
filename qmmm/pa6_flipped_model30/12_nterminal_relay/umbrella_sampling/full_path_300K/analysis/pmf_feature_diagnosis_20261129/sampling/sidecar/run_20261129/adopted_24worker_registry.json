@@ -1,0 +1,53 @@
+{
+  "host": "azalea",
+  "expected_workers": 24,
+  "cohorts": [
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "workers": 4,
+      "labels": [
+        "late_center1_before",
+        "late_center1_after",
+        "late_center2_before",
+        "late_center2_after"
+      ]
+    },
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "workers": 16,
+      "labels": [
+        "bridge_original_d_m265",
+        "bridge_original_d_m240",
+        "bridge_original_d_m215",
+        "bridge_original_d_m190",
+        "bridge_original_d_m165",
+        "bridge_original_d_m140",
+        "bridge_original_d_m115",
+        "bridge_original_d_m090",
+        "bridge_late_d_m265",
+        "bridge_late_d_m240",
+        "bridge_late_d_m215",
+        "bridge_late_d_m190",
+        "bridge_late_d_m165",
+        "bridge_late_d_m140",
+        "bridge_late_d_m115",
+        "bridge_late_d_m090"
+      ]
+    },
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "workers": 4,
+      "labels": [
+        "confined_center1_before",
+        "confined_center1_after",
+        "confined_center2_before",
+        "confined_center2_after"
+      ]
+    }
+  ],
+  "registry_path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/24_worker_registry_azalea.json",
+  "registry_sha256": "f4d5c00567490aef9f494de1e791cf99d3498fe951527a8a87202b3960491fe6"
+}

@@ -1,0 +1,36 @@
+{
+  "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+  "prepared_sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+  "launch_script": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/launch_confined4_azalea.sh",
+  "launch_script_sha256": "64abed4631bca72bcdd88b071925afcb2e245d9b6c354df6f10436f02e9d6151",
+  "registry": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/24_worker_registry_azalea.json",
+  "registry_sha256": "f4d5c00567490aef9f494de1e791cf99d3498fe951527a8a87202b3960491fe6",
+  "workers": 4,
+  "total_conditional_workers": 24,
+  "force_constants": [
+    25.0,
+    100.0
+  ],
+  "centers_A": [
+    [
+      0.75,
+      0.35
+    ],
+    [
+      0.85,
+      0.5
+    ]
+  ],
+  "sampling_role": "confined support; changes center and spring; not causal force-only control",
+  "q_act_restrained": false,
+  "native_parity_passed": true,
+  "full146_cross_bias_passed": true,
+  "seed_gate_passed": true,
+  "seed_frozen_exterior_max_A": 0.0,
+  "five1ps_equil_then_three5ps_production": true,
+  "discard_once_production_ps": 5,
+  "tests_passed": 12,
+  "adapter_coverage_percent": 90.15544041450777,
+  "md_launched": false,
+  "root_dispatch_required": true
+}

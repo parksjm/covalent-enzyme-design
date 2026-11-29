@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "19",
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "-m",
+    "coverage",
+    "run",
+    "--data-file=.coverage.physical_charts",
+    "--include=*/coordinate/physical_charts.py",
+    "physical_charts.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate",
+  "ended_utc": null,
+  "env_overrides": {
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/physical_charts.py": "4e397389012ebb4c5bae991257383b5d40710b2b9a732a18c8aba4439b2a6f5c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/source_manifest.json": "d5dd89212c2cca9e597923695ca55572e218e946de23654aefee7992e485ddd5"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate/physical_charts_job/job.log",
+  "session_name": "relay_physical_charts_20261129",
+  "started_utc": null
+}

@@ -1,0 +1,397 @@
+{
+  "scope": "Top4 weights per exact fixed qacyl bin; source CSV hashes/frame parity verified; native existing direct-qacyl/qdel biases, no inference of a novel absent bias",
+  "frames": [
+    {
+      "qacyl_bin_center_A": 0.35,
+      "global_frame_index": 79627,
+      "state_id": "main57/delivery_full_011",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_011/21_production_5ps/raw_features.csv",
+      "native_csv_sha256": "eac3d6ac576e230810eb2523de30ad1aadbc5ef72b5762407b0c7a1a0144e3c8",
+      "raw_history_row_index": 1827,
+      "within_retained_history_index": 1727,
+      "stage_frame": 28,
+      "stage_time_ps": 97.4000015258789,
+      "production_time_ps": 91.4,
+      "q_acyl_act_del_A": [
+        0.37456051340502317,
+        0.7695545601070282,
+        0.41034156612038486
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.8427085961061146,
+      "own_bias": {
+        "centers_A": [
+          0.4122677358241844,
+          -0.09594449735284383
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.03554586556420242,
+        6.408139451680454
+      ],
+      "own_bias_total_computed_kcal_mol": 6.443685317244657,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 6.434217963377073,
+      "native_bias_error_bound_kcal_mol": 0.014425846327400158,
+      "bonds_A": {
+        "r_c_n": 1.8690674823247007,
+        "r_c_og1": 1.4945069689196775,
+        "r_og1_hg1": 2.3286769011370447,
+        "r_nleave_hg1": 1.1487807749096317
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.35,
+      "global_frame_index": 79349,
+      "state_id": "main57/delivery_full_011",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_011/18_production_5ps/raw_features.csv",
+      "native_csv_sha256": "1520d45db1326cac7b0f858a0f16d8a1189a020b4c4405a26bc65be1f19d5058",
+      "raw_history_row_index": 1549,
+      "within_retained_history_index": 1449,
+      "stage_frame": 50,
+      "stage_time_ps": 83.5,
+      "production_time_ps": 77.5,
+      "q_acyl_act_del_A": [
+        0.39052893060925564,
+        0.9401034947576563,
+        0.34185894432924835
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.05658762508362456,
+      "own_bias": {
+        "centers_A": [
+          0.4122677358241844,
+          -0.09594449735284383
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.011814391304315356,
+        4.791796338717127
+      ],
+      "own_bias_total_computed_kcal_mol": 4.803610730021442,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 4.806192483718059,
+      "native_bias_error_bound_kcal_mol": 0.01221484453614361,
+      "bonds_A": {
+        "r_c_n": 1.9007851333755248,
+        "r_c_og1": 1.5102562027662692,
+        "r_og1_hg1": 2.4684559143334077,
+        "r_nleave_hg1": 1.186493475246503
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.35,
+      "global_frame_index": 78132,
+      "state_id": "main57/delivery_full_011",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_011/06_production_5ps/raw_features.csv",
+      "native_csv_sha256": "30306eb3db108885b5e26f4279000aded66896064cc1b9cf001da840cc51838d",
+      "raw_history_row_index": 332,
+      "within_retained_history_index": 232,
+      "stage_frame": 33,
+      "stage_time_ps": 22.649999618530273,
+      "production_time_ps": 16.650000000000002,
+      "q_acyl_act_del_A": [
+        0.3456561264804805,
+        0.8624327570039241,
+        0.3085558745943384
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.01956473479873444,
+      "own_bias": {
+        "centers_A": [
+          0.4122677358241844,
+          -0.09594449735284383
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.11092766248395557,
+        4.090513772635219
+      ],
+      "own_bias_total_computed_kcal_mol": 4.201441435119175,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 4.209286468690281,
+      "native_bias_error_bound_kcal_mol": 0.012530701934894545,
+      "bonds_A": {
+        "r_c_n": 1.8311162785900243,
+        "r_c_og1": 1.4854601521095439,
+        "r_og1_hg1": 2.3734794520639193,
+        "r_nleave_hg1": 1.2024908204656568
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.35,
+      "global_frame_index": 77149,
+      "state_id": "main57/delivery_full_010",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_010/15_production_5ps/raw_features.csv",
+      "native_csv_sha256": "845f9c2cbbb691f7fb8e47d908304f4676392e69d1f33d9ab35811a50ac71847",
+      "raw_history_row_index": 1249,
+      "within_retained_history_index": 1149,
+      "stage_frame": 50,
+      "stage_time_ps": 68.5,
+      "production_time_ps": 62.5,
+      "q_acyl_act_del_A": [
+        0.38372067509156405,
+        0.7427928557462828,
+        0.2939106482215865
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.01015087446326052,
+      "own_bias": {
+        "centers_A": [
+          0.39646801683097377,
+          -0.17121161899668813
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.004062368035532432,
+        5.408468086556702
+      ],
+      "own_bias_total_computed_kcal_mol": 5.412530454592234,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 5.414432547330429,
+      "native_bias_error_bound_kcal_mol": 0.012700933349719883,
+      "bonds_A": {
+        "r_c_n": 1.842425629484636,
+        "r_c_og1": 1.458704954393072,
+        "r_og1_hg1": 2.2347974437725577,
+        "r_nleave_hg1": 1.1980939398046884
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.45,
+      "global_frame_index": 81564,
+      "state_id": "main57/delivery_full_012",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_012/21_production_5ps/raw_features.csv",
+      "native_csv_sha256": "93b9cccaf6fab3b6e564f56ba1c252525a3cea7f3f048b169b500937f6ef0103",
+      "raw_history_row_index": 1864,
+      "within_retained_history_index": 1764,
+      "stage_frame": 65,
+      "stage_time_ps": 99.25,
+      "production_time_ps": 93.25,
+      "q_acyl_act_del_A": [
+        0.47497868525267717,
+        0.5403665493236978,
+        0.7653734371386691
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.7494762743791494,
+      "own_bias": {
+        "centers_A": [
+          0.4512135392135661,
+          0.04216742251451833
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.014119554156506908,
+        13.075673489713685
+      ],
+      "own_bias_total_computed_kcal_mol": 13.089793043870191,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 13.076318269776236,
+      "native_bias_error_bound_kcal_mol": 0.019779808356192634,
+      "bonds_A": {
+        "r_c_n": 1.9155436027014836,
+        "r_c_og1": 1.4405649174488064,
+        "r_og1_hg1": 2.391932977787476,
+        "r_nleave_hg1": 1.0861929913251092
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.45,
+      "global_frame_index": 87383,
+      "state_id": "main57/delivery_full_015",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_015/22_production_5ps/raw_features.csv",
+      "native_csv_sha256": "820bb31917ee8ff0bb756a66793670ca12aa34656e797fae4ebc70691e074cc3",
+      "raw_history_row_index": 1983,
+      "within_retained_history_index": 1883,
+      "stage_frame": 84,
+      "stage_time_ps": 105.19999694824219,
+      "production_time_ps": 99.2,
+      "q_acyl_act_del_A": [
+        0.48508478169217084,
+        0.43103571911711147,
+        0.7105329680358692
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.11191285277667648,
+      "own_bias": {
+        "centers_A": [
+          0.5532375530370339,
+          0.4492652152574679
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.11612000604962977,
+        1.7065209660468956
+      ],
+      "own_bias_total_computed_kcal_mol": 1.8226409720965253,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 1.8290365297175408,
+      "native_bias_error_bound_kcal_mol": 0.008813063104886488,
+      "bonds_A": {
+        "r_c_n": 1.9068630655427017,
+        "r_c_og1": 1.4217782838505308,
+        "r_og1_hg1": 2.2472648582789194,
+        "r_nleave_hg1": 1.1056961711259388
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.45,
+      "global_frame_index": 84232,
+      "state_id": "main57/delivery_full_014",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_014/10_production_5ps/raw_features.csv",
+      "native_csv_sha256": "406a44a13e9272734071631d9f4d1821aff8d3947a1eec5c2655f71be0fbf3b3",
+      "raw_history_row_index": 732,
+      "within_retained_history_index": 632,
+      "stage_frame": 33,
+      "stage_time_ps": 42.650001525878906,
+      "production_time_ps": 36.65,
+      "q_acyl_act_del_A": [
+        0.49507474194345646,
+        0.5985012294775756,
+        0.6917651690248765
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.05722330476581306,
+      "own_bias": {
+        "centers_A": [
+          0.5192184969097964,
+          0.3198431320460924
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.014573022596866582,
+        3.4581500397612013
+      ],
+      "own_bias_total_computed_kcal_mol": 3.472723062358068,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 3.4771817489458003,
+      "native_bias_error_bound_kcal_mol": 0.010560887055218467,
+      "bonds_A": {
+        "r_c_n": 1.9246491281283618,
+        "r_c_og1": 1.4295743861849053,
+        "r_og1_hg1": 2.3635105011796043,
+        "r_nleave_hg1": 1.0732441026771522
+      }
+    },
+    {
+      "qacyl_bin_center_A": 0.45,
+      "global_frame_index": 81576,
+      "state_id": "main57/delivery_full_012",
+      "native_csv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_012/21_production_5ps/raw_features.csv",
+      "native_csv_sha256": "93b9cccaf6fab3b6e564f56ba1c252525a3cea7f3f048b169b500937f6ef0103",
+      "raw_history_row_index": 1876,
+      "within_retained_history_index": 1776,
+      "stage_frame": 77,
+      "stage_time_ps": 99.8499984741211,
+      "production_time_ps": 93.85000000000001,
+      "q_acyl_act_del_A": [
+        0.49305597406152013,
+        0.847030058425261,
+        0.6851787592518641
+      ],
+      "native_HG1_owner": 19929,
+      "native_HG1_owner_name": "Nsub",
+      "bin_weight_fraction": 0.045562458964662066,
+      "own_bias": {
+        "centers_A": [
+          0.4512135392135661,
+          0.04216742251451833
+        ],
+        "feature_names": [
+          "q_acyl",
+          "q_del"
+        ],
+        "force_constants": [
+          25.0,
+          25.0
+        ],
+        "outer_extent_A": 10.0
+      },
+      "own_bias_component_energies_kcal_mol": [
+        0.043769733850131935,
+        10.336589479318707
+      ],
+      "own_bias_total_computed_kcal_mol": 10.38035921316884,
+      "native_bias_evaluated": "1",
+      "native_bias_kcal_mol": 10.374495774542103,
+      "native_bias_error_bound_kcal_mol": 0.018147878462646136,
+      "bonds_A": {
+        "r_c_n": 1.9463142858416465,
+        "r_c_og1": 1.4532583117801263,
+        "r_og1_hg1": 2.620371021714354,
+        "r_nleave_hg1": 1.0881622040372287
+      }
+    }
+  ]
+}

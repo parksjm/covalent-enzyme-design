@@ -1,0 +1,61 @@
+{
+  "frozen_before_analysis_launch": true,
+  "hypothesis": "Hard nearest-polyline clipping and sharp reference corners produce singular point mass and coordinate-sensitive local density features; surviving physical-coordinate free-energy rise must remain visible.",
+  "chemistry": "Original Hamiltonian, proton inventory, q order and frozen pool unchanged; ES_contact mask supplied by independent sampling diagnosis, operational geometric contacts, not bond orders.",
+  "fixed_BGP": {
+    "nodes": 153,
+    "lambda_A_minus_2": 56.36835607868901,
+    "rule": "2.3/(L/38)^2; fixed since Nov26",
+    "definition": "sum_i u_i exp(-lambda||q-node_i||^2)/sum_i exp(-lambda||q-node_i||^2)",
+    "u_i": "i/152",
+    "metric": "unscaled q_acyl,q_act,q_del Euclidean Angstrom",
+    "reference": "10.1063/1.2432340; original frozen Nov26 specification retained"
+  },
+  "diagnostic_bin_widths": [
+    0.0125,
+    0.025,
+    0.05
+  ],
+  "edge_shifts": [
+    "0",
+    "width/2"
+  ],
+  "fixed_local_contrasts": {
+    "early": [
+      0.0375,
+      0.1125,
+      0.1625
+    ],
+    "mid": [
+      0.5125,
+      0.5375,
+      0.5875
+    ]
+  },
+  "uncertainty": "Reuse all existing 200 paired global-MBAR refit bootstrap curves; no new fit; original-native-reference intervals and additive-invariant contrasts only. Common ES-mask reference curves point-only because per-draw mask mass is not cached.",
+  "physical_FES_grid_A": {
+    "q_acyl": [
+      -2.5,
+      3,
+      0.1
+    ],
+    "q_act": [
+      -2.5,
+      3,
+      0.1
+    ]
+  },
+  "acceptance": [
+    "original hard/BGP PMF agreement <1e-8 kcal/mol",
+    "all finite raw inputs, positive total weights, exact frame alignment",
+    "original frozen input SHA256 unchanged after run",
+    "Ruff and numerical tests >=80 percent coverage"
+  ],
+  "python": "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+  "environment": {
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/coordinate",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

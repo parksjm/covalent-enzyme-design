@@ -1,5 +1,31 @@
 # Methods — working draft
 
+## Coordinate and orthogonal-sampling diagnosis — 29 November 2026
+
+We evaluated reference-path turning angles, exact-vertex probability mass and
+the fixed differentiable path coordinate [Branduardi et al., J. Chem. Phys.
+2007, 126, 054103](https://doi.org/10.1063/1.2432340) using the same global
+MBAR weights. The differentiable coordinate uses 153 uniformly spaced
+arclength nodes, λ=56.36835607868901 Å⁻² and 40 bins on [0,1]; these settings
+were fixed before this diagnostic. No fitted energy smoothing was applied.
+Distinct coordinate densities were labelled separately and were not interpreted
+as interchangeable activation barriers. The original nearest-segment estimator
+was preserved. Identical-bias histories with distinct starting structures were
+compared in unrestrained coordinates and labile-proton inventories, following
+the concern about orthogonal hysteresis discussed by Zhu and Hummer (R66).
+Conditional bootstrap intervals were not treated as evidence against unvisited
+states or slow structural relaxation. Native-energy/force and cross-bias MBAR
+parity are required before incorporating any newly restrained coordinate pair.
+
+We additionally checked endpoint mass and transverse distance to the reference
+path. Smooth projection alone did not qualify a global reaction coordinate.
+Complementary full-coverage `(q_acyl,q_act)` and `(q_acyl,q_del)` histograms use
+the same MBAR weights and an explicit common E–S contact/proton reference;
+unsampled cells and low weight-ESS cells are identified. Their cell probability
+free energies are distinguished from one-dimensional density profiles and
+activation barriers. A change of final reporting coordinate requires the same
+qualification and reconstruction procedure for both compared mechanisms.
+
 ## Complete supplemental pool and matched predictor audit — 29 November 2026
 
 The updated relay MBAR analysis includes 122 distinct histories: 57 original,

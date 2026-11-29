@@ -1,0 +1,95 @@
+{
+  "recorded_utc": "2026-11-29T15:43:27.554101+00:00",
+  "scope": "expert diagnosis and bounded corrective sampling; keep existing workers",
+  "observations": {
+    "reference_turn_s": 0.537776,
+    "turn_degrees": 155.33,
+    "hard_hump_local_contrast_kcal_mol": 0.94,
+    "fixed_BGP_local_contrast_kcal_mol": -0.094,
+    "early_chemical_state": "HG1 on OG1; broad feature not established intermediate",
+    "BGP_full_path_reporting_qualified": false,
+    "reason": "bounded endpoints compress95.10percent of unbiased mass; off-path E-S configurations and coordinate Jacobian remain material",
+    "same_bias_qdel_intersections": [
+      0.032,
+      0.0
+    ],
+    "late_gap_weight_ESS": [
+      3.36,
+      20.82,
+      2.14
+    ]
+  },
+  "decision": {
+    "primary_legacy_profile": "preserved; no converged activation-barrier claim",
+    "new_analysis": "same-data2D physical-CV charts and coordinate/basin diagnostics; distinct densities explicitly labelled",
+    "no_energy_curve_smoothing": true,
+    "no_new_NEB": true,
+    "prioritize": "sample orthogonal q_del directly instead of uniformly extending trapped q_acyl/q_act histories"
+  },
+  "prospective_sampling": {
+    "host": "azalea",
+    "max_new_workers": 20,
+    "CPU_threads_per_worker": 1,
+    "features": [
+      "q_acyl",
+      "q_del"
+    ],
+    "force_constants_kcal_mol_A2": [
+      25,
+      25
+    ],
+    "energy_convention": "sum k*(q-center)**2; no1/2; native tangent-linear tails",
+    "structural_bridge": {
+      "q_acyl_A": -0.5,
+      "q_del_A": [
+        -2.65,
+        -2.4,
+        -2.15,
+        -1.9,
+        -1.65,
+        -1.4,
+        -1.15,
+        -0.9
+      ],
+      "starting_families": 2,
+      "workers": 16,
+      "selection": "nearest native physically valid retained frame from each original/late family; ramp if needed"
+    },
+    "late_delivery": {
+      "max_workers": 4,
+      "center_choice": "source-pinned measured physical gap; native qualification required"
+    },
+    "temperature_K": 300,
+    "qmcharge": -2,
+    "movable_shell_A": 12,
+    "physical_Hamiltonian_changed": false,
+    "q_act": "unbiased and monitored",
+    "equilibration_ps": 5,
+    "production_ps": 15,
+    "production_discard_once_ps": 5,
+    "current_state": "PREPARATION;rootMDreleasepending"
+  },
+  "acceptance": {
+    "before_MD": [
+      "native energy and gradient parity",
+      "all old/new cross-bias parity",
+      "topology/proton inventory/source hashes",
+      "explicit one-CPU resource and environment validation",
+      "seed coordinate/proton retention and bounded target shift"
+    ],
+    "during": [
+      "native electronic/thermal acceptance",
+      "measured biased-coordinate overlap",
+      "opposite-start distribution agreement",
+      "tracked proton inventory and q_act branch retention/exchange",
+      "early diagnostics after1\u20133ps equilibration;notPMF"
+    ],
+    "publication": [
+      "same fixed discard for old and new",
+      "explicit sparse support and disconnected fits fail",
+      "regional populations and chronological contrasts",
+      "autocorrelation/block-length sufficiency",
+      "no guarantee of a low or smooth barrier"
+    ]
+  }
+}

@@ -4,6 +4,21 @@
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
 
+**29 November PMF corrective priority:** the reference path reverses by 155°
+near s=0.538. The small feature near 0.55 disappears under the fixed smooth
+path projection of the same MBAR weights; the early broad feature persists.
+Treat coordinate artifacts and real hysteresis separately. Identical-bias
+N-terminal-HG1 histories retain distinct N-terminal/leaving-group geometries,
+and late-delivery bins still lack support. Qualify direct q_del sampling,
+then assess opposite-start mixing, regional populations and correlation times.
+Continue existing US; do not claim convergence from narrow conditional CIs,
+an unchanged curve or visual smoothness. See the [corrective decision and
+launch gates](NYL12_UPDATE_20261129.md#corrective-decision-separate-coordinate-artifacts-from-slow-sampling).
+The smooth coordinate also compresses the endpoint basins; neither legacy
+one-dimensional display is automatically qualified as the final mechanistic
+reporter. Use full-coverage physical two-coordinate maps and explicit basin
+populations to evaluate the corrective sampling. No new NEB is required.
+
 **29 November checkpoint:** [current results and next actions](NYL12_UPDATE_20261129.md).
 The updated relay pool includes all 122 histories and 135,200 retained observations;
 projected maximum 26.672 kcal/mol, with matching conditional pointwise bootstrap

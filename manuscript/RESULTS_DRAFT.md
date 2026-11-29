@@ -1,3 +1,29 @@
+## Persistent PMF features include a projection artifact and slow reorganization
+
+A 155.33° reversal of the reference path near s=0.538 coincides with the small
+local feature near 0.55. Exact-vertex observations supply 20.9% of the weight
+within ±0.0125 of that vertex. The feature is absent from the previously fixed
+differentiable projection of the same globally reweighted observations.
+Thus its appearance alone does not establish a second chemical barrier or an
+intermediate. A broad early feature persists, with HG1 still bound to OG1;
+this region includes nonreactive rearrangement rather than monotonic chemical
+progress. More sampling need not flatten a genuine configurational feature.
+
+Separately, two original/late-start pairs under identical umbrella potentials
+retain different N-terminal/leaving-group geometries, with q_del histogram
+intersections of 0.032 and 0.000. This is evidence of unresolved orthogonal
+sampling. The provisional 26.672 kcal/mol maximum and its conditional interval
+therefore remain insufficient to establish a converged activation free energy.
+The corrective investigation targets the missing geometric coordinate, while
+retaining all original observations and the primary profile.
+
+Three full-MBAR initialization/transient stress tests changed the fixed
+s=0.6875 estimate by +0.230, −0.148 and +0.112 kcal/mol, while early/mid local
+feature contrasts changed by ≤0.00375 kcal/mol. All three fits remained
+connected. These bounded perturbations preserve the jagged feature and
+support the coordinate-geometry diagnosis; they do not establish equilibrium
+or eliminate the separately observed starting-structure dependence.
+
 ## Complete pooled relay profile and predictor qualification — 29 November
 
 With all 122 histories, the projected PMF maximum is 26.672 kcal/mol at s=0.6875

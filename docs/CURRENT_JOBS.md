@@ -1,5 +1,53 @@
 # Current jobs and tests
 
+**29 November corrective launch; 11:27 EST native audit:** root launched **20 CPU-only
+Sander workers on Azalea** in separate `relay_qdel_*_20261129` tmux sessions;
+immediate native-process count is 20. Existing US/QM/MM processes were not
+signalled. Sixteen histories bridge the slow N-terminal/leaving-group geometry
+at q_acyl=−0.50 Å and eight q_del centers −2.65…−0.90 Å (0.25 Å spacing),
+each from original/late starting families. Four histories bracket late proton
+delivery at (q_acyl,q_del)=(0.75,0.45)/(0.85,0.60) Å. Both coefficients are
+25 kcal mol⁻¹ Å⁻², E=ΣkΔq²; q_act is unrestrained and monitored.
+
+Each pilot has five 1 ps equilibration checkpoints and 15 ps production;
+some bridge seeds require additional explicitly excluded approach ramps.
+Discard the first 5 ps production once. First geometry diagnostics are
+expected in roughly 1–3 hours; a common 10 ps production point comparison
+requires approximately 12 hours, and 15 ps permits the existing conditional
+block bootstrap at roughly 16 hours, with ramp/throughput variation.
+These are progress estimates, not a convergence ETA.
+
+Four additional confined-support histories are authorized **conditionally**
+on separate native/mixed-force tests: centers (0.75,0.35)/(0.85,0.50) Å,
+coefficients (25,100), two starts each. They address the measured +0.30/+0.40 Å
+offsets under earlier k25 q_del biases; do not confuse restraint centers with
+observed means. Their own gates subsequently passed and all four launched in
+separate `relay_qdel_confined4_*` sessions. The 11:27 EST native audit confirms
+**24 registered workers and 24 live Sander engines**. The first 20 have
+printed NSTEP 700–800; the new four have printed their initial NSTEP 0.
+No electronic failure was detected in the native health snapshot. Block
+acceptance and sampling convergence remain pending. No GPU is required.
+
+Registry, exact source/parameter hashes and qualification evidence:
+`analysis/pmf_feature_diagnosis_20261129/corrective/` under the relay campaign.
+The initial Violet-engine-hash candidate was rejected before MD; the actual
+Azalea build passed native bias parity and cached full physical energy/force
+parity (forces byte-identical; all 16 parameter files identical). Transferred
+seeds preserve all 100,757 frozen atoms exactly. The automatic geometry/pooled
+sidecar is active in Violet tmux `relay_qdel_sidecar_20261129`. It requires all
+24 workers before the 146-state checkpoints, retains the original frozen
+122-history baseline for the controlled comparison, and never silently omits
+a slow worker. A full latest-horizon refresh remains separate from this
+controlled comparison. All three initialization stress fits completed.
+The independent `relay_qdel_physical_postfit_20261129` session waits for accepted
+10/15 ps checkpoints, then produces complete physical-coordinate maps,
+chemical populations, actual-center histograms and overlap/support diagnostics.
+It preserves the active collector's source pins and fails explicitly on new
+grid overflow. The final 24-worker audit confirms finite printed temperatures
+and energies for every native engine and unchanged prepared/source hashes.
+The old hard progress PMF remains provisional; see the [coordinate/sampling
+diagnosis](NYL12_UPDATE_20261129.md#corrective-decision-separate-coordinate-artifacts-from-slow-sampling).
+
 **29 November update:** [results, exact horizons and next actions](NYL12_UPDATE_20261129.md).
 The original 57 histories reached 100 ps; remaining grid and new targeted
 histories continue within their authorized budgets. The all-122 pooled point
