@@ -2988,8 +2988,9 @@
       "sha256": "c3eeb4c4a7e8846913c2a82f082f295baf0f4694e90e7c9aa71ee598ff610cae"
     },
     {
-      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/postfit/run_20261129/status.json",
-      "sha256": "f2614c10b1aeb4efa55aeb553cd8edde5f05116d625f29a364d26e8955c07fe4"
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/postfit/checkpoint_status_20261129.json",
+      "sha256": "f2614c10b1aeb4efa55aeb553cd8edde5f05116d625f29a364d26e8955c07fe4",
+      "runtime_source_path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/postfit/run_20261129/status.json"
     },
     {
       "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/postfit/run_20261129/test_postfit.py",
@@ -3096,8 +3097,9 @@
       "sha256": "c61562eb6b9625b8e4e07b78d4f66a73611803828668dcdb656bac47d7903474"
     },
     {
-      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/geometry_latest.json",
-      "sha256": "449a591c6a03e4b826b59e1426dfd08d4097a4b8182523c945af7019bf8814bd"
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/checkpoint_geometry_20261129.json",
+      "sha256": "449a591c6a03e4b826b59e1426dfd08d4097a4b8182523c945af7019bf8814bd",
+      "runtime_source_path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/geometry_latest.json"
     },
     {
       "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/historical_projection_source.py",
@@ -3108,8 +3110,9 @@
       "sha256": "2528453a6502ea60efed663be4a59898d3264a96384f662d9b82cec95fc80d12"
     },
     {
-      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/monitor_status.json",
-      "sha256": "daec9a05f2b2c10f183af8f0e8e96497acbe3c4f319d25304c53d9923548ae42"
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/checkpoint_status_20261129.json",
+      "sha256": "daec9a05f2b2c10f183af8f0e8e96497acbe3c4f319d25304c53d9923548ae42",
+      "runtime_source_path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/monitor_status.json"
     },
     {
       "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/record_agent_action.py",
@@ -3207,5 +3210,10 @@
       "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_same_bias_hysteresis_20261129.png",
       "sha256": "12ad74d5fbb34a3621a81da09f41eb2bbd0032347c1e5fbfc23484032af7d8f3"
     }
+  ],
+  "live_runtime_outputs_ignored": [
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/postfit/run_20261129/status.json",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/geometry_latest.json",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/sampling/sidecar/run_20261129/monitor_status.json"
   ]
 }
