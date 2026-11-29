@@ -1,0 +1,491 @@
+{
+  "created_utc": "2026-11-29T14:58:52.876904+00:00",
+  "completed_crossovers": 2,
+  "pending": [
+    "2026112801_upstream_with_local_msa",
+    "2026112802_upstream_with_local_msa"
+  ],
+  "worker_failures": [],
+  "comparisons": [
+    {
+      "label": "lightning_with_server_msa",
+      "actual_seed": 2026112801,
+      "same_MSA_baseline_arm": "upstream_server",
+      "baseline_physical_pass": true,
+      "crossover_physical_pass": true,
+      "baseline_positive_phi_AB": 0,
+      "crossover_positive_phi_AB": 0,
+      "baseline_confidence": {
+        "confidence_score": 0.6927555203437805,
+        "ptm": 0.682831346988678,
+        "iptm": 0.6410220861434937,
+        "ligand_iptm": 0.5366969704627991,
+        "protein_iptm": 0.6529918313026428,
+        "complex_plddt": 0.7056888341903687,
+        "complex_iplddt": 0.6307286620140076,
+        "complex_pde": 3.3197672367095947,
+        "complex_ipde": 10.102068901062012
+      },
+      "crossover_confidence": {
+        "confidence_score": 0.6927257776260376,
+        "ptm": 0.6828763484954834,
+        "iptm": 0.6409348249435425,
+        "ligand_iptm": 0.5364804863929749,
+        "protein_iptm": 0.6529129147529602,
+        "complex_plddt": 0.7056734561920166,
+        "complex_iplddt": 0.6306955218315125,
+        "complex_pde": 3.3200531005859375,
+        "complex_ipde": 10.103007316589355
+      },
+      "confidence_deltas": {
+        "confidence_score": -2.9742717742919922e-05,
+        "ptm": 4.500150680541992e-05,
+        "iptm": -8.726119995117188e-05,
+        "ligand_iptm": -0.00021648406982421875,
+        "protein_iptm": -7.891654968261719e-05,
+        "complex_plddt": -1.537799835205078e-05,
+        "complex_iplddt": -3.314018249511719e-05,
+        "complex_pde": 0.00028586387634277344,
+        "complex_ipde": 0.00093841552734375
+      },
+      "max_absolute_confidence_scalar_delta": 0.00093841552734375,
+      "all48_max_absolute_geometry_deltas": {
+        "d1": 7.66611637672554e-05,
+        "d2": 5.852827698760166e-05,
+        "d3": 7.504909015665362e-05,
+        "a_bd": 0.0010981079159790852,
+        "herschlag_phi": 0.0019507929527549095
+      },
+      "sites": [
+        {
+          "site": "AE",
+          "native_protomer": [
+            "A",
+            "E"
+          ],
+          "native_ligand": "I",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.032239,
+          "crossover_protein_aligned_ipsae2": 0.032203,
+          "protein_aligned_ipsae2_delta": -3.599999999999437e-05,
+          "baseline_reverse_ipsae2": 0.0,
+          "crossover_reverse_ipsae2": 0.0,
+          "baseline_geometry": {
+            "d1_A": 2.560015959696345,
+            "d2_A": 2.6941867936726283,
+            "d3_A": 3.5015229916994692,
+            "BD_deg": 75.67999679472177,
+            "phi_deg": -100.89110652967055
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5600073135051775,
+            "d2_A": 2.694175473535456,
+            "d3_A": 3.5014911832103772,
+            "BD_deg": 75.68061395822515,
+            "phi_deg": -100.89153485154321
+          }
+        },
+        {
+          "site": "BF",
+          "native_protomer": [
+            "B",
+            "F"
+          ],
+          "native_ligand": "J",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.020345,
+          "crossover_protein_aligned_ipsae2": 0.020333,
+          "protein_aligned_ipsae2_delta": -1.1999999999998123e-05,
+          "baseline_reverse_ipsae2": 0.0,
+          "crossover_reverse_ipsae2": 0.0,
+          "baseline_geometry": {
+            "d1_A": 2.54054999466651,
+            "d2_A": 2.6889929532447647,
+            "d3_A": 3.468885983035476,
+            "BD_deg": 76.22397171350875,
+            "phi_deg": -99.33071676526845
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5405554168527784,
+            "d2_A": 2.689004227627766,
+            "d3_A": 3.4688728369024995,
+            "BD_deg": 76.22287360559277,
+            "phi_deg": -99.33107317116783
+          }
+        },
+        {
+          "site": "CG",
+          "native_protomer": [
+            "C",
+            "G"
+          ],
+          "native_ligand": "K",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.016928,
+          "crossover_protein_aligned_ipsae2": 0.01692,
+          "protein_aligned_ipsae2_delta": -7.999999999997592e-06,
+          "baseline_reverse_ipsae2": 0.0,
+          "crossover_reverse_ipsae2": 0.0,
+          "baseline_geometry": {
+            "d1_A": 2.561235083080036,
+            "d2_A": 2.654645714911878,
+            "d3_A": 3.5764712570633086,
+            "BD_deg": 75.87152211574664,
+            "phi_deg": -97.5191044669751
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5612435529250237,
+            "d2_A": 2.6546418534333394,
+            "d3_A": 3.5764505643025437,
+            "BD_deg": 75.87158720694495,
+            "phi_deg": -97.51949194164936
+          }
+        },
+        {
+          "site": "DH",
+          "native_protomer": [
+            "D",
+            "H"
+          ],
+          "native_ligand": "L",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.024966,
+          "crossover_protein_aligned_ipsae2": 0.024994,
+          "protein_aligned_ipsae2_delta": 2.8000000000000247e-05,
+          "baseline_reverse_ipsae2": 0.0,
+          "crossover_reverse_ipsae2": 0.0,
+          "baseline_geometry": {
+            "d1_A": 2.5474258200976125,
+            "d2_A": 2.8265896170827483,
+            "d3_A": 3.420910100558037,
+            "BD_deg": 71.8394697481234,
+            "phi_deg": -103.14481711051317
+          },
+          "crossover_geometry": {
+            "d1_A": 2.547434575057815,
+            "d2_A": 2.826582177648475,
+            "d3_A": 3.4209010887484017,
+            "BD_deg": 71.83946420083402,
+            "phi_deg": -103.14484836171948
+          }
+        }
+      ],
+      "baseline_score": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar/prepared_cases/WT_seed_2026112801_upstream_server/scoring/scores.json",
+      "crossover_score": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/scoring/WT_seed_2026112801_lightning_with_server_msa/scoring/scores.json"
+    },
+    {
+      "label": "lightning_with_server_msa",
+      "actual_seed": 2026112802,
+      "same_MSA_baseline_arm": "upstream_server",
+      "baseline_physical_pass": true,
+      "crossover_physical_pass": true,
+      "baseline_positive_phi_AB": 2,
+      "crossover_positive_phi_AB": 2,
+      "baseline_confidence": {
+        "confidence_score": 0.713303804397583,
+        "ptm": 0.728367030620575,
+        "iptm": 0.6908842921257019,
+        "ligand_iptm": 0.654474675655365,
+        "protein_iptm": 0.6960135102272034,
+        "complex_plddt": 0.7189086675643921,
+        "complex_iplddt": 0.651749849319458,
+        "complex_pde": 2.8868143558502197,
+        "complex_ipde": 8.825892448425293
+      },
+      "crossover_confidence": {
+        "confidence_score": 0.7132933139801025,
+        "ptm": 0.7283579707145691,
+        "iptm": 0.690755307674408,
+        "ligand_iptm": 0.6545550227165222,
+        "protein_iptm": 0.6958810687065125,
+        "complex_plddt": 0.718927800655365,
+        "complex_iplddt": 0.6517744660377502,
+        "complex_pde": 2.887070894241333,
+        "complex_ipde": 8.826909065246582
+      },
+      "confidence_deltas": {
+        "confidence_score": -1.049041748046875e-05,
+        "ptm": -9.059906005859375e-06,
+        "iptm": -0.0001289844512939453,
+        "ligand_iptm": 8.034706115722656e-05,
+        "protein_iptm": -0.00013244152069091797,
+        "complex_plddt": 1.913309097290039e-05,
+        "complex_iplddt": 2.4616718292236328e-05,
+        "complex_pde": 0.00025653839111328125,
+        "complex_ipde": 0.0010166168212890625
+      },
+      "max_absolute_confidence_scalar_delta": 0.0010166168212890625,
+      "all48_max_absolute_geometry_deltas": {
+        "d1": 9.91044027642829e-05,
+        "d2": 0.0001371048548932663,
+        "d3": 0.00014283472909681905,
+        "a_bd": 0.003096162686560433,
+        "herschlag_phi": 0.017687896081611143
+      },
+      "sites": [
+        {
+          "site": "AE",
+          "native_protomer": [
+            "A",
+            "E"
+          ],
+          "native_ligand": "I",
+          "baseline_tier": "B",
+          "crossover_tier": "B",
+          "baseline_assigned_amide": {
+            "ligand": "I",
+            "site": "AE",
+            "carbonyl_c": "C55",
+            "carbonyl_o": "O50",
+            "leaving_n": "N57",
+            "acyl_adjacent_c": "C63",
+            "r_c_o": 1.2018935019792711,
+            "r_c_n": 1.3198809192120322,
+            "r_c_adjacent": 1.487310016405457,
+            "amide_geometry_valid": true,
+            "d1": 2.551284989960942,
+            "d2": 2.6479188574614594,
+            "d3": 3.1697078293748153,
+            "a_bd": 86.19744354607914,
+            "herschlag_phi": 88.6296134290212,
+            "nterm_to_leaving_n": 3.955653592024963,
+            "og1_to_leaving_n": 2.899768193373393,
+            "cb_og1_carbonyl_angle": 124.5911043406772,
+            "asp272_to_leaving_n": 4.194732518790679,
+            "asp274_to_leaving_n": 7.23147783782817,
+            "asp_pair_min_oo": 4.374687580593614,
+            "tier": "B"
+          },
+          "crossover_assigned_amide": {
+            "ligand": "I",
+            "site": "AE",
+            "carbonyl_c": "C55",
+            "carbonyl_o": "O50",
+            "leaving_n": "N57",
+            "acyl_adjacent_c": "C63",
+            "r_c_o": 1.2018975703860941,
+            "r_c_n": 1.3198808425384465,
+            "r_c_adjacent": 1.4873067659699533,
+            "amide_geometry_valid": true,
+            "d1": 2.5512952677610645,
+            "d2": 2.647916679542617,
+            "d3": 3.1697003973404185,
+            "a_bd": 86.1979913156486,
+            "herschlag_phi": 88.6292539722071,
+            "nterm_to_leaving_n": 3.9556578528229664,
+            "og1_to_leaving_n": 2.899793026234803,
+            "cb_og1_carbonyl_angle": 124.58996072816088,
+            "asp272_to_leaving_n": 4.1947298022280295,
+            "asp274_to_leaving_n": 7.231469721501987,
+            "asp_pair_min_oo": 4.374687580593611,
+            "tier": "B"
+          },
+          "baseline_protein_aligned_ipsae2": 0.055181,
+          "crossover_protein_aligned_ipsae2": 0.055148,
+          "protein_aligned_ipsae2_delta": -3.299999999999831e-05,
+          "baseline_reverse_ipsae2": 0.012722,
+          "crossover_reverse_ipsae2": 0.012582,
+          "baseline_geometry": {
+            "d1_A": 2.551284989960942,
+            "d2_A": 2.6479188574614594,
+            "d3_A": 3.1697078293748153,
+            "BD_deg": 86.19744354607914,
+            "phi_deg": 88.6296134290212
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5512952677610645,
+            "d2_A": 2.647916679542617,
+            "d3_A": 3.1697003973404185,
+            "BD_deg": 86.1979913156486,
+            "phi_deg": 88.6292539722071
+          }
+        },
+        {
+          "site": "BF",
+          "native_protomer": [
+            "B",
+            "F"
+          ],
+          "native_ligand": "J",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.036935,
+          "crossover_protein_aligned_ipsae2": 0.03693,
+          "protein_aligned_ipsae2_delta": -5.0000000000050004e-06,
+          "baseline_reverse_ipsae2": 0.010762,
+          "crossover_reverse_ipsae2": 0.010696,
+          "baseline_geometry": {
+            "d1_A": 2.55951586939796,
+            "d2_A": 2.7014753913556206,
+            "d3_A": 3.18042723125369,
+            "BD_deg": 84.6696350091821,
+            "phi_deg": 89.33775073509547
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5595402220906784,
+            "d2_A": 2.7014682245586368,
+            "d3_A": 3.1803994285309503,
+            "BD_deg": 84.66986092777438,
+            "phi_deg": 89.33694467129433
+          }
+        },
+        {
+          "site": "CG",
+          "native_protomer": [
+            "C",
+            "G"
+          ],
+          "native_ligand": "K",
+          "baseline_tier": "B",
+          "crossover_tier": "B",
+          "baseline_assigned_amide": {
+            "ligand": "K",
+            "site": "CG",
+            "carbonyl_c": "C55",
+            "carbonyl_o": "O50",
+            "leaving_n": "N57",
+            "acyl_adjacent_c": "C63",
+            "r_c_o": 1.2017088350761187,
+            "r_c_n": 1.3187509525683758,
+            "r_c_adjacent": 1.4939677968416853,
+            "amide_geometry_valid": true,
+            "d1": 2.5525934464579363,
+            "d2": 2.6243264585032104,
+            "d3": 3.2360553162917345,
+            "a_bd": 86.07207725439378,
+            "herschlag_phi": 91.0459249676734,
+            "nterm_to_leaving_n": 3.947656841735361,
+            "og1_to_leaving_n": 2.852238903002343,
+            "cb_og1_carbonyl_angle": 122.60924508919389,
+            "asp272_to_leaving_n": 4.214755054175747,
+            "asp274_to_leaving_n": 7.186033992773761,
+            "asp_pair_min_oo": 4.393533304460091,
+            "tier": "B"
+          },
+          "crossover_assigned_amide": {
+            "ligand": "K",
+            "site": "CG",
+            "carbonyl_c": "C55",
+            "carbonyl_o": "O50",
+            "leaving_n": "N57",
+            "acyl_adjacent_c": "C63",
+            "r_c_o": 1.2017274940268277,
+            "r_c_n": 1.3187408362904376,
+            "r_c_adjacent": 1.4939575457488738,
+            "amide_geometry_valid": true,
+            "d1": 2.552611094761597,
+            "d2": 2.6243182439064068,
+            "d3": 3.2360500798504344,
+            "a_bd": 86.07208381551747,
+            "herschlag_phi": 91.04625801294415,
+            "nterm_to_leaving_n": 3.947656949267502,
+            "og1_to_leaving_n": 2.852243938340478,
+            "cb_og1_carbonyl_angle": 122.60907189358885,
+            "asp272_to_leaving_n": 4.214748210213749,
+            "asp274_to_leaving_n": 7.186001190571846,
+            "asp_pair_min_oo": 4.393542909372799,
+            "tier": "B"
+          },
+          "baseline_protein_aligned_ipsae2": 0.031715,
+          "crossover_protein_aligned_ipsae2": 0.031701,
+          "protein_aligned_ipsae2_delta": -1.4000000000000123e-05,
+          "baseline_reverse_ipsae2": 0.0,
+          "crossover_reverse_ipsae2": 0.0,
+          "baseline_geometry": {
+            "d1_A": 2.5525934464579363,
+            "d2_A": 2.6243264585032104,
+            "d3_A": 3.2360553162917345,
+            "BD_deg": 86.07207725439378,
+            "phi_deg": 91.0459249676734
+          },
+          "crossover_geometry": {
+            "d1_A": 2.552611094761597,
+            "d2_A": 2.6243182439064068,
+            "d3_A": 3.2360500798504344,
+            "BD_deg": 86.07208381551747,
+            "phi_deg": 91.04625801294415
+          }
+        },
+        {
+          "site": "DH",
+          "native_protomer": [
+            "D",
+            "H"
+          ],
+          "native_ligand": "L",
+          "baseline_tier": "unassigned",
+          "crossover_tier": "unassigned",
+          "baseline_assigned_amide": null,
+          "crossover_assigned_amide": null,
+          "baseline_protein_aligned_ipsae2": 0.045258,
+          "crossover_protein_aligned_ipsae2": 0.045271,
+          "protein_aligned_ipsae2_delta": 1.2999999999999123e-05,
+          "baseline_reverse_ipsae2": 0.010488,
+          "crossover_reverse_ipsae2": 0.010465,
+          "baseline_geometry": {
+            "d1_A": 2.5404060275672466,
+            "d2_A": 2.7108026761643855,
+            "d3_A": 3.206732234050732,
+            "BD_deg": 82.91044971439138,
+            "phi_deg": 89.25571289640364
+          },
+          "crossover_geometry": {
+            "d1_A": 2.5404147499374976,
+            "d2_A": 2.710810144071326,
+            "d3_A": 3.2067196390548394,
+            "BD_deg": 82.91086978521945,
+            "phi_deg": 89.25573853732827
+          }
+        }
+      ],
+      "baseline_score": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/ipsae2_sidecar/prepared_cases/WT_seed_2026112802_upstream_server/scoring/scores.json",
+      "crossover_score": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/scoring/WT_seed_2026112802_lightning_with_server_msa/scoring/scores.json"
+    }
+  ],
+  "native_artifact_hashes_reverified": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/WT_model_0.cif": "c07ee9c4ee7d9d6b2a070ab98ffd23713aa8853c71f608d6ca71eb054c59ff9c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/confidence_WT_model_0.json": "d97a8e36077e7d23fe3ca6048aa941ec3b563c8a6a9cad39356d888a9733b489",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/pae_WT_model_0.npz": "3fe7500b9cd2cbf15df90a5a7ef5e5cc070dcb28cacc61d193192124f9fea922",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/plddt_WT_model_0.npz": "2d8b7040282434b278e7471501a537085b15302c52460096c041f11698744b34",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/runs/boltz_results_WT/processed/structures/WT.npz": "e65c1c60b695e092cdb9a03aae13b2e1d24917b46f5c00ddd065ff5e7e1a5d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/assessment.json": "80d917db40547b4601c0ae9c54aa505a4af7573597c8e3ea1763f0c977ba2aec",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112801/lightning_with_server_msa/native_prediction.json": "2cdce7587debe7ad64ccea1bef36467cb9d5b083402063d62caca31b2af46c0c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/runs/boltz_results_WT/predictions/WT/WT_model_0.cif": "14c6eba9d63787e56a58183f463f2261c02eef6e34e1bcbd972bfe111e4b9ecd",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/runs/boltz_results_WT/predictions/WT/confidence_WT_model_0.json": "31e6a6bf22605d502e80d2ee8098923ecae9b60c5aaad9c3fce1149d3bd58906",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/runs/boltz_results_WT/predictions/WT/pae_WT_model_0.npz": "37fb0735e93cbf9800dd36af86256c34b79af5bce321f945b44231ee66a671ef",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/runs/boltz_results_WT/predictions/WT/plddt_WT_model_0.npz": "0c483b13e20fdf50880b13065bc8703f3fa036df461439ccbb975edfb067f951",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/runs/boltz_results_WT/processed/structures/WT.npz": "e65c1c60b695e092cdb9a03aae13b2e1d24917b46f5c00ddd065ff5e7e1a5d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/assessment.json": "d8be2b572ee68018c7f5bde751264c9c643796f7aef668bbf8ea11f1a5f04716",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112801/upstream_server/native_prediction.json": "dbf28d5736fb67fa8481051b3e7f670200549a3c19a6158d42cb8e00e133676c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/WT_model_0.cif": "0faecae081d490bd480d561e8f97c4c31506e2bd42d3f05ebebc9514eecb66bf",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/confidence_WT_model_0.json": "21a7aa8fe59ee67075306001cf049c6e3e54751399353d2c78acfec8c051ba19",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/pae_WT_model_0.npz": "1cf257f70b096ec73ae69da026e0b0eaa6dd8a3f3981715947fa1923cf35e229",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/runs/boltz_results_WT/predictions/WT/plddt_WT_model_0.npz": "4eaa6480a35b15698985d11a6d69a1e345ecef0eaafabc528283847c6b0f60c6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/runs/boltz_results_WT/processed/structures/WT.npz": "e65c1c60b695e092cdb9a03aae13b2e1d24917b46f5c00ddd065ff5e7e1a5d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/assessment.json": "7a56ed88d741e7281a6b61bba2e5d0a83b4e0896c8ed8a517796dfac121c929e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129/wt_msa_crossover/cases/WT/actual_seed_2026112802/lightning_with_server_msa/native_prediction.json": "8afc5d79626c0dd001e96f2eda19c7204ae4018cc641120d78ee38e5cb0ad977",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/runs/boltz_results_WT/predictions/WT/WT_model_0.cif": "1ca6f9ace8b7b9261081218e92cdf95ce6b3de8e8a2d89efc95c13ad20436741",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/runs/boltz_results_WT/predictions/WT/confidence_WT_model_0.json": "afc55b28b80eb83442ffae4ff979cd9064014dd56db582ae206fd56901eb1cb2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/runs/boltz_results_WT/predictions/WT/pae_WT_model_0.npz": "f9eeadf16eaf4b8d7a0de253319c9c43cafabfc3e0f1279860b114566ce59cf1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/runs/boltz_results_WT/predictions/WT/plddt_WT_model_0.npz": "a7da4a80722d6301fe86390746105ab7fc7d5ba2059a2919d6f7725640a68af0",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/runs/boltz_results_WT/processed/structures/WT.npz": "e65c1c60b695e092cdb9a03aae13b2e1d24917b46f5c00ddd065ff5e7e1a5d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/assessment.json": "5d6ce94a0d81e40cb3ff2ec377c46e0fd189819e72fb4540a09c8bd22bcef1c1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/primary_comparison/cases/WT/actual_seed_2026112802/upstream_server/native_prediction.json": "cfb9e4f79db5625ea5aa8f2ff93b43c77b4d7acef6b13fcec85babe048380187"
+  },
+  "interpretation": "With identical saved server MSAs, Lightning inference appears comparable to upstream for these two WT seeds. This implicates the native MSA workflow as the likely major source of the original difference; no coordinate identity or powered equivalence is claimed. Native LOCAL workflow remains unqualified pending pairing diagnosis.",
+  "limitation": "WT only, two seeds; four correlated sites are not independent replicates. No activity cutoff or validation."
+}

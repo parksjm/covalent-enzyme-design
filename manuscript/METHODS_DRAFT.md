@@ -1,5 +1,29 @@
 # Methods — working draft
 
+## Complete supplemental pool and matched predictor audit — 29 November 2026
+
+The updated relay MBAR analysis includes 122 distinct histories: 57 original,
+33 reactant-grid, four earlier paired-start, six mixing, six reactant-boundary,
+12 attack-tail and four delivery histories. Accepted horizons are retained
+per history (main 100 ps; supplemental 15–30 ps), with one fixed initial 5 ps
+production discard. The resulting 135,200 observations use the unchanged native
+two-CV bias, physical Hamiltonian, bins/projection and fixed E–S reference.
+Intervals from 200 within-history, 5 ps block-bootstrap refits are computed
+separately; older intervals are not transferred to the new point estimate.
+The 2,704-frame inspection movie draws two frames per retained accepted 5 ps block
+from the same frozen selection; it is not continuous reactive dynamics.
+
+All 12 predictions in the two-workflow qualification were assessed before
+relaxation. Native chemical/stereochemical/assembly checks, all 576 amide/site
+possibilities, positive-phi assignments, native confidence and correctly
+directed physical-protomer ipSAE2 were retained separately. The paired-MSA
+depth discrepancy prompted four WT-only runtime×saved-MSA crossover controls
+with the same two seeds, GPUs, weights and numerical settings. Each native
+prediction was also exported using the validated reversible canonical mapping;
+full-precision geometry equality and separate PDB-rounding audits were required.
+Full sampling, mapping and comparison details are in the
+[29 November checkpoint](../docs/NYL12_UPDATE_20261129.md).
+
 ## Inference implementation and MSA-provider qualification — 28 November 2026
 
 Installation metadata revealed that the earlier Pixi executable reporting

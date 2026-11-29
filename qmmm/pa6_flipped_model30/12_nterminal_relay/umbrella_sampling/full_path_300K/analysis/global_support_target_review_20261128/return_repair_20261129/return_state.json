@@ -1,0 +1,32 @@
+{
+  "remote_controller": {
+    "command": [
+      "/usr/bin/bash",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/run_four_cpu.sh"
+    ],
+    "cwd": "/data/jpc/covalent-enzyme-design",
+    "ended_utc": null,
+    "env_overrides": {
+      "CUDA_VISIBLE_DEVICES": "",
+      "GERANIUM_DELIVERY_SUPPORT_RELEASE_APPROVED": "PI_20261128_targeted_sampling",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/source/src"
+    },
+    "exit_status": null,
+    "input_sha256": {
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/prepared.json": "de2ae3b2c410e68243d246eab7fc8699f32a20c7735d484d60d5c4c8759b637c",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/run_four_cpu.sh": "f4047291bc68b729a437a9082e2a9cc27eae9f6ce8dc51c7a18074675fe08e73"
+    },
+    "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/controller_job/job.log",
+    "session_name": "nyl12_delivery_support4_20261128",
+    "started_utc": "2026-11-29T00:04:45.698634Z"
+  },
+  "returned_stages": 24,
+  "new_stages": [],
+  "poll_seconds": 300,
+  "publication_policy": "Native completed-stage payload first; analysis_acceptance marker last after CSV/process checks",
+  "MBAR": "Existing pooled122 point/CI monitors own PMF analysis; return does not claim scientific convergence"
+}

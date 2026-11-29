@@ -1,0 +1,123 @@
+{
+  "figure_identity": "relay_pmf_all_supplemental_20261129",
+  "independent_histories": 122,
+  "retained_frames": 135200,
+  "maximum_kcal_mol": 26.671827151824246,
+  "maximum_s": 0.6875,
+  "reference_s": 0.0125,
+  "support": [
+    {
+      "requested_s": 0.16,
+      "bin_center": 0.16249999999999998,
+      "pmf_kcal_mol": 1.220339098038975,
+      "weight_ess": 1130.6583647931182,
+      "raw_frames": 7728,
+      "maximum_frame_weight_fraction": 0.0029276710317829076
+    },
+    {
+      "requested_s": 0.26,
+      "bin_center": 0.2625,
+      "pmf_kcal_mol": 2.468641336598171,
+      "weight_ess": 258.7033065811113,
+      "raw_frames": 2329,
+      "maximum_frame_weight_fraction": 0.011029806589135382
+    },
+    {
+      "requested_s": 0.5375,
+      "bin_center": 0.5375000000000001,
+      "pmf_kcal_mol": 23.569891518074343,
+      "weight_ess": 112.3871739603161,
+      "raw_frames": 990,
+      "maximum_frame_weight_fraction": 0.07980453107704287
+    },
+    {
+      "requested_s": 0.6875,
+      "bin_center": 0.6875,
+      "pmf_kcal_mol": 26.671827151824246,
+      "weight_ess": 594.6034074333948,
+      "raw_frames": 1826,
+      "maximum_frame_weight_fraction": 0.020763488284843413
+    },
+    {
+      "requested_s": 0.76,
+      "bin_center": 0.7625,
+      "pmf_kcal_mol": 19.55797193068638,
+      "weight_ess": 3.36072255624308,
+      "raw_frames": 1531,
+      "maximum_frame_weight_fraction": 0.5314922746202212
+    }
+  ],
+  "groups": {
+    "main57": {
+      "histories": 57,
+      "production_ps": 5700,
+      "retained_ps": 5415,
+      "horizon_counts": {
+        "100": 57
+      }
+    },
+    "old_targets4": {
+      "histories": 4,
+      "production_ps": 120,
+      "retained_ps": 100,
+      "horizon_counts": {
+        "30": 4
+      }
+    },
+    "activation_grid33": {
+      "histories": 33,
+      "production_ps": 945,
+      "retained_ps": 780,
+      "horizon_counts": {
+        "30": 24,
+        "25": 9
+      }
+    },
+    "geranium_mixing6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "reactant_boundary6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "attack_tail": {
+      "histories": 12,
+      "production_ps": 185,
+      "retained_ps": 125,
+      "horizon_counts": {
+        "15": 11,
+        "20": 1
+      }
+    },
+    "delivery_support_extension": {
+      "histories": 4,
+      "production_ps": 60,
+      "retained_ps": 40,
+      "horizon_counts": {
+        "15": 4
+      }
+    }
+  },
+  "sampling_converged": false,
+  "conditional_ci_current": false,
+  "uncertainty": "Pending for this exact frozen pool; point figure has no CI",
+  "origin_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/relay_pmf_all_supplemental_20261129.png": "9365f1f761d2813bc586a39ccd6cd00437f5c6c85b31d90bf50902df9c2f7222",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/relay_pmf_all_supplemental_20261129.pdf": "38a9321ad40079f417ce465c3e34d6ed9ff3dea9192f23134908adeee38c2d40",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/summary.json": "d1f2541e1b7d90d6879acf7256f541f93bd3d998dbdcf06c03d1b9b126127e68",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/selection.json": "dd1b5126fd997d97141e0a298c010398b1d7745c8ab7cfde02c81eb93093fb11",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/analysis_request.json": "c4dbf879177f39ae19a4292d67cb6052f9de84d9c00741d1ee5c31e2bf46ed02",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/sources.json": "631ef0364cae45311df0dcfceb052db9fd39430d82caf786e050c2ad3432ae0f"
+  },
+  "ci_status": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/refresh_20261129/ci_complete_package_job/status.json",
+  "protocol": "Unchanged native two-CV cross biases, global pooled MBAR, 5ps production discard per independent history, fixed projection/bin/reference, no smoothing"
+}

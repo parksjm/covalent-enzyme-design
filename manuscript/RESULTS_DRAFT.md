@@ -1,3 +1,27 @@
+## Complete pooled relay profile and predictor qualification — 29 November
+
+With all 122 histories, the projected PMF maximum is 26.672 kcal/mol at s=0.6875
+relative to the fixed s=0.0125 reference (135,200 post-discard observations).
+Weight ESS at s=0.2625 increased to 259, while late-delivery bins s=0.7625 and
+0.8125 remain dominated by few configurations (ESS 3.36 and 2.14; largest-frame
+weights 53.15% and 68.20%). The new delivery histories mostly sample downstream
+(median s=0.893–0.909), so additional time with their current centers cannot be
+assumed to repair the missing delivery-coordinate support. Exact-dataset
+bootstrap intervals are in progress; equilibrium and a converged barrier are
+not established. The complete movie contains 2,704 snapshots from all 122 histories.
+
+Both predictor workflows completed six of six physically valid models. No
+native Tier A site was found. WT seed 2026112802 has two Tier B sites with
+standard/server and four with Lightning/local; the remaining WT seed and both
+designs 03/07 have no assigned Tier A/B sites. Design ipSAE2 is consistently
+lower with Lightning/local, whereas WT depends on seed. Native local MSAs
+contain only paired query rows, in contrast to thousands in server MSAs;
+this confounds inference-code and MSA effects. Four WT cached-MSA crossover
+controls are therefore running. Lightning is not yet qualified as a complete
+replacement for standard/server; no design activity ranking follows. PA6
+pLDDT alone is not a rejection criterion. See the
+[full tables, source records and support interpretation](../docs/NYL12_UPDATE_20261129.md).
+
 ## Predictor confidence limits PA6 pose interpretation — 28 November
 
 The historical six-model Lightning-fork/local-MSA cohort had atom-weighted

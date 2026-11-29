@@ -172,6 +172,8 @@ planning_destination="$destination/docs"
 if [[ $dry_run -eq 0 ]]; then mkdir -p "$planning_destination"; fi
 rsync "${rsync_args[@]}" \
     --include='MASTER_PLAN_NYL12_COVALENT_REDESIGN.md' \
+    --include='NYL12_THROUGH_NOV30.md' --include='NYL12_UPDATE_20261129.md' \
+    --include='BOLTZ_LIGHTNING_QUALIFICATION_20261128.md' \
     --include='NYL12_MECHANISM_ROADMAP.md' \
     --include='VMD_MOVIE_CONVENTIONS.md' \
     --include='PRESENTATION_AND_FIGURE_STYLE.md' \
@@ -1322,3 +1324,30 @@ for supplemental_relative in qmmm/pa6_flipped_model30/12_nterminal_relay/umbrell
         echo "Supplemental publication pending: $supplemental_relative"
     fi
 done
+
+# Matched predictor-quality controls: complete immutable canonical models.
+quality_review_relative=design/nyl12_relay_ts_ensemble_20261126/broader_pilot/boltz_lightning_quality_20261128/review_20261129
+quality_review_source="/data/jpc/covalent-enzyme-design/$quality_review_relative"
+quality_review_destination="$destination/$quality_review_relative"
+if ssh "$remote" test -f "$quality_review_source/canonical_models/MANIFEST.sha256"; then
+    if [[ $dry_run -eq 0 ]]; then mkdir -p "$quality_review_destination/canonical_models"; fi
+    rsync "${relay_current_rsync_args[@]}" \
+        "$remote:$quality_review_source/canonical_models/" "$quality_review_destination/canonical_models/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$quality_review_destination/canonical_models" && "${checksum[@]}" MANIFEST.sha256)
+        echo "Matched Boltz/Lightning canonical controls: $quality_review_destination/canonical_models/README.md"
+    fi
+    rsync "${relay_current_rsync_args[@]}" --exclude='*/' \
+        --include='comparison.md' --include='models.csv' --include='sites.csv' \
+        --include='models.json' --include='sites.json' --include='summary.json' \
+        --include='geometry_failures.json' --include='native_protocol_audit.json' \
+        --exclude='*' "$remote:$quality_review_source/" "$quality_review_destination/"
+    if ssh "$remote" test -d "$quality_review_source/wt_msa_crossover"; then
+        if [[ $dry_run -eq 0 ]]; then mkdir -p "$quality_review_destination/wt_msa_crossover"; fi
+        rsync "${relay_current_rsync_args[@]}" --exclude='*/' \
+            --include='partial_review.md' --include='partial_review.json' \
+            --include='final_review.md' --include='final_review.json' --exclude='*' \
+            "$remote:$quality_review_source/wt_msa_crossover/" "$quality_review_destination/wt_msa_crossover/"
+    fi
+fi
+# End matched predictor-quality controls.

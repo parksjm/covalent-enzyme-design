@@ -1,0 +1,3 @@
+# Canonical primary controls
+
+Twelve original matched controls, independently exported with the established four-L4 converter. Use canonical_precursor.cif for full-precision biological numbering (alpha1–232, beta233–328), canonical_precursor.pdb for inspection, or canonical_mature_local.pdb for beta1–96. All four PA6 copies retain parameter-compatible source-MOL2 atom names. mapping_and_acceptance.json provides native→canonical→modular identities, coordinate and all48 metric checks. canonical_precursor.cif preserves native coordinate precision; PDB rounding is separately audited. Native positive-phi assignments remain unchanged. No Amber engine, topology or protonation assignment was run.

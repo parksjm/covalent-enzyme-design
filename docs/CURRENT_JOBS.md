@@ -1,5 +1,17 @@
 # Current jobs and tests
 
+**29 November update:** [results, exact horizons and next actions](NYL12_UPDATE_20261129.md).
+The original 57 histories reached 100 ps; remaining grid and new targeted
+histories continue within their authorized budgets. The all-122 pooled point
+estimate and 2,704-frame movie are published. Exact-source 200-refit conditional
+bootstrap is active in `relay_complete122_ci_retry_20261129`, with automatic
+plot publication in `relay_complete122_ci_publication_20261129`.
+The repaired delivery return is active in `relay_delivery_return_repair_20261129`.
+Primary predictor workers/collector/ipSAE2 are complete (12/12 physically valid).
+Four WT cached-MSA crossovers run in `wt_crossover_2801_attempt02` and
+`wt_crossover_2802_attempt02`; the first two Lightning/server cases completed,
+and the two standard/local cases continue. No US worker was stopped for this work.
+
 **Predictor qualification update — 28 November 2026, 23:03 EST:** two fixed-seed
 queues and an automatic collector launched on Violet for the new 12-model
 standard upstream Boltz/server versus dedicated LightningBoltz/local comparison.

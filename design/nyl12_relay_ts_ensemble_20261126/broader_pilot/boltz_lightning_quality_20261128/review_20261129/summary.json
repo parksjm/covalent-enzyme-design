@@ -1,0 +1,112 @@
+{
+  "models": 12,
+  "sites": 48,
+  "amide_site_pairs": 576,
+  "arms": {
+    "upstream_server": {
+      "models": 6,
+      "physical_passes": 6,
+      "tier_A": 0,
+      "tier_B": 2,
+      "mean_prediction_wall_seconds": 535.8158700325293,
+      "protein_aligned_protomer_ipsae2_range": [
+        0.01462,
+        0.055181
+      ]
+    },
+    "lightning_local": {
+      "models": 6,
+      "physical_passes": 6,
+      "tier_A": 0,
+      "tier_B": 4,
+      "mean_prediction_wall_seconds": 499.66413952231716,
+      "protein_aligned_protomer_ipsae2_range": [
+        0.011726,
+        0.032022
+      ]
+    }
+  },
+  "native_artifact_hashes_reverified": true,
+  "msa": {
+    "server": {
+      "WT": {
+        "msa_rows": [
+          11577,
+          12970
+        ],
+        "paired_rows": [
+          8192,
+          8192
+        ],
+        "shared_pair_keys_count": 8192
+      },
+      "relay_prot101_03": {
+        "msa_rows": [
+          10345,
+          11304
+        ],
+        "paired_rows": [
+          8192,
+          8192
+        ],
+        "shared_pair_keys_count": 8192
+      },
+      "relay_prot101_07": {
+        "msa_rows": [
+          10617,
+          14401
+        ],
+        "paired_rows": [
+          8192,
+          8192
+        ],
+        "shared_pair_keys_count": 8192
+      }
+    },
+    "local": {
+      "WT": {
+        "msa_rows": [
+          3120,
+          4913
+        ],
+        "paired_rows": [
+          1,
+          1
+        ],
+        "shared_pair_keys_count": 1
+      },
+      "relay_prot101_03": {
+        "msa_rows": [
+          2045,
+          2912
+        ],
+        "paired_rows": [
+          1,
+          1
+        ],
+        "shared_pair_keys_count": 1
+      },
+      "relay_prot101_07": {
+        "msa_rows": [
+          2485,
+          5610
+        ],
+        "paired_rows": [
+          1,
+          1
+        ],
+        "shared_pair_keys_count": 1
+      }
+    }
+  },
+  "local_MSA_batch_wall_seconds": 178.33985570794903,
+  "server_MSA_timing": "Native timings list empty; inspect retained request/process logs, do not impute zero.",
+  "recommendation": "Lightning usable for bounded native structural screening under this exact qualified protocol. Two seeds do not establish pose reproducibility or noninferiority. Neither design has positive-phi Tier A/B; no design activity ranking justified. Independent identical-MSA crossover needed for causal attribution.",
+  "limitations": [
+    "No experimental bound PA6 reference or activity validation",
+    "Four subunits are correlated copies, not independent replicates",
+    "Runtime and MSA provider differ together; 43 transitive package differences retained",
+    "PA6 pLDDT and whole-ligand ipSAE2 diagnostic only; no adopted Nyl12 cutoff",
+    "No Amber; native chemical validity is separate from geometry/force/sampling convergence"
+  ]
+}

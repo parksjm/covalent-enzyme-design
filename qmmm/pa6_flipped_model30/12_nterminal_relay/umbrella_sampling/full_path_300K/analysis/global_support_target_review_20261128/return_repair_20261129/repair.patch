@@ -1,0 +1,76 @@
+--- failed_attempt/return_accepted.py
++++ return_repair_20261129/return_accepted.py
+@@ -12,7 +12,7 @@
+ ROOT = Path("/data/jpc/covalent-enzyme-design")
+ BASE = (
+     ROOT
+-    / "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/attack_tail_extension"
++    / "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128"
+ )
+ WORK = Path(__file__).resolve().parent
+ SSH = [
+@@ -27,7 +27,7 @@
+ REMOTE = r"""
+ from pathlib import Path
+ import json
+-b=Path('/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128')
++b=Path(__NATIVE_BASE__)
+ cfg=json.loads((b/'prepared.json').read_text());stages=[];live=[]
+ for row in cfg['windows']:
+  folder=b/row['label']
+@@ -48,8 +48,8 @@
+  for f in directory.glob('*'):
+   if f.is_file() and not f.is_symlink():live.append(str(f.relative_to(b)))
+ controller=json.loads((b/'controller_job/status.json').read_text())
+-print(json.dumps({'stages':stages,'live':live,'controller':controller}))
+-"""
++print(json.dumps({'source_root':str(b),'stages':stages,'live':live,'controller':controller}))
++""".replace("__NATIVE_BASE__", repr(str(BASE)))
+ 
+ 
+ def journal(phase: str, action: str, result: str = "") -> None:
+@@ -68,7 +68,7 @@
+         "--permission-mode",
+         "escalated",
+         "--reason",
+-        "Return accepted boundary stages for frozen10/15ps analysis",
++        "Return accepted delivery stages for complete pooled relay analysis",
+         "--rollback",
+         "Do not delete remote originals; local accepted outputs retain source receipts",
+     ]
+@@ -113,6 +113,8 @@
+         capture_output=True,
+     )
+     inventory = json.loads(remote.stdout)
++    if inventory["source_root"] != str(BASE):
++        raise ValueError("Remote and local delivery roots differ")
+     transferred = []
+     for row in inventory["stages"]:
+         marker = BASE / row["marker"]
+@@ -137,7 +139,7 @@
+         "new_stages": transferred,
+         "poll_seconds": 300,
+         "publication_policy": "Native completed-stage payload first; analysis_acceptance marker last after CSV/process checks",
+-        "MBAR": "Separate frozen boundary_mbar_queue owns10/15ps analysis; return does not claim scientific convergence",
++        "MBAR": "Existing pooled122 point/CI monitors own PMF analysis; return does not claim scientific convergence",
+     }
+     temp = WORK / "return_state.tmp"
+     temp.write_text(json.dumps(status, indent=2) + "\n")
+@@ -155,7 +157,7 @@
+     exit_status = inventory["controller"]["exit_status"]
+     if exit_status is not None and exit_status != 0:
+         raise RuntimeError(
+-            f"Boundary controller failed: {exit_status}; native artifacts retained"
++            f"Delivery controller failed: {exit_status}; native artifacts retained"
+         )
+     return exit_status == 0
+ 
+@@ -171,7 +173,7 @@
+     except Exception as error:
+         journal(
+             "outcome",
+-            "Boundary return collector failed; no native jobs stopped",
++            "Delivery return collector failed; no native jobs stopped",
+             repr(error),
+         )
+         raise

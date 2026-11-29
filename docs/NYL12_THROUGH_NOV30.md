@@ -4,6 +4,18 @@
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
 
+**29 November checkpoint:** [current results and next actions](NYL12_UPDATE_20261129.md).
+The updated relay pool includes all 122 histories and 135,200 retained observations;
+projected maximum 26.672 kcal/mol, with matching bootstrap intervals being calculated.
+Support at s=0.2625 improved to weight ESS 259; late delivery at s=0.7625/0.8125
+remains at ESS 3.36/2.14. A complete 2,704-frame movie is verified and published.
+The failed delivery-data return monitor was repaired without changing MD.
+All 12 primary standard/server versus Lightning/local models are physically
+valid. WT seed 2802 gives two versus four Tier B sites; all other models give zero;
+none has Tier A. Lightning/local is not yet a fully qualified replacement:
+design ipSAE2 is lower and paired local MSA rows are query-only. Four cached-MSA
+WT crossovers run in tmux; canonical inspection exports and tables are available.
+
 **Predictor quality qualification — 28 November:** the PI requires a genuine
 standard upstream Boltz/ColabFold-server baseline versus dedicated
 LightningBoltz/local-MSA predictions. The older Pixi fork/custom precursor-MSA

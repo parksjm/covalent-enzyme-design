@@ -1,0 +1,3 @@
+# WT-only saved-MSA crossover
+
+Four predictions: Lightning cf37 with saved server MSAs and official PyPI Boltz 2.2.1 with saved local MSAs, seeds 2026112801/02 on original GPUs 0/1. Native source helpers copied; only scoring contract accepted labels extended. No search flags, new requests, environments or Amber. Exact commands in config.json; original primary baselines unchanged. Each queue runs two predictions sequentially and automatically performs native physical/positive-phi assessment and qualified ipSAE2 with fresh mapping. Process and scientific acceptance remain separate. Expected prediction runtime about 18 minutes per two-case GPU queue plus CPU scoring.

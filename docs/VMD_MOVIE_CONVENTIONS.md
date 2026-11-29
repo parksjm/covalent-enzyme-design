@@ -34,6 +34,12 @@ Reject ambiguous maps. Never insert virtual QM/MM link caps as physical atoms.
   edges symmetrically, once, in VMD memory. Do not infer arbitrary carbon bonds
   from close contacts or restore intentionally removed reactive C–N/C–O/N–H/O–H.
 - Use a connected static selection, avoiding gaps from split representations.
+  Older Amber readers can report element `X` despite a valid topology. Export
+  an atom-order-verified element vector from the topology's physical atomic
+  numbers and set these elements explicitly in VMD memory before styling.
+  Reject missing identities or a vector-length mismatch; do not guess from
+  atom names or fall back to a default Lines representation. Native files
+  remain unchanged.
   Substrate **all carbons, including QM carbons, are orange**. Protein carbons
   remain cyan; H white, N blue, O red. Apply the same colors to dynamic bonds.
   Carbon ends of substrate C–H/C–N/C–O bonds are orange; other ends retain their

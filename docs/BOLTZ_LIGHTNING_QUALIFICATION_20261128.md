@@ -2,6 +2,17 @@
 
 ## Question and current conclusion
 
+**29 November results:** all 12 primary predictions and ipSAE2 scores finished,
+with six of six physically valid models per workflow. There are no Tier A
+sites. WT seed 2026112802 yields two versus four Tier B sites (standard/server versus
+Lightning/local); all other models yield none. Design ipSAE2 is lower with
+Lightning/local, and local paired MSAs contain only the query row. The complete
+local workflow is therefore not yet a qualified replacement. Two completed
+Lightning/server-MSA WT crossovers closely reproduce standard/server confidence
+and site counts, supporting inference comparability with identical MSAs;
+the two reverse crossovers continue. See the
+[29 November checkpoint](NYL12_UPDATE_20261129.md) for tables and limitations.
+
 Can LightningBoltz with local MSAs replace standard upstream Boltz with
 ColabFold-server MSAs for the Nyl12/PA6 design screen? **Not established yet.**
 The existing six-model comparison is neither a standard/server baseline nor a

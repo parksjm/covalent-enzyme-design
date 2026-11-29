@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-29T14:47:11.423229+00:00",
+  "cause": "Local rsync BASE referred to attack-tail branch while remote inventory read delivery branch; original rsync failed23",
+  "fix": "One BASE supplies remote inventory and both rsync roots; reject remote-root mismatch before transport",
+  "native_scientific_inputs_changed": false,
+  "original_failure_preserved": true,
+  "tests": {
+    "passed": 10,
+    "production_coverage_percent": 94,
+    "ruff": "passed"
+  },
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/return_accepted.py": "efc8b23dc79d4aa786e8a7a0b2edee1e46fd0ed93c203ed823944c016d335ebf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/return_job/status.json": "f2f1b6f96e07f8af84cfa41ef224471ba3902959ebefabeab53ea45b3e64445b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/return_repair_20261129/return_accepted.py": "a296798c7d249c27df49428010f1a120deec56ac25b4d88c97eaae6df0ed9281",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/return_repair_20261129/test_return_accepted.py": "76c43530b6e7c3887b8934f3cc82f49b1b886643e7790ead5c2f97069c13cc6e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/return_repair_20261129/repair.patch": "67a4493e49d2f4afd50b5955710dc75578f731deb469707a889889aa3f6e3b3b"
+  }
+}

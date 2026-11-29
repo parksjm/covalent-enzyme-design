@@ -1,0 +1,117 @@
+{
+  "accepted": true,
+  "viewer": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/vmd_progress/current/view_path.vmd",
+  "verified_viewer": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/vmd_progress/verified_all122_20261129_001/view_path.vmd",
+  "frames": 2704,
+  "histories": 122,
+  "prior_alias_targets": {
+    "current": "verified_80ps_57windows_001",
+    "latest_verified": "verified_80ps_57windows_001"
+  },
+  "manifest_sha256": "763b37c2003ca3d27630c1cc53318fc6d1bdd0ca27ad2750f3a4b64501b172b4",
+  "checksum_file_sha256": "81a2a479d0321c4704b446cdb527c747c7084cc44827c057647248b823ee4aad",
+  "headless_VMD": {
+    "host": "geranium",
+    "binary": "/usr/local/bin/vmd",
+    "complete_scene_loaded": true,
+    "frames": 2704,
+    "atoms": 19967,
+    "graphical_image_rendered": false,
+    "log_sha256": "3222109e6f6c3fdc04550f6e5428dcf60c726f87517d6c345d2f180503ad8038"
+  },
+  "native_export_process_status": {
+    "azalea": {
+      "command": [
+        "/usr/bin/nice",
+        "-n",
+        "19",
+        "/usr/bin/ionice",
+        "-c",
+        "3",
+        "/data/jpc/code/ambertools26/venv/bin/python",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/export_host.py",
+        "--host",
+        "azalea"
+      ],
+      "cwd": "/data/jpc/covalent-enzyme-design",
+      "ended_utc": "2026-11-29T14:47:49.426173Z",
+      "env_overrides": {
+        "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_snapshot/src"
+      },
+      "exit_status": 0,
+      "input_sha256": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/plan.json": "5b8f1afff47dc57e842df2c4426ee2bd887be2d06b49ca186118c6f30b14fd90",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_manifest.json": "4554935cdd5de19175eb1bd738a64668d032b9721a029e473a5f9600d524046a"
+      },
+      "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/job_azalea/job.log",
+      "session_name": "relay_all_movie_azalea_20261129",
+      "started_utc": "2026-11-29T14:45:55.221322Z"
+    },
+    "violet": {
+      "command": [
+        "/usr/bin/nice",
+        "-n",
+        "19",
+        "/usr/bin/ionice",
+        "-c",
+        "3",
+        "/data/jpc/code/ambertools26/venv/bin/python",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/export_host.py",
+        "--host",
+        "violet"
+      ],
+      "cwd": "/data/jpc/covalent-enzyme-design",
+      "ended_utc": "2026-11-29T14:46:25.075883Z",
+      "env_overrides": {
+        "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_snapshot/src"
+      },
+      "exit_status": 0,
+      "input_sha256": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/plan.json": "5b8f1afff47dc57e842df2c4426ee2bd887be2d06b49ca186118c6f30b14fd90",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_manifest.json": "4554935cdd5de19175eb1bd738a64668d032b9721a029e473a5f9600d524046a"
+      },
+      "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/job_violet/job.log",
+      "session_name": "relay_all_movie_violet_20261129",
+      "started_utc": "2026-11-29T14:45:55.304034Z"
+    },
+    "geranium": {
+      "command": [
+        "/usr/bin/nice",
+        "-n",
+        "19",
+        "/usr/bin/ionice",
+        "-c",
+        "3",
+        "/data/jpc/code/ambertools26/venv/bin/python",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/export_host.py",
+        "--host",
+        "geranium"
+      ],
+      "cwd": "/data/jpc/covalent-enzyme-design",
+      "ended_utc": "2026-11-29T14:46:13.822121Z",
+      "env_overrides": {
+        "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_snapshot/src"
+      },
+      "exit_status": 0,
+      "input_sha256": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/plan.json": "5b8f1afff47dc57e842df2c4426ee2bd887be2d06b49ca186118c6f30b14fd90",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/source_manifest.json": "4554935cdd5de19175eb1bd738a64668d032b9721a029e473a5f9600d524046a"
+      },
+      "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/all_history_movie_20261129/job_geranium/job.log",
+      "session_name": "relay_all_movie_geranium_20261129",
+      "started_utc": "2026-11-29T14:45:56.215547Z"
+    }
+  }
+}

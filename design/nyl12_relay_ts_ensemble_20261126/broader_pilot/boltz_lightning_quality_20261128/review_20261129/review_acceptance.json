@@ -1,0 +1,17 @@
+{
+  "process_complete": true,
+  "scientific_review_complete": true,
+  "native_models": 12,
+  "sites": 48,
+  "all_amide_site_pairs": 576,
+  "native_hashes_reverified": true,
+  "review_checks": "Independent aggregation assertions passed; geometry supplement completed; 9 pre-existing focused helper tests passed; changed scripts Ruff lint and format passed",
+  "new_script_coverage": "unmeasured; no full-suite infrastructure change",
+  "verdict": "Lightning conditionally usable for bounded screening; full workflow replacement not qualified; no activity validation",
+  "crossover": "4 WT missing-cell cases released; 2 persistent seed queues attempt02 running, each sequential native QC and qualified ipSAE2; primary baselines unchanged",
+  "failures_preserved": [
+    "config generation checkpoint enrichment required before launch",
+    "initial launcher missing PYTHONPATH, no predictions started; retained jobs/seed2801 and seed2802"
+  ],
+  "generated_utc": "2026-11-29T14:48:22.637484+00:00"
+}
