@@ -87,3 +87,33 @@ executable hash and frozen config selection before preparing or launching a job.
 Its tests reject both a changed executable and a config naming the other build.
 The corrected native runs have now passed heating, density and weak-restraint
 stages; GPU utilization and native stage-acceptance records confirm advancement.
+
+## Bounded WT precision diagnosis, 28 November 2026
+
+Violet's `/data/jpc/code/pmemd26/bin/pmemd.cuda_DPFP` (SHA-256
+`7ea7715a4f9ebe91054f6ce0196c1a332434b0ad113afeec7281a61707ba49bb`)
+advanced 20 all-steepest-descent steps on GPU 0 using the original failed WT
+system, with explicit `ntmin=2`. This short compatibility/precision diagnostic
+is not the production minimization protocol. It exposed finite positive
+repulsion instead of the SPFP negative-energy overflow, but left the malformed
+native protein's bonds/stereochemistry unqualified. Do not treat a precision
+switch, more cycles or a zero process exit as a repair of chemical identity.
+The original validated SPFP production executable and host rules above remain.
+
+## Amber engine filename limit and safe launch arguments
+
+On 28 November, the first WT follow-through at `step_scale=1.0` used 275-character absolute MDIN
+names. PMEMD truncated them at 256 characters and failed OPEN before any step.
+This was a controller path regression. Both raw native structures had already
+passed the strict covalent/stereochemistry check. Prepared topologies/restarts
+remain valid and reusable; native prediction and LEaP need not be repeated.
+
+Run the engine in an explicit minimization working directory and pass filenames
+such as `-i min.in -p system.prmtop -c system.rst7 -o min.out -r min.rst7`.
+Short local symlinks may identify immutable original inputs; record resolved
+source paths/hashes and verify their identity. Validate filename arguments
+are shorter than 256 bytes. Preserve the original input/output paths in the
+command manifest, but do not feed long provenance paths to Fortran OPEN.
+The current repair uses an isolated source overlay; backport the tested small
+argv correction to the central relaxation module after active source bindings
+are retired or confirmed unaffected. Do not edit a file pinned by live US.

@@ -1,0 +1,80 @@
+{
+  "diagnostic_only": true,
+  "production_accepted": false,
+  "process_exit_status": 0,
+  "native_DPFP_compatibility_20steps": true,
+  "initial": {
+    "step": 1,
+    "energy": 6153000000000.0,
+    "rms": 620590000000.0,
+    "gmax": 250010000000000.0,
+    "name": "CE2",
+    "atom": 15014
+  },
+  "final": {
+    "step": 20,
+    "energy": 133090000000.0,
+    "rms": 7514300000.0,
+    "gmax": 2977500000000.0,
+    "name": "CE2",
+    "atom": 15014
+  },
+  "energy_force_finite": true,
+  "energy_decreased": true,
+  "LJ_text_fields": "Asterisks remain: fixed-width output cannot represent LJ and1-4LJ magnitudes; no numeric LJ value directly available, not proof of NaN/infinite internal energies.",
+  "linmin_failure": false,
+  "termination": "Maximum number of minimization cycles reached",
+  "bond_statistics": [
+    {
+      "snapshot": "original",
+      "protein_heavy_bonds": 10136,
+      "bonds_gt2A": 142,
+      "bonds_lt1A": 746,
+      "max_bond": [
+        4.8677227843181194,
+        15824,
+        1050,
+        "N",
+        15826,
+        "CA"
+      ],
+      "min_bond": [
+        0.1386794743353543,
+        15687,
+        1042,
+        "CA",
+        15705,
+        "C"
+      ]
+    },
+    {
+      "snapshot": "after20",
+      "protein_heavy_bonds": 10136,
+      "bonds_gt2A": 142,
+      "bonds_lt1A": 746,
+      "max_bond": [
+        4.86772278430016,
+        15824,
+        1050,
+        "N",
+        15826,
+        "CA"
+      ],
+      "min_bond": [
+        0.13867947433581898,
+        15687,
+        1042,
+        "CA",
+        15705,
+        "C"
+      ]
+    }
+  ],
+  "interpretation": "DPFP advances20cycles withfinitepositive totalenergy andfiniteforces; stillhugeforces anddamagedproteinbondgeometry. Notrepaired/converged; nolongercontinuationauthorizedautomatically.",
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.in": "91a9579d719dcb19cb5be0e88a6c87906f06e89aedb7f1e6d00ceab2211cb70f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.out": "ba57b17a6d22a155ee4e37b4f6395f0f65d95213ba6deb519563f97252bb8e50",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.rst7": "db41fb55fcab1b7f9915f49e92f78d80ec457c8e7725c4fdd3684ebcb2a99332",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/plan.json": "0d57bba0b14cca01ad1ee859491ca73602a6a7e7a60d4e1930f0111fd48db8bc"
+  }
+}

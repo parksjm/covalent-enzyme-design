@@ -2480,3 +2480,27 @@ prediction/relaxation follow-up with seeds 2026112801/2026112802, otherwise
 retaining the previous paired-MSA, four unguided L4, native-clash, Amber and
 positive-phi all-four-site protocols. Their results remain pending and their
 sequences originate from the earlier two-template pool.
+
+### Native geometry QA and bounded stability controls (28 November)
+
+Native stoichiometry and clash screens alone do not establish chemical validity.
+Before Amber, strict backbone bond lengths must lie within 0.8–2.0 Å;
+Cα and Thr/Ile Cβ signed scalar triple products must match the crystal anchor
+with magnitude >0.2 Å³. This statistic is det(v₁,v₂,v₃), without the factor
+1/6 for tetrahedral volume; vector/atom order is recorded in the validator.
+Explicit Amber residue aliases are recognized without changing chemical states.
+WT02 was already malformed in its raw native prediction; the rejected output
+is preserved and supports no conclusion about enzyme biology.
+Bounded 20-step double-precision (DPFP) minimization is a numerical diagnostic,
+not evidence of chemical repair or force convergence.
+Two WT controls with the same fixed seeds and cached inputs were qualified at
+`step_scale=1.0`, compared with stock Boltz-2's 1.5; potentials, `--no_kernels`,
+three recycling steps, 200 sampling steps and one sample remain unchanged.
+Four unguided L4 molecules remain; no contact restraints were restored.
+Both controls passed native and post-MM chemistry checks and reached RMS forces
+0.049982 and 0.044357 kcal mol⁻¹ Å⁻¹; each retained two positive-phi Tier A and
+one Tier B site. Matched design03/07 comparisons use the same accepted parameter.
+These are workflow acceptance results, not improved-activity claims.
+See the [geometry diagnosis](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/diagnosis/README.md),
+[source audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/native_stability/audit.json), and
+[execution release](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/native_release_manifest.json).

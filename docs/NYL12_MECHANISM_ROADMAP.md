@@ -4,6 +4,36 @@
 Use its dated inventory for execution status; the scientific priorities and
 historical decisions are retained below.
 
+**WT repair accepted; matched design03/07 campaign running — 28 November,
+21:19 EST:** both WT controls at `step_scale=1.0` pass native and post-MM bond/stereochemistry
+checks. Unchanged Amber minimization converged to RMS forces
+**0.049982/0.044357 kcal mol⁻¹ Å⁻¹**. Each model has **two positive-phi Tier A
+sites and one Tier B site** after relaxation. Design03 is running for both
+matched seeds on Violet GPUs 0/1 (start 21:17:57 EST); design07 follows automatically
+with the same scale of 1.0, physical QC and Amber protocol. Original failed attempts
+are preserved. Relative engine filenames reuse prepared WT systems without
+another prediction or LEaP run. Relay engines continue:34 Violet/57 Azalea/
+22 Geranium at 21:19. No force-field/protonation or QM/MM/US inputs changed.
+Evidence: [accepted controls and actual starts](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/root_acceptance_checkpoint.json).
+
+**WT relaxation repair in progress — 28 November late evening:** the second
+WT native prediction already contains 101 backbone bonds longer than 2 Å and
+508 shorter than 1 Å, plus 70 inverted/75 nearly planar Cα centers and five
+inverted/12 nearly planar Thr Cβ centers. Exact raw-to-canonical-to-LEaP tracing
+shows preparation preserved the defect. WT seed01 and the crystal reference
+pass these checks. The earlier coarse native assembly check was insufficient.
+
+A 20-cycle double-precision GPU diagnostic lowered the initial positive energy
+but did not repair covalent geometry; no longer minimization or chemical
+acceptance is authorized by that diagnostic. The next bounded control retains
+both fixed WT seeds, inputs, paired MSAs, checkpoint, physicality potentials,
+three recycles and 200 steps, with explicit diffusion `step_scale=1.0` versus
+the stock Boltz-2 default 1.5. This is an algorithm-stability comparison; its
+success is unclaimed until native bond/stereochemical QC and matched Amber
+checks pass. Any released design03/07 reruns must use the same qualified scale.
+Violet GPUs are idle and locally validated; no DGX transfer is needed. Relay
+US continues. See [diagnosis and execution evidence](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/).
+
 **Corrected WT Amber outcome — 28 November 2026, 20:38 EST:** both processes ended, but only
 seed 2026112801 force-converged (RMS 0.04976 kcal mol⁻¹ Å⁻¹). Its AE/BF/CG/DH
 sites are all positive-phi Tier A before and after relaxation; after φ is

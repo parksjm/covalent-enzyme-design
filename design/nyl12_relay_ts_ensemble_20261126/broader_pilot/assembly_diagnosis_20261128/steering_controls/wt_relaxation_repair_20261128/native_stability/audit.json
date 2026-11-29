@@ -1,0 +1,47 @@
+{
+  "status": "local_source_audit_only_no_jobs",
+  "default_correction": {
+    "boltz2_step_scale": 1.5,
+    "boltz1_step_scale": 1.638,
+    "evidence": "main.py:1548-1556"
+  },
+  "historical_executed_command": "Command: /home/jpc/.pixi/bin/pixi run --manifest-path /data/jpc/enzyme-substrate-modeling/pixi.toml --as-is -e boltz python /data/jpc/enzyme-substrate-modeling/src/run_boltz_cli.py predict /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml --model boltz2 --output_format pdb --use_potentials --no_kernels --cache /data/jpc/code/boltz --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1 --seed 2026100800 --out_dir /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/model_0/output",
+  "observed_controls": {
+    "use_potentials": "Enables FK steering plus physical guidance; contact guidance already defaults true",
+    "guidance": "20 gradient iterations per diffusion step; direct gradient subtraction and denoised-coordinate update; no clipping at this update site (diffusionv2.py:443-474)",
+    "step_scale": "CLI exposed, recommended range 1-2; directly scales final denoising integration update (diffusionv2.py:525); also scales propagated guidance update",
+    "potential_geometry": "PoseBusters bond/angle/clash checks; connections/chirality/planarity and chain COM symmetry are enabled together; no exact D2 coordinates imposed",
+    "historical_step_scale_override": "None in verified historical executed command; bounded script search found no override"
+  },
+  "recommendation": {
+    "trigger": "Only if bounded MM repair cannot meet chemical/raw geometry acceptance",
+    "diagnostic": "One isolated same-input, same-seed WT02 run with explicit --step_scale 1.0, retaining --use_potentials --no_kernels --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1",
+    "hypothesis": "At the final diffusion step guidance is skipped, and Euler integration still multiplies the residual by step_scale. At scale 1 the zero-noise endpoint approaches the denoised prediction; scale 1.5 extrapolates beyond it. A scale-1 trial tests integration overshoot with one changed variable. This is an inference, not a proven cause.",
+    "limits": "CLI warns lower step scale increases diversity. This is an explicitly labelled native stability diagnostic, not a matched production replacement. Do not change global/frozen sources, potential weights or campaign defaults.",
+    "acceptance": "Inspect raw native output before canonicalization/Amber: finite coordinates, complete expected assembly and L4 inventory, covalent geometry, heavy clashes, stereochemistry, unchanged explicit target_phi_sign=+1 reference gate. Then Amber process and scientific acceptance separately. Preserve rejected outputs.",
+    "if_pass": "Confirm on additional WT independent seed and designs under matched altered protocol before comparative inference",
+    "if_fail": "Retain failed raw output and reject this retry; do not sweep settings post hoc"
+  },
+  "sources": [
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/lib/python3.10/site-packages/boltz/main.py",
+      "sha256": "da55e701d35917bf569d28b7ad064f1da42e7acb20a1b4b20473a57821ae45c7"
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/lib/python3.10/site-packages/boltz/model/modules/diffusionv2.py",
+      "sha256": "9eacc8cf7daeb62dffa81a09a1f93d2e268a4b7b68b5b88c2058c5ebf5ca4057"
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/lib/python3.10/site-packages/boltz/model/potentials/potentials.py",
+      "sha256": "1e4a79f1454e5a71ca5a3eb82fca5451a7dc2bed8a45df9f0a814f62a6219f38"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/known_good_input_audit.json",
+      "sha256": "9f24d6428317e5030fb331ddee23c8dfa83a7a0601df05f97172bccc4509cabc"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/native_prediction.json",
+      "sha256": "3675ed80866ffa95feba51724d3e601240faaaf69c7767371d27c68e7e58c832"
+    }
+  ]
+}

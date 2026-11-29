@@ -1,0 +1,43 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "10",
+    "/data/jpc/code/pmemd26/bin/pmemd.cuda_DPFP",
+    "-O",
+    "-i",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.in",
+    "-p",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.prmtop",
+    "-c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.rst7",
+    "-o",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.out",
+    "-r",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.rst7",
+    "-inf",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.mdinfo"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic",
+  "ended_utc": null,
+  "env_overrides": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib:/data/jpc/code/pmemd26/lib",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/code/pmemd26/bin/pmemd.cuda_DPFP": "7ea7715a4f9ebe91054f6ce0196c1a332434b0ad113afeec7281a61707ba49bb",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.prmtop": "e0fc87b438123708d47164a8d1757cbfe7632b76e12de1d5810ed0ce8668a191",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.rst7": "0d7fd74b041213c385a84724be6691811cebd9268067b24f48c140c22b1ae27c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/min.in": "91a9579d719dcb19cb5be0e88a6c87906f06e89aedb7f1e6d00ceab2211cb70f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/plan.json": "0d57bba0b14cca01ad1ee859491ca73602a6a7e7a60d4e1930f0111fd48db8bc"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/gpu_double_sd20_diagnostic/job/job.log",
+  "session_name": "nyl12_WT02_DPFP_SD20_20261128",
+  "started_utc": null
+}

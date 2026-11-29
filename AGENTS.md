@@ -91,6 +91,12 @@ the existing topologies for MD or the current coordinates as optimized.
   single substrate and contact restraints constitute a different experiment.
   Physicality potentials do not impose exact D2 coordinates. Inspect native
   assemblies before canonicalization/Amber; retain rejected raw structures.
+- Before Amber relaxation, native prediction QC must include covalent backbone
+  geometry and protein stereochemistry, not only sequence, chain contacts and
+  interchain overlaps. Compare Cα and Thr/Ile Cβ handedness with the accepted
+  crystal reference. Preserve malformed native structures and failed runs;
+  optimizer convergence alone cannot validate them. Explicitly record the
+  qualified diffusion `step_scale` and use the same value for WT and designs.
 - For the current Nyl12 E–S design campaign, the PI-approved Boltz pose is
   **positive phi** under the unchanged projected-angle definition. Require an
   explicit `target_phi_sign=+1` and the approved reference manifest; the earlier
@@ -120,6 +126,11 @@ the existing topologies for MD or the current coordinates as optimized.
   validation campaign: violet/tulip predict with Boltz-2; geranium relaxes with
   Amber. This supersedes the earlier two-host restriction for that campaign.
   Aster and other workstations still require renewed PI authorization.
+- Pass Amber engine input/output filenames relative to its explicit working
+  directory and validate each filename argument is shorter than 256 bytes.
+  PMEMD silently truncates longer names; an OPEN failure is an orchestration
+  error. Keep absolute original paths and hashes in provenance, using local
+  input aliases when needed. Never overwrite a failed attempt to repair paths.
 - Before any Amber GPU launch, read `docs/AMBER_WORKSTATION_RUNTIME.md`.
   Azalea's Blackwell GPUs require the already validated CUDA-12.8 executable
   `/data/jpc/code/pmemd26_blackwell_build_20261005/pmemd26_src/build_sysgcc_cuda128_v2/src/pmemd/src/pmemd.cuda_SPFP`.

@@ -3686,8 +3686,8 @@
     }
   ],
   "source_hashes": {
-    "docs/CURRENT_JOBS.md": "5ef1372ddd89c255145d4551ed10a6e310599223f45956c0495d2b96c3f16f44",
-    "docs/NYL12_THROUGH_NOV30.md": "10dcc800547cd1b629abffa9455d7b1642237f8940ad3f3329842bad7cbe2754",
+    "docs/CURRENT_JOBS.md": "95c7e2f8d3123f3d5a9e35bdf9f8a64b04fd9dc7c78a295713e15d81339ffcea",
+    "docs/NYL12_THROUGH_NOV30.md": "b2185970510b283bf47b46c354207ff4bc18cfd5c6d576bc35259210e809bd5c",
     "provenance/job_inventory_20261128_evening_collector.py": "5f14d3c30c3153c5857b1f203b4efa87df16bc0a3f81d1a736573d334fde069e",
     "provenance/job_inventory_20261128_evening_collector_executed.txt": "f1a9068ae9757f82fda793a1ae6c7425516f42d9f13e51a479623078b8c639e9"
   },
@@ -3700,7 +3700,7 @@
     "note": "Native snapshot unchanged; corrected collector not executed against live hosts."
   },
   "design_status_review": {
-    "reviewed_EST": "2026-11-28T20:38:11.121001-05:00",
+    "reviewed_EST": "2026-11-28T21:20:51.995141-05:00",
     "eligible_sequences": 12,
     "modeled_designs": [
       "03",
@@ -3718,7 +3718,21 @@
       "11",
       "12"
     ],
-    "modeling_processes_violet_azalea": [],
+    "modeling_processes_violet_azalea": [
+      {
+        "host": "violet",
+        "candidate": "relay_prot101_03",
+        "seeds": [
+          2026112801,
+          2026112802
+        ],
+        "status": "native_running",
+        "GPUs": [
+          0,
+          1
+        ]
+      }
+    ],
     "sources_sha256": {
       "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/original_backbone_triage_20261127/ranking.csv": "429ec43c79dfcc9cd39868d4431bf71a36ab59a3f977cc3c92f471a827b45ac5",
       "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/comparison/update_20261128/README.md": "8b3bbc0406407f97fa7bacf0ecd9686e92cdca801ee63eb02d00264866f482a5",
@@ -3763,6 +3777,116 @@
         "positive_tierAB_before": 0,
         "positive_tierAB_after": 0,
         "native_failure": "REPEATED LINMIN FAILURE, step1597"
+      }
+    },
+    "current_matched_scale1p0": {
+      "checked_EST": "2026-11-28T21:20:51.995141-05:00",
+      "WT_controls": [
+        {
+          "seed": 2026112801,
+          "rms_force": 0.049982,
+          "force_converged": true,
+          "endpoint_chemical_acceptance": true,
+          "positive_AB_before": 2,
+          "positive_AB_after": 3,
+          "assigned_sites_after": [
+            {
+              "site": "AE",
+              "tier": "B",
+              "herschlag_phi": 89.08061180519348,
+              "d1": 3.0112887606471768,
+              "d2": 2.89676871703628,
+              "d3": 3.4987604948038378,
+              "a_bd": 88.04461145739154
+            },
+            null,
+            {
+              "site": "CG",
+              "tier": "A",
+              "herschlag_phi": 97.88699368651851,
+              "d1": 2.9330988732056023,
+              "d2": 2.9023170054285963,
+              "d3": 3.288688644429578,
+              "a_bd": 95.8092788499976
+            },
+            {
+              "site": "DH",
+              "tier": "A",
+              "herschlag_phi": 86.10919579290054,
+              "d1": 2.847823203782144,
+              "d2": 2.8721215155351634,
+              "d3": 3.1468017096728564,
+              "a_bd": 94.93879654352182
+            }
+          ],
+          "postprocess": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/postprocess"
+        },
+        {
+          "seed": 2026112802,
+          "rms_force": 0.044357,
+          "force_converged": true,
+          "endpoint_chemical_acceptance": true,
+          "positive_AB_before": 1,
+          "positive_AB_after": 3,
+          "assigned_sites_after": [
+            {
+              "site": "AE",
+              "tier": "A",
+              "herschlag_phi": 104.2706864728491,
+              "d1": 3.048261635752417,
+              "d2": 2.9879402604469925,
+              "d3": 2.913352192921414,
+              "a_bd": 96.79996428985086
+            },
+            {
+              "site": "BF",
+              "tier": "A",
+              "herschlag_phi": 103.99253661921011,
+              "d1": 2.9842070973710957,
+              "d2": 2.8912836249666003,
+              "d3": 3.1354682265971117,
+              "a_bd": 91.40055902012537
+            },
+            null,
+            {
+              "site": "DH",
+              "tier": "B",
+              "herschlag_phi": 101.84937008694799,
+              "d1": 2.927641713051646,
+              "d2": 2.9365309465421947,
+              "d3": 2.9523339919460345,
+              "a_bd": 88.26564731438016
+            }
+          ],
+          "postprocess": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112802/postprocess"
+        }
+      ],
+      "matched_protocol": {
+        "step_scale": 1.0,
+        "seeds": [
+          2026112801,
+          2026112802
+        ],
+        "running": "design03bothseeds,VioletGPU0/1,start21:17:57EST",
+        "queued_next": "design07bothseeds",
+        "chemistry_gate_before_and_after_MM": true
+      },
+      "checks": {
+        "focused_tests_passed": 85,
+        "measured_core_coverage_percent": [
+          80,
+          100
+        ],
+        "operational_diagnostic_extractor_coverage": "unmeasured; actual positive/negative controls exercised"
+      },
+      "relay_liveness_21_19_EST": {
+        "violet": 34,
+        "azalea": 57,
+        "geranium": 22
+      },
+      "source_sha256": {
+        "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/release_manifest.json": "aeb963425ee8aecc1eea437306e1a85977f8eef13a0eb146104f4a0bbb8633b1",
+        "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/milestone_notification.json": "f7f3fb580d8047f579c74e72c05dbd911d7f620596a1d8f8146af1958998c27a"
       }
     }
   }

@@ -1,0 +1,102 @@
+{
+  "result": {
+    "candidate": "WT",
+    "seed": 2026112801,
+    "native_accepted": true,
+    "chemical_after_accepted": true,
+    "force_converged": true,
+    "positive_ab_before": 2,
+    "positive_ab_after": 3,
+    "final_energy": -415440.0,
+    "final_rms_gradient": 0.049982,
+    "prepared_source": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/workflow/WT_results/WT_seed_2026112801/amber/relaxation",
+    "chemistry_before": {
+      "input": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112801/runs/boltz_results_WT_seed_2026112801/predictions/WT_seed_2026112801/WT_seed_2026112801_model_0.cif",
+      "input_sha256": "4423aabe5243f720bf53a0944d56f4ae2991b0171c037d15dab2f6e6567c2173",
+      "validator_sha256": "f8afbf33a69f80e75878c160b4a716ac34ef242ef69385873e6d1b41c7fb48b1",
+      "parser_sha256": "06d46a5873db0c49cfd1c6f86e18bff0c229c6a7bb59ef99cd2e4fc3c31470ff",
+      "references": {
+        "crystal_n12c_sha256": "e318fddc7142be1efabd6ebbd80ad6d45bf98f6d83f1ea7c1e60add9646d7b8c",
+        "WT01_native_sha256": "8a5e5dad7b601fe054bc1f3012e6078420337076b54184be633e3049648f46cf",
+        "alpha_sign": 1,
+        "threonine_beta_sign": 1,
+        "isoleucine_beta_sign": 1,
+        "ile_crystal_count": 80,
+        "ile_WT01_count": 80,
+        "ile_crystal_volume_range": [
+          2.012003569999985,
+          2.7327480480000017
+        ],
+        "ile_WT01_volume_range": [
+          2.5969543068401637,
+          2.7135603515104085
+        ]
+      },
+      "bounds": {
+        "bond_angstrom": [
+          0.8,
+          2.0
+        ],
+        "minimum_positive_volume_angstrom3": 0.2
+      },
+      "scope": "Physical protein QC; not catalytic pose Tier or inventory acceptance",
+      "accepted": true,
+      "protein_residues": 1312,
+      "checked": {
+        "backbone_bonds": 5240,
+        "alpha": 1168,
+        "threonine_beta": 84,
+        "isoleucine_beta": 80
+      },
+      "violation_counts": {},
+      "violation_count": 0,
+      "violations": [],
+      "violations_truncated": false
+    },
+    "chemistry_after": {
+      "input": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/postprocess/canonical_before_after/WT_seed_2026112801_after/canonical_mature_local.pdb",
+      "input_sha256": "4ad22098dd095a806c63b116ce4607cba7e437fb1f744c92a7e4a2b253284ee0",
+      "validator_sha256": "f8afbf33a69f80e75878c160b4a716ac34ef242ef69385873e6d1b41c7fb48b1",
+      "parser_sha256": "06d46a5873db0c49cfd1c6f86e18bff0c229c6a7bb59ef99cd2e4fc3c31470ff",
+      "references": {
+        "crystal_n12c_sha256": "e318fddc7142be1efabd6ebbd80ad6d45bf98f6d83f1ea7c1e60add9646d7b8c",
+        "WT01_native_sha256": "8a5e5dad7b601fe054bc1f3012e6078420337076b54184be633e3049648f46cf",
+        "alpha_sign": 1,
+        "threonine_beta_sign": 1,
+        "isoleucine_beta_sign": 1,
+        "ile_crystal_count": 80,
+        "ile_WT01_count": 80,
+        "ile_crystal_volume_range": [
+          2.012003569999985,
+          2.7327480480000017
+        ],
+        "ile_WT01_volume_range": [
+          2.5969543068401637,
+          2.7135603515104085
+        ]
+      },
+      "bounds": {
+        "bond_angstrom": [
+          0.8,
+          2.0
+        ],
+        "minimum_positive_volume_angstrom3": 0.2
+      },
+      "scope": "Physical protein QC; not catalytic pose Tier or inventory acceptance",
+      "accepted": true,
+      "protein_residues": 1312,
+      "checked": {
+        "backbone_bonds": 5240,
+        "alpha": 1168,
+        "threonine_beta": 84,
+        "isoleucine_beta": 80
+      },
+      "violation_counts": {},
+      "violation_count": 0,
+      "violations": [],
+      "violations_truncated": false
+    },
+    "postprocess": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/postprocess",
+    "method_delta": "Engine path arguments only; original prepared topology/restart/mdin unchanged"
+  }
+}

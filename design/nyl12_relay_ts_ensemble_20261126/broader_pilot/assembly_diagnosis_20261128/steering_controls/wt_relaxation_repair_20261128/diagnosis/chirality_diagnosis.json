@@ -1,0 +1,3124 @@
+{
+  "definition": {
+    "alpha": "dot(N-CA,cross(C-CA,CB-CA))",
+    "threonine_beta": "dot(CA-CB,cross(OG1-CB,CG2-CB))"
+  },
+  "units": "angstrom^3",
+  "degenerate_abs_threshold": 0.2,
+  "reference_signs": {
+    "alpha": 1,
+    "threonine_beta": 1
+  },
+  "structures": {
+    "crystal": {
+      "path": "/data/jpc/covalent-enzyme-design/cif/n12c.cif",
+      "sha256": "e318fddc7142be1efabd6ebbd80ad6d45bf98f6d83f1ea7c1e60add9646d7b8c",
+      "summary": {
+        "alpha": {
+          "n": 1104,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.0709229400000018,
+          "max_volume": 2.984333851999998
+        },
+        "threonine_beta": {
+          "n": 79,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 1.9934738670000176,
+          "max_volume": 2.7738254340000026
+        }
+      }
+    },
+    "2026112801_native": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/original_native_prediction.cif",
+      "sha256": "8a5e5dad7b601fe054bc1f3012e6078420337076b54184be633e3049648f46cf",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.335721227347406,
+          "max_volume": 2.7294368837989964
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.4444688051999397,
+          "max_volume": 2.5864278058030905
+        }
+      }
+    },
+    "2026112801_canonical_native": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/canonical_pair_input.cif",
+      "sha256": "22de8922af22cfe46672ed0da91cff6af1ea406c7c3994e6ddd250ed9c1c7971",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.335721227347406,
+          "max_volume": 2.7294368837989964
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.4444688051999397,
+          "max_volume": 2.5864278058030905
+        }
+      }
+    },
+    "2026112801_failed_or_converged_endpoint": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_after/canonical_mature_local.pdb",
+      "sha256": "2fa92da8e0bec4e1b5f9dd5fe30f4a1e1299dbf2dd68ea4813e3e5f5e3e64e58",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.115828879999967,
+          "max_volume": 2.7095363500000107
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 0,
+          "n_degenerate": 0,
+          "inverted": [],
+          "degenerate": [],
+          "min_volume": 2.3157116279999905,
+          "max_volume": 2.5656203050000173
+        }
+      }
+    },
+    "2026112802_native": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/original_native_prediction.cif",
+      "sha256": "58983754e647575bd32aa807a7ae64a17fa1937053e816566df70252eaf98c72",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 70,
+          "n_degenerate": 75,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.8566276298782866
+            },
+            {
+              "chain": "A",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -1.4304797998880956
+            },
+            {
+              "chain": "A",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.32945419150489014
+            },
+            {
+              "chain": "A",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.4308971706071476
+            },
+            {
+              "chain": "A",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": -0.3679331870718713
+            },
+            {
+              "chain": "A",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": -0.3670714905920595
+            },
+            {
+              "chain": "A",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.5183417526016593
+            },
+            {
+              "chain": "A",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.250261501397695
+            },
+            {
+              "chain": "A",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.5264455905539165
+            },
+            {
+              "chain": "A",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.552067025895595
+            },
+            {
+              "chain": "A",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.9927793943836254
+            },
+            {
+              "chain": "A",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.47910618959790224
+            },
+            {
+              "chain": "B",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.2520933632805449
+            },
+            {
+              "chain": "B",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.2130221925942957
+            },
+            {
+              "chain": "B",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.45589293860288455
+            },
+            {
+              "chain": "B",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.4354638696437056
+            },
+            {
+              "chain": "B",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.7153588841950859
+            },
+            {
+              "chain": "B",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.4686738488932231
+            },
+            {
+              "chain": "B",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.3050252574977399
+            },
+            {
+              "chain": "B",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.30001566587009726
+            },
+            {
+              "chain": "B",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.050885129852525
+            },
+            {
+              "chain": "C",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.33481600906503
+            },
+            {
+              "chain": "C",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.38391546005385163
+            },
+            {
+              "chain": "C",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -0.6514303499937919
+            },
+            {
+              "chain": "C",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.34838706502638006
+            },
+            {
+              "chain": "C",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.27408375247144356
+            },
+            {
+              "chain": "C",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.42845295536325906
+            },
+            {
+              "chain": "C",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.20115919700209334
+            },
+            {
+              "chain": "C",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.3269367900126265
+            },
+            {
+              "chain": "C",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.3268148583967704
+            },
+            {
+              "chain": "C",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.3760929379474753
+            },
+            {
+              "chain": "C",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.4907458338989334
+            },
+            {
+              "chain": "C",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.32210935268686147
+            },
+            {
+              "chain": "D",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.6640353973141553
+            },
+            {
+              "chain": "D",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.5208776977161109
+            },
+            {
+              "chain": "D",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.7773212575177952
+            },
+            {
+              "chain": "D",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": -0.6465768564231748
+            },
+            {
+              "chain": "D",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.8850070430773591
+            },
+            {
+              "chain": "D",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.25208679939715695
+            },
+            {
+              "chain": "D",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.2026018800198261
+            },
+            {
+              "chain": "D",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.1070718189791366
+            },
+            {
+              "chain": "D",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.497031866501591
+            },
+            {
+              "chain": "D",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.2150985151328859
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.46185511671989093
+            },
+            {
+              "chain": "E",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.8144907191867379
+            },
+            {
+              "chain": "E",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.4796080327615848
+            },
+            {
+              "chain": "E",
+              "residue": "83",
+              "resname": "LYS",
+              "volume": -0.8918043501905676
+            },
+            {
+              "chain": "F",
+              "residue": "3",
+              "resname": "LEU",
+              "volume": -0.4599534417319896
+            },
+            {
+              "chain": "F",
+              "residue": "8",
+              "resname": "THR",
+              "volume": -0.4798303671248103
+            },
+            {
+              "chain": "F",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.8828165288233113
+            },
+            {
+              "chain": "F",
+              "residue": "20",
+              "resname": "LEU",
+              "volume": -1.09228685106052
+            },
+            {
+              "chain": "F",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.35785027247983175
+            },
+            {
+              "chain": "F",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.5080700802886666
+            },
+            {
+              "chain": "F",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -4.315501230590481
+            },
+            {
+              "chain": "F",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6927071951359803
+            },
+            {
+              "chain": "F",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.731606842996471
+            },
+            {
+              "chain": "F",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.23102319321144818
+            },
+            {
+              "chain": "F",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -3.605689868133348
+            },
+            {
+              "chain": "F",
+              "residue": "88",
+              "resname": "SER",
+              "volume": -0.358081096111882
+            },
+            {
+              "chain": "G",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.44703283348665085
+            },
+            {
+              "chain": "H",
+              "residue": "9",
+              "resname": "ASN",
+              "volume": -0.33411129890674623
+            },
+            {
+              "chain": "H",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.4865073318153662
+            },
+            {
+              "chain": "H",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.3413922593473332
+            },
+            {
+              "chain": "H",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.29435173076705
+            },
+            {
+              "chain": "H",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -2.0192639347035075
+            },
+            {
+              "chain": "H",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6630339499899062
+            },
+            {
+              "chain": "H",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.2029304640422819
+            },
+            {
+              "chain": "H",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.6835174865188965
+            },
+            {
+              "chain": "H",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.3976878971198858
+            },
+            {
+              "chain": "H",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -0.6586099028564074
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": 0.09974395322488097
+            },
+            {
+              "chain": "A",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.11300714103949194
+            },
+            {
+              "chain": "A",
+              "residue": "41",
+              "resname": "GLN",
+              "volume": 0.14619435264758132
+            },
+            {
+              "chain": "A",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.005186604249919617
+            },
+            {
+              "chain": "A",
+              "residue": "60",
+              "resname": "MET",
+              "volume": -0.09910702916145965
+            },
+            {
+              "chain": "A",
+              "residue": "78",
+              "resname": "LEU",
+              "volume": 0.023539162116281903
+            },
+            {
+              "chain": "A",
+              "residue": "108",
+              "resname": "SER",
+              "volume": 0.06730553260923137
+            },
+            {
+              "chain": "A",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": -0.19384773640227992
+            },
+            {
+              "chain": "A",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.19083771721349999
+            },
+            {
+              "chain": "A",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.12982599310299453
+            },
+            {
+              "chain": "A",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.008932212525295082
+            },
+            {
+              "chain": "A",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.08339223893103008
+            },
+            {
+              "chain": "A",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.1804314861909717
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.10643968558613975
+            },
+            {
+              "chain": "A",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": 0.09588336014180898
+            },
+            {
+              "chain": "B",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.0351493199272199
+            },
+            {
+              "chain": "B",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.06874116661247298
+            },
+            {
+              "chain": "B",
+              "residue": "137",
+              "resname": "SER",
+              "volume": 0.05003895501952895
+            },
+            {
+              "chain": "B",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": 0.0998768067009494
+            },
+            {
+              "chain": "B",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": -0.005890047231851643
+            },
+            {
+              "chain": "B",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.17247348236747803
+            },
+            {
+              "chain": "B",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.06868694876904755
+            },
+            {
+              "chain": "B",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.11019568794301365
+            },
+            {
+              "chain": "C",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.08934925548559788
+            },
+            {
+              "chain": "C",
+              "residue": "58",
+              "resname": "GLU",
+              "volume": 0.19390668151836996
+            },
+            {
+              "chain": "C",
+              "residue": "114",
+              "resname": "ASP",
+              "volume": 0.03284090379313935
+            },
+            {
+              "chain": "C",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.07060301698187654
+            },
+            {
+              "chain": "C",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": 0.10441187672839239
+            },
+            {
+              "chain": "C",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": 0.09322211100511126
+            },
+            {
+              "chain": "C",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": 0.17974010704375695
+            },
+            {
+              "chain": "C",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.17460248628645889
+            },
+            {
+              "chain": "C",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.022932712294292026
+            },
+            {
+              "chain": "C",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.162652507239016
+            },
+            {
+              "chain": "C",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.10173366367881619
+            },
+            {
+              "chain": "C",
+              "residue": "184",
+              "resname": "VAL",
+              "volume": -0.1689563885570773
+            },
+            {
+              "chain": "C",
+              "residue": "212",
+              "resname": "ASN",
+              "volume": -0.1736763496269338
+            },
+            {
+              "chain": "D",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": 0.17337755389890494
+            },
+            {
+              "chain": "D",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.05606184326154983
+            },
+            {
+              "chain": "D",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.13405006043674866
+            },
+            {
+              "chain": "D",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.14935218623625243
+            },
+            {
+              "chain": "D",
+              "residue": "137",
+              "resname": "SER",
+              "volume": -0.17993159554277058
+            },
+            {
+              "chain": "D",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": 0.15893203315506702
+            },
+            {
+              "chain": "D",
+              "residue": "165",
+              "resname": "ALA",
+              "volume": -0.06214151214414604
+            },
+            {
+              "chain": "D",
+              "residue": "181",
+              "resname": "VAL",
+              "volume": 0.09607246483592122
+            },
+            {
+              "chain": "D",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": -0.19683656791919138
+            },
+            {
+              "chain": "D",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.19382039458462738
+            },
+            {
+              "chain": "E",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.1699055140159806
+            },
+            {
+              "chain": "E",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.05347688399498439
+            },
+            {
+              "chain": "E",
+              "residue": "15",
+              "resname": "ARG",
+              "volume": 0.17250544293632475
+            },
+            {
+              "chain": "E",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.04432424543934209
+            },
+            {
+              "chain": "E",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": 0.18933045108357502
+            },
+            {
+              "chain": "E",
+              "residue": "42",
+              "resname": "ASP",
+              "volume": 0.027917979644499887
+            },
+            {
+              "chain": "E",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.05223667400798682
+            },
+            {
+              "chain": "E",
+              "residue": "81",
+              "resname": "LEU",
+              "volume": -0.08741983413053836
+            },
+            {
+              "chain": "E",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.08281633466641922
+            },
+            {
+              "chain": "F",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.12470381576296141
+            },
+            {
+              "chain": "F",
+              "residue": "10",
+              "resname": "GLU",
+              "volume": -0.022829181906050124
+            },
+            {
+              "chain": "F",
+              "residue": "23",
+              "resname": "GLN",
+              "volume": 0.176528695097165
+            },
+            {
+              "chain": "F",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.023168868027930684
+            },
+            {
+              "chain": "F",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": 0.07981622418464711
+            },
+            {
+              "chain": "F",
+              "residue": "48",
+              "resname": "SER",
+              "volume": 0.14317076668723946
+            },
+            {
+              "chain": "F",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.07033198756334834
+            },
+            {
+              "chain": "G",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.13930251303841626
+            },
+            {
+              "chain": "G",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.07001099843760103
+            },
+            {
+              "chain": "G",
+              "residue": "18",
+              "resname": "LYS",
+              "volume": 0.06790509230756929
+            },
+            {
+              "chain": "G",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": 0.1724024665614302
+            },
+            {
+              "chain": "G",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.033362798559848014
+            },
+            {
+              "chain": "G",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.1650098756168268
+            },
+            {
+              "chain": "G",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.07462848871308958
+            },
+            {
+              "chain": "H",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.14412670699826508
+            },
+            {
+              "chain": "H",
+              "residue": "36",
+              "resname": "ALA",
+              "volume": -0.0625028517441961
+            },
+            {
+              "chain": "H",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.006500249035368271
+            },
+            {
+              "chain": "H",
+              "residue": "76",
+              "resname": "MET",
+              "volume": -0.1008610156839639
+            },
+            {
+              "chain": "H",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.12214293331796944
+            },
+            {
+              "chain": "H",
+              "residue": "88",
+              "resname": "SER",
+              "volume": 0.05832194147472292
+            }
+          ],
+          "min_volume": -4.315501230590481,
+          "max_volume": 8.30354347588734
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 5,
+          "n_degenerate": 12,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.3870116312769282
+            },
+            {
+              "chain": "D",
+              "residue": "207",
+              "resname": "THR",
+              "volume": -0.2727361515998815
+            },
+            {
+              "chain": "E",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.9882432190615335
+            },
+            {
+              "chain": "G",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -1.2031735307111013
+            },
+            {
+              "chain": "H",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.3122931716834608
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.03450042106223421
+            },
+            {
+              "chain": "B",
+              "residue": "29",
+              "resname": "THR",
+              "volume": 0.18365952083377896
+            },
+            {
+              "chain": "B",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.08106753079660707
+            },
+            {
+              "chain": "B",
+              "residue": "207",
+              "resname": "THR",
+              "volume": 0.015042965098906224
+            },
+            {
+              "chain": "B",
+              "residue": "210",
+              "resname": "THR",
+              "volume": 0.17030429371161745
+            },
+            {
+              "chain": "C",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.011133457749402616
+            },
+            {
+              "chain": "C",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.09972536943985705
+            },
+            {
+              "chain": "D",
+              "residue": "21",
+              "resname": "THR",
+              "volume": 0.017855741594717867
+            },
+            {
+              "chain": "D",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.11558933933376783
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.1127524059089777
+            },
+            {
+              "chain": "F",
+              "residue": "1",
+              "resname": "THR",
+              "volume": -0.13883436574356017
+            },
+            {
+              "chain": "F",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.03934842880627363
+            }
+          ],
+          "min_volume": -1.2031735307111013,
+          "max_volume": 2.5550902808654934
+        }
+      }
+    },
+    "2026112802_canonical_native": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/canonical_pair_input.cif",
+      "sha256": "49942c9fa301cc67cd303b2451aa76dbf5423eb10dc3d415e2788753cb62c57f",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 70,
+          "n_degenerate": 75,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.8566276298782866
+            },
+            {
+              "chain": "A",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -1.4304797998880956
+            },
+            {
+              "chain": "A",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.32945419150489014
+            },
+            {
+              "chain": "A",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.4308971706071476
+            },
+            {
+              "chain": "A",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": -0.3679331870718713
+            },
+            {
+              "chain": "A",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": -0.3670714905920595
+            },
+            {
+              "chain": "A",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.5183417526016593
+            },
+            {
+              "chain": "A",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.250261501397695
+            },
+            {
+              "chain": "A",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.5264455905539165
+            },
+            {
+              "chain": "A",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.552067025895595
+            },
+            {
+              "chain": "A",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.9927793943836254
+            },
+            {
+              "chain": "A",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.47910618959790224
+            },
+            {
+              "chain": "B",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.2520933632805449
+            },
+            {
+              "chain": "B",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.2130221925942957
+            },
+            {
+              "chain": "B",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.45589293860288455
+            },
+            {
+              "chain": "B",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.4354638696437056
+            },
+            {
+              "chain": "B",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.7153588841950859
+            },
+            {
+              "chain": "B",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.4686738488932231
+            },
+            {
+              "chain": "B",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.3050252574977399
+            },
+            {
+              "chain": "B",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.30001566587009726
+            },
+            {
+              "chain": "B",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.050885129852525
+            },
+            {
+              "chain": "C",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.33481600906503
+            },
+            {
+              "chain": "C",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.38391546005385163
+            },
+            {
+              "chain": "C",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -0.6514303499937919
+            },
+            {
+              "chain": "C",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.34838706502638006
+            },
+            {
+              "chain": "C",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.27408375247144356
+            },
+            {
+              "chain": "C",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.42845295536325906
+            },
+            {
+              "chain": "C",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.20115919700209334
+            },
+            {
+              "chain": "C",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.3269367900126265
+            },
+            {
+              "chain": "C",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.3268148583967704
+            },
+            {
+              "chain": "C",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.3760929379474753
+            },
+            {
+              "chain": "C",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.4907458338989334
+            },
+            {
+              "chain": "C",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.32210935268686147
+            },
+            {
+              "chain": "D",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.6640353973141553
+            },
+            {
+              "chain": "D",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.5208776977161109
+            },
+            {
+              "chain": "D",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.7773212575177952
+            },
+            {
+              "chain": "D",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": -0.6465768564231748
+            },
+            {
+              "chain": "D",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.8850070430773591
+            },
+            {
+              "chain": "D",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.25208679939715695
+            },
+            {
+              "chain": "D",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.2026018800198261
+            },
+            {
+              "chain": "D",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.1070718189791366
+            },
+            {
+              "chain": "D",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.497031866501591
+            },
+            {
+              "chain": "D",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.2150985151328859
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.46185511671989093
+            },
+            {
+              "chain": "H",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.8144907191867379
+            },
+            {
+              "chain": "H",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.4796080327615848
+            },
+            {
+              "chain": "H",
+              "residue": "83",
+              "resname": "LYS",
+              "volume": -0.8918043501905676
+            },
+            {
+              "chain": "G",
+              "residue": "3",
+              "resname": "LEU",
+              "volume": -0.4599534417319896
+            },
+            {
+              "chain": "G",
+              "residue": "8",
+              "resname": "THR",
+              "volume": -0.4798303671248103
+            },
+            {
+              "chain": "G",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.8828165288233113
+            },
+            {
+              "chain": "G",
+              "residue": "20",
+              "resname": "LEU",
+              "volume": -1.09228685106052
+            },
+            {
+              "chain": "G",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.35785027247983175
+            },
+            {
+              "chain": "G",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.5080700802886666
+            },
+            {
+              "chain": "G",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -4.315501230590481
+            },
+            {
+              "chain": "G",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6927071951359803
+            },
+            {
+              "chain": "G",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.731606842996471
+            },
+            {
+              "chain": "G",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.23102319321144818
+            },
+            {
+              "chain": "G",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -3.605689868133348
+            },
+            {
+              "chain": "G",
+              "residue": "88",
+              "resname": "SER",
+              "volume": -0.358081096111882
+            },
+            {
+              "chain": "F",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.44703283348665085
+            },
+            {
+              "chain": "E",
+              "residue": "9",
+              "resname": "ASN",
+              "volume": -0.33411129890674623
+            },
+            {
+              "chain": "E",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.4865073318153662
+            },
+            {
+              "chain": "E",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.3413922593473332
+            },
+            {
+              "chain": "E",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.29435173076705
+            },
+            {
+              "chain": "E",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -2.0192639347035075
+            },
+            {
+              "chain": "E",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6630339499899062
+            },
+            {
+              "chain": "E",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.2029304640422819
+            },
+            {
+              "chain": "E",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.6835174865188965
+            },
+            {
+              "chain": "E",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.3976878971198858
+            },
+            {
+              "chain": "E",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -0.6586099028564074
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": 0.09974395322488097
+            },
+            {
+              "chain": "A",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.11300714103949194
+            },
+            {
+              "chain": "A",
+              "residue": "41",
+              "resname": "GLN",
+              "volume": 0.14619435264758132
+            },
+            {
+              "chain": "A",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.005186604249919617
+            },
+            {
+              "chain": "A",
+              "residue": "60",
+              "resname": "MET",
+              "volume": -0.09910702916145965
+            },
+            {
+              "chain": "A",
+              "residue": "78",
+              "resname": "LEU",
+              "volume": 0.023539162116281903
+            },
+            {
+              "chain": "A",
+              "residue": "108",
+              "resname": "SER",
+              "volume": 0.06730553260923137
+            },
+            {
+              "chain": "A",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": -0.19384773640227992
+            },
+            {
+              "chain": "A",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.19083771721349999
+            },
+            {
+              "chain": "A",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.12982599310299453
+            },
+            {
+              "chain": "A",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.008932212525295082
+            },
+            {
+              "chain": "A",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.08339223893103008
+            },
+            {
+              "chain": "A",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.1804314861909717
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.10643968558613975
+            },
+            {
+              "chain": "A",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": 0.09588336014180898
+            },
+            {
+              "chain": "B",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.0351493199272199
+            },
+            {
+              "chain": "B",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.06874116661247298
+            },
+            {
+              "chain": "B",
+              "residue": "137",
+              "resname": "SER",
+              "volume": 0.05003895501952895
+            },
+            {
+              "chain": "B",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": 0.0998768067009494
+            },
+            {
+              "chain": "B",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": -0.005890047231851643
+            },
+            {
+              "chain": "B",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.17247348236747803
+            },
+            {
+              "chain": "B",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.06868694876904755
+            },
+            {
+              "chain": "B",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.11019568794301365
+            },
+            {
+              "chain": "C",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.08934925548559788
+            },
+            {
+              "chain": "C",
+              "residue": "58",
+              "resname": "GLU",
+              "volume": 0.19390668151836996
+            },
+            {
+              "chain": "C",
+              "residue": "114",
+              "resname": "ASP",
+              "volume": 0.03284090379313935
+            },
+            {
+              "chain": "C",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.07060301698187654
+            },
+            {
+              "chain": "C",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": 0.10441187672839239
+            },
+            {
+              "chain": "C",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": 0.09322211100511126
+            },
+            {
+              "chain": "C",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": 0.17974010704375695
+            },
+            {
+              "chain": "C",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.17460248628645889
+            },
+            {
+              "chain": "C",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.022932712294292026
+            },
+            {
+              "chain": "C",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.162652507239016
+            },
+            {
+              "chain": "C",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.10173366367881619
+            },
+            {
+              "chain": "C",
+              "residue": "184",
+              "resname": "VAL",
+              "volume": -0.1689563885570773
+            },
+            {
+              "chain": "C",
+              "residue": "212",
+              "resname": "ASN",
+              "volume": -0.1736763496269338
+            },
+            {
+              "chain": "D",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": 0.17337755389890494
+            },
+            {
+              "chain": "D",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.05606184326154983
+            },
+            {
+              "chain": "D",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.13405006043674866
+            },
+            {
+              "chain": "D",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.14935218623625243
+            },
+            {
+              "chain": "D",
+              "residue": "137",
+              "resname": "SER",
+              "volume": -0.17993159554277058
+            },
+            {
+              "chain": "D",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": 0.15893203315506702
+            },
+            {
+              "chain": "D",
+              "residue": "165",
+              "resname": "ALA",
+              "volume": -0.06214151214414604
+            },
+            {
+              "chain": "D",
+              "residue": "181",
+              "resname": "VAL",
+              "volume": 0.09607246483592122
+            },
+            {
+              "chain": "D",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": -0.19683656791919138
+            },
+            {
+              "chain": "D",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.19382039458462738
+            },
+            {
+              "chain": "H",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.1699055140159806
+            },
+            {
+              "chain": "H",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.05347688399498439
+            },
+            {
+              "chain": "H",
+              "residue": "15",
+              "resname": "ARG",
+              "volume": 0.17250544293632475
+            },
+            {
+              "chain": "H",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.04432424543934209
+            },
+            {
+              "chain": "H",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": 0.18933045108357502
+            },
+            {
+              "chain": "H",
+              "residue": "42",
+              "resname": "ASP",
+              "volume": 0.027917979644499887
+            },
+            {
+              "chain": "H",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.05223667400798682
+            },
+            {
+              "chain": "H",
+              "residue": "81",
+              "resname": "LEU",
+              "volume": -0.08741983413053836
+            },
+            {
+              "chain": "H",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.08281633466641922
+            },
+            {
+              "chain": "G",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.12470381576296141
+            },
+            {
+              "chain": "G",
+              "residue": "10",
+              "resname": "GLU",
+              "volume": -0.022829181906050124
+            },
+            {
+              "chain": "G",
+              "residue": "23",
+              "resname": "GLN",
+              "volume": 0.176528695097165
+            },
+            {
+              "chain": "G",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.023168868027930684
+            },
+            {
+              "chain": "G",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": 0.07981622418464711
+            },
+            {
+              "chain": "G",
+              "residue": "48",
+              "resname": "SER",
+              "volume": 0.14317076668723946
+            },
+            {
+              "chain": "G",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.07033198756334834
+            },
+            {
+              "chain": "F",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.13930251303841626
+            },
+            {
+              "chain": "F",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.07001099843760103
+            },
+            {
+              "chain": "F",
+              "residue": "18",
+              "resname": "LYS",
+              "volume": 0.06790509230756929
+            },
+            {
+              "chain": "F",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": 0.1724024665614302
+            },
+            {
+              "chain": "F",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.033362798559848014
+            },
+            {
+              "chain": "F",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.1650098756168268
+            },
+            {
+              "chain": "F",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.07462848871308958
+            },
+            {
+              "chain": "E",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.14412670699826508
+            },
+            {
+              "chain": "E",
+              "residue": "36",
+              "resname": "ALA",
+              "volume": -0.0625028517441961
+            },
+            {
+              "chain": "E",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.006500249035368271
+            },
+            {
+              "chain": "E",
+              "residue": "76",
+              "resname": "MET",
+              "volume": -0.1008610156839639
+            },
+            {
+              "chain": "E",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.12214293331796944
+            },
+            {
+              "chain": "E",
+              "residue": "88",
+              "resname": "SER",
+              "volume": 0.05832194147472292
+            }
+          ],
+          "min_volume": -4.315501230590481,
+          "max_volume": 8.30354347588734
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 5,
+          "n_degenerate": 12,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.3870116312769282
+            },
+            {
+              "chain": "D",
+              "residue": "207",
+              "resname": "THR",
+              "volume": -0.2727361515998815
+            },
+            {
+              "chain": "H",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.9882432190615335
+            },
+            {
+              "chain": "F",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -1.2031735307111013
+            },
+            {
+              "chain": "E",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.3122931716834608
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.03450042106223421
+            },
+            {
+              "chain": "B",
+              "residue": "29",
+              "resname": "THR",
+              "volume": 0.18365952083377896
+            },
+            {
+              "chain": "B",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.08106753079660707
+            },
+            {
+              "chain": "B",
+              "residue": "207",
+              "resname": "THR",
+              "volume": 0.015042965098906224
+            },
+            {
+              "chain": "B",
+              "residue": "210",
+              "resname": "THR",
+              "volume": 0.17030429371161745
+            },
+            {
+              "chain": "C",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.011133457749402616
+            },
+            {
+              "chain": "C",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.09972536943985705
+            },
+            {
+              "chain": "D",
+              "residue": "21",
+              "resname": "THR",
+              "volume": 0.017855741594717867
+            },
+            {
+              "chain": "D",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.11558933933376783
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.1127524059089777
+            },
+            {
+              "chain": "G",
+              "residue": "1",
+              "resname": "THR",
+              "volume": -0.13883436574356017
+            },
+            {
+              "chain": "G",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.03934842880627363
+            }
+          ],
+          "min_volume": -1.2031735307111013,
+          "max_volume": 2.5550902808654934
+        }
+      }
+    },
+    "2026112802_failed_or_converged_endpoint": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_after/canonical_mature_local.pdb",
+      "sha256": "b65f2aead18b2f951241707542ac6899d641edd58b7df370be6d72234e4dae87",
+      "summary": {
+        "alpha": {
+          "n": 1168,
+          "reference_sign": 1,
+          "n_inverted": 70,
+          "n_degenerate": 75,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.8551671530000283
+            },
+            {
+              "chain": "A",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -1.4294391869999803
+            },
+            {
+              "chain": "A",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.33159613700000795
+            },
+            {
+              "chain": "A",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.4272892749999702
+            },
+            {
+              "chain": "A",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": -0.36906679500000067
+            },
+            {
+              "chain": "A",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": -0.3724179259999763
+            },
+            {
+              "chain": "A",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.5185765650000553
+            },
+            {
+              "chain": "A",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.2514379859999735
+            },
+            {
+              "chain": "A",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.5216615480000103
+            },
+            {
+              "chain": "A",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.5499832150000052
+            },
+            {
+              "chain": "A",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.9925083520000434
+            },
+            {
+              "chain": "A",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.4767679140000021
+            },
+            {
+              "chain": "B",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.2531284870000128
+            },
+            {
+              "chain": "B",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.2085663359999767
+            },
+            {
+              "chain": "B",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.4538671560000102
+            },
+            {
+              "chain": "B",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.43586646299998316
+            },
+            {
+              "chain": "B",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.7172643410000198
+            },
+            {
+              "chain": "B",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.4686689279999941
+            },
+            {
+              "chain": "B",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.3038053750000034
+            },
+            {
+              "chain": "B",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -0.30243199600000165
+            },
+            {
+              "chain": "B",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.0544136630000172
+            },
+            {
+              "chain": "C",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": -0.3371530690000062
+            },
+            {
+              "chain": "C",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.38752989899999
+            },
+            {
+              "chain": "C",
+              "residue": "66",
+              "resname": "TYR",
+              "volume": -0.6538660800000039
+            },
+            {
+              "chain": "C",
+              "residue": "126",
+              "resname": "LYS",
+              "volume": -0.35044209699998663
+            },
+            {
+              "chain": "C",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.27838171500001935
+            },
+            {
+              "chain": "C",
+              "residue": "150",
+              "resname": "VAL",
+              "volume": -0.42378691000003466
+            },
+            {
+              "chain": "C",
+              "residue": "153",
+              "resname": "SER",
+              "volume": -0.20160046199998646
+            },
+            {
+              "chain": "C",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.3250062559999556
+            },
+            {
+              "chain": "C",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.325315645000012
+            },
+            {
+              "chain": "C",
+              "residue": "190",
+              "resname": "VAL",
+              "volume": -1.3755511779999947
+            },
+            {
+              "chain": "C",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.4910176850000092
+            },
+            {
+              "chain": "C",
+              "residue": "215",
+              "resname": "VAL",
+              "volume": -0.3190761880000109
+            },
+            {
+              "chain": "D",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": -1.6605127109999966
+            },
+            {
+              "chain": "D",
+              "residue": "71",
+              "resname": "ALA",
+              "volume": -0.5210961200000132
+            },
+            {
+              "chain": "D",
+              "residue": "111",
+              "resname": "VAL",
+              "volume": -0.7752655480000133
+            },
+            {
+              "chain": "D",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": -0.6480459729999947
+            },
+            {
+              "chain": "D",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.8868688619999865
+            },
+            {
+              "chain": "D",
+              "residue": "146",
+              "resname": "HIS",
+              "volume": -0.25389038800001823
+            },
+            {
+              "chain": "D",
+              "residue": "148",
+              "resname": "ALA",
+              "volume": -0.20441550199997946
+            },
+            {
+              "chain": "D",
+              "residue": "167",
+              "resname": "GLN",
+              "volume": -1.1067582219999992
+            },
+            {
+              "chain": "D",
+              "residue": "171",
+              "resname": "PHE",
+              "volume": -1.499370157999987
+            },
+            {
+              "chain": "D",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.2153916720000068
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.46172459699997387
+            },
+            {
+              "chain": "E",
+              "residue": "9",
+              "resname": "ASN",
+              "volume": -0.33971383400000044
+            },
+            {
+              "chain": "E",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.48267270200001555
+            },
+            {
+              "chain": "E",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.3365585249999833
+            },
+            {
+              "chain": "E",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.2940688350000046
+            },
+            {
+              "chain": "E",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -2.0236334160000133
+            },
+            {
+              "chain": "E",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6640656040000141
+            },
+            {
+              "chain": "E",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.20345456200000991
+            },
+            {
+              "chain": "E",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.6778488320000172
+            },
+            {
+              "chain": "E",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.3973869389999639
+            },
+            {
+              "chain": "E",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -0.6540367699999865
+            },
+            {
+              "chain": "F",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.44615087900000727
+            },
+            {
+              "chain": "G",
+              "residue": "3",
+              "resname": "LEU",
+              "volume": -0.46008648999998736
+            },
+            {
+              "chain": "G",
+              "residue": "8",
+              "resname": "THR",
+              "volume": -0.48214100399999954
+            },
+            {
+              "chain": "G",
+              "residue": "16",
+              "resname": "HIS",
+              "volume": -0.8838623560000404
+            },
+            {
+              "chain": "G",
+              "residue": "20",
+              "resname": "LEU",
+              "volume": -1.094809014000032
+            },
+            {
+              "chain": "G",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.36161139200000175
+            },
+            {
+              "chain": "G",
+              "residue": "30",
+              "resname": "GLN",
+              "volume": -0.5087162279999929
+            },
+            {
+              "chain": "G",
+              "residue": "31",
+              "resname": "VAL",
+              "volume": -4.315902790000051
+            },
+            {
+              "chain": "G",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": -0.6933195860000049
+            },
+            {
+              "chain": "G",
+              "residue": "44",
+              "resname": "LEU",
+              "volume": -0.7309749519999919
+            },
+            {
+              "chain": "G",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.22880918699999397
+            },
+            {
+              "chain": "G",
+              "residue": "84",
+              "resname": "GLN",
+              "volume": -3.601774301999976
+            },
+            {
+              "chain": "G",
+              "residue": "88",
+              "resname": "SER",
+              "volume": -0.3583380480000198
+            },
+            {
+              "chain": "H",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.8129642620000068
+            },
+            {
+              "chain": "H",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.48336881600001774
+            },
+            {
+              "chain": "H",
+              "residue": "83",
+              "resname": "LYS",
+              "volume": -0.8859697499999919
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "31",
+              "resname": "ILE",
+              "volume": 0.10045192199998755
+            },
+            {
+              "chain": "A",
+              "residue": "36",
+              "resname": "PHE",
+              "volume": -0.11009709199995225
+            },
+            {
+              "chain": "A",
+              "residue": "41",
+              "resname": "GLN",
+              "volume": 0.14470012999998594
+            },
+            {
+              "chain": "A",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.002626275999983594
+            },
+            {
+              "chain": "A",
+              "residue": "60",
+              "resname": "MET",
+              "volume": -0.1007632980000046
+            },
+            {
+              "chain": "A",
+              "residue": "78",
+              "resname": "LEU",
+              "volume": 0.02933334800001921
+            },
+            {
+              "chain": "A",
+              "residue": "108",
+              "resname": "SER",
+              "volume": 0.06819891000000186
+            },
+            {
+              "chain": "A",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": -0.19223755199996628
+            },
+            {
+              "chain": "A",
+              "residue": "133",
+              "resname": "PHE",
+              "volume": -0.18905281800002982
+            },
+            {
+              "chain": "A",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.12922384200000572
+            },
+            {
+              "chain": "A",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.011912795999983286
+            },
+            {
+              "chain": "A",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.08138228500001617
+            },
+            {
+              "chain": "A",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.18096440799999708
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.1047928770000092
+            },
+            {
+              "chain": "A",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": 0.09490435400001432
+            },
+            {
+              "chain": "B",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.03422813900004186
+            },
+            {
+              "chain": "B",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.06611846700001803
+            },
+            {
+              "chain": "B",
+              "residue": "137",
+              "resname": "SER",
+              "volume": 0.05322482700000136
+            },
+            {
+              "chain": "B",
+              "residue": "138",
+              "resname": "ALA",
+              "volume": 0.09748148299998949
+            },
+            {
+              "chain": "B",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": -0.0038750760000113497
+            },
+            {
+              "chain": "B",
+              "residue": "178",
+              "resname": "LYS",
+              "volume": -0.17281792199999144
+            },
+            {
+              "chain": "B",
+              "residue": "183",
+              "resname": "THR",
+              "volume": -0.06491500799999281
+            },
+            {
+              "chain": "B",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.11319422100001368
+            },
+            {
+              "chain": "C",
+              "residue": "43",
+              "resname": "SER",
+              "volume": 0.09022030400000323
+            },
+            {
+              "chain": "C",
+              "residue": "58",
+              "resname": "GLU",
+              "volume": 0.19494793199998972
+            },
+            {
+              "chain": "C",
+              "residue": "114",
+              "resname": "ASP",
+              "volume": 0.03509308799999329
+            },
+            {
+              "chain": "C",
+              "residue": "116",
+              "resname": "THR",
+              "volume": -0.07235294800001041
+            },
+            {
+              "chain": "C",
+              "residue": "128",
+              "resname": "LEU",
+              "volume": 0.10784080599999114
+            },
+            {
+              "chain": "C",
+              "residue": "136",
+              "resname": "LEU",
+              "volume": 0.09149888500000597
+            },
+            {
+              "chain": "C",
+              "residue": "141",
+              "resname": "PHE",
+              "volume": 0.1753094699999906
+            },
+            {
+              "chain": "C",
+              "residue": "143",
+              "resname": "GLN",
+              "volume": -0.17208877799996677
+            },
+            {
+              "chain": "C",
+              "residue": "154",
+              "resname": "VAL",
+              "volume": 0.02178735000000362
+            },
+            {
+              "chain": "C",
+              "residue": "182",
+              "resname": "PHE",
+              "volume": 0.161067224999999
+            },
+            {
+              "chain": "C",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.10012966999999763
+            },
+            {
+              "chain": "C",
+              "residue": "184",
+              "resname": "VAL",
+              "volume": -0.16935758099998985
+            },
+            {
+              "chain": "C",
+              "residue": "212",
+              "resname": "ASN",
+              "volume": -0.1692507190000351
+            },
+            {
+              "chain": "D",
+              "residue": "33",
+              "resname": "LEU",
+              "volume": 0.17340371200000076
+            },
+            {
+              "chain": "D",
+              "residue": "70",
+              "resname": "VAL",
+              "volume": 0.055366319999983454
+            },
+            {
+              "chain": "D",
+              "residue": "72",
+              "resname": "PHE",
+              "volume": 0.13473771599997428
+            },
+            {
+              "chain": "D",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.15150385199997654
+            },
+            {
+              "chain": "D",
+              "residue": "137",
+              "resname": "SER",
+              "volume": -0.1761121709999649
+            },
+            {
+              "chain": "D",
+              "residue": "163",
+              "resname": "GLN",
+              "volume": 0.15572916899999564
+            },
+            {
+              "chain": "D",
+              "residue": "165",
+              "resname": "ALA",
+              "volume": -0.06191724600002296
+            },
+            {
+              "chain": "D",
+              "residue": "181",
+              "resname": "VAL",
+              "volume": 0.09182389800002581
+            },
+            {
+              "chain": "D",
+              "residue": "185",
+              "resname": "VAL",
+              "volume": -0.19537047799995638
+            },
+            {
+              "chain": "D",
+              "residue": "192",
+              "resname": "LEU",
+              "volume": -0.19384994599997155
+            },
+            {
+              "chain": "E",
+              "residue": "28",
+              "resname": "LEU",
+              "volume": -0.1435639869999939
+            },
+            {
+              "chain": "E",
+              "residue": "36",
+              "resname": "ALA",
+              "volume": -0.06055210499999702
+            },
+            {
+              "chain": "E",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": -0.007740340999993363
+            },
+            {
+              "chain": "E",
+              "residue": "76",
+              "resname": "MET",
+              "volume": -0.10217725799998542
+            },
+            {
+              "chain": "E",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.1241507379999906
+            },
+            {
+              "chain": "E",
+              "residue": "88",
+              "resname": "SER",
+              "volume": 0.05940203999999575
+            },
+            {
+              "chain": "F",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.1397775920000006
+            },
+            {
+              "chain": "F",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.07374494999997541
+            },
+            {
+              "chain": "F",
+              "residue": "18",
+              "resname": "LYS",
+              "volume": 0.06980743000000478
+            },
+            {
+              "chain": "F",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": 0.1719289899999965
+            },
+            {
+              "chain": "F",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.03268242399999686
+            },
+            {
+              "chain": "F",
+              "residue": "48",
+              "resname": "SER",
+              "volume": -0.16150630800002147
+            },
+            {
+              "chain": "F",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.07462541199999863
+            },
+            {
+              "chain": "G",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.1265934239999689
+            },
+            {
+              "chain": "G",
+              "residue": "10",
+              "resname": "GLU",
+              "volume": -0.024790195000018195
+            },
+            {
+              "chain": "G",
+              "residue": "23",
+              "resname": "GLN",
+              "volume": 0.17674251400000077
+            },
+            {
+              "chain": "G",
+              "residue": "27",
+              "resname": "ALA",
+              "volume": -0.022187596999986868
+            },
+            {
+              "chain": "G",
+              "residue": "45",
+              "resname": "TYR",
+              "volume": 0.08282259200000852
+            },
+            {
+              "chain": "G",
+              "residue": "48",
+              "resname": "SER",
+              "volume": 0.13994757599997393
+            },
+            {
+              "chain": "G",
+              "residue": "87",
+              "resname": "TRP",
+              "volume": 0.07037181599999702
+            },
+            {
+              "chain": "H",
+              "residue": "1",
+              "resname": "THR",
+              "volume": 0.16898930099998086
+            },
+            {
+              "chain": "H",
+              "residue": "5",
+              "resname": "ILE",
+              "volume": 0.05480469399999321
+            },
+            {
+              "chain": "H",
+              "residue": "15",
+              "resname": "ARG",
+              "volume": 0.1703630240000019
+            },
+            {
+              "chain": "H",
+              "residue": "29",
+              "resname": "SER",
+              "volume": -0.04471551000000306
+            },
+            {
+              "chain": "H",
+              "residue": "32",
+              "resname": "ILE",
+              "volume": 0.18897605599999523
+            },
+            {
+              "chain": "H",
+              "residue": "42",
+              "resname": "ASP",
+              "volume": 0.03003214199997531
+            },
+            {
+              "chain": "H",
+              "residue": "47",
+              "resname": "VAL",
+              "volume": -0.05558996999995955
+            },
+            {
+              "chain": "H",
+              "residue": "81",
+              "resname": "LEU",
+              "volume": -0.08846837599998367
+            },
+            {
+              "chain": "H",
+              "residue": "82",
+              "resname": "ALA",
+              "volume": 0.08211802600000287
+            }
+          ],
+          "min_volume": -4.315902790000051,
+          "max_volume": 8.307648658000128
+        },
+        "threonine_beta": {
+          "n": 84,
+          "reference_sign": 1,
+          "n_inverted": 5,
+          "n_degenerate": 12,
+          "inverted": [
+            {
+              "chain": "A",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.38587361400000486
+            },
+            {
+              "chain": "D",
+              "residue": "207",
+              "resname": "THR",
+              "volume": -0.2745988969999871
+            },
+            {
+              "chain": "E",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.3105982930000013
+            },
+            {
+              "chain": "F",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -1.2057723310000104
+            },
+            {
+              "chain": "H",
+              "residue": "4",
+              "resname": "THR",
+              "volume": -0.9870735790000007
+            }
+          ],
+          "degenerate": [
+            {
+              "chain": "A",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.03808615999997394
+            },
+            {
+              "chain": "B",
+              "residue": "29",
+              "resname": "THR",
+              "volume": 0.18380470900000037
+            },
+            {
+              "chain": "B",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.08509962500002836
+            },
+            {
+              "chain": "B",
+              "residue": "207",
+              "resname": "THR",
+              "volume": 0.012630580000000741
+            },
+            {
+              "chain": "B",
+              "residue": "210",
+              "resname": "THR",
+              "volume": 0.1679079549999899
+            },
+            {
+              "chain": "C",
+              "residue": "73",
+              "resname": "THR",
+              "volume": -0.009679215000013213
+            },
+            {
+              "chain": "C",
+              "residue": "177",
+              "resname": "THR",
+              "volume": 0.09996109000003278
+            },
+            {
+              "chain": "D",
+              "residue": "21",
+              "resname": "THR",
+              "volume": 0.014110437999999743
+            },
+            {
+              "chain": "D",
+              "residue": "32",
+              "resname": "THR",
+              "volume": 0.1154669400000342
+            },
+            {
+              "chain": "D",
+              "residue": "183",
+              "resname": "THR",
+              "volume": 0.11356219300000281
+            },
+            {
+              "chain": "G",
+              "residue": "1",
+              "resname": "THR",
+              "volume": -0.13641687399999686
+            },
+            {
+              "chain": "G",
+              "residue": "46",
+              "resname": "THR",
+              "volume": -0.03763213999999305
+            }
+          ],
+          "min_volume": -1.2057723310000104,
+          "max_volume": 2.5551340869999786
+        }
+      }
+    }
+  }
+}

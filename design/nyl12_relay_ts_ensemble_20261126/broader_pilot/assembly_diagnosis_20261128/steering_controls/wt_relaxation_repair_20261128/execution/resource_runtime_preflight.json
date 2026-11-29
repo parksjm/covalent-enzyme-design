@@ -1,0 +1,71 @@
+{
+  "timestamp_EST": "2026-11-28T20:51:39.408261-05:00",
+  "Violet": {
+    "GPU0": {
+      "utilization_percent": 0,
+      "used_MiB": 38,
+      "total_MiB": 49140
+    },
+    "GPU1": {
+      "utilization_percent": 0,
+      "used_MiB": 15,
+      "total_MiB": 49140
+    },
+    "compute_processes": [],
+    "jpc_CPU_core_equivalents": 37.765,
+    "engine": "/data/jpc/code/pmemd26/bin/pmemd.cuda_SPFP",
+    "engine_sha256": "7ed3f439d09d6beff94210bb3f356585e6918cd3f500dcc58046067ac8fd9602",
+    "orchestration_python": "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "Boltz_python": "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/python",
+    "Boltz_executable_sha256": "3a6358e6b3e8303ae2202a7bd47ba6499ae1cba4449f4d8790ef8556a88fa0dd",
+    "environment": {
+      "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+      "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib:/data/jpc/code/pmemd26/lib",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "DGX": {
+    "fresh_connection": "Connection refused port22 using documented explicit key/BatchMode/StrictHostKeyChecking",
+    "prior_proven_Boltz": "/home/jpc/code/miniforge3/envs/boltz-env/bin/python; Boltz2.2.1 Torch2.9.0cu128; samecheckpoint090e82ac...",
+    "prior_GPU_slots": [
+      2,
+      3
+    ],
+    "Amber_qualified": false,
+    "fresh_resources_verified": false
+  },
+  "verdict": "PreferVioletGPU0/1; bothidle,no transfer/install or DGXAmberqualification needed. PreserveCPUUS.",
+  "existing_minimization": {
+    "argv": [
+      "/data/jpc/code/pmemd26/bin/pmemd.cuda_SPFP",
+      "-O",
+      "-i",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.in",
+      "-p",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.prmtop",
+      "-c",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.rst7",
+      "-o",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.out",
+      "-r",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.rst7",
+      "-x",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.nc",
+      "-inf",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.mdinfo"
+    ],
+    "cwd": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization",
+    "event": "planned",
+    "input_sha256": {
+      "/data/jpc/code/pmemd26/bin/pmemd.cuda_SPFP": "7ed3f439d09d6beff94210bb3f356585e6918cd3f500dcc58046067ac8fd9602",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.in": "c77c433984dd7230d4610ff515e6fc7e7438a9fcd7cbffb3b143f39a490210c1",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.prmtop": "e0fc87b438123708d47164a8d1757cbfe7632b76e12de1d5810ed0ce8668a191",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/system/complex.rst7": "0d7fd74b041213c385a84724be6691811cebd9268067b24f48c140c22b1ae27c"
+    }
+  },
+  "resume_interface": "No public prepared-topology continuation API: relax_model refuses existingoutputand rebuildstopology. Use a separate smallrunner invoking exact -p system/complex.prmtop and -c originalsystem/complex.rst7 into newoutputdirectory; noLEaP/reparameterization; explicitrootprotocolrequired.",
+  "protocol_status": "Awaitingrootcauseandspecifiedprecision/minimizationschedule; no runner scientificmethod invented; no launch."
+}

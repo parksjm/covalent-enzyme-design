@@ -1,0 +1,6 @@
+WT02 diagnostic GPU DPFP SD20; not production acceptance
+&cntrl
+ imin=1, maxcyc=20, ncyc=20, ntmin=2, dx0=0.001, drms=0.05,
+ ntb=1, cut=10.0, ntr=0, nmropt=0, ntc=1, ntf=1,
+ ntpr=1, ntwx=0, ntwr=20, ioutfm=1, ntxo=2,
+/
