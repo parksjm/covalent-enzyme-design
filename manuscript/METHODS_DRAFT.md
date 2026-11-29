@@ -1,5 +1,45 @@
 # Methods — working draft
 
+## Targeted whole-path support expansion — 28 November evening 2026
+
+Following a complete 60-bin support audit (s edges −0.25 to 1.25), two bounded
+supplements were specified without changing the physical Hamiltonian, topology,
+QM charge (−2), proton inventory or estimator. The E–S supplement comprises
+12 histories: q_acyl=−2.30/−2.60 Å × q_act=−1.0/−0.8/−0.6 Å × two starts.
+The late-delivery supplement comprises four histories at
+(q_acyl,q_act)=(0.75,1.30),(0.85,1.10) Å, paired from upstream D013/D012
+and D013/D014 histories, respectively. Both use existing native two-CV bias
+records, k=25 kcal mol⁻¹ Å⁻² per coordinate and E=k(Δq)², without a factor 1/2.
+q_del remains unrestrained; all three physical CVs and tracked proton owners
+are monitored.
+
+All new histories use fresh velocity seeds, 5 ps equilibration and six 5 ps
+production blocks (30 ps), with the prescribed initial 5 ps production discard
+once per history. Existing histories continue with their original source pins
+and discards. New releases use isolated source snapshots. Full source-frame
+coordinates reproduce accepted native CV values, proton owners and frozen-shell
+coordinates; native bias energy/gradient checks and runtime/input hashes are
+retained. The four-history preparation passed 22 focused tests and 87%
+integration coverage. Both new ensembles are running; their native engines
+passed the initial process-health checks. Completed-block scientific acceptance
+is assessed separately.
+
+The prospective 122-history collector uses common new-cohort 10/15/20/25/30 ps
+production milestones, retaining the older six histories' independent horizon
+and the actual baseline cutoff. Automatic point/support publication does not
+promote a converged primary PMF; eligible 15/30 ps conditional CIs run sequentially.
+The narrow s=0.5375 feature is assessed by continuing existing histories before
+adding centers, given overlap 0.197 and much stronger neighboring support.
+Product extrapolation beyond s=1 does not alone justify new transition windows;
+product ΔG and activation-barrier convergence remain unclaimed.
+See [audit and final target scope](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/README.md) and [native acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/final_native_acceptance.json).
+
+Both derived 122-history monitors are now running: point/support session
+`relay_attack_tail_point_monitor_20261128` waits for all 16 new histories
+at common 10 ps production; CI session `relay_attack_tail_ci_queue_20261128`
+waits for the existing latest106 CI queue, then eligible 15/30 ps milestones.
+No new pooled PMF has yet been published. See [monitor registration and protocol](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/README.md) and [launch acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/launch_acceptance.json).
+
 ## Supplemental production-discard diagnostic — 28 November 2026
 
 Three matched profiles hold original 57 histories at 80 ps with their prescribed

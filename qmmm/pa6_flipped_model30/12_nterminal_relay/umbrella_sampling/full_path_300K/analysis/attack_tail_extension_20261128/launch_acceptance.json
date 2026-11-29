@@ -1,0 +1,29 @@
+{
+  "status": "launched_waiting",
+  "analysis_launched": true,
+  "pytest_passed": 13,
+  "new_core_coverage_percent": 94,
+  "ruff": "passed",
+  "source_manifest_verified": true,
+  "original_baseline_histories": 100,
+  "existing_boundary_histories": 6,
+  "new_cohort_histories": {
+    "attack_tail": 12,
+    "delivery_support_extension": 4
+  },
+  "native_changes": false,
+  "launch_commands": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/launch_commands.json",
+  "registration_sha256": "6effc3817c4fa4b39b0e1994359004b5c5ff71e314c1f7b01254b7ebc6a5ff93",
+  "source_manifest_sha256": "f744a3dafd07dbffb02b82f2ac551c2902b4c46b7e06a5b06330b7380f897442",
+  "point_session": "relay_attack_tail_point_monitor_20261128",
+  "ci_session": "relay_attack_tail_ci_queue_20261128",
+  "first_point_state": {
+    "status": "waiting_for_all_registered_native_prefixes",
+    "common_new_cohort_ps": 10,
+    "completed": [],
+    "poll_seconds": 300,
+    "native_changes": false
+  },
+  "first_ci_state": "waiting_existing_warm_latest106_queue_success",
+  "scientific_acceptance": "No new production checkpoint fitted; sampling convergence unresolved"
+}

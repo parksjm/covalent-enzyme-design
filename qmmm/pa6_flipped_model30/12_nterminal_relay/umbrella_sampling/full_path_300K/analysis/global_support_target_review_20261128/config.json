@@ -1,0 +1,21 @@
+{
+  "centers_A": [
+    [
+      0.75,
+      1.3
+    ],
+    [
+      0.85,
+      1.1
+    ]
+  ],
+  "initial_seed": 2030140000,
+  "existing_prepared": [
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/prepared.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/prepared.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_20261127/prepared.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/prepared.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/attack_tail_extension/prepared.json"
+  ],
+  "hypothesis": "Late delivery s=.7625/.7875 reweighting gaps arise from insufficient q_act support in original q_acyl/q_del-biased histories. Bias approved q_acyl/q_act centers with paired source histories; leave q_del unrestrained and monitor all3 features/proton owners. Lead explicitly superseded provisional3CV proposal; no3CV release/MD launched."
+}

@@ -1,5 +1,60 @@
 # Nyl12: active plan through 30 November 2026
 
+**Latest whole-path sampling decision, 28 November evening (supersedes earlier execution status):**
+The 12 new E–S attack-tail histories are running in Geranium tmux
+`nyl12_attack_tail12_20261128`; four late-delivery histories are running in
+`nyl12_delivery_support4_20261128`. Starts were 19:00 and 19:04 EST, respectively.
+The launch check confirmed all 22 Sander engines (six older plus 16 new), with
+native SCC progress and no reported fatal errors; the existing global source
+hash is unchanged. All previous umbrella histories continue. These are targeted
+support tests, not a converged PMF or validated activation barrier.
+
+The complete 60-bin audit uses the authoritative edges **−0.25 to 1.25**
+(width 0.025), not an inferred index-to-s mapping. Priorities are:
+
+| Physical region / bin | Current primary support | Action |
+| --- | --- | --- |
+| E–S attack tail, s=0.2625/0.2875 | Weight ESS 1.71/2.72; maximum-frame fractions 74.2%/51.6% | 12 new histories: q_acyl=−2.30/−2.60 Å × q_act=−1.0/−0.8/−0.6 Å × two starts |
+| Narrow feature s=0.5375 | ESS 76.17; maximum frame 10.67%; history ESS 2.86 | Continue existing histories; no new center here. Neighbors s=0.5125/0.5625/0.5875 have ESS 686/1,043/1,848; A030–A031 overlap is 0.197 |
+| Late delivery s=0.7625/0.7875 | ESS 2.51/17.77; maximum frame 61.96%/15.26% | Four running histories: (q_acyl,q_act)=(0.75,1.30),(0.85,1.10) Å, each with two source lineages |
+| Product projection tail s>1 | s=1.0875: ESS 8.44, 19 frames, 97.86% from one history | Beyond reference endpoint; actual acyl/protonated-leaving-group chemistry persists. Do not chase extrapolated plot tails solely because ESS is small; product ΔG convergence remains unclaimed |
+
+Both additions use qualified **two-CV** native restraints, k=25 kcal mol⁻¹ Å⁻²
+per CV with Amber E=k(Δq)² (no factor 1/2); **q_del is unrestrained** and all
+three physical CVs and tracked proton owners remain monitored. The late-delivery
+paired starts are D013/D012 at the first center and D013/D014 at the second.
+The provisional three-restraint proposal was explicitly superseded before
+release; its isolated class prototype is retained only as an unlaunched diagnostic.
+No topology, charge, QM proton inventory or physical Hamiltonian changed.
+
+Each new history has 5 ps equilibration and six 5 ps production blocks (30 ps).
+The unchanged initial 5 ps production discard leaves five blocks/25 ps at the
+final horizon. Fresh velocity seeds and independent upstream coordinates are
+recorded. Own source snapshots avoid changing the global source pins of existing
+jobs. Delivery preparation passed 22 focused tests, 87% integration coverage,
+Ruff, exact source-frame/CV checks and native energy/gradient parity (<7×10⁻¹⁰).
+
+The verified Geranium allocation is six older plus 16 new Sander workers (22),
+leaving two CPU feeds for another user's GPU jobs on 24 physical cores. New work
+uses nice 5 and OMP_NUM_THREADS=1, consumes no GPU, and does not modify old
+source snapshots. The retained combined launch-health receipt records this check.
+The pooled 122-history monitor targets common new-cohort production horizons
+10/15/20/25/30 ps, retaining the older six histories' independent horizon and
+actual baseline cutoffs. Point/support results may publish automatically;
+conditional CI milestones 15/30 ps run sequentially. A first 10 ps production
+comparison is initially estimated 8–10 h from launch, conditional on throughput;
+this is not a promise of sampling convergence or a finished PMF.
+
+Evidence: [global audit and final scope](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/README.md),
+[delivery native acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/final_native_acceptance.json),
+[prepared delivery manifest](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/prepared.json).
+
+Both derived 122-history monitors are now running: point/support session
+`relay_attack_tail_point_monitor_20261128` waits for all 16 new histories
+at common 10 ps production; CI session `relay_attack_tail_ci_queue_20261128`
+waits for the existing latest106 CI queue, then eligible 15/30 ps milestones.
+No new pooled PMF has yet been published. See [monitor registration and protocol](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/README.md) and [launch acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/launch_acceptance.json).
+
 **Discard-sensitivity diagnostic, 28 November evening:** prescribed analysis A
 is unchanged (97,100 frames; maximum 26.505 kcal/mol). Full global connected
 MBAR refits retaining all production from the existing 43 supplements give B

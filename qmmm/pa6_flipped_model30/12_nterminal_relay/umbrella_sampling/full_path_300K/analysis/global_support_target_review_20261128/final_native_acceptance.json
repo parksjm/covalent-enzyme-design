@@ -1,0 +1,16 @@
+{
+  "status": "prepared_not_launched",
+  "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/prepared.json",
+  "sha256": "de2ae3b2c410e68243d246eab7fc8699f32a20c7735d484d60d5c4c8759b637c",
+  "native_bias_energy_force_max_abs_error": 6.6365757334097e-10,
+  "histories": 4,
+  "all_native_RST_exact": true,
+  "snapshot_matches_production": true,
+  "source_seed_CV_parity": "Exact accepted raw source rows",
+  "qm_charge": -2,
+  "physical_hamiltonian_sha256": "927a6e26d45b5db018db2dbb2b9bf5ce12b4f25e4b7e91b10a4d615903f9f5f0",
+  "q_del_restrained": false,
+  "code_lint": "ruff check passed",
+  "integration_coverage_percent": 87,
+  "regression_tests": "22 passed: tests/test_relay_umbrella_cv.py tests/test_relay_activation_support.py"
+}

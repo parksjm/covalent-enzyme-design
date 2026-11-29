@@ -1,0 +1,33 @@
+{
+  "new_cohorts": [
+    {
+      "key": "tail_prepared",
+      "group": "attack_tail",
+      "relative_prepared": "activation_support_boundary_20261128/attack_tail_extension/prepared.json"
+    },
+    {
+      "key": "delivery_prepared",
+      "group": "delivery_support_extension",
+      "relative_prepared": "additional_sampling_20261126/delivery_support_extension_20261128/prepared.json"
+    }
+  ],
+  "boundary_prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/prepared.json",
+  "boundary_prepared_sha256": "ea35a86d025ef106c7397fad832a158e9bb5e77740dfad69f39d88e53dad6d4d",
+  "boundary_prepared_histories": 6,
+  "tail_prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/activation_support_boundary_20261128/attack_tail_extension/prepared.json",
+  "tail_prepared_sha256": "e0cd45c6eb8e84cef29f59ecea5c0f19a4f5ae7124703f525ab760b0acda5d47",
+  "tail_prepared_histories": 12,
+  "delivery_prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/prepared.json",
+  "delivery_prepared_sha256": "de2ae3b2c410e68243d246eab7fc8699f32a20c7735d484d60d5c4c8759b637c",
+  "delivery_prepared_histories": 4,
+  "discard_once_production_ps": 5,
+  "checkpoints_ps": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "native_changes": false,
+  "sampling_converged": false
+}

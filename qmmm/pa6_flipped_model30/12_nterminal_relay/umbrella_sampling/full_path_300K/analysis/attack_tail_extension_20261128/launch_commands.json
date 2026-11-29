@@ -1,0 +1,61 @@
+{
+  "finalize": [
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source/finalize_registration.py"
+  ],
+  "launch": [
+    [
+      "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+      "scripts/run_nyl12_job.py",
+      "launch",
+      "--session",
+      "relay_attack_tail_point_monitor_20261128",
+      "--output-dir",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/point_monitor_job",
+      "--cwd",
+      "/data/jpc/covalent-enzyme-design",
+      "--env",
+      "PYTHONPATH=/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source:/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source/src",
+      "--env",
+      "OMP_NUM_THREADS=1",
+      "--env",
+      "OPENBLAS_NUM_THREADS=1",
+      "--env",
+      "MKL_NUM_THREADS=1",
+      "--input",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/registration.json",
+      "--input",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source_manifest.json",
+      "--",
+      "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source/watch_tail.py"
+    ],
+    [
+      "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+      "scripts/run_nyl12_job.py",
+      "launch",
+      "--session",
+      "relay_attack_tail_ci_queue_20261128",
+      "--output-dir",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/ci_queue_job",
+      "--cwd",
+      "/data/jpc/covalent-enzyme-design",
+      "--env",
+      "PYTHONPATH=/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source:/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source/src",
+      "--env",
+      "OMP_NUM_THREADS=1",
+      "--env",
+      "OPENBLAS_NUM_THREADS=1",
+      "--env",
+      "MKL_NUM_THREADS=1",
+      "--input",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/registration.json",
+      "--input",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source_manifest.json",
+      "--",
+      "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+      "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/source/ci_queue_tail.py"
+    ]
+  ],
+  "approval_required_from_lead": true
+}

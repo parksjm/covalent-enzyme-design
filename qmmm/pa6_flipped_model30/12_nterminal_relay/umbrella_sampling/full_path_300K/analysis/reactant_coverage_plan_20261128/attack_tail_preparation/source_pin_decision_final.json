@@ -1,0 +1,12 @@
+{
+  "parent_source_mismatches": {
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/matched_original_amber.py": {
+      "parent_pinned": "24a5c13f231e55a96bee83eee29a86d6e0b8fd017c3e2bf7e62a550adefd4364",
+      "current": "6ef52d6201fed0d41df20c2d2ccfeace077dfb66eed199b0dafccc1e564354da"
+    }
+  },
+  "decision": "Only new child source_manifest refreshed. Parent manifest checksum and every frozen scientific input verified. Existing engine+3ob runtime hashes retained exactly and verified by prepare_reviewed_targets. No active source or parent manifest edited.",
+  "recovery_snapshot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/reactant_coverage_plan_20261128/attack_tail_preparation/source_snapshot",
+  "runtime_source_policy": "New worker imports isolated attack_tail_preparation/source/src; new child external source keys all point to same snapshot. Geranium global ROOT/src must not be transferred or edited.",
+  "final_prepared_sha256": "e0cd45c6eb8e84cef29f59ecea5c0f19a4f5ae7124703f525ab760b0acda5d47"
+}

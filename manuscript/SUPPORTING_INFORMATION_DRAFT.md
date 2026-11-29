@@ -1,5 +1,53 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Whole-path support and new-input receipt — 28 November evening 2026
+
+The authoritative 60-bin axis spans −0.25≤s≤1.25. Eleven populated bins meet
+at least one diagnostic flag: weight ESS<20, maximum-frame fraction>10%, or
+dominant-history fraction>80%; all bins and source hashes are retained in
+[the audit JSON](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/audit.json). These are screening flags, not convergence tests.
+
+| s | Weight ESS | Maximum-frame fraction | Interpretation / decision |
+| --- | --- | --- | --- |
+| 0.2625 / 0.2875 | 1.71 / 2.72 | 74.2% / 51.6% | Attack-tail coverage: 12 running new histories |
+| 0.5125 | 686.32 | 1.90% | Neighbor of narrow feature |
+| 0.5375 | 76.17 | 10.67% | History ESS 2.86; maximum lineage 54.7%; continue existing histories |
+| 0.5625 / 0.5875 | 1,042.58 / 1,848.42 | 0.627% / 0.356% | Stronger neighboring support; A030–A031 overlap 0.197 |
+| 0.7625 / 0.7875 | 2.51 / 17.77 | 61.96% / 15.26% | Four paired-start late-delivery histories running |
+| 1.0875 | 8.44 | 21.86% | Only 19 frames; dominant lineage 97.86%; beyond reference endpoint |
+
+At s=0.7625/0.7875, the dominant native2D delivery bias energy is
+3.272/6.020 kcal mol⁻¹: q_acyl contributions 1.758/3.643 plus q_del
+1.514/2.377. Their respective native three-coordinate configurations are
+(0.7533,1.3382,0.4254)/(0.8698,1.0935,0.4876) Å. HG1 is on substrate
+amide Nleave atom19929 (P6I:N), not water; Nalpha H1/H2 remain on atom13905.
+The extrapolated s=1.0875 dominant configuration retains C–OG1=1.325 Å,
+C–N=3.232 Å and HG1–Nleave=1.009 Å, consistent with the chemical product
+branch rather than an uncovered additional transition. This does not establish
+product-basin ΔG convergence.
+
+Final additions use native2D (q_acyl,q_act), q_del unrestrained, k25 per CV
+and Amber E=k(Δq)². E–S12: −2.30/−2.60 × −1.0/−0.8/−0.6 Å × two starts.
+Delivery4: (0.75,1.30)/(0.85,1.10) Å × paired starts D013/D012 and D013/D014.
+Each has 5 ps equilibration plus 30 ps production in six blocks, with one
+initial 5 ps production discard (five retained blocks at the final horizon).
+The released source snapshot matches the qualified production source.
+
+The [four-history prepared manifest](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/additional_sampling_20261126/delivery_support_extension_20261128/prepared.json) has SHA256
+`de2ae3b2c410e68243d246eab7fc8699f32a20c7735d484d60d5c4c8759b637c`.
+Source extraction scripts/logs, independent full-coordinate/CV checks, unchanged
+charge/proton/frozen-shell acceptance, 22 regression tests, 87% preparation
+coverage and energy/gradient error <7×10⁻¹⁰ are retained in
+[the native acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/global_support_target_review_20261128/final_native_acceptance.json). New 122-history point/support milestones
+are common new production 10/15/20/25/30 ps; older-six horizons remain independent;
+conditional CIs queue sequentially at 15/30 ps. No converged PMF is claimed.
+
+Both derived 122-history monitors are now running: point/support session
+`relay_attack_tail_point_monitor_20261128` waits for all 16 new histories
+at common 10 ps production; CI session `relay_attack_tail_ci_queue_20261128`
+waits for the existing latest106 CI queue, then eligible 15/30 ps milestones.
+No new pooled PMF has yet been published. See [monitor registration and protocol](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/README.md) and [launch acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/attack_tail_extension_20261128/launch_acceptance.json).
+
 ## Supplemental-discard sensitivity receipt — 28 November evening 2026
 
 Prescribed A: 97,100 frames/100 histories/26.505 kcal/mol. Diagnostic B retains
