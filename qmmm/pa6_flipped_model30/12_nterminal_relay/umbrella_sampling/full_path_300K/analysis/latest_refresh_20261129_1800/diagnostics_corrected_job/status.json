@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "19",
+    ".venv/bin/python",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/post_diagnostics_corrected.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "ended_utc": "2026-11-29T23:17:18.000882Z",
+  "env_overrides": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "JAX_PLATFORMS": "cpu",
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/source"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/bgp_ordered_overlap_corrected/source_manifest.json": "f9a6333cc0e8e02546c63551920168187e5f467d901c6a56e467fd4797ddc5c4",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/post_diagnostics_corrected.py": "94281b5443b49a4d9366c5c4ecf7791b71f42b33dbd8673b7ca8e43547a2484e"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/diagnostics_corrected_job/job.log",
+  "session_name": "relay_latest146_diagnostics_corrected_20261129_1800",
+  "started_utc": "2026-11-29T23:13:49.305417Z"
+}

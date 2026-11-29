@@ -1,0 +1,32 @@
+{
+  "accepted_dataset_histories": 146,
+  "accepted_dataset_retained_frames": 143200,
+  "movie_frames": 2752,
+  "movie_atoms": 19967,
+  "backward_steps": 0,
+  "native_VMD_rendered_this_refresh": false,
+  "checks": [
+    "all-frame physical/source/CV mapping",
+    "complete Tcl fixture",
+    "actual uncapped pull",
+    "portable sha256sum"
+  ],
+  "full_artifacts_retained_locally": {
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/vmd_progress/verified_relay_main100_supplement30_controls10_20261129_evening/manifest.json": {
+      "sha256": "c60be1154650f4e6e4be89e48d4d9c9b8ddac90a18e4c4049e588f2728e5ab48",
+      "bytes": 4678497
+    },
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/movie_refresh_20261129_evening/reference_manifest.json": {
+      "sha256": "79c13d40ca4e07832b1d86fa416d3570547ebee14d21d449c2ae7d227f0e8bc7",
+      "bytes": 2305854
+    },
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/movie_refresh_20261129_evening/plan.json": {
+      "sha256": "e6eca88f752a439b7e2027db01d928495f2f9ba86696655f7df5253a4bee6f2a",
+      "bytes": 46536
+    }
+  },
+  "payloads": "DCD/topology and full manifests remain in the immutable export; use the laptop pull for complete payloads",
+  "movie_replay": "scripts/refresh_nyl12_relay_movie.sh",
+  "PMF_replay": "scripts/refresh_nyl12_relay.sh",
+  "scope": "PMF command replays fixed100/30/10ps; no unqualified14615CI or174movie automation claimed"
+}

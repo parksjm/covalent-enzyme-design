@@ -59,11 +59,25 @@ the existing topologies for MD or the current coordinates as optimized.
   historical run paths; no bulk moves, deletion or whole-filesystem scans for
   cosmetic cleanup. Transfer only manifest-listed artifacts with hashes.
 
-- Delegate bounded scripting, extraction, plotting and monitoring to lower-cost
-  models. Give explicit inputs, outputs and checks; avoid full-history forks.
-  Keep chemistry decisions and final interpretation with the lead agent.
-- Reuse validated tools and parameter releases. Read relevant checkpoint
-  sections, parse large files locally, and return concise tables or excerpts.
+- Manage model routing automatically; do not ask the PI to switch models for
+  routine tasks. Keep the chat-selected lead for scientific interpretation.
+  Prefer deterministic scripts (zero LLM calls) for established workflows.
+  Use `gpt-6-luna` at High for bounded status extraction, formatting and simple
+  reporting; use `gpt-6.1-sol` at Low/Medium for scoped scripting, plotting,
+  tests and job preparation. Sol High is justified for difficult implementation
+  or numerical-pipeline debugging. Do not invoke lead/Sol High or Ultra for routine polling.
+  Escalate unresolved chemistry, changed Hamiltonians/coordinates/protonation,
+  statistical validity and design promotion to the lead; do not lower checks.
+  Give delegates explicit inputs, outputs, budgets and acceptance checks with
+  `fork_turns="none"`. Do not duplicate reviewers or create agents for a trivial
+  existing command. Record selected models/efforts and failures; an unavailable
+  model requires an explicit lead routing decision, not an undisclosed fallback.
+  These rules route delegates; they do not change the user's top-level model.
+- Reuse validated tools and parameter releases, including the exact frozen
+  dependency closure and actual CLI/import signatures; a validated script
+  loading a newer mutable module is not the same qualified workflow.
+  Read relevant checkpoint sections, parse large files locally, and return
+  concise tables or excerpts.
   Preserve full evidence on disk rather than repeatedly loading it into chat.
 - Keep JSON/JSONL authoritative and CSV for tables. Reduce prompt payloads
   before considering a new serialization format or dependency.

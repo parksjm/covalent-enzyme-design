@@ -1,0 +1,27 @@
+{
+  "top_level_model": "User-selected lead unchanged; no programmatic top-level model switch",
+  "delegates": [
+    {
+      "task": "relay_refresh_now",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "reason": "Native mixed-bias integration, exact eligibility and numerical pipeline qualification"
+    },
+    {
+      "task": "vmd_refresh_1800",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "reason": "Bounded export reuse and file/style/ordering validation"
+    },
+    {
+      "task": "notification_trace_1800",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "reason": "Bounded read-only notification/status extraction"
+    }
+  ],
+  "full_history_forks": false,
+  "scientific_interpretation": "Lead and PI",
+  "routine_background_script_LLM_calls": 0,
+  "savings_factor_measured": false
+}

@@ -1,0 +1,660 @@
+{
+  "scope": "Conditional support and raw per-history chronology; no MBAR time-split refits or independent-time ESS claim.",
+  "bins": [
+    {
+      "s": 0.2625,
+      "physical_2D_support": {
+        "acyl_activation": {
+          "occupied_0_1A_cells": 92,
+          "conditional_mass_ESS_below10": 0.0821514599599069,
+          "maximum_cell_fraction": 0.12033300581852624
+        },
+        "acyl_delivery": {
+          "occupied_0_1A_cells": 145,
+          "conditional_mass_ESS_below10": 0.17658905890639115,
+          "maximum_cell_fraction": 0.07216723583934291
+        }
+      },
+      "dominant_history_chronology": [
+        {
+          "state_id": "attack_tail/attack_tail_01_dominant_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.269118441254363,
+                -1.0766528402968847,
+                -2.2978061551269118
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.244,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.2582684493494516,
+                -1.055581665228764,
+                -2.2836981398523393
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.276,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        },
+        {
+          "state_id": "attack_tail/attack_tail_03_dominant_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.2151715621883614,
+                -0.8106190903978032,
+                -2.3859498543270083
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.36,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.193489809392018,
+                -0.8030304018217309,
+                -2.3619009267836644
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.42,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        },
+        {
+          "state_id": "attack_tail/attack_tail_02_original_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.1912576554058436,
+                -0.9133058623497188,
+                -2.0485783008460827
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.292,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.1950514355010053,
+                -0.9136588248027385,
+                -1.9511496339282854
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.24,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": 0.28750000000000003,
+      "physical_2D_support": {
+        "acyl_activation": {
+          "occupied_0_1A_cells": 192,
+          "conditional_mass_ESS_below10": 0.288138006925063,
+          "maximum_cell_fraction": 0.09904063382561187
+        },
+        "acyl_delivery": {
+          "occupied_0_1A_cells": 290,
+          "conditional_mass_ESS_below10": 0.35174779481972246,
+          "maximum_cell_fraction": 0.11537692036646031
+        }
+      },
+      "dominant_history_chronology": [
+        {
+          "state_id": "attack_tail/attack_tail_05_dominant_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.4657728905799448,
+                -0.9129317776410972,
+                -2.5212976677821164
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.6,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.5025398451357503,
+                -0.9443664762769955,
+                -2.6074924532970467
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.652,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        },
+        {
+          "state_id": "attack_tail/attack_tail_03_dominant_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.2151715621883614,
+                -0.8106190903978032,
+                -2.3859498543270083
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.408,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.193489809392018,
+                -0.8030304018217309,
+                -2.3619009267836644
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.352,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        },
+        {
+          "state_id": "attack_tail/attack_tail_05_original_es",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -2.580785196751244,
+                -0.9252790599003107,
+                -2.304859539974786
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.46,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -2.561726109922934,
+                -0.9033458504946336,
+                -2.2444727031772627
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.432,
+              "raw_HG1_Nterm_fraction": 0.0,
+              "raw_HG1_OG1_fraction": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": 0.3125,
+      "physical_2D_support": {
+        "acyl_activation": {
+          "occupied_0_1A_cells": 101,
+          "conditional_mass_ESS_below10": 0.3547237853993871,
+          "maximum_cell_fraction": 0.13929750107732197
+        },
+        "acyl_delivery": {
+          "occupied_0_1A_cells": 245,
+          "conditional_mass_ESS_below10": 0.6160569288461265,
+          "maximum_cell_fraction": 0.07821040694341849
+        }
+      },
+      "dominant_history_chronology": [
+        {
+          "state_id": "activation_grid33/activation_support_3_11",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -1.803359770440393,
+                1.0047413260248261,
+                -3.262297678395809
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.664,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -1.8116819553892087,
+                0.9917708757346592,
+                -3.052915519692296
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.716,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "activation_grid33/activation_support_2_11",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -1.570481817189023,
+                0.9487187973810546,
+                -3.0436537478967893
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.876,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -1.6014930249235233,
+                0.9654109473290479,
+                -2.9513036814607467
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.944,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "activation_grid33/activation_support_3_10",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -1.789609595427473,
+                0.8047723519209549,
+                -2.946891369105363
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.18,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -1.8117756075461195,
+                0.807126284279895,
+                -2.7621315592292057
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.224,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": 0.3375,
+      "physical_2D_support": {
+        "acyl_activation": {
+          "occupied_0_1A_cells": 67,
+          "conditional_mass_ESS_below10": 0.353768605197641,
+          "maximum_cell_fraction": 0.07844235614898741
+        },
+        "acyl_delivery": {
+          "occupied_0_1A_cells": 88,
+          "conditional_mass_ESS_below10": 0.4166441214488493,
+          "maximum_cell_fraction": 0.07644911263103654
+        }
+      },
+      "dominant_history_chronology": [
+        {
+          "state_id": "main57/activation_full_022",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                11.050000190734863,
+                58.5
+              ],
+              "raw_q_medians_A": [
+                -1.0874298909463134,
+                0.6504647796561642,
+                -1.9734157787189741
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.2431578947368421,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                58.54999923706055,
+                106.0
+              ],
+              "raw_q_medians_A": [
+                -1.0444344901369251,
+                0.6553086853071574,
+                -1.9786962742125573
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.34842105263157896,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "main57/activation_full_023",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                11.050000190734863,
+                58.5
+              ],
+              "raw_q_medians_A": [
+                -0.9437688490830715,
+                0.7465594605353045,
+                -2.5241409309606766
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.21578947368421053,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                58.54999923706055,
+                106.0
+              ],
+              "raw_q_medians_A": [
+                -0.9235833911214052,
+                0.7606126708458155,
+                -2.549261766976634
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.27473684210526317,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "old_targets4/activation_021_from_022",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                10.050000190734863,
+                22.5
+              ],
+              "raw_q_medians_A": [
+                -1.1490356338352778,
+                0.6271620441257733,
+                -2.0486305570452537
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.076,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 250,
+              "production_time_range_ps": [
+                22.549999237060547,
+                35.0
+              ],
+              "raw_q_medians_A": [
+                -1.2007778779065381,
+                0.6356373182869283,
+                -1.9438949311920204
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.08,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": 0.36250000000000004,
+      "physical_2D_support": {
+        "acyl_activation": {
+          "occupied_0_1A_cells": 54,
+          "conditional_mass_ESS_below10": 0.3622423668348238,
+          "maximum_cell_fraction": 0.06428172921814353
+        },
+        "acyl_delivery": {
+          "occupied_0_1A_cells": 75,
+          "conditional_mass_ESS_below10": 0.40519240639223236,
+          "maximum_cell_fraction": 0.06745467481939703
+        }
+      },
+      "dominant_history_chronology": [
+        {
+          "state_id": "main57/activation_full_022",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                11.050000190734863,
+                58.5
+              ],
+              "raw_q_medians_A": [
+                -1.0874298909463134,
+                0.6504647796561642,
+                -1.9734157787189741
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.01263157894736842,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                58.54999923706055,
+                106.0
+              ],
+              "raw_q_medians_A": [
+                -1.0444344901369251,
+                0.6553086853071574,
+                -1.9786962742125573
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.04,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "main57/activation_full_024",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                11.050000190734863,
+                58.5
+              ],
+              "raw_q_medians_A": [
+                -0.8107973414026586,
+                0.8148694908513289,
+                -2.5171522768176637
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.10526315789473684,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                58.54999923706055,
+                106.0
+              ],
+              "raw_q_medians_A": [
+                -0.8313820123747628,
+                0.8135183252757967,
+                -2.670849243060305
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.07263157894736842,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "state_id": "main57/activation_full_027",
+          "retained_HG1_owner_changes": 0,
+          "raw_halves": [
+            {
+              "half": "early_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                11.050000190734863,
+                58.5
+              ],
+              "raw_q_medians_A": [
+                -0.5622372218373269,
+                0.9962472416281721,
+                -2.1874460819191657
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.27789473684210525,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            },
+            {
+              "half": "late_retained_half",
+              "frames": 950,
+              "production_time_range_ps": [
+                58.54999923706055,
+                106.0
+              ],
+              "raw_q_medians_A": [
+                -0.6150334850524539,
+                0.9655362302277548,
+                -2.502831598337347
+              ],
+              "raw_fraction_in_this_BGP_bin": 0.4063157894736842,
+              "raw_HG1_Nterm_fraction": 1.0,
+              "raw_HG1_OG1_fraction": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

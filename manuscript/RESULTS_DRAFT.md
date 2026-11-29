@@ -1676,3 +1676,21 @@ reactive calculations require an explicitly validated QM-water model.
 A three-parent exploratory LigandMPNN pilot generated 24 unique sequences
 that passed sequence-protection and four-copy tie checks. These are provisional
 designs, not experimentally or computationally validated activity improvements.
+
+
+## Expanded relay sampling checkpoint — 29 November evening
+
+A native-validated global MBAR fit combined 146 histories and 143,200 retained
+observations: 57 original windows at 100 ps, 65 earlier supplemental histories at
+30 ps and 24 new controls at 10 ps. After discarding the first 5 ps once per history,
+each new control contributed one retained 5 ps block. The fixed BGP projected
+profile reached 26.714 kcal/mol at s=0.6875 relative to its first fixed reference
+cell. This is a provisional profile maximum rather than a validated activation
+free energy. Matching paired-block confidence intervals were not eligible at
+this horizon, and no uncertainty band from another dataset was reused.
+
+The peak bin had weight ESS approximately 602, but individual critical bins
+near s=0.3875 and 0.7625–0.8125 remained dominated by few weighted observations
+(ESS approximately 1.7–6.3). A connected MBAR graph and improved peak support
+therefore did not establish global sampling convergence. The 28 new
+three-coordinate histories had no eligible contribution to this fit.

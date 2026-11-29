@@ -708,6 +708,14 @@ if ssh "$remote" test -f "$nterminal_relay_source/config.json"; then
         --include='/umbrella_sampling/full_path_300K/relay_us_azalea_20261125/plan.json' \
         --include='/umbrella_sampling/full_path_300K/relay_us_azalea_20261125/launch_argv.json' \
         --include='/umbrella_sampling/full_path_300K/analysis/' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_readable/' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_readable/*.png' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_readable/*.pdf' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_readable/acceptance.json' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_corrected/' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_corrected/relay_progress_ordered_overlap*.png' \
+        --include='/umbrella_sampling/full_path_300K/analysis/latest_refresh_*/publication_*_corrected/relay_progress_ordered_overlap*.pdf' \
         --include='/umbrella_sampling/full_path_300K/analysis/fixed_burnin_20261126/' \
         --include='/umbrella_sampling/full_path_300K/analysis/fixed_burnin_20261126/*.json' \
         --include='/umbrella_sampling/full_path_300K/analysis/fixed_burnin_20261126/README.md' \
@@ -770,6 +778,7 @@ if ssh "$remote" test -f "$nterminal_relay_source/config.json"; then
         if [[ -f "$nterminal_relay_destination/vmd_progress/SHA256SUMS.txt" ]]; then
             (cd "$nterminal_relay_destination/vmd_progress" && "${checksum[@]}" SHA256SUMS.txt)
         fi
+        echo "Updated 146-history relay PMF (point estimate): $nterminal_relay_destination/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/publication_native146_readable/relay_bgp_latest146_143200_point_only_readable.png"
         echo "Combined relay movie: $nterminal_relay_destination/vmd_progress/view_path.vmd"
         echo "N-terminal relay movies: $nterminal_relay_destination/BRANCH/vmd_progress/view_path.vmd"
         echo "N-terminal relay plots: $nterminal_relay_destination/BRANCH/plots/"
@@ -1188,7 +1197,7 @@ if ssh "$remote" test -f "$relay_pmf_source/SHA256SUMS.txt"; then
         --exclude='*' "$remote:$relay_pmf_source/" "$relay_pmf_destination/"
     if [[ $dry_run -eq 0 ]]; then
         (cd "$relay_pmf_destination" && "${checksum[@]}" SHA256SUMS.txt)
-        echo "Current eligible-data PMF: $relay_pmf_destination/latest_pmf_comparison.png"
+        echo "Continuity-campaign PMF: $relay_pmf_destination/latest_pmf_comparison.png"
     fi
 fi
 

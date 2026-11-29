@@ -1,0 +1,67 @@
+{
+  "process_complete": true,
+  "no_new_mbar_fit": true,
+  "no_new_bootstrap": true,
+  "original_artifacts_unchanged": true,
+  "states": 146,
+  "frames": 143200,
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/point.json": "0979efa5d53076c3dac1c10831ca9b89e4632f4535c5e4df17d9768e68c05ff3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/weights.npz": "b9a0d870a215b4e6f6a8473cc8ab0eb50e6e800932e09d046d50accff1e73f64",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/analysis_request.json": "81a382a2ac010d1e5883600fba19a27050692d63388c7a39e49d871eb65fa240",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/sources.json": "fb5731f594689dae8d898230622f637c0c21b654a1b4e787a1f3fc6234ffb973",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/publication_native146_corrected/plot_full.py": "388adff6ae2e40068e5ed8176b5fc6423e336f13a90047f92a9130722a64ce89"
+  },
+  "checks": {
+    "hard": {
+      "bins": 60,
+      "occupied_bins": 50,
+      "zero_probability_centers": [
+        -0.2375,
+        -0.21250000000000002,
+        -0.1875,
+        -0.16249999999999998,
+        1.1125,
+        1.1375,
+        1.1625,
+        1.1875,
+        1.2125,
+        1.2375
+      ],
+      "low_ess_centers": [
+        -0.1375,
+        -0.1125,
+        -0.0875,
+        -0.0625,
+        0.3875,
+        0.5375000000000001,
+        0.7625,
+        0.7875000000000001,
+        0.8125,
+        1.0875
+      ],
+      "maximum_kcal_mol": 25.637308153119978,
+      "maximum_center": 0.6875,
+      "fixed_peak_lower_95": null,
+      "fixed_peak_upper_95": null
+    },
+    "BGP": {
+      "bins": 40,
+      "occupied_bins": 40,
+      "zero_probability_centers": [],
+      "low_ess_centers": [
+        0.3875,
+        0.7625,
+        0.7875000000000001,
+        0.8125
+      ],
+      "maximum_kcal_mol": 26.714149756171636,
+      "maximum_center": 0.6875,
+      "fixed_peak_lower_95": null,
+      "fixed_peak_upper_95": null
+    }
+  },
+  "sampling_converged": false,
+  "interval_scope": "Unavailable at current one-retained-block/new-control horizon",
+  "verification": "Exact point/CI array equality; raw count equality; weighted mass/ESS recomputed from cached weights"
+}

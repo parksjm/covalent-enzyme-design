@@ -1,0 +1,7 @@
+# Relay accepted-pool progress viewer
+
+2752 snapshots from all 146 eligible histories in the PMF freeze. 57 original histories accepted through 100 ps; 65 older supplements through 30 ps; 24 new two-coordinate controls through 10 ps. The initial 5 ps of production is discarded once per history. The 28 new three-coordinate histories have no eligible production and are excluded.
+
+This downsampled movie reuses 2704 previously verified old-history snapshots and adds 48 new snapshots, two from each retained 5 ps block. Cached old-history sample horizons are 100 ps for originals and 15–30 ps for supplements; the exact sampled range for every history is in manifest.json. It does not claim to show every newly accepted old-supplement block or every PMF observation. Every displayed frame maps to this freeze's dataset row and native source/frame/time. All frames are globally sorted by measured frozen-reference BGP progress s, with zero backward steps. Independent biased histories do not form continuous reactive MD.
+
+Open view_path.vmd with matching path.parm7, path.dcd and qm_indices.json. The script resolves its own directory. Established physical QM mapping, element colors, 0.2-A sticks, hidden chain cartoons, measurements and protein camera are preserved. The complete Tcl fixture passed; all physical DCD frames, periodic boxes, atom counts and nonzero coordinates were verified. Native VMD was not run this refresh and no graphical image was rendered.

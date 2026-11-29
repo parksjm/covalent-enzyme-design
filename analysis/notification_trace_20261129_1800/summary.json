@@ -1,0 +1,45 @@
+{
+  "as_of_utc": "2026-11-29T23:00:00Z",
+  "notification": {
+    "run": "qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01",
+    "event": "completed",
+    "collector_ended_utc": "2026-11-29T22:55:07.197222Z",
+    "native_exit_code": 0,
+    "scc_history_verified": true,
+    "chemistry_and_proton_retention_passed": true,
+    "force_converged": false,
+    "acceptance_status": "completed_review_required",
+    "notification_cli_exit": 0,
+    "local_mta_submission_accepted": true,
+    "inbox_delivery_confirmed": false,
+    "llm_calls": 0,
+    "native_dispatch_by_collector": false,
+    "retries": 0
+  },
+  "mechanism_agent_role": {
+    "used_for_this_notification": true,
+    "entrypoint": "mechanism-agent notify",
+    "scientific_qmmm_and_redesign_execution": "standalone frozen Nyl12 job scripts/dispatchers; this notification code does not execute them",
+    "nemotron_server_launched_by_watcher": false
+  },
+  "other_status": {
+    "nyl12_status_observed_utc": "2026-11-29T22:56:49.488949Z",
+    "direct_collector": "watch_deadline_reached; watcher deadline only, no native restart or signal",
+    "six_model_msa_exit_status": 0,
+    "six_model_dispatcher": "still running; ended_utc and exit_status null",
+    "completed_predictions": [
+      "WT_seed_2026113001",
+      "WT_seed_2026113002",
+      "relay20261129_04_seed_2026113001"
+    ],
+    "amber_launched": false
+  },
+  "notification_evidence": {
+    "intent_path": "qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/notification/intent.json",
+    "submission_path": "qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/notification/submission.json",
+    "result_path": "qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/terminal_result.json",
+    "acceptance_path": "qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/acceptance.json",
+    "low_interaction_notifications_path": "analysis/low_interaction_readiness_20261129/supervision/run_release02/notifications (absent)"
+  },
+  "read_scope": "No credentials, SMTP config values, message-body dump, or sequence payloads read or copied."
+}

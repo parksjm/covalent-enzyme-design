@@ -1,0 +1,132 @@
+{
+  "maximum_kcal_mol": 25.637308153119978,
+  "maximum_s": 0.6875,
+  "reference_s": 0.0125,
+  "connected": true,
+  "support": [
+    {
+      "requested_s": 0.16,
+      "bin_center": 0.16249999999999998,
+      "pmf_kcal_mol": 1.2177410970480465,
+      "weight_ess": 1188.6894901048852,
+      "raw_frames": 8123,
+      "maximum_frame_weight_fraction": 0.0027945078156850094
+    },
+    {
+      "requested_s": 0.26,
+      "bin_center": 0.2625,
+      "pmf_kcal_mol": 2.5047144058465416,
+      "weight_ess": 513.1266443288264,
+      "raw_frames": 2841,
+      "maximum_frame_weight_fraction": 0.006944043102296664
+    },
+    {
+      "requested_s": 0.5375,
+      "bin_center": 0.5375000000000001,
+      "pmf_kcal_mol": 22.247527407070987,
+      "weight_ess": 6.715608022397062,
+      "raw_frames": 991,
+      "maximum_frame_weight_fraction": 0.38144540323277465
+    },
+    {
+      "requested_s": 0.6875,
+      "bin_center": 0.6875,
+      "pmf_kcal_mol": 25.637308153119978,
+      "weight_ess": 594.6028728544568,
+      "raw_frames": 1826,
+      "maximum_frame_weight_fraction": 0.020763462559751592
+    },
+    {
+      "requested_s": 0.76,
+      "bin_center": 0.7625,
+      "pmf_kcal_mol": 18.537175414994216,
+      "weight_ess": 3.4740074692975904,
+      "raw_frames": 1531,
+      "maximum_frame_weight_fraction": 0.5217563768525607
+    }
+  ],
+  "groups": {
+    "main57": {
+      "histories": 57,
+      "production_ps": 5700,
+      "retained_ps": 5415,
+      "horizon_counts": {
+        "100": 57
+      }
+    },
+    "old_targets4": {
+      "histories": 4,
+      "production_ps": 120,
+      "retained_ps": 100,
+      "horizon_counts": {
+        "30": 4
+      }
+    },
+    "activation_grid33": {
+      "histories": 33,
+      "production_ps": 990,
+      "retained_ps": 825,
+      "horizon_counts": {
+        "30": 33
+      }
+    },
+    "geranium_mixing6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "reactant_boundary6": {
+      "histories": 6,
+      "production_ps": 180,
+      "retained_ps": 150,
+      "horizon_counts": {
+        "30": 6
+      }
+    },
+    "attack_tail": {
+      "histories": 12,
+      "production_ps": 360,
+      "retained_ps": 300,
+      "horizon_counts": {
+        "30": 12
+      }
+    },
+    "delivery_support_extension": {
+      "histories": 4,
+      "production_ps": 120,
+      "retained_ps": 100,
+      "horizon_counts": {
+        "30": 4
+      }
+    },
+    "late_direct_qdel_controls_azalea": {
+      "histories": 4,
+      "production_ps": 40,
+      "retained_ps": 20,
+      "horizon_counts": {
+        "10": 4
+      }
+    },
+    "bridge_direct_qdel_controls_azalea": {
+      "histories": 16,
+      "production_ps": 160,
+      "retained_ps": 80,
+      "horizon_counts": {
+        "10": 16
+      }
+    },
+    "confined_direct_qdel_controls_azalea": {
+      "histories": 4,
+      "production_ps": 40,
+      "retained_ps": 20,
+      "horizon_counts": {
+        "10": 4
+      }
+    }
+  },
+  "sampling_converged": false,
+  "conditional_ci": "unavailable until each new history retains two5ps blocks"
+}

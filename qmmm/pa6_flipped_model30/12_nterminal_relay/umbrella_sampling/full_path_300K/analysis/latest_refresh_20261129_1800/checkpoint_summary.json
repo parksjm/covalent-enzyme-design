@@ -1,0 +1,255 @@
+{
+  "observed_source_freeze_utc": "2026-11-29T23:05:40Z",
+  "process_completed_utc": "2026-11-29T23:14:42Z",
+  "histories": 146,
+  "retained_frames": 143200,
+  "retained_production_ps": 7160,
+  "horizons_ps": {
+    "original57": 100,
+    "older65": 30,
+    "new24_controls": 10
+  },
+  "excluded_three_cv_histories": 28,
+  "discard_once_ps": 5,
+  "acceptance": {
+    "process_complete": true,
+    "native_parity_validated": true,
+    "independent_histories": 146,
+    "retained_frames": 143200,
+    "connected": true,
+    "sampling_converged": false,
+    "conditional_ci_current": false
+  },
+  "projections": {
+    "hard": {
+      "maximum_kcal_mol": 25.637308153119978,
+      "maximum_s": 0.6875,
+      "reference_s": 0.0125,
+      "peak_weight_ess": 594.6028728544568,
+      "peak_raw_frames": 1826,
+      "peak_maximum_frame_fraction": 0.020763462559751592
+    },
+    "BGP": {
+      "maximum_kcal_mol": 26.714149756171636,
+      "maximum_s": 0.6875,
+      "reference_s": 0.0125,
+      "peak_weight_ess": 601.984478877245,
+      "peak_raw_frames": 1801,
+      "peak_maximum_frame_fraction": 0.021480877597718294
+    }
+  },
+  "critical_BGP_support": [
+    {
+      "center": 0.0125,
+      "pmf_kcal_mol": -0.0,
+      "frames": 9326,
+      "ess": 57.80995229815832,
+      "source_history_effective_count": 6.545037380128885,
+      "maximum_frame_fraction": 0.09251948020378353,
+      "dominant_histories": [
+        {
+          "state_id": "main57/activation_full_001",
+          "fraction": 0.26874696694609596
+        },
+        {
+          "state_id": "reactant_boundary6/activation_boundary_01_dominant_es",
+          "fraction": 0.20925617200222066
+        },
+        {
+          "state_id": "activation_grid33/activation_support_2_01",
+          "fraction": 0.11078789755849656
+        }
+      ],
+      "HG1_owner_fractions": {
+        "13916": 1.0
+      }
+    },
+    {
+      "center": 0.3125,
+      "pmf_kcal_mol": 11.908409939902027,
+      "frames": 11225,
+      "ess": 143.86383958178,
+      "source_history_effective_count": 1.9159339142191438,
+      "maximum_frame_fraction": 0.03913476580584991,
+      "dominant_histories": [
+        {
+          "state_id": "activation_grid33/activation_support_3_11",
+          "fraction": 0.7055062299916165
+        },
+        {
+          "state_id": "activation_grid33/activation_support_2_11",
+          "fraction": 0.11882491759419267
+        },
+        {
+          "state_id": "activation_grid33/activation_support_3_10",
+          "fraction": 0.08288809532257906
+        }
+      ],
+      "HG1_owner_fractions": {
+        "13905": 1.0
+      }
+    },
+    {
+      "center": 0.3875,
+      "pmf_kcal_mol": 19.845529024661797,
+      "frames": 647,
+      "ess": 2.0712887495559373,
+      "source_history_effective_count": 1.908550761991677,
+      "maximum_frame_fraction": 0.6942897137218429,
+      "dominant_histories": [
+        {
+          "state_id": "bridge_direct_qdel_controls_azalea/bridge_original_d_m115",
+          "fraction": 0.7002032323047643
+        },
+        {
+          "state_id": "main57/activation_full_025",
+          "fraction": 0.1555769511123375
+        },
+        {
+          "state_id": "main57/activation_full_024",
+          "fraction": 0.09310637220809326
+        }
+      ],
+      "HG1_owner_fractions": {
+        "13905": 1.0
+      }
+    },
+    {
+      "center": 0.6875,
+      "pmf_kcal_mol": 26.714149756171636,
+      "frames": 1801,
+      "ess": 601.9844788772508,
+      "source_history_effective_count": 4.228116124012808,
+      "maximum_frame_fraction": 0.02148087759771826,
+      "dominant_histories": [
+        {
+          "state_id": "main57/delivery_full_008",
+          "fraction": 0.35904673889444
+        },
+        {
+          "state_id": "main57/delivery_full_009",
+          "fraction": 0.25198923419050895
+        },
+        {
+          "state_id": "main57/delivery_full_007",
+          "fraction": 0.16284683479438783
+        }
+      ],
+      "HG1_owner_fractions": {
+        "13905": 1.0
+      }
+    },
+    {
+      "center": 0.7625,
+      "pmf_kcal_mol": 19.607330503089386,
+      "frames": 1515,
+      "ess": 3.3217264413226877,
+      "source_history_effective_count": 2.4028488875086724,
+      "maximum_frame_fraction": 0.5337636345763875,
+      "dominant_histories": [
+        {
+          "state_id": "main57/delivery_full_013",
+          "fraction": 0.5648333888376735
+        },
+        {
+          "state_id": "main57/delivery_full_011",
+          "fraction": 0.29031799471671793
+        },
+        {
+          "state_id": "main57/delivery_full_012",
+          "fraction": 0.10882752447882223
+        }
+      ],
+      "HG1_owner_fractions": {
+        "19929": 1.0
+      }
+    },
+    {
+      "center": 0.7875000000000001,
+      "pmf_kcal_mol": 15.176758276704996,
+      "frames": 1489,
+      "ess": 1.7186526496618615,
+      "source_history_effective_count": 1.552026006848901,
+      "maximum_frame_fraction": 0.7603516929042977,
+      "dominant_histories": [
+        {
+          "state_id": "confined_direct_qdel_controls_azalea/confined_center1_after",
+          "fraction": 0.7901117611713941
+        },
+        {
+          "state_id": "main57/delivery_full_012",
+          "fraction": 0.1345300157063948
+        },
+        {
+          "state_id": "main57/delivery_full_013",
+          "fraction": 0.03284416138809068
+        }
+      ],
+      "HG1_owner_fractions": {
+        "19929": 1.0
+      }
+    },
+    {
+      "center": 0.8125,
+      "pmf_kcal_mol": 12.828536894746703,
+      "frames": 2182,
+      "ess": 6.246376904460206,
+      "source_history_effective_count": 4.549244237433528,
+      "maximum_frame_fraction": 0.386772905416633,
+      "dominant_histories": [
+        {
+          "state_id": "delivery_support_extension/delivery_support_c1_d013",
+          "fraction": 0.386772905416633
+        },
+        {
+          "state_id": "main57/delivery_full_013",
+          "fraction": 0.15531571463935434
+        },
+        {
+          "state_id": "main57/delivery_full_012",
+          "fraction": 0.13123823864470507
+        }
+      ],
+      "HG1_owner_fractions": {
+        "19929": 1.0
+      }
+    },
+    {
+      "center": 0.9875,
+      "pmf_kcal_mol": -2.6096753328555735,
+      "frames": 4997,
+      "ess": 118.98767876938332,
+      "source_history_effective_count": 1.9718452462644198,
+      "maximum_frame_fraction": 0.037104352688621334,
+      "dominant_histories": [
+        {
+          "state_id": "old_targets4/delivery_028_qdel_1p75",
+          "fraction": 0.6730733001842243
+        },
+        {
+          "state_id": "old_targets4/delivery_027_qdel_1p50",
+          "fraction": 0.21824008670216902
+        },
+        {
+          "state_id": "main57/delivery_full_026",
+          "fraction": 0.07693675519423959
+        }
+      ],
+      "HG1_owner_fractions": {
+        "19929": 1.0
+      }
+    }
+  ],
+  "full_evidence_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/dataset.npz": "6cc9bc4588704aebf9bb9b4b0741df8bfbc55c06e9d3471af7c2c87ca490209b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/sources.json": "fb5731f594689dae8d898230622f637c0c21b654a1b4e787a1f3fc6234ffb973",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/weights.npz": "b9a0d870a215b4e6f6a8473cc8ab0eb50e6e800932e09d046d50accff1e73f64",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/point.json": "0979efa5d53076c3dac1c10831ca9b89e4632f4535c5e4df17d9768e68c05ff3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/analysis_request.json": "81a382a2ac010d1e5883600fba19a27050692d63388c7a39e49d871eb65fa240",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/selection.json": "34a780bc1a770951a113d2c2bdae11e3c137120e4db1ce61a81c01fdc61447cd",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/source_manifest.json": "4943c175d05dff29b634ff479b5cab162cd458999e4354b456fc3fd0f9cf3917"
+  },
+  "tests": "27 existing bias/support tests passed; new replay/plot Ruff passes; shell syntax/template SHA validation passes; new-code coverage unmeasured",
+  "future_14615_auto_CI_hook_qualified": false,
+  "existing_174_collector_preserved": true
+}

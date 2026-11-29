@@ -35,6 +35,22 @@ nyl12_controls6_upstream_attempt02_20261129 is running on Violet; WT MSA prepara
 New-label Amber follow-through remains unqualified. Full sequence/query
 artifacts stay local rather than entering this public-Git checkpoint. See docs/NYL12_EXECUTION_PLAN.md.
 
+### 29 November evening refresh and notification interpretation
+
+The new 146-history point refresh completed from original 57×100 ps,
+older 65×30 ps and 24 controls×10 ps (143,200 retained observations). The 28
+three-coordinate histories are not yet eligible. New controls have one
+retained 5 ps block each; matching paired-block intervals await further data.
+The PMF and 2,752-frame movie share the accepted source manifest. The BGP
+point maximum is 26.714 kcal/mol at s=0.6875; convergence remains unresolved.
+
+The 17:55 EST MechanismAgent email came from the zero-LLM DGX water diagnostic
+collector. Exit 0, SCC and chemical/proton retention passed; force convergence
+was false. It does not establish a minimum or a deacylation pathway.
+Six-model prediction preparation completed; three raw predictions had finished
+at the notification audit. Their native-QC/relaxation status is separate;
+no Amber was launched by that dispatcher.
+
 ## Historical dated entries
 
 Entries below preserve prior observations and do not override the native audit above.

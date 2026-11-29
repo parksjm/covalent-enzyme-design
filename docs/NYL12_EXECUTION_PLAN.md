@@ -334,3 +334,77 @@ Evidence for this update: [native resource/branch audit](../analysis/deacylation
 [workflow/handoff audit](../analysis/deacylation_next_steps_20261129/workflow_audit.md).
 The subsequent explicit PI DGX host preference supersedes the initial
 Geranium recommendation in the dated resource audit.
+
+
+## Automatic delegation and MechanismAgent boundary — 29 November evening
+
+The PI need not switch the chat-selected model for routine tasks. Follow the
+explicit routing matrix in AGENTS.md: established deterministic scripts first,
+Luna High for bounded extraction/reporting, Sol Low/Medium for scoped
+implementation and plotting, and lead interpretation for chemistry,
+statistical validity and design promotion. Sol High is reserved for a genuinely
+difficult implementation problem. Give delegates small inputs and checks;
+do not pass the historical conversation or duplicate reviews by default.
+This routes child agents; it does not change the selected top-level model,
+and no fixed credit-saving factor has been demonstrated.
+
+The currently used MechanismAgent functionality is its existing notification
+CLI. The QM/MM/US/MBAR, trajectory publication and LigandMPNN/Boltz execution
+implementations remain the scripted, source-pinned Nyl12 workflows in this
+repository. A MechanismAgent-branded email does not establish that a local LLM
+planned or ran the scientific calculation. The DGX water baseline notification
+at 17:55 EST was sent by the deterministic collector with zero LLM calls:
+native exit0, SCC and chemical/proton retention passed, force convergence
+false. It reports a completed bounded attempt, not a converged stationary point.
+
+Use MechanismAgent's notifications and optional read-only evidence retrieval.
+Do not migrate or duplicate working scientific implementations there during
+the current deadline. A later supervised controller may invoke these exact
+validated entrypoints through narrow, typed, budgeted adapters after explicit
+release. Neither Nemotron/RAG planning nor autonomous chemistry/acceptance/job
+submission is qualified by the current benchmark evidence. Publication,
+convergence and variant-promotion decisions remain with the PI/lead.
+
+The latest qualified point-refresh is being generated from 146 histories:
+57 original at100ps,65 older supplements at30ps and24 controls at10ps, giving
+143,200 retained observations after the fixed5ps discard. The28 three-coordinate
+histories do not yet contribute. Each new control currently has only one
+retained5ps block, so the established paired-block uncertainty procedure is
+not eligible; no old uncertainty band may be attached to this new point fit.
+
+
+### Current 146-history publication completed
+
+The 18:00 EST source freeze has completed its native-parity and numerical
+checks: 146 histories and 143,200 retained observations, with a connected
+global MBAR graph. The fixed BGP profile maximum is 26.714 kcal/mol at
+s=0.6875 relative to its fixed reference cell; this remains a projected
+point estimate, not a validated activation barrier. The bin near 0.3875 has
+weight ESS 2.07 and maximum single-frame contribution 69.4%; late bins
+0.7625/0.7875/0.8125 have weight ESS 3.32/1.72/6.25. Peak-bin ESS 602 does not
+resolve those limitations or hidden-state mixing.
+
+The current movie contains 2,752 frames/19,967 atoms across all 146 histories.
+Cached earlier snapshots remain explicitly labelled; 48 new control snapshots
+come from eligible post-discard data. All frame-source mappings, coordinates,
+CVs and monotonic BGP ordering pass, with zero backward steps. Immutable
+publication hashes and the actual laptop pull rules pass; native VMD rendering
+was unavailable for this refresh.
+
+Entry points are scripts/refresh_nyl12_relay.sh and
+scripts/refresh_nyl12_relay_movie.sh. The former **reproduces the declared
+100/30/10 ps release** into a fresh output directory; it does not silently
+choose newer horizons. The movie wrapper accepts the qualified source freeze
+and explicit 10/15 ps export horizon. Both refuse accidental overwrite through
+their underlying release logic. The separate automatic 146/15 ps CI hook is
+not qualified; the existing automatic 174-history 10/15 ps controller continues.
+Do not advertise either replay command as an unrestricted latest-data selector.
+
+Curated readable PNG/PDF and measured-progress-ordered overlap plots are now
+included in the existing laptop pull allowlist; raw weights/source caches and
+internal job receipts remain excluded. The immutable current movie transfer
+retains its existing checksum and resolved-pointer protections.
+
+Evidence: [fit/replay scope](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/README.md),
+[readable publication acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/publication_native146_readable/acceptance.json),
+[notification provenance](../analysis/notification_trace_20261129_1800/README.md).
