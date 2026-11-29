@@ -1268,3 +1268,22 @@ These are workflow acceptance results, not improved-activity claims.
 See the [geometry diagnosis](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/diagnosis/README.md),
 [source audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/native_stability/audit.json), and
 [execution release](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/native_release_manifest.json).
+
+### Software-origin clarification and final matched comparison (28 November)
+
+The executable was installed from RomeroLab/lightning-boltz `dev-test`, commit
+`849ac3e77a4189ff8d8384da5f76dc10f010115e`, while reporting Boltz version 2.2.1.
+It must be identified as that fork, not a standard upstream release. Metadata
+predates the recent campaign, so this does not establish a recent software
+change or a causal explanation for the defects. The documented CLI
+[`--step_scale`](https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md#options)
+scales diffusion sampling; all six current cases used 1.0 (upstream default 1.5).
+
+Both WT controls retained two positive-phi Tier A and one Tier B site after
+force-converged relaxation. Both design03 controls passed chemical and force
+checks but had zero eligible sites. Both design07 raw models failed chemical
+QC before Amber. Independent Gemmi parsing confirmed their defects; missing
+relaxed endpoints cannot be interpreted as enzyme inactivity. The 1.0 setting
+rescued the tested WT outputs and is not a general solution. Numerical, package
+and preprocessing causes remain unresolved; fresh-processing tests must retain
+awareness that preprocessing consumes RNG after the initial CLI seeding.

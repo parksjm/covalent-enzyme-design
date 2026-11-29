@@ -1,0 +1,29 @@
+{
+  "root": "/data/jpc/covalent-enzyme-design",
+  "source_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/native_prediction.json",
+  "output": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/fresh_processing_control/WT_seed_2026112802/runs",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "project_python": "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+  "chemical_gate": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/diagnosis/native_chemistry_gate.py",
+  "comparison_script": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/fresh_processing_control/compare_features.py",
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/native_prediction.json": "b8b755116f17e29e9e557e60b9bf02ad0aa91be5b36d81a63e6aa97a56e9cb21",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/diagnosis/native_chemistry_gate.py": "f8afbf33a69f80e75878c160b4a716ac34ef242ef69385873e6d1b41c7fb48b1",
+    "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz": "3a6358e6b3e8303ae2202a7bd47ba6499ae1cba4449f4d8790ef8556a88fa0dd",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/WT_seed_2026112802.yaml": "f4e243ed736cf695a84d906cae80cb55439374a6f64c5ef620c1d6a8be09452d",
+    "/data/jpc/code/boltz/boltz2_conf.ckpt": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/fresh_processing_control/fresh_control.py": "1e81673ffabd1974cbc17730947167922e896883861984a6b6b6084ea28231e6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/fresh_processing_control/compare_features.py": "34c9fb3b0849bd8100dc90489b9162aa4b6ae88d9420dc9eccf984a3f80509a0",
+    "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/lib/python3.10/site-packages/boltz/main.py": "da55e701d35917bf569d28b7ad064f1da42e7acb20a1b4b20473a57821ae45c7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/msas/WT/alpha_paired.csv": "2f17170a5294f8e020d335593b8d368dced44889855497d1a8d90bf2bb2b165f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/msas/WT/beta_paired.csv": "cf47b84947363078ca9e0ee25df67ad7b4d8018d9a369fbefc60e6c36f7a5de7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/msas/WT/precursor_pairing_receipt.json": "dccb05ffaa6372f58e4cb318706d520dfd3536ab9814357bb82f0e1cc2b20ef0"
+  },
+  "scientific_note": "ExactoriginalYAMLpath/flags/globalSeed;onlyout_dirchanges. Freshpreprocessingnotcachedrecordcopy. Sharedmodelcacheunchanged. RNGseedprecedesprocess_inputs; noinitialnoisematchorcachecausalityclaim."
+}

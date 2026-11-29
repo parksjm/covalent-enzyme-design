@@ -1,0 +1,404 @@
+{
+  "cases": [
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112801,
+      "native_chemistry_accepted": true,
+      "postMM_chemistry_accepted": true,
+      "force_converged": true,
+      "RMS": 0.049982,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": 2,
+          "assigned_tiers": {
+            "B": 1,
+            "A": 1
+          },
+          "all48_positive_AB_intrinsic": {
+            "B": 1,
+            "A": 1
+          }
+        },
+        "after": {
+          "assigned_positive_AB": 3,
+          "assigned_tiers": {
+            "B": 1,
+            "A": 2
+          },
+          "all48_positive_AB_intrinsic": {
+            "A": 2,
+            "B": 1
+          }
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/postprocess/case_postprocessing.json",
+      "native_physical_pairing": {
+        "A": "E",
+        "B": "F",
+        "C": "G",
+        "D": "H"
+      },
+      "status": "MM_complete_physical_valid",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112801/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112801/WT_seed_2026112801.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112801",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112801/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112801/WT_seed_2026112801.yaml",
+      "native_yaml_sha256": "f4e243ed736cf695a84d906cae80cb55439374a6f64c5ef620c1d6a8be09452d"
+    },
+    {
+      "candidate": "WT",
+      "actual_seed": 2026112802,
+      "native_chemistry_accepted": true,
+      "postMM_chemistry_accepted": true,
+      "force_converged": true,
+      "RMS": 0.044357,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": 1,
+          "assigned_tiers": {
+            "A": 1
+          },
+          "all48_positive_AB_intrinsic": {
+            "A": 1
+          }
+        },
+        "after": {
+          "assigned_positive_AB": 3,
+          "assigned_tiers": {
+            "A": 2,
+            "B": 1
+          },
+          "all48_positive_AB_intrinsic": {
+            "A": 2,
+            "B": 1
+          }
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112802/postprocess/case_postprocessing.json",
+      "native_physical_pairing": {
+        "A": "E",
+        "B": "F",
+        "C": "G",
+        "D": "H"
+      },
+      "status": "MM_complete_physical_valid",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/WT_seed_2026112802.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112802",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/wt_relaxation_repair_20261128/execution/native_retry_step_scale1p0/WT_seed_2026112802/WT_seed_2026112802.yaml",
+      "native_yaml_sha256": "f4e243ed736cf695a84d906cae80cb55439374a6f64c5ef620c1d6a8be09452d"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112801,
+      "native_chemistry_accepted": true,
+      "postMM_chemistry_accepted": true,
+      "force_converged": true,
+      "RMS": 0.047902,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": 0,
+          "assigned_tiers": {},
+          "all48_positive_AB_intrinsic": {}
+        },
+        "after": {
+          "assigned_positive_AB": 0,
+          "assigned_tiers": {},
+          "all48_positive_AB_intrinsic": {}
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112801/amber/postprocess/case_postprocessing.json",
+      "native_physical_pairing": {
+        "A": "E",
+        "B": "F",
+        "C": "G",
+        "D": "H"
+      },
+      "status": "MM_complete_physical_valid",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_03_seed_20261126/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112801",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_03_seed_20261126/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126.yaml",
+      "native_yaml_sha256": "52983df74e9ae26c176106d3b8334cf15029e72bc321d28a80ca4b8ddd058e62"
+    },
+    {
+      "candidate": "relay_prot101_03",
+      "actual_seed": 2026112802,
+      "native_chemistry_accepted": true,
+      "postMM_chemistry_accepted": true,
+      "force_converged": true,
+      "RMS": 0.049806,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": 0,
+          "assigned_tiers": {},
+          "all48_positive_AB_intrinsic": {}
+        },
+        "after": {
+          "assigned_positive_AB": 0,
+          "assigned_tiers": {},
+          "all48_positive_AB_intrinsic": {}
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112802/amber/postprocess/case_postprocessing.json",
+      "native_physical_pairing": {
+        "A": "E",
+        "B": "F",
+        "C": "G",
+        "D": "H"
+      },
+      "status": "MM_complete_physical_valid",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_03_seed_20261126/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112802",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_03_seed_20261126/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126.yaml",
+      "native_yaml_sha256": "52983df74e9ae26c176106d3b8334cf15029e72bc321d28a80ca4b8ddd058e62"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112801,
+      "native_chemistry_accepted": false,
+      "postMM_chemistry_accepted": null,
+      "force_converged": null,
+      "RMS": null,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": null,
+          "assigned_tiers": null,
+          "all48_positive_AB_intrinsic": null
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/07_seed_2026112801_all48_raw_diagnostic.json",
+      "native_physical_pairing": {
+        "A": "H",
+        "B": "G",
+        "C": "F",
+        "D": "E"
+      },
+      "status": "native_chemistry_rejected_no_Amber",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112801",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801.yaml",
+      "native_yaml_sha256": "728d966dd3ff1493252fdbec4f6099d092a3c5865267fd8eff9a7cf98988d285"
+    },
+    {
+      "candidate": "relay_prot101_07",
+      "actual_seed": 2026112802,
+      "native_chemistry_accepted": false,
+      "postMM_chemistry_accepted": null,
+      "force_converged": null,
+      "RMS": null,
+      "counts": {
+        "before": {
+          "assigned_positive_AB": null,
+          "assigned_tiers": null,
+          "all48_positive_AB_intrinsic": null
+        }
+      },
+      "metric_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/07_seed_2026112802_all48_raw_diagnostic.json",
+      "native_physical_pairing": {
+        "A": "G",
+        "B": "H",
+        "C": "E",
+        "D": "F"
+      },
+      "status": "native_chemistry_rejected_no_Amber",
+      "native_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/native_prediction.json",
+      "actual_native_command": [
+        "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/boltz",
+        "predict",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801.yaml",
+        "--model",
+        "boltz2",
+        "--recycling_steps",
+        "3",
+        "--diffusion_samples",
+        "1",
+        "--sampling_steps",
+        "200",
+        "--devices",
+        "1",
+        "--num_workers",
+        "0",
+        "--no_kernels",
+        "--output_format",
+        "mmcif",
+        "--cache",
+        "/data/jpc/code/boltz",
+        "--checkpoint",
+        "/data/jpc/code/boltz/boltz2_conf.ckpt",
+        "--seed",
+        "2026112802",
+        "--out_dir",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/runs",
+        "--use_potentials",
+        "--step_scale",
+        "1.0"
+      ],
+      "native_yaml": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801.yaml",
+      "native_yaml_sha256": "728d966dd3ff1493252fdbec4f6099d092a3c5865267fd8eff9a7cf98988d285"
+    }
+  ],
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/progression.json": "463c2eddc711f1a8701935292389a15f847f81638fe80a7a1a12dea0340775b7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112801/postprocess/case_postprocessing.json": "7bed75f22bcc9c8dd2eb5f5165a236cfc9983c985acd368c4729dc060564fc91",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112802/progression.json": "8aaffdafcbaf28617132f11eb22e503dcbb43c3acc6736400df5d419e93a4711",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/WT_results/WT_seed_2026112802/postprocess/case_postprocessing.json": "7a5021c5e1a48b410b7d732d92a8bc2a2284ed5a31bb207dd5dc36336e9b7951",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112801/progression.json": "d3385ee45aa82193f15da7bcd0a107280d15b15fd9fb52ae3e69fd21ed509d55",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112801/amber/postprocess/case_postprocessing.json": "40e51c278db07b8caef2dd79c2ba6566d78ee929eba0dc4796d379a517bffb0a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112802/progression.json": "d06423e116d9e7262ddcbc232746e7e940b7d004772e02b17f337658c43bffff",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_03_seed_2026112802/amber/postprocess/case_postprocessing.json": "52c90bfb954d362f3b0982b8746fd1244c374ab1d9c0c1d99236b5390813ef1d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112801/chemistry_before.json": "bbe8e50247c0275eec4e2062f2d1347229ceb405197c8b216315c0c377b71a4d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112801/progression.json": "ee49737850dc88f6b3533d10b132ea240be95fe4ec03a3b47d47183ed06865c3",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/07_seed_2026112801_all48_raw_diagnostic.json": "653b5f5df536621213ae4448edf61b4697e58330ca32267a40e0c3b444ee32b6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112802/chemistry_before.json": "56f71e6c2013fbc69eb2e3b0134c7d96310ec0c623d7d9b68936f1351a463145",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112802/progression.json": "994c74f416d8d3498857c46924eff1c237d3654c16ef7eb987258a7af7f18531",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/07_seed_2026112802_all48_raw_diagnostic.json": "bb6530c8cf295fc1d88bbfd599d39e53f89d97b869bcb6643cfa5c3944b1e2ca"
+  }
+}

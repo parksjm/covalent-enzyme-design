@@ -1,0 +1,827 @@
+[
+  {
+    "candidate": "relay_prot101_07",
+    "actual_seed": 2026112801,
+    "native_cif": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/runs/boltz_results_relay_prot101_07_seed_2026112801/predictions/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801_model_0.cif",
+    "native_cif_sha256": "a7cec6d7d138d23da9a063f8827879f1980ef0e9091e796e3f5d77531e04fab3",
+    "reason_counts": {
+      "alpha_inverted": 97,
+      "backbone_bond": 439,
+      "alpha_degenerate": 66,
+      "isoleucine_beta_degenerate": 6,
+      "isoleucine_beta_inverted": 9,
+      "threonine_beta_degenerate": 17,
+      "threonine_beta_inverted": 7
+    },
+    "violation_count": 641,
+    "actual_violating_atom_residue_examples": [
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 9,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "volume": -0.27537948484293384
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 18,
+        "resname": "LYS",
+        "classified_resname": "LYS",
+        "bond": "C-O",
+        "distance": 0.5459793539136811
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 19,
+        "resname": "MET",
+        "classified_resname": "MET",
+        "volume": -1.0884831612974495
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 21,
+        "resname": "ASP",
+        "classified_resname": "ASP",
+        "bond": "C-O",
+        "distance": 0.7887691533649122
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 30,
+        "resname": "GLY",
+        "classified_resname": "GLY",
+        "bond": "C-O",
+        "distance": 0.6686708310521687
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 31,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "bond": "C-O",
+        "distance": 0.5454756319030213
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 31,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "volume": -0.5686360422355149
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 33,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "volume": -2.394121052703225
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 35,
+        "resname": "TYR",
+        "classified_resname": "TYR",
+        "bond": "C-O",
+        "distance": 0.5111611766360968
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 39,
+        "resname": "GLY",
+        "classified_resname": "GLY",
+        "bond": "C-O",
+        "distance": 0.7647267130812159
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 40,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "N-CA",
+        "distance": 0.6594872321736038
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 40,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-O",
+        "distance": 0.5173576870985882
+      },
+      {
+        "category": "alpha_degenerate",
+        "chain": "A",
+        "residue": 43,
+        "resname": "SER",
+        "classified_resname": "SER",
+        "volume": 0.14491491486803967
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 45,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-O",
+        "distance": 0.44278674155850695
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 47,
+        "resname": "GLN",
+        "classified_resname": "GLN",
+        "bond": "C-O",
+        "distance": 0.6960416440127704
+      },
+      {
+        "category": "alpha_degenerate",
+        "chain": "A",
+        "residue": 47,
+        "resname": "GLN",
+        "classified_resname": "GLN",
+        "volume": -0.12771695950574058
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 50,
+        "resname": "SER",
+        "classified_resname": "SER",
+        "volume": -0.2640181194400498
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 51,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-nextN",
+        "distance": 0.7344566800703769
+      },
+      {
+        "category": "alpha_degenerate",
+        "chain": "A",
+        "residue": 51,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "volume": 0.0077479339151204085
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 67,
+        "resname": "LEU",
+        "classified_resname": "LEU",
+        "bond": "N-CA",
+        "distance": 0.7663794638428159
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 67,
+        "resname": "LEU",
+        "classified_resname": "LEU",
+        "bond": "C-O",
+        "distance": 0.370328297325495
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 70,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "bond": "C-nextN",
+        "distance": 0.7292638730253952
+      },
+      {
+        "category": "isoleucine_beta_degenerate",
+        "chain": "A",
+        "residue": 70,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "volume": -0.15756604473824312
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 71,
+        "resname": "ALA",
+        "classified_resname": "ALA",
+        "bond": "CA-C",
+        "distance": 0.571077032544647
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 72,
+        "resname": "PHE",
+        "classified_resname": "PHE",
+        "bond": "C-O",
+        "distance": 0.46106819994443293
+      }
+    ],
+    "violations_truncated": true,
+    "full_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112801/chemistry_before.json",
+    "coordinate_verified_bond_examples": [
+      {
+        "atom1": [
+          "A",
+          18,
+          "LYS",
+          "C"
+        ],
+        "xyz1": [
+          -24.10775,
+          -4.52457,
+          -8.06766
+        ],
+        "atom2": [
+          "A",
+          18,
+          "LYS",
+          "O"
+        ],
+        "xyz2": [
+          -23.94552,
+          -4.79413,
+          -7.62144
+        ],
+        "distance_A_independently_recomputed": 0.5459793539136811,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          21,
+          "ASP",
+          "C"
+        ],
+        "xyz1": [
+          -24.82364,
+          -12.57569,
+          -1.62373
+        ],
+        "atom2": [
+          "A",
+          21,
+          "ASP",
+          "O"
+        ],
+        "xyz2": [
+          -25.49368,
+          -12.6242,
+          -2.03707
+        ],
+        "distance_A_independently_recomputed": 0.7887691533649122,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          30,
+          "GLY",
+          "C"
+        ],
+        "xyz1": [
+          -19.01128,
+          -15.36975,
+          0.61638
+        ],
+        "atom2": [
+          "A",
+          30,
+          "GLY",
+          "O"
+        ],
+        "xyz2": [
+          -18.39693,
+          -15.55512,
+          0.80435
+        ],
+        "distance_A_independently_recomputed": 0.6686708310521687,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          31,
+          "ILE",
+          "C"
+        ],
+        "xyz1": [
+          -19.59302,
+          -12.71095,
+          -1.17265
+        ],
+        "atom2": [
+          "A",
+          31,
+          "ILE",
+          "O"
+        ],
+        "xyz2": [
+          -19.85651,
+          -12.38535,
+          -1.52208
+        ],
+        "distance_A_independently_recomputed": 0.5454756319030213,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          35,
+          "TYR",
+          "C"
+        ],
+        "xyz1": [
+          -20.97818,
+          -5.10502,
+          -12.30359
+        ],
+        "atom2": [
+          "A",
+          35,
+          "TYR",
+          "O"
+        ],
+        "xyz2": [
+          -20.802,
+          -4.62633,
+          -12.33679
+        ],
+        "distance_A_independently_recomputed": 0.5111611766360968,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          39,
+          "GLY",
+          "C"
+        ],
+        "xyz1": [
+          -18.0565,
+          -1.33324,
+          -18.03105
+        ],
+        "atom2": [
+          "A",
+          39,
+          "GLY",
+          "O"
+        ],
+        "xyz2": [
+          -18.27859,
+          -0.60404,
+          -18.09229
+        ],
+        "distance_A_independently_recomputed": 0.7647267130812159,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      }
+    ]
+  },
+  {
+    "candidate": "relay_prot101_07",
+    "actual_seed": 2026112802,
+    "native_cif": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/runs/boltz_results_relay_prot101_07_seed_2026112801/predictions/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801_model_0.cif",
+    "native_cif_sha256": "6fd72da0cc0570a5c908b112bf2071e8b3ebab8ab63f916c30585ade2e219aef",
+    "reason_counts": {
+      "alpha_degenerate": 81,
+      "alpha_inverted": 103,
+      "backbone_bond": 477,
+      "threonine_beta_inverted": 7,
+      "isoleucine_beta_degenerate": 4,
+      "threonine_beta_degenerate": 10,
+      "isoleucine_beta_inverted": 5
+    },
+    "violation_count": 687,
+    "actual_violating_atom_residue_examples": [
+      {
+        "category": "alpha_degenerate",
+        "chain": "A",
+        "residue": 1,
+        "resname": "MET",
+        "classified_resname": "MET",
+        "volume": -0.03303634100138403
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 2,
+        "resname": "LYS",
+        "classified_resname": "LYS",
+        "volume": -0.34990036614667064
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 4,
+        "resname": "LYS",
+        "classified_resname": "LYS",
+        "volume": -0.28876615558193053
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 7,
+        "resname": "ASN",
+        "classified_resname": "ASN",
+        "bond": "C-nextN",
+        "distance": 0.5117543826876325
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 8,
+        "resname": "GLY",
+        "classified_resname": "GLY",
+        "bond": "C-nextN",
+        "distance": 2.507565817481169
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 9,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-O",
+        "distance": 0.6125676488356208
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 9,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-nextN",
+        "distance": 2.4987649346827316
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 9,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "volume": -1.0848499624422092
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 10,
+        "resname": "LEU",
+        "classified_resname": "LEU",
+        "bond": "N-CA",
+        "distance": 0.7952187468866647
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 11,
+        "resname": "LYS",
+        "classified_resname": "LYS",
+        "bond": "C-O",
+        "distance": 0.6563626331533505
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 11,
+        "resname": "LYS",
+        "classified_resname": "LYS",
+        "bond": "C-nextN",
+        "distance": 0.7732324399558002
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 12,
+        "resname": "PHE",
+        "classified_resname": "PHE",
+        "volume": -0.9829363072540327
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 13,
+        "resname": "ASP",
+        "classified_resname": "ASP",
+        "bond": "C-nextN",
+        "distance": 0.6310598401102697
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 14,
+        "resname": "PHE",
+        "classified_resname": "PHE",
+        "bond": "C-O",
+        "distance": 0.7951158726248653
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 14,
+        "resname": "PHE",
+        "classified_resname": "PHE",
+        "volume": -1.5224218094742028
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 16,
+        "resname": "GLU",
+        "classified_resname": "GLU",
+        "bond": "C-O",
+        "distance": 0.62891681174858
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 20,
+        "resname": "GLY",
+        "classified_resname": "GLY",
+        "bond": "C-O",
+        "distance": 0.7323817051920395
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 28,
+        "resname": "PRO",
+        "classified_resname": "PRO",
+        "bond": "C-nextN",
+        "distance": 0.7401253476270084
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 29,
+        "resname": "THR",
+        "classified_resname": "THR",
+        "bond": "N-CA",
+        "distance": 2.1869375897130676
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 30,
+        "resname": "GLY",
+        "classified_resname": "GLY",
+        "bond": "N-CA",
+        "distance": 0.7206909869701437
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 31,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "bond": "C-O",
+        "distance": 0.7889508716010126
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 31,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "volume": -0.8170668058115909
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 33,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "bond": "C-O",
+        "distance": 0.32691753532045287
+      },
+      {
+        "category": "alpha_inverted",
+        "chain": "A",
+        "residue": 33,
+        "resname": "ILE",
+        "classified_resname": "ILE",
+        "volume": -0.5716232127574036
+      },
+      {
+        "category": "backbone_bond",
+        "chain": "A",
+        "residue": 40,
+        "resname": "VAL",
+        "classified_resname": "VAL",
+        "bond": "C-O",
+        "distance": 0.6483638424526761
+      }
+    ],
+    "violations_truncated": true,
+    "full_receipt": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_results/relay_prot101_07_seed_2026112802/chemistry_before.json",
+    "coordinate_verified_bond_examples": [
+      {
+        "atom1": [
+          "A",
+          7,
+          "ASN",
+          "C"
+        ],
+        "xyz1": [
+          0.05551,
+          -10.79429,
+          26.24008
+        ],
+        "atom2": [
+          "A",
+          8,
+          "GLY",
+          "N"
+        ],
+        "xyz2": [
+          0.01459,
+          -10.68436,
+          25.74195
+        ],
+        "distance_A_independently_recomputed": 0.5117543826876325,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          8,
+          "GLY",
+          "C"
+        ],
+        "xyz1": [
+          0.63162,
+          -8.83631,
+          25.13681
+        ],
+        "atom2": [
+          "A",
+          9,
+          "VAL",
+          "N"
+        ],
+        "xyz2": [
+          3.04522,
+          -9.35318,
+          25.5787
+        ],
+        "distance_A_independently_recomputed": 2.507565817481169,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          9,
+          "VAL",
+          "C"
+        ],
+        "xyz1": [
+          5.32208,
+          -9.24771,
+          24.8452
+        ],
+        "atom2": [
+          "A",
+          9,
+          "VAL",
+          "O"
+        ],
+        "xyz2": [
+          5.85782,
+          -9.49209,
+          25.01402
+        ],
+        "distance_A_independently_recomputed": 0.6125676488356208,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          9,
+          "VAL",
+          "C"
+        ],
+        "xyz1": [
+          5.32208,
+          -9.24771,
+          24.8452
+        ],
+        "atom2": [
+          "A",
+          10,
+          "LEU",
+          "N"
+        ],
+        "xyz2": [
+          6.3384,
+          -9.81629,
+          22.6344
+        ],
+        "distance_A_independently_recomputed": 2.4987649346827316,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          10,
+          "LEU",
+          "N"
+        ],
+        "xyz1": [
+          6.3384,
+          -9.81629,
+          22.6344
+        ],
+        "atom2": [
+          "A",
+          10,
+          "LEU",
+          "CA"
+        ],
+        "xyz2": [
+          6.28437,
+          -9.58301,
+          21.87609
+        ],
+        "distance_A_independently_recomputed": 0.7952187468866647,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      },
+      {
+        "atom1": [
+          "A",
+          11,
+          "LYS",
+          "C"
+        ],
+        "xyz1": [
+          10.2577,
+          -10.89564,
+          21.72942
+        ],
+        "atom2": [
+          "A",
+          11,
+          "LYS",
+          "O"
+        ],
+        "xyz2": [
+          10.06136,
+          -11.45373,
+          21.44517
+        ],
+        "distance_A_independently_recomputed": 0.6563626331533505,
+        "gate_bounds_A": [
+          0.8,
+          2.0
+        ]
+      }
+    ]
+  }
+]

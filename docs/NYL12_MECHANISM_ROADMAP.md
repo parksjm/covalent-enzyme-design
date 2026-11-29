@@ -4,6 +4,30 @@
 Use its dated inventory for execution status; the scientific priorities and
 historical decisions are retained below.
 
+**Matched WT/design03/design07 comparison complete — 28 November:** both WT
+controls and both design03 predictions passed native/endpoint chemical checks
+and force-converged. Each WT retains two positive-phi Tier A sites plus one
+Tier B site; design03 has zero eligible sites in either seed. Both design07
+raw predictions failed bond/stereochemical QC, so Amber was never launched;
+their missing relaxed results are **not** evidence of inactivity. All 48
+amide/site combinations were assessed for each physically valid model.
+
+The executable reports 2.2.1 but comes from `RomeroLab/lightning-boltz`, branch
+`dev-test`, commit `849ac3e77a4189ff8d8384da5f76dc10f010115e`. Earlier descriptions
+as a standard upstream installation were inaccurate. Metadata predates these
+campaigns, and current source hashes match the earlier audit; this finding does
+not establish a recent software change or the cause of malformed coordinates.
+Independent Gemmi parsing confirms the defects before conversion/Amber.
+`--step_scale` is a documented CLI sampling option (Boltz-2 default 1.5), not a
+YAML keyword; using 1.0 rescued WT examples but did not generally solve the issue.
+The causal diagnosis remains open. Next controls use fresh preprocessing with
+unchanged options/seeds; preprocessing RNG consumption must be accounted for
+before attributing output changes to cache handling. No candidate MD promotion
+is supported by this comparison; existing relay US continues.
+
+Evidence: [24-site table and six exact inputs](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/README.md),
+[software origin and limits](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/software_provenance.json).
+
 **WT repair accepted; matched design03/07 campaign running — 28 November,
 21:19 EST:** both WT controls at `step_scale=1.0` pass native and post-MM bond/stereochemistry
 checks. Unchanged Amber minimization converged to RMS forces
@@ -213,7 +237,7 @@ has OG1–C=2.050 Å and C–N=1.440 Å; do not label it a verified TI1 minimum.
 
 Both WT native predictions completed; both design05 predictions are running and
 both design07 predictions are queued. Amber begins after the native queue. Automatic reporting
-will retain AE/BF/CG/DH before/after positive-phi Tier A/B and all48 raw
+will retain AE/BF/CG/DH before/after positive-phi Tier A/B and all 48 raw
 site/ligand/amide combinations. No such final comparison is ready yet. Controller
 and reporting hashes are unchanged; no deterministic workflow failure was found.
 Current relay US and both boundary monitors continue; first common10 ps new

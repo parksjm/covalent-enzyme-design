@@ -1,0 +1,579 @@
+{
+  "reader": "Gemmi 0.6.5 CIF table reader; independent scalar triple product; no project parser/gate imports",
+  "native_design07": [
+    {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112801/relay_prot101_07_seed_2026112801/runs/boltz_results_relay_prot101_07_seed_2026112801/predictions/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801_model_0.cif",
+      "sha256": "a7cec6d7d138d23da9a063f8827879f1980ef0e9091e796e3f5d77531e04fab3",
+      "counts": {
+        "alpha_inverted": 97,
+        "backbone_bond": 439,
+        "alpha_degenerate": 66,
+        "isoleucine_beta_degenerate": 6,
+        "isoleucine_beta_inverted": 9,
+        "threonine_beta_degenerate": 17,
+        "threonine_beta_inverted": 7
+      },
+      "duplicate_keys": [],
+      "volume_ranges": {
+        "alpha": [
+          -3.2513661276278576,
+          13.571087209424107
+        ],
+        "isoleucine_beta": [
+          -1.4004581587540479,
+          3.3219264493524383
+        ],
+        "threonine_beta": [
+          -1.3616566686310339,
+          3.3847835510795226
+        ]
+      },
+      "examples": {
+        "alpha_inverted": {
+          "chain": "A",
+          "residue": 9,
+          "resname": "VAL",
+          "volume": -0.27537948484293384,
+          "atom_order": [
+            "CA",
+            "N",
+            "C",
+            "CB"
+          ],
+          "coordinates": {
+            "CA": [
+              -26.77495,
+              -0.49773,
+              4.97008
+            ],
+            "N": [
+              -26.03613,
+              -0.72915,
+              6.02579
+            ],
+            "C": [
+              -26.31072,
+              0.52757,
+              3.79517
+            ],
+            "CB": [
+              -28.05178,
+              -1.14313,
+              4.46862
+            ]
+          }
+        },
+        "alpha_degenerate": {
+          "chain": "A",
+          "residue": 43,
+          "resname": "SER",
+          "volume": 0.14491491486803965,
+          "atom_order": [
+            "CA",
+            "N",
+            "C",
+            "CB"
+          ],
+          "coordinates": {
+            "CA": [
+              -7.40287,
+              -0.98645,
+              -12.50384
+            ],
+            "N": [
+              -8.26432,
+              -1.21769,
+              -13.12298
+            ],
+            "C": [
+              -7.02713,
+              -2.01581,
+              -11.17852
+            ],
+            "CB": [
+              -6.58521,
+              -0.1385,
+              -12.35412
+            ]
+          }
+        },
+        "isoleucine_beta_degenerate": {
+          "chain": "A",
+          "residue": 70,
+          "resname": "ILE",
+          "volume": -0.15756604473824318,
+          "atom_order": [
+            "CB",
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              -14.30979,
+              -5.62507,
+              -8.65707
+            ],
+            "CA": [
+              -15.34935,
+              -6.86329,
+              -9.40609
+            ],
+            "CG1": [
+              -14.55124,
+              -4.52941,
+              -9.68472
+            ],
+            "CG2": [
+              -14.09987,
+              -5.63376,
+              -8.23657
+            ]
+          }
+        },
+        "isoleucine_beta_inverted": {
+          "chain": "A",
+          "residue": 77,
+          "resname": "ILE",
+          "volume": -0.4546391515426098,
+          "atom_order": [
+            "CB",
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              -7.3579,
+              -19.28024,
+              -4.19869
+            ],
+            "CA": [
+              -8.41615,
+              -19.1632,
+              -3.29697
+            ],
+            "CG1": [
+              -7.58612,
+              -18.31544,
+              -5.2144
+            ],
+            "CG2": [
+              -6.68788,
+              -19.79711,
+              -3.74206
+            ]
+          }
+        },
+        "threonine_beta_degenerate": {
+          "chain": "A",
+          "residue": 108,
+          "resname": "THR",
+          "volume": -0.019868879938367168,
+          "atom_order": [
+            "CB",
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              -11.42656,
+              -9.37668,
+              -11.78393
+            ],
+            "CA": [
+              -11.89404,
+              -10.4718,
+              -12.31577
+            ],
+            "OG1": [
+              -10.65357,
+              -9.68088,
+              -11.00376
+            ],
+            "CG2": [
+              -11.26809,
+              -8.96478,
+              -11.62183
+            ]
+          }
+        },
+        "threonine_beta_inverted": {
+          "chain": "B",
+          "residue": 32,
+          "resname": "THR",
+          "volume": -0.6541189474971673,
+          "atom_order": [
+            "CB",
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              20.48679,
+              13.00789,
+              -0.26873
+            ],
+            "CA": [
+              21.50412,
+              13.14085,
+              -1.82609
+            ],
+            "OG1": [
+              19.96148,
+              13.81193,
+              -0.25185
+            ],
+            "CG2": [
+              20.03681,
+              12.02154,
+              0.5201
+            ]
+          }
+        }
+      },
+      "seed": 2026112801,
+      "gate_counts_match": true,
+      "requested_example": {
+        "chain": "A",
+        "residue": 18,
+        "resname": "LYS",
+        "C": [
+          -24.10775,
+          -4.52457,
+          -8.06766
+        ],
+        "O": [
+          -23.94552,
+          -4.79413,
+          -7.62144
+        ],
+        "C_O_distance": 0.5459793539136811
+      }
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/design_native/actual_seed_2026112802/relay_prot101_07_seed_2026112801/runs/boltz_results_relay_prot101_07_seed_2026112801/predictions/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801_model_0.cif",
+      "sha256": "6fd72da0cc0570a5c908b112bf2071e8b3ebab8ab63f916c30585ade2e219aef",
+      "counts": {
+        "alpha_degenerate": 81,
+        "alpha_inverted": 103,
+        "backbone_bond": 477,
+        "threonine_beta_inverted": 7,
+        "isoleucine_beta_degenerate": 4,
+        "threonine_beta_degenerate": 10,
+        "isoleucine_beta_inverted": 5
+      },
+      "duplicate_keys": [],
+      "volume_ranges": {
+        "alpha": [
+          -4.101682837740306,
+          17.63481307560299
+        ],
+        "isoleucine_beta": [
+          -4.110399009581223,
+          3.0353589562665655
+        ],
+        "threonine_beta": [
+          -1.104240253126857,
+          3.517318047864126
+        ]
+      },
+      "examples": {
+        "alpha_degenerate": {
+          "chain": "A",
+          "residue": 1,
+          "resname": "MET",
+          "volume": -0.03303634100138403,
+          "atom_order": [
+            "CA",
+            "N",
+            "C",
+            "CB"
+          ],
+          "coordinates": {
+            "CA": [
+              12.08964,
+              -18.14433,
+              11.55371
+            ],
+            "N": [
+              12.55398,
+              -18.357,
+              10.54064
+            ],
+            "C": [
+              11.04785,
+              -17.20963,
+              12.4059
+            ],
+            "CB": [
+              12.5036,
+              -18.94307,
+              12.38648
+            ]
+          }
+        },
+        "alpha_inverted": {
+          "chain": "A",
+          "residue": 2,
+          "resname": "LYS",
+          "volume": -0.34990036614667064,
+          "atom_order": [
+            "CA",
+            "N",
+            "C",
+            "CB"
+          ],
+          "coordinates": {
+            "CA": [
+              8.86674,
+              -16.4101,
+              13.2498
+            ],
+            "N": [
+              9.49887,
+              -16.83378,
+              12.68553
+            ],
+            "C": [
+              9.47449,
+              -16.04431,
+              14.5036
+            ],
+            "CB": [
+              7.40505,
+              -15.79198,
+              12.99855
+            ]
+          }
+        },
+        "threonine_beta_inverted": {
+          "chain": "A",
+          "residue": 183,
+          "resname": "THR",
+          "volume": -0.20969532822106682,
+          "atom_order": [
+            "CB",
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              0.86533,
+              -0.32193,
+              13.40456
+            ],
+            "CA": [
+              1.83967,
+              -0.1917,
+              14.25939
+            ],
+            "OG1": [
+              0.97766,
+              -0.4625,
+              12.17144
+            ],
+            "CG2": [
+              -0.29009,
+              -0.48671,
+              13.68559
+            ]
+          }
+        },
+        "isoleucine_beta_degenerate": {
+          "chain": "B",
+          "residue": 70,
+          "resname": "ILE",
+          "volume": 0.06372836273888671,
+          "atom_order": [
+            "CB",
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              -1.85264,
+              10.19573,
+              -18.64688
+            ],
+            "CA": [
+              -1.6384,
+              10.48,
+              -20.19084
+            ],
+            "CG1": [
+              -2.52691,
+              11.42106,
+              -18.01248
+            ],
+            "CG2": [
+              -1.58813,
+              9.32458,
+              -17.9773
+            ]
+          }
+        },
+        "threonine_beta_degenerate": {
+          "chain": "C",
+          "residue": 108,
+          "resname": "THR",
+          "volume": 0.09566019537312132,
+          "atom_order": [
+            "CB",
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              10.74189,
+              9.94354,
+              14.43129
+            ],
+            "CA": [
+              10.18422,
+              10.35795,
+              15.85933
+            ],
+            "OG1": [
+              9.98079,
+              9.32729,
+              13.34916
+            ],
+            "CG2": [
+              11.60851,
+              10.12394,
+              14.47162
+            ]
+          }
+        },
+        "isoleucine_beta_inverted": {
+          "chain": "D",
+          "residue": 46,
+          "resname": "ILE",
+          "volume": -0.3020717011878118,
+          "atom_order": [
+            "CB",
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "coordinates": {
+            "CB": [
+              5.11505,
+              7.73526,
+              -9.35236
+            ],
+            "CA": [
+              4.21366,
+              7.15877,
+              -8.50095
+            ],
+            "CG1": [
+              4.66761,
+              9.06066,
+              -10.02268
+            ],
+            "CG2": [
+              6.43304,
+              7.41602,
+              -9.60115
+            ]
+          }
+        }
+      },
+      "seed": 2026112802,
+      "gate_counts_match": true,
+      "requested_example": {
+        "chain": "A",
+        "residue": 33,
+        "resname": "ILE",
+        "C": [
+          9.46162,
+          5.59537,
+          20.8792
+        ],
+        "O": [
+          9.6016,
+          5.33549,
+          21.01971
+        ],
+        "C_O_distance": 0.32691753532045287
+      }
+    }
+  ],
+  "crystal_reference": {
+    "path": "/data/jpc/covalent-enzyme-design/cif/n12c.cif",
+    "sha256": "e318fddc7142be1efabd6ebbd80ad6d45bf98f6d83f1ea7c1e60add9646d7b8c",
+    "counts": {
+      "backbone_bond": 5
+    },
+    "duplicate_keys": [
+      [
+        "C",
+        "81",
+        "N"
+      ],
+      [
+        "C",
+        "81",
+        "CA"
+      ],
+      [
+        "C",
+        "81",
+        "C"
+      ],
+      [
+        "C",
+        "81",
+        "O"
+      ],
+      [
+        "C",
+        "81",
+        "CB"
+      ],
+      [
+        "C",
+        "81",
+        "OG"
+      ]
+    ],
+    "volume_ranges": {
+      "alpha": [
+        2.0709229400000018,
+        2.984333851999998
+      ],
+      "isoleucine_beta": [
+        2.012003569999985,
+        2.7327480480000017
+      ],
+      "threonine_beta": [
+        1.9934738670000174,
+        2.7738254340000026
+      ]
+    },
+    "examples": {}
+  },
+  "package_direct_url": {
+    "url": "https://github.com/RomeroLab/lightning-boltz",
+    "vcs_info": {
+      "vcs": "git",
+      "commit_id": "849ac3e77a4189ff8d8384da5f76dc10f010115e",
+      "requested_revision": "dev-test"
+    }
+  },
+  "interpretation": "Independent established CIF reader reproduces all reported counts exactly. Backbone and alpha defects cannot be explained by Ile/Thr naming. Named beta atom order matches positive crystal volumes; raw severely distorted negative centers are not evidence of stable alternative stereoisomers. Earlier inventory/clash/pose checks did not comprehensively certify covalency/stereochemistry. No guidance/version causal mechanism or biological conclusion established. Community issue mention supplied separately is not proof this installed version has that causal defect.",
+  "origin_limitation": "direct_url metadata mtime is June 26, 2026 (lead-agent verified); earlier main/diffusion/potential source hashes match current. No evidence this fork is newly introduced or causes defects; it may also have served historical runs.",
+  "rng_order": {
+    "main_seed": "main.py:1367 seed_everything(seed), before process_inputs at 1469",
+    "prediction": "main.py trainer.predict at 1649; no second seed_everything or manual/random/numpy reseed found in main.py or boltz2.py",
+    "feature_rng": "inferencev2.py:271-273 creates local numpy default_rng(42) per input; this does not reset global Torch RNG",
+    "qualification": "Fresh preprocessing versus staged processed cache may consume different global RNG draws after the one CLI seed; same seed alone does not prove identical prediction RNG state. This is a possible confound, not evidence that preprocessing actually consumes relevant Torch draws. Fresh controls require explicit receipts."
+  }
+}

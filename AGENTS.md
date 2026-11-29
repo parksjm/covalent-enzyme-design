@@ -91,6 +91,12 @@ the existing topologies for MD or the current coordinates as optimized.
   single substrate and contact restraints constitute a different experiment.
   Physicality potentials do not impose exact D2 coordinates. Inspect native
   assemblies before canonicalization/Amber; retain rejected raw structures.
+- Record predictor distribution origin and VCS commit (`direct_url.json` when
+  present), not only version/entrypoint/checkpoint. The current Pixi Boltz
+  environment is a LightningBoltz `dev-test` fork reporting2.2.1. This alone
+  does not explain malformed outputs or prove a recent software change.
+  Preserve exact numerical options and implementation across matched controls;
+  do not call empirical sampler changes a general chemical-geometry repair.
 - Before Amber relaxation, native prediction QC must include covalent backbone
   geometry and protein stereochemistry, not only sequence, chain contacts and
   interchain overlaps. Compare Cα and Thr/Ile Cβ handedness with the accepted

@@ -36,6 +36,12 @@ instantaneous utilization measurement. No private external job arguments are rec
 
 ## Corrected Boltz controls and design inputs
 
+**Latest completed state:** WT and design03 both seeds force/chemistry accepted;
+WT2A+1Beach, design030A/Bboth. Design07 in both seeds native-chemistry rejected, no Amber.
+No matched prediction/relaxation worker remains active. Package-source audit
+identifies LightningBoltz dev-test849ac3e; no causal attribution established.
+The running/queued03/07 descriptions below are dated history.
+
 **Superseding result at 21:19EST:** both WT controls at `step_scale=1.0` pass native/endpoint
 chemistry and force acceptance (RMS 0.049982/0.044357), each with two Tier A and one Tier B
 positive-phi sites. Design03 is running at both matched seeds on Violet GPUs 0/1;
@@ -107,3 +113,16 @@ History is preserved verbatim in [the dated archive](clutter/CURRENT_JOBS_before
 Its SHA-256 is recorded in the inventory. The retained [read-only collector](../provenance/job_inventory_20261128_evening_collector.py)
 and command manifest support deterministic refreshes. A missing tmux session alone
 is never treated as successful completion.
+
+## New diagnostic controls, 28 November at22:12EST
+
+The matched six-case campaign has finished. Two separate fixed-setting
+fresh-preprocessing checks are running on Violet GPUs1(WT seed2802) and0
+(design07 seed2801), under `nyl12_fresh_processing_WT02_20261128` and
+`nyl12_fresh_processing_07_01_20261128`. These use the same installed fork;
+there is no package upgrade, new inference setting or candidate promotion.
+Automatic strict QC and feature/structure comparisons follow. Source/config
+hashes and results are in `comparison_final_20261128/fresh_processing_control/`.
+The one-shot grid audit found33/33 running engines with accepted prior blocks
+and no failed receipts; the separate original hydration record is accepted
+with no active hydration engine. No relay worker was stopped.

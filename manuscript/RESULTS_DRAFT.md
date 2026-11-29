@@ -1,3 +1,28 @@
+## Completed matched structure-prediction comparison — 28 November
+
+All six predictions finished under the same installed LightningBoltz dev-test
+implementation and sampling options. WT and design03 passed chemical checks
+and force-converged; design07 failed raw bond/stereochemical QC before Amber.
+Post-relaxation positive-phi assignments, with canonical sites A–D:
+
+| Sequence | Actual seed | A | B | C | D |
+| --- | --- | --- | --- | --- | --- |
+| WT | 2026112801 | B | none | A | A |
+| WT | 2026112802 | A | A | none | B |
+| design03 | 2026112801 | none | none | none | none |
+| design03 | 2026112802 | none | none | none | none |
+| design07 | 2026112801 | not relaxed | not relaxed | not relaxed | not relaxed |
+| design07 | 2026112802 | not relaxed | not relaxed | not relaxed | not relaxed |
+
+No structural advantage for design03 is demonstrated in these two samples;
+invalid design07 predictions cannot establish enzyme inactivity. Independent
+Gemmi parsing confirms severe raw design07 defects. The underlying inference
+cause is unresolved. Installed distribution metadata identifies RomeroLab/
+lightning-boltz commit849ac3e77a4189ff8d8384da5f76dc10f010115e despite version2.2.1;
+this is a source-attribution correction, not proof of a recent software change
+or a causal explanation. Exact inputs, full48-combination measurements and
+strict QC are in [the final comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/step1p0_matched_20261128/comparison_final_20261128/README.md).
+
 ## Superseding native-prediction protocol audit — 28 November late evening 2026
 
 An audit against established working examples identified an omitted
