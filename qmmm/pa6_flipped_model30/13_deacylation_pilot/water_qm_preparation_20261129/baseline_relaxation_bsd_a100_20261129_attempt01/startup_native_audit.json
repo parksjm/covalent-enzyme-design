@@ -1,0 +1,29 @@
+{
+  "observed_unix": 1795992218.958391,
+  "host": "bsd-a100",
+  "pid": 3894408,
+  "CPU": 10,
+  "SMT_sibling": 138,
+  "existing_relay_CPUs": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "nice": 15,
+  "native_timeout_seconds": 900,
+  "native_maxcycles": 250,
+  "start": "Original90.2psframe,notGeraniumoptimizerhistory",
+  "exists": true,
+  "cmdline": "/home/jpc/code/ambertools26_joint_20261129/venv/bin/sander -O -i minimize.mdin -p system.prmtop -c model_frozen_source.ncrst -o minimize.mdout -r minimize.ncrst -inf minimize.mdinfo ",
+  "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01",
+  "exe": "/home/jpc/code/ambertools26_joint_20261129/venv/bin/sander",
+  "stat": "3894408 (sander) R 3894407 3894407 3894094 34823 3894094 4194304 351374 0 0 0 4373 97 0 0 35 15 1 0 98623692 2811064320 115591 18446744073709551615 100245988876288 100245996179385 140731629923072 0 0 0 0 0 1098908924 0 0 0 17 10 0 0 0 0 0 100245997147432 100245998043224 100246620065792 140731629931059 140731629931241 140731629931241 140731629932477 0\n",
+  "affinity": [
+    10
+  ]
+}

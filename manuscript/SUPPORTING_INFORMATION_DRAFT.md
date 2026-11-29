@@ -1559,3 +1559,26 @@ precision were audited. Native SCC convergence and complete energy/force
 acceptance were not yet tested. Energies or PMFs with the two QM selections
 cannot be joined directly; comparison requires a common Hamiltonian or a
 specified reference/free-energy cycle.
+
+
+### Deacylation hydration allocation and joint geometry screen
+
+The allocation was 100 ps at 300 K for the main trajectory, plus two branches
+of 25 new ps each; the main time axis also included 1 ps of initial heating.
+At the 29 November audit each fork had completed 5 accepted new ps, rather
+than reaching a 5 ps stopping target. Shared inherited prefixes were excluded
+from the distinct-sampling count.
+
+A subsequent subset screen used 448 accepted frames: 406 from the main run
+and 21 distinct new frames per fork (stride five plus the retained closest
+frame). Waters within 6 Å of the acyl carbon were assessed jointly for approach,
+attack angle and base geometry with neutral Thr233 N, Asp272 and Asp274.
+The exploratory joint screen used water-O–C_acyl≤6 Å, attack angle 85–135°,
+water-H–base≤2.8 Å, donor–H–acceptor angle≥120° and water-O–base≤3.6 Å.
+Only WAT23286 entered this carbonyl-centered subset, and no joint candidate
+passed. At the closest-carbonyl frame, water-O distances to N-terminal N,
+the nearest Asp272 O and the nearest Asp274 O were 6.94, 7.59 and 9.86 Å,
+respectively. Both Asp side chains lacked a covalently bound carboxyl proton
+in this frame. These results motivate access/preorganization tests and do not
+establish which group acts as a general base. The screen neither excludes
+unobserved configurations nor establishes a deacylation reaction barrier.

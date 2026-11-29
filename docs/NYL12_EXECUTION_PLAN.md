@@ -6,6 +6,9 @@ job acceptance are separate.
 
 ## Current evidence and expected checkpoints
 
+The sampling table is the **29 November 16:35 EST native audit**. The generated
+JSON checkpoint supersedes static counts and execution stages after that time.
+
 | Relay histories | Accepted production per history | Retained after the fixed 5 ps discard | State |
 | --- | ---: | ---: | --- |
 | Original 57 | 100 ps | 95 ps | Complete |
@@ -138,8 +141,11 @@ calibration evidence rather than precise kinetic ground truth.
 
 Accepted distinct hydration sampling is **111 ps**: 101 ps main plus 5 ps new
 sampling per fork, not 178 ps obtained by counting shared prefixes twice.
-One ps is initial heating. Both forks are actively progressing toward their
-finite 25 ps allocations. All accepted segments have been analyzed.
+One ps is initial heating: the completed main branch contains 100 ps at
+300 K. Each fork is authorized for **25 new ps**, not 5 ps; 5 ps is the
+accepted progress at this audit. Each continues through five 5 ps blocks.
+The planned total is 150 distinct ps at 300 K plus the initial 1 ps heating.
+Both forks are actively progressing toward their finite 25 ps allocations. All accepted segments have been analyzed.
 No frame passes O_water–C_acyl≤3.5 Å and O_water–C_acyl–O_carbonyl=95–125°.
 The closest observed water is 3.9436 Å/80.08° and lacks a suitable direct base
 contact. All waters remain MM; these runs search hydration and cannot model
@@ -165,10 +171,29 @@ absolute energies: use a common Hamiltonian or a defined reference/free-energy
 cycle. The prepared closest-water model preserves 104,922 atoms, all hydrogens,
 4,165 movable atoms, eight link cuts and charge −2; adding the neutral water
 changes 98→101 real QM atoms and 368→378 QM electrons including link H.
-The builder passed topology/proton/electron/mapping checks; zero-step native
-SCC/energy/full-force acceptance remains held. The 3.9436 Å/80.08° water is
-explicitly a nonreactive preorganization starting point. No optimization or
-chemical MD was launched. See the dated water-QM preparation receipt.
+The builder passed topology/proton/electron/mapping checks. A subsequent native
+Geranium zero-step evaluation passed energy and SCC checks with unchanged
+coordinates and finite native RMS/GMAX. The input did not export the complete
+analytic force array, so direct full-vector finiteness remains unverified. The 3.9436 Å/80.08° water is
+explicitly a nonreactive preorganization starting point. A single bounded
+250-cycle, 900-second unrestrained seed-relaxation diagnostic was started on
+Geranium, then explicitly redirected by the PI to an idle bsd-a100 CPU.
+Only the verified Geranium Sander process was signalled; its artifacts and
+interruption receipt are retained. The isolated DGX attempt uses the audited
+runtime and preserves its exact source-start identity. It is running in tmux
+deacyl_qm101_relax250_bsd_20261129 on physical CPU 10 (SMT sibling 138),
+one thread, nice 15, zero GPUs; the eight relay cores 2–9 are unchanged.
+The DGX expanded-QM energy/SCC preflight also passed, with coordinates/box
+unchanged and a 3.6×10⁻¹¹ kcal/mol SCF-energy difference from Geranium.
+The restart is from the original 90.2 ps hydration frame, not a resumed
+optimizer history. A separate bounded collector
+deacyl_qm101_terminal_20261129 runs on Violet: 60-second read-only polls for
+at most 20 minutes, automatic final-receipt retrieval and one completion/error
+notification attempt using existing email plumbing. It uses zero LLM calls,
+does not submit follow-on science, and preserves ambiguous mail outcomes
+without retries. Its first native poll succeeded; final scientific acceptance
+remains pending. No chemical driving or deacylation MD/US is released.
+See the dated water-QM preparation and native evaluation receipts.
 The deacylation PMF is **not production ready**.
 
 ## Operating with approximately one tenth of the GPT interaction
@@ -200,3 +225,112 @@ Evidence: [sampling audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrel
 [water audit](../analysis/low_interaction_readiness_20261129/deacylation/README.md),
 [generation/scoring release](../design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/attempt02/README.md),
 [notification/reporting plan](../configs/nyl12_continuation_20261129_release02.json).
+
+
+## Deacylation resource and preparation decision — 29 November, 17:35 EST
+
+The live audit found no defensible spare physical CPU capacity on Violet,
+Azalea or Verbena. Geranium has 24 physical cores, load approximately 2 and
+two other-user GPU processes; a bounded CPU-only task must recheck availability,
+use distinct quiet physical cores, one thread per engine and low priority.
+The DGX also has technical headroom. The PI subsequently explicitly preferred
+bsd-a100 for new water work because another user is using Geranium. This
+supersedes the initial Geranium choice: use one audited idle DGX physical core
+outside the existing relay allocation (including its SMT siblings), with no
+GPU requirement. Recheck resources and preserve all current relay/redesign
+jobs. No further Geranium work is to be launched under this water pilot.
+
+The two hydration forks still target 25 new ps each. Their latest native stages
+had 5 ps accepted plus approximately 1.55 ps in the current unfinished block.
+Measured-throughput completion estimates are 30 November 22:46–23:40 EST,
+conditional on rates and acceptance/stopping gates. Unfinished blocks do not
+enter accepted-frame totals or the negative attacking-water conclusion.
+
+Coordinate driving is appropriate for **preorganization tests** before committing
+to a chemical pathway. The closest carbonyl-side water is not automatically
+the best mechanistic seed. At the 90.2 ps seed, its O is 6.94 Å from the neutral
+N-terminal N, 7.59 Å from the nearest Asp272 oxygen and 9.86 Å from Asp274;
+neither Asp has a covalent carboxyl proton in this native frame. The closest
+water therefore supplies no demonstrated water/base proton relay.
+
+A subsequent joint screen examined **448 accepted saved frames** (main 406;
+21 distinct new frames per fork; stride five plus the campaign's closest
+native frame). Only WAT23286 appeared within 6 Å of the acyl carbon in this
+subset. None met the joint approach/attack/base-contact criterion. This is
+a subset screen, not proof of no possible water/base network. Its scarcity
+suggests inspecting access, amine-product occlusion and pocket reorganization,
+rather than assuming that longer local hydration will solve the geometry.
+Screen water approach, attack angle and water-H/base geometry jointly,
+allowing alternative water identities and one-/two-water networks.
+
+A sensible bounded sequence is: (i) screen existing hydration for joint
+water/attack/base geometry; (ii) qualify one intact QM-water energy/full-force
+evaluation on an idle bsd-a100 CPU; (iii) prepare at most four finite
+water-positioning tests with excluded approach restraints, then release those
+restraints and check retention; (iv) choose a base/proton relay from the
+observed geometry before chemical coordinate driving. The initial screen and
+native preflight do not authorize an assumed Asp-mediated chemical mechanism.
+An approach test must maintain realistic water O-H geometry, the acylenzyme
+and the existing 12 Å movable region. It must stop on SCC failure, steric
+collapse or an unintended chemical change.
+
+A chemical path should monitor water addition, proton transfer to the chosen
+base, breaking C_acyl–OG1 and eventual proton delivery to OG1; a single
+O_water–C_acyl distance is insufficient. Use the validated chemical path only
+to initialize a newly qualified deacylation US/MBAR release. Include the
+probability/cost of reaching its preorganized reactant state and use a common
+expanded-QM Hamiltonian for reference and reaction calculations. Pulling a
+water into position is not evidence that this population is favorable.
+
+## Efficient review and handoff
+
+Use the current JSON checkpoint and this plan as the entrypoint; the number of
+files on disk does not require loading them into an LLM. Do not copy historical
+logs or the entire chat into every task. Use a fresh, scoped task per milestone
+with explicit parent/run IDs and checks; the journal and manifests retain the
+cross-task history.
+
+Suggested review prompt:
+
+> Read the current checkpoint and active plan. Address only new failures or
+> decisions for [workstream]. Preserve existing protocols and higher-priority
+> jobs. Use scripts/lower-cost delegation for bounded checks. Stop at [gate]
+> or [resource/time budget]. Report changed evidence, decision and next gate.
+
+Use Standard speed and moderate reasoning for routine execution; reserve Ultra
+reasoning for a difficult scientific decision or independent review. A newer
+model is not automatically cheaper for an entire task. As checked on
+29 November, official documentation lists GPT-6.2 Sol, with Enterprise
+availability requiring administrator enablement, and the same published
+Standard token credit rates as GPT-6.1 Sol. Actual credits depend on context,
+reasoning, tools and caching. Check the institution's applicable rate card;
+do not infer account entitlement or savings from public documentation.
+
+References: [official model guidance](https://learn.chatgpt.com/docs/models?surface=app),
+[pricing](https://learn.chatgpt.com/docs/pricing),
+[context and AGENTS guidance](https://learn.chatgpt.com/guides/best-practices).
+
+Consolidate the **index and selective handoff package**, keeping data in place:
+code/tests/environment locks in Git; current plans and decision records in
+operational docs; immutable raw runs on their recorded hosts; curated tables,
+figures, movies and manuscript artifacts in publication/export manifests.
+Include parameter releases, runtime/build identities, canonical atom maps,
+proton inventories, parent restarts, failed attempts, acceptance receipts and
+restart commands. Exclude credentials and caches. Hash manifest-listed small
+artifacts first; hash large trajectories when transferring or freezing them.
+Do not rebuild environments, move active trees or delete negative results to
+make a handoff look tidy. Test the handoff by reproducing one accepted analysis
+and restarting one small frozen-input calculation in an isolated location.
+
+The current continuation JSON is already the deterministic observation/decision
+index. A future registry extension should add missing host/parent/protocol and
+prediction-QC contracts in a new qualified release; the current pinned plan
+must remain immutable. The historical source inventory utility is a reusable
+hash/allowlist pattern, not a complete multi-host registry.
+
+
+Evidence for this update: [native resource/branch audit](../analysis/deacylation_next_steps_20261129/resource_audit/README.md),
+[joint-water screen and chemical inventory](../analysis/deacylation_next_steps_20261129/chemistry_audit/README.md),
+[workflow/handoff audit](../analysis/deacylation_next_steps_20261129/workflow_audit.md).
+The subsequent explicit PI DGX host preference supersedes the initial
+Geranium recommendation in the dated resource audit.

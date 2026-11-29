@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-11-29T22:37:26.629181+00:00",
+  "host": "Geranium",
+  "remote_directory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/native_probe_geranium_20261129_attempt01",
+  "process_acceptance": {
+    "exit_code": 0,
+    "started_utc": "2026-11-29T22:35:35Z",
+    "ended_utc": "2026-11-29T22:35:39Z",
+    "wall_seconds_printed": 3.43,
+    "cpu_affinity": [
+      1
+    ],
+    "nice": 15,
+    "timeout_seconds": 300,
+    "native_invocation_count": 1,
+    "optimization_coordinate_updates": 0,
+    "MD_steps": 0
+  },
+  "native_scientific_acceptance": {
+    "SCC": {
+      "passed": true,
+      "history_observed": true,
+      "verified_scc_history": true,
+      "recovered_trials": [],
+      "recovered_trial_count": 0,
+      "unresolved_trials": [],
+      "fatal_markers": [],
+      "temperature_changes": []
+    },
+    "finite_energy": true,
+    "total_energy_printed_kcal_mol": -1634600.0,
+    "DFTB_SCF_kcal_mol": -11245.924197941247,
+    "gradient_summary": {
+      "RMS_kcal_mol_A": 21.44,
+      "GMAX_kcal_mol_A": 112.8,
+      "GMAX_atom_name": "CA",
+      "GMAX_atom_index_1based": 14640,
+      "finite": true
+    },
+    "full_analytic_force_array_saved": false,
+    "full_analytic_force_array_finiteness_directly_verified": false,
+    "force_gate_limitation": "Native full force calculation executed and finite RMS/GMAX printed, but no full force vector was exported; direct component-wise force gate remains HELD.",
+    "all_atom_coordinates_unchanged": true,
+    "atom_count": 104922,
+    "box_unchanged": true,
+    "max_coordinate_displacement_A": 0.0,
+    "chemical_retention": "Exact coordinate identity preserves all original acyl/proton/water geometries; no optimization convergence claimed",
+    "QM_real_atoms": 101,
+    "QM_formal_charge": -2,
+    "QM_links": 8,
+    "QM_electrons_with_links": 378,
+    "movable_atoms": 4165,
+    "force_converged": false,
+    "near_attack_candidate": false
+  },
+  "status": "native_SCC_energy_gradient_summary_passed_full_vector_gate_HELD",
+  "source_runtime_receipt": "Geranium:/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/mixing_checks_20261127/native_execution_job/status.json",
+  "source_runtime_receipt_sha256": "264d4926c9a30fabf240c165dba4704b2549aa8b9dad7801c99489fd35a11cc3",
+  "source_runtime_receipt_environment_matches": true,
+  "limitations": [
+    "Full force vector not exported; no second evaluation attempted",
+    "Zero-cycle native print labels final record NSTEP1, but full coordinates are identical",
+    "mdout contains NUL bytes retained verbatim",
+    "New101QMenergies must not be spliced with98QMenergies/PMFs",
+    "No optimization,MD,water driving,US or reaction path authorized by this receipt"
+  ]
+}

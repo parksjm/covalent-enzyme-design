@@ -46,6 +46,15 @@ python3 scripts/record_agent_action.py \
   --reason 'Verify changes before commit' --rollback 'Tests use temporary fixtures'
 ```
 
+## Bounded action batches
+
+One declared batch may use one intent/outcome pair when its actions share a
+single scope, permission mode and acceptance/rollback boundary. Retain exact
+commands (or a referenced command manifest/tool transcript), outputs, failures
+and affected-file hashes. Record independently gated mutations separately.
+This reduces model/tool round trips without omitting actions or relaxing the
+requirement to stop dependent work when logging fails.
+
 For rollback:
 
 - Code/document changes: inspect the commit diff and use a new `git revert`

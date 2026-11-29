@@ -1,0 +1,3167 @@
+{
+  "scope": "Fixed prior audit accepted unique frames: stride5 per campaign plus recorded best frame; structural diagnostic only, no full-negative inference",
+  "audit_observed_utc": "2026-11-29T21:36:55.463818+00:00",
+  "screened_frames": 448,
+  "water_count": 28245,
+  "near_acyl_water_base_rows": 885,
+  "joint_relaxed_gate_rows": 0,
+  "joint_relaxed_gate_rows_by_base": {
+    "Nalpha": 0,
+    "Asp272": 0,
+    "Asp274": 0
+  },
+  "best_distinct_water_base_pairs": [
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 87.0,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Nalpha",
+      "base_atom_1based": 13905,
+      "OW_C_A": 4.651642348962212,
+      "attack_angle_deg": 86.56603096870319,
+      "OW_base_A": 7.588272496720301,
+      "waterH_base_A": 7.737867452394413,
+      "OW_H_base_deg": 77.6305180542888,
+      "attack_angle85_135": true,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3036640340570975,
+      "C_Nleaving_A": 4.811828393739701,
+      "OW_productamine_A": 4.627399854780027,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 11.490098362933967,
+      "Nalpha_H1_A": 0.9813705378709486,
+      "Nalpha_H2_A": 1.0772332961690574,
+      "Nleave_HG1_A": 1.0320538010237617,
+      "Nleave_HN_A": 1.011227452220912
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 67.25,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Asp272",
+      "base_atom_1based": 14559,
+      "OW_C_A": 4.976109688289945,
+      "attack_angle_deg": 91.34357894804751,
+      "OW_base_A": 8.398188276530588,
+      "waterH_base_A": 8.788494914676422,
+      "OW_H_base_deg": 63.244992012605074,
+      "attack_angle85_135": true,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3452346516501326,
+      "C_Nleaving_A": 4.939777923124835,
+      "OW_productamine_A": 4.29264500475919,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 14.154626479076786,
+      "Nalpha_H1_A": 1.0342866431304925,
+      "Nalpha_H2_A": 0.9769969710794076,
+      "Nleave_HG1_A": 1.0297136945984047,
+      "Nleave_HN_A": 1.0304572570591903
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 87.0,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Asp274",
+      "base_atom_1based": 14578,
+      "OW_C_A": 4.651642348962212,
+      "attack_angle_deg": 86.56603096870319,
+      "OW_base_A": 10.572887215874475,
+      "waterH_base_A": 10.723612383762031,
+      "OW_H_base_deg": 78.575895808295,
+      "attack_angle85_135": true,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3036640340570975,
+      "C_Nleaving_A": 4.811828393739701,
+      "OW_productamine_A": 4.627399854780027,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 17.428945421655552,
+      "Nalpha_H1_A": 0.9813705378709486,
+      "Nalpha_H2_A": 1.0772332961690574,
+      "Nleave_HG1_A": 1.0320538010237617,
+      "Nleave_HN_A": 1.011227452220912
+    }
+  ],
+  "closest_per_base": {
+    "Nalpha": {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 84,
+      "time_ps": 90.19999694824219,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Nalpha",
+      "base_atom_1based": 13905,
+      "OW_C_A": 3.943579515071828,
+      "attack_angle_deg": 80.08127224681317,
+      "OW_base_A": 6.940866709280087,
+      "waterH_base_A": 7.295919572495764,
+      "OW_H_base_deg": 64.71068796380256,
+      "attack_angle85_135": false,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3178332283174796,
+      "C_Nleaving_A": 4.437028931965065,
+      "OW_productamine_A": 3.6491887043580236,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 10.287300456493822,
+      "Nalpha_H1_A": 1.0170766984086201,
+      "Nalpha_H2_A": 1.0306279250909562,
+      "Nleave_HG1_A": 1.0269066262443223,
+      "Nleave_HN_A": 1.0015458055625694
+    },
+    "Asp272": {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 84,
+      "time_ps": 90.19999694824219,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Asp272",
+      "base_atom_1based": 14559,
+      "OW_C_A": 3.943579515071828,
+      "attack_angle_deg": 80.08127224681317,
+      "OW_base_A": 7.585982318026635,
+      "waterH_base_A": 7.675784230643053,
+      "OW_H_base_deg": 81.04910497855387,
+      "attack_angle85_135": false,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3178332283174796,
+      "C_Nleaving_A": 4.437028931965065,
+      "OW_productamine_A": 3.6491887043580236,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 10.767666822895947,
+      "Nalpha_H1_A": 1.0170766984086201,
+      "Nalpha_H2_A": 1.0306279250909562,
+      "Nleave_HG1_A": 1.0269066262443223,
+      "Nleave_HN_A": 1.0015458055625694
+    },
+    "Asp274": {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 84,
+      "time_ps": 90.19999694824219,
+      "water_residue": 23286,
+      "water_O_1based": 85435,
+      "water_H_atoms_1based": "85436;85437",
+      "candidate_base": "Asp274",
+      "base_atom_1based": 14578,
+      "OW_C_A": 3.943579515071828,
+      "attack_angle_deg": 80.08127224681317,
+      "OW_base_A": 9.857247124301479,
+      "waterH_base_A": 10.197124278470792,
+      "OW_H_base_deg": 66.68578989916165,
+      "attack_angle85_135": false,
+      "Hcontact2p8_angle120": false,
+      "OWbase3p6": false,
+      "joint_relaxed_gate": false,
+      "C_OG_A": 1.3178332283174796,
+      "C_Nleaving_A": 4.437028931965065,
+      "OW_productamine_A": 3.6491887043580236,
+      "acyl_retained_COG_lt1p8": true,
+      "diagnostic_penalty": 16.039048846311605,
+      "Nalpha_H1_A": 1.0170766984086201,
+      "Nalpha_H2_A": 1.0306279250909562,
+      "Nleave_HG1_A": 1.0269066262443223,
+      "Nleave_HN_A": 1.0015458055625694
+    }
+  },
+  "screened_frame_manifest": [
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/endpoint.ncrst",
+      "frame_1based": 1,
+      "time_ps": 0.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/heat/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 0.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/heat/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 0.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/heat/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 0.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/heat/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 1.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 1.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 1.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 1.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 2.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 2.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 2.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 2.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 3.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 3.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 3.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 3.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 4.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 4.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 4.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 4.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 5.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 5.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 5.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 5.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 6.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 6.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 6.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 6.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 7.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 7.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 7.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 7.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 8.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 8.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 8.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 8.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 9.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 9.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 9.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 9.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 10.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 10.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 10.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 10.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 11.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 11.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 11.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 11.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 12.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 12.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 12.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 12.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 13.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 13.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 13.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 13.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 14.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 14.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 14.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 14.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 15.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 15.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 15.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 15.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 16.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 16.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 16.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 16.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 17.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 17.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 17.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 17.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 18.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 18.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 18.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 18.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 19.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 19.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 19.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 19.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 20.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 20.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 20.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 20.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 21.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 21.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 21.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 21.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 22.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 22.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 22.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 22.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 23.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 23.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 23.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 23.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 24.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 24.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 24.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 24.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 25.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 25.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 25.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 25.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 26.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 26.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 26.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 26.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 27.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 27.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 27.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 27.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 28.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 28.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 28.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 28.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 29.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 29.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 29.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 29.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 30.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 30.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 30.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 30.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 31.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 31.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 31.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 31.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 32.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 32.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 32.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 32.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 33.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 33.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 33.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 33.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 34.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 34.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 34.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 34.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 35.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 35.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 35.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 35.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 36.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 36.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 36.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 36.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 37.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 37.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 37.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 37.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 38.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 38.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 38.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 38.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 39.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 39.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 39.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 39.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 40.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 40.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 40.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 40.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 41.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 41.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 41.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 41.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 42.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 42.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 42.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 42.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 43.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 43.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 43.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 43.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 44.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 44.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 44.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 44.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 45.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 45.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 45.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 45.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 46.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 46.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 46.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 46.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 47.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 47.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 47.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 47.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 48.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 48.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 48.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 48.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 49.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 49.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 49.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 49.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 50.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 50.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 50.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 50.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 51.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 51.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 51.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 51.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 52.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 52.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 52.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 52.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 53.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 53.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 53.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 53.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 54.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 54.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 54.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 54.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 55.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 55.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 55.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 55.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 56.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 56.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 56.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 56.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 57.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 57.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 57.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 57.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 58.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 58.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 58.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 58.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 59.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 59.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 59.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 59.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 60.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 60.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 60.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 60.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 61.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 61.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 61.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 61.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 62.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 62.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 62.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 62.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 63.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 63.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 63.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 63.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 64.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 64.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 64.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 64.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 65.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 65.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 65.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 65.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 66.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 66.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 66.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 66.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 67.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 67.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 67.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 67.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 68.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 68.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 68.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 68.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 69.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 69.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 69.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 69.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 70.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 70.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 70.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 70.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 71.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 71.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 71.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 71.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 72.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 72.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 72.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 72.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 73.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 73.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 73.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 73.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 74.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 74.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 74.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 74.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 75.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 75.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 75.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 75.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 76.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 76.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 76.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 76.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 77.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 77.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 77.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 77.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 78.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 78.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 78.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 78.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 79.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 79.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 79.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 79.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 80.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 80.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 80.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 80.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 81.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 81.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 81.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 81.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 82.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 82.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 82.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 82.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 83.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 83.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 83.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 83.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 84.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 84.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 84.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 84.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 85.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 85.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 85.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 85.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 86.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 86.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 86.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 86.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 87.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 87.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 87.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 87.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 88.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 88.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 88.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 88.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 89.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 89.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 89.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 89.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 90.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 84,
+      "time_ps": 90.19999694824219
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 90.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 90.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 90.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 91.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 91.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 91.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 91.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 92.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 92.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 92.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 92.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 93.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 93.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 93.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 93.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 94.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 94.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 94.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 94.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 95.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 95.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 95.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 95.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 96.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 5,
+      "time_ps": 96.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 10,
+      "time_ps": 96.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 15,
+      "time_ps": 96.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 20,
+      "time_ps": 97.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 25,
+      "time_ps": 97.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 30,
+      "time_ps": 97.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 35,
+      "time_ps": 97.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 98.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 45,
+      "time_ps": 98.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 50,
+      "time_ps": 98.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 55,
+      "time_ps": 98.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 60,
+      "time_ps": 99.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 65,
+      "time_ps": 99.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 70,
+      "time_ps": 99.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 75,
+      "time_ps": 99.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 80,
+      "time_ps": 100.0
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 85,
+      "time_ps": 100.25
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 90,
+      "time_ps": 100.5
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 95,
+      "time_ps": 100.75
+    },
+    {
+      "campaign": "hydration_reconnaissance",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "frame_1based": 100,
+      "time_ps": 101.0
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 1,
+      "time_ps": 26.049999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 6,
+      "time_ps": 26.299999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 11,
+      "time_ps": 26.549999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 16,
+      "time_ps": 26.799999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 21,
+      "time_ps": 27.049999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 26,
+      "time_ps": 27.299999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 31,
+      "time_ps": 27.549999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 36,
+      "time_ps": 27.799999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 41,
+      "time_ps": 28.049999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 46,
+      "time_ps": 28.299999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 51,
+      "time_ps": 28.549999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 56,
+      "time_ps": 28.799999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 61,
+      "time_ps": 29.049999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 66,
+      "time_ps": 29.299999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 71,
+      "time_ps": 29.549999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 76,
+      "time_ps": 29.799999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 81,
+      "time_ps": 30.049999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 86,
+      "time_ps": 30.299999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 91,
+      "time_ps": 30.549999237060547
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 92,
+      "time_ps": 30.600000381469727
+    },
+    {
+      "campaign": "replica_02_from_26ps_extend04",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "frame_1based": 96,
+      "time_ps": 30.799999237060547
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 1,
+      "time_ps": 41.04999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 6,
+      "time_ps": 41.29999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 11,
+      "time_ps": 41.54999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 16,
+      "time_ps": 41.79999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 21,
+      "time_ps": 42.04999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 26,
+      "time_ps": 42.29999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 31,
+      "time_ps": 42.54999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 36,
+      "time_ps": 42.79999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 40,
+      "time_ps": 43.0
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 41,
+      "time_ps": 43.04999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 46,
+      "time_ps": 43.29999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 51,
+      "time_ps": 43.54999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 56,
+      "time_ps": 43.79999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 61,
+      "time_ps": 44.04999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 66,
+      "time_ps": 44.29999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 71,
+      "time_ps": 44.54999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 76,
+      "time_ps": 44.79999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 81,
+      "time_ps": 45.04999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 86,
+      "time_ps": 45.29999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 91,
+      "time_ps": 45.54999923706055
+    },
+    {
+      "campaign": "replica_03_from_41ps_extend07",
+      "trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "frame_1based": 96,
+      "time_ps": 45.79999923706055
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/endpoint.ncrst",
+      "sha256": "05f2f7dabbdd01c5580a44c3d591fa133f9e8ddb550c72c4dadebb8f4691ef97"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/heat/trajectory.nc",
+      "sha256": "6d8deeebb9443abcc445ba455456efa2b45e0c350c6b74cff5748bd0183a1233"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/equil/trajectory.nc",
+      "sha256": "6cc8196f4713444a29952a7121bf8d3062e6dc68b3fe1647287319258b365aa1"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/trajectory.nc",
+      "sha256": "d80fc78bb6d41ac8070f1a09f206a68831dc95d7efb345d3742ffcfedad5667f"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/status.json",
+      "sha256": "9a24137a4740a1a93120f7a54061debd18393d4ace7a9a471fc0c711ce03c056"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_01/scientific_acceptance.json",
+      "sha256": "0baef0253bff1b3c29e9b25ab4d9ab0e4c1d2bca812a4dc2284ff89c6dd74564"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/trajectory.nc",
+      "sha256": "66ef13e80b8f76db8bea77181e57f4b7d37c85a6e62cd42c951fc78f450a1db3"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/status.json",
+      "sha256": "54df56b333299069249d7ffa8b07db555db8fdb40bf11b6167825f6e1d4097f6"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_02/scientific_acceptance.json",
+      "sha256": "9f2f896559682dc3dcc68457d67512e2199fe6d6106be624e5db4c1c7d0b1f3e"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/trajectory.nc",
+      "sha256": "33dc0515cc294a0d7fe707f3f712da8d57841c98546d69dd1fa06a1de742e982"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/status.json",
+      "sha256": "28d08d4ff90e25f9a69ba1097c97c9593aac2076c77c1f0a4c2e1f9c24507d22"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_03/scientific_acceptance.json",
+      "sha256": "55d84d57620d1a2e6cde32f094b979ba13053b7d5344d9407da289f1e44d748f"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/trajectory.nc",
+      "sha256": "c876d3672330ef8380c647de0ff17cc976099932f88db2df7fa662c80a61aa6b"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/status.json",
+      "sha256": "082057b36ffd08c81813874d6317a290906391e30bd1eb8c57babf431db3ce86"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_04/scientific_acceptance.json",
+      "sha256": "7faf33695ede35381a86e703eb44ef8eb42f034d7ff0284d9e4cf220138a43dd"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/trajectory.nc",
+      "sha256": "bcf9f857eef18ef07418cf90e46438f1d3be0b725b19c84a5e0db998f2efe738"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/status.json",
+      "sha256": "e21fd4e62093a2a8d19ba733b6755c1c245e901f3d514be9baab15a7b72ebd32"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_05/scientific_acceptance.json",
+      "sha256": "f00682a33a79b10ae3cd536ec7202edcee645b4f87e46735ef33e4ea29f39bd0"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/trajectory.nc",
+      "sha256": "f331823c0b7e06937d849ce8e0397f1fb1c6e21171c32f3fe90ab1eefe83d066"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/status.json",
+      "sha256": "4f634a24b5118270c5fba4be1df47259c789e6c0d7e931e1fc49c806e2a5aea4"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_06/scientific_acceptance.json",
+      "sha256": "b1acbeb30092068bfa963c5552e66576c8580a1ea78b24f3c53de66cdf75d98b"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/trajectory.nc",
+      "sha256": "eae614a2783e9d200449ae97127cd61994e05e6d17657960c5f7e71a2d8285a4"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/status.json",
+      "sha256": "e465cf7c5f169e5a7d92ee26a6661c0b946e79dd81ca749857e41e5fea15ae20"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_07/scientific_acceptance.json",
+      "sha256": "86ef8e7f6137e4c218df18cb61c223c5d98f9d1836287c24434aa855bc52313c"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/trajectory.nc",
+      "sha256": "9ddfc28267b73996b824637b63d5fd7e8b04b5e19ef3696a5b4ac4713e901c6d"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/status.json",
+      "sha256": "d0721224ee2cc44206264af78dec44488db4b058a075d2a35028ad514d912b11"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_08/scientific_acceptance.json",
+      "sha256": "6be102decc156f3958db3d221ef5792403e2a1e59eb1f79c8fd135c2ae132ec1"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/trajectory.nc",
+      "sha256": "0ba5ad67a4003f5ee25f4619e2b7c4f21b04814a1c68f5a585bcf25b2faa458e"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/status.json",
+      "sha256": "a2ce9be0605e4249b3461b6f742d5c2102c15f6e0f2cf7e6b924b4ad28f84713"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_09/scientific_acceptance.json",
+      "sha256": "56f894e097196b95748a383394e2e8acd0ea5e23280cfe2e7a24d0de87bb5c53"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/trajectory.nc",
+      "sha256": "7e1a0d7541dae8c441f5abaa3c859e98df34b470eb123e1cee8e2587e28a3d04"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/status.json",
+      "sha256": "124f1d90cf4de6e59d2d3a411580a73ebbf1f0eded7c801f9b0f08ff74b51df3"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_10/scientific_acceptance.json",
+      "sha256": "efd32b8b17cf4ab808b9f9348ee8a8848769a1d2b75ad3624ed3f70df1fcd30a"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/trajectory.nc",
+      "sha256": "e79f73f9f9599ec43e99c5b89174f904db2fd579436460ace019d9fb79b8461b"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/status.json",
+      "sha256": "006d02ef170312fb2e7e007fcbaa0f6ba08ef7442f31ea99a8a6239a3bf060a3"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_11/scientific_acceptance.json",
+      "sha256": "83df69b3c5dcd82a3e13e64fbc4ff582d6288f024bd96ec5daa245d3c32dae58"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/trajectory.nc",
+      "sha256": "d1b1784636058da6b4b826445a0e4bc5a06fbf4826a16476c143845e2eb3aa79"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/status.json",
+      "sha256": "4b1f75253fa36bee99413de2322b13a5f21339491756330a9c8120406d0f6715"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_12/scientific_acceptance.json",
+      "sha256": "069bd69575f69146fd5924f3d10a242780c395caf86e7f7497d09b306031a2ec"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+      "sha256": "4d232b09a3f7ceb277b68b3dd724d1d6d8f2e6c04b8a961a22c07f7c809f6540"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/status.json",
+      "sha256": "210805aa0cd9cb538d2f47c8769e8d854f0ea8e87af78288751900c50407ee79"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/scientific_acceptance.json",
+      "sha256": "ad4e3bb4ab686499a4fa17638c981c18d973c52c507aa26e98a910d248848673"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/trajectory.nc",
+      "sha256": "2ba4aaa927688a36f197c8d77e2dd7c0b3021bef49dbdbfb1acd90247bc55532"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/status.json",
+      "sha256": "d855f25b130ccbf7cb03ca2657683132145ce0f12bf7b3821aae189d29071ef4"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_14/scientific_acceptance.json",
+      "sha256": "64e7e106843f525a36e14af3b3fbc76f45c4879eaa0fb6bb66152832cfc98639"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/trajectory.nc",
+      "sha256": "e5f943c4a6fbc9e5b75537bb32969a768ecd7c5ac42590c4d14de5eaf55f08dd"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/status.json",
+      "sha256": "2102248af686d1ea7be3316e2555c4d43fab87a7b66a9ea73634dff8b07e871e"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_15/scientific_acceptance.json",
+      "sha256": "1a4cdfc08ffdbc1fb4b99dfa26cf12b0650dc7e8f9f87f31ce657f3da7fbfd0d"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/trajectory.nc",
+      "sha256": "a7c707790a9bc0eff2033ef42f39aa890d61adc616c8fcc678a3daf313f943fa"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/status.json",
+      "sha256": "3aed9ec680a8d1aed6b06a41b7f2da00fae4d639879a7553f0c5204306f002cb"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_16/scientific_acceptance.json",
+      "sha256": "a8000abd558653816d0551c6e617bd6a91b8438ffeedc75cfac8541a627ed5d4"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "sha256": "4da0d69e494cb907fefc6ca309158ec7d75fea7040b4667f559e1988e2384acd"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/status.json",
+      "sha256": "0f5c918499b52455f5bf0ebb39548fad9558db4a19dfe50a48e7e2e90e64b2de"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/scientific_acceptance.json",
+      "sha256": "71dd9a276fd5a2ab2172efceccbb58db7b2787212a599e07213e52daf4d2750e"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/trajectory.nc",
+      "sha256": "62724ffe3f08f22832ffdca7893197432cbc7b8c88e09f9c9624db836eafbbb9"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/status.json",
+      "sha256": "b7a31494832cf498db146693bdda281aca0ca80dc32b5786124be202550f804b"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_18/scientific_acceptance.json",
+      "sha256": "d6b4c617eec486f81f0625bcd45795dbae089cc3e7cc5d864fa23c422991dcf0"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/trajectory.nc",
+      "sha256": "c47303cc77dd6650ded27c9a9d397ee5a9adc70483f78e43bf351cf7cd725960"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/status.json",
+      "sha256": "851ba1bcb0cd1f057322e55d82870052ba67a170ab0aab4bc65f3141a0aca7d5"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_19/scientific_acceptance.json",
+      "sha256": "332576868264de7f60c0dc58b6ce6f418931d7a7b95dc066c286657da686aa0d"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "sha256": "f2029bd45fcda771ad9f2ca547e8bf6dce26de79123fe6947761474c5b1a4aa2"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/status.json",
+      "sha256": "f11b27478a676d2bc1c69982d533d7dc88486cee97107cd383232aa3a4c91d13"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/scientific_acceptance.json",
+      "sha256": "e18615ea6f96429eab931560d4249adca8e69031e98177f04d0c3b83dc100fba"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "sha256": "a0d7e42bb14b029ed0ee2fc0aee6ed8509a2765fc9f55f9745e42ea0aa90e63b"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/status.json",
+      "sha256": "8dc404f97b205b6314be4b8921dd591216a1c8d39d8e5ac68000e1e3a1c2c380"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/scientific_acceptance.json",
+      "sha256": "75b0b4713a3d2566496a45443d856837b4d58ef8255c6aca901382201b5dd9e2"
+    }
+  ],
+  "topology_sha256": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+  "input_audit_sha256": "d985f49f95fee160cb8eaab4d3005505039f8ba069bbfc0aaa4412e4f71fc25b",
+  "script_sha256": "bb485c03f3b89ae07103c22b995b976b2825e20260ebcffaafca85703fe71b1a",
+  "csv_sha256": "ce3b93e4095397101a5b34bc4fe25b4b1d7c2cc05fb2869998b6ce28610ac743",
+  "gates": {
+    "OW_C_A_max": 6,
+    "attack_angle_deg": [
+      85,
+      135
+    ],
+    "waterH_base_A_max": 2.8,
+    "DHA_deg_min": 120,
+    "OW_base_A_max": 3.6
+  },
+  "limitations": [
+    "Fixed snapshot subset excludes subsequently accepted new segments.",
+    "Geometric contacts do not assign catalytic base or establish chemistry.",
+    "All water remains MM in source trajectories.",
+    "No chemistry, dynamics or free-energy calculation launched."
+  ]
+}

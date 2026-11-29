@@ -1,0 +1,17 @@
+{
+  "reason": "PIexplicitlyprefersbsd-a100becauseSXOusingGeranium",
+  "target_pid": 4025993,
+  "signals": [
+    {
+      "pid": 4025993,
+      "signal": "SIGTERM"
+    }
+  ],
+  "observed_unix": 1795992016.731931,
+  "native_identity": {
+    "cmdline": "/data/jpc/code/ambertools26/venv/bin/sander -O -i minimize.mdin -p system.prmtop -c model_frozen_source.ncrst -o minimize.mdout -r minimize.ncrst -inf minimize.mdinfo ",
+    "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_geranium_20261129_attempt01",
+    "exe": "/data/jpc/code/ambertools26/venv/bin/sander",
+    "stat": "4025993 (sander) R 4025992 4025992 4025965 34827 4025965 4194304 351673 0 8 0 6874 72 0 0 35 15 1 0 200044129 2982248448 116838 18446744073709551615 98307717533696 98307724836793 140720609593232 0 0 0 0 0 1098908924 0 0 0 17 1 0 0 0 0 0 98307725804840 98307726700632 98309141905408 140720609598308 140720609598475 140720609598475 140720609599436 0\n"
+  }
+}

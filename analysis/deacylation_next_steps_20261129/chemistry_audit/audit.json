@@ -1,0 +1,109 @@
+{
+  "scope": "Read-only setup audit; no chemistry/dynamics/native engine launched",
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/analysis/low_interaction_readiness_20261129/deacylation/audit.json": "d985f49f95fee160cb8eaab4d3005505039f8ba069bbfc0aaa4412e4f71fc25b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/model01_native90p2ps/preparation.json": "c5da9a173fb2a8551b3df20effa555f7fdc2c05ffd12f5f7c1a3aff0afafbcfa",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/model01_native90p2ps/qualification.json": "0a6510ac3570b2fa67933c7baa26b0406112c12d952f9fd666f909b09375c278",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05/inputs/system.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+  },
+  "closest_water": {
+    "frame_index": "1804",
+    "stage": "extend_17",
+    "time_ps": "90.19999694824219",
+    "water_residue_index_1based": "23286",
+    "water_oxygen_atom_index_1based": "85435",
+    "is_frame_nearest": "True",
+    "is_near_attack": "False",
+    "O_C_A": "3.943579515071828",
+    "O_C_Ocarbonyl_angle_deg": "80.08127224681317",
+    "O_Nalpha_A": "6.940866709280087",
+    "O_OG1_A": "5.052274824623559",
+    "O_Nleaving_A": "3.6491887043580236",
+    "C_OG1_A": "1.3178332283174796",
+    "C_Nleaving_A": "4.437028931965065",
+    "Nalpha_NH_bond_lengths_A": "{\"H1\": 1.0170766984086201, \"H2\": 1.0306279250909562}",
+    "Nleaving_NH_bond_lengths_A": "{\"HN\": 1.0015458055625694}",
+    "waterO_Nalpha_D_A": "6.940866709280087",
+    "waterH_Nalpha_A_A": "7.295919572495764",
+    "waterO_H_Nalpha_angle_deg": "64.71068796380256",
+    "waterH_Nalpha_closest_acceptor_atom_index_1based": "13905",
+    "waterO_Asp272_D_A": "7.585982318026635",
+    "waterH_Asp272_A_A": "7.675784230643053",
+    "waterO_H_Asp272_angle_deg": "81.04910497855387",
+    "waterH_Asp272_closest_acceptor_atom_index_1based": "14559",
+    "waterO_Asp274_D_A": "9.857247124301479",
+    "waterH_Asp274_A_A": "10.197124278470792",
+    "waterO_H_Asp274_angle_deg": "66.68578989916165",
+    "waterH_Asp274_closest_acceptor_atom_index_1based": "14578",
+    "O_Asp968_nearestO_A": "7.585982318026635",
+    "O_Asp970_nearestO_A": "9.857247124301479"
+  },
+  "actual_proton_inventory": {
+    "Nalpha13905": "neutral NH2; H13906,H13907",
+    "product_amine19929": "neutral NH2; H13917,H19937",
+    "Asp272_residue968": "ASP charge\u22121, no carboxyl O-H topology bond; native nearest H distances OD1/OD2=1.86960/1.46930A; no covalent-distance proton",
+    "Asp274_residue970": "ASP charge\u22121, no carboxyl O-H topology bond; native nearest H distances OD1/OD2=1.79025/2.01294A; no covalent-distance proton"
+  },
+  "product_amine_water_geometry": {
+    "OW_N_A": 3.6491887043580236,
+    "waterH_N_A": 3.637191323655816,
+    "OW_H_N_deg": 83.15507027602767
+  },
+  "expanded_model": {
+    "real_QM_atoms": 101,
+    "QM_charge": -2,
+    "electrons_including_links": 378,
+    "link_H": 8,
+    "movable_atoms": 4165,
+    "native_acceptance": "HELD/NOT_EVALUATED"
+  },
+  "recommendation": "Use joint geometry screen before selecting water/base. Neutral Nalpha is a hypothesis, not established base. Native101QM probe is generic qualification; currently promoted closest water is not automatically best mechanistic seed.",
+  "proposed_finite_CPU_tests_not_launched": [
+    {
+      "id": 1,
+      "budget": "one zero-step101QM native probe",
+      "gate": "native identity, SCC, finite energy and full analytic force vector"
+    },
+    {
+      "id": 2,
+      "budget": "one unrestrained baseline optimization; max250iterations",
+      "gate": "acyl retained, source frozen exterior, explicit proton inventory, finite forces/SCC; report optimization convergence separately"
+    },
+    {
+      "id": 3,
+      "budget": "one best joint-screen-supported water/base preorganization cycle; max12nodes, max100optimization iterations/node",
+      "gate": "diagnostic target OW\u2013C3.0\u20133.5A; OW\u2013C\u2013O95\u2013125deg; donor\u2013acceptor<=3.5A and DHA>=135deg; preserve nonreacting proton inventory, retain acyl, reverse/release restraints, record physical/bias energies separately"
+    },
+    {
+      "id": 4,
+      "budget": "one matched alternative water/base candidate only if structurally feasible; same cap as test3",
+      "gate": "same qualification; if relay waters/new subsystem needed, hold and re-audit all whole-water promotion/charge/protons before native tests"
+    }
+  ],
+  "stop_rules": [
+    "Stop dependent work if native gate fails.",
+    "Stop on nonfinite forces/SCC failure, unintended chemistry, clashes or boundary changes.",
+    "No automatic budget extension or chemical US.",
+    "Failure to persist after release precludes stable prepared-basin claim."
+  ],
+  "interpretation": "MM-water pulling can screen entry sterics with fixed water chemistry. Final101QM preparation/chemistry require common Hamiltonian or explicit free-energy cycle; never concatenate98/101QM profiles. Entry/orientation and retained-product state free-energy costs matter. Restrained geometry/forward-reverse work are diagnostics, not converged free energies. Balanced endpoints and connected proton pathway precede chemical path/US.",
+  "reuse": {
+    "geometry": "src/nyl12_covalent/deacylation_water_geometry.py and deacylation_water_measurements.py",
+    "distance_coordination_RCD": "src/nyl12_covalent/reaction_bias.py supports distance/coordination/linear combinations; nterminal_relay_coordinates.py:amber_restraint gives Amber rstwt pattern with acylation-specific atom mapping",
+    "angle_gap": "reaction_bias.py has no AngleCV; native angle-bias implementation and energy/force parity must be verified before use",
+    "promotion": "src/nyl12_covalent/deacylation_qm_water.py and scripts/prepare_deacylation_qm_water.py"
+  },
+  "native90p2ps_carbonylC_base_min_A": {
+    "Nalpha": 3.832729968572964,
+    "Asp272": 6.0676374115223215,
+    "Asp274": 6.609965188429275
+  },
+  "joint_subset_result": {
+    "screened_frames": 448,
+    "all_water_count": 28245,
+    "distinct_near_acyl_waters": 1,
+    "only_water_O": 85435,
+    "joint_relaxed_gate_rows": 0,
+    "CSV_sha256": "ce3b93e4095397101a5b34bc4fe25b4b1d7c2cc05fb2869998b6ce28610ac743"
+  }
+}

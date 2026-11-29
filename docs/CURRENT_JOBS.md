@@ -12,8 +12,9 @@
 - Main acylenzyme hydration: 101 ps complete; replicas add 5 accepted ps each,
   still running. **111 distinct accepted ps, zero qualifying attacking-water frames**.
 - New three-parent design pilot: **24 unique protected/tied sequences and finite
-  cross-scores accepted**. The six-model prediction plan remains
-  a gated next release, not a currently running prediction campaign.
+  cross-scores accepted**. Subsequent explicit PI approval released the six-model
+  prediction queue; see the newer launch receipt below. Native prediction QC and
+  new-label Amber follow-through remain separate acceptance gates.
 - Evidence-only watcher `nyl12_december_milestones_20261129_v2` is running:
   half-hour status updates, event-only PI notifications, zero LLM calls.
 

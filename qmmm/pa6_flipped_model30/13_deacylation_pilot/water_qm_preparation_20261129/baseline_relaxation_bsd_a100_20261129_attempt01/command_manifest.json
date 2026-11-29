@@ -1,0 +1,48 @@
+{
+  "runtime_source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/runtime/dgx_qualification_20261129/production_runtime_pins.json",
+  "runtime_source_sha256": "22cd275413db4fe436e0daf3a31ed35daab24a1b2866ea5fd8a7c2581ab52c4f",
+  "environment": {
+    "AMBERHOME": "/home/jpc/code/ambertools26_joint_20261129/venv",
+    "LD_LIBRARY_PATH": "/home/jpc/code/ambertools26_joint_20261129/venv/lib",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "PYTHONPATH": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/src"
+  },
+  "runtime_sha256": {
+    "/home/jpc/code/ambertools26_joint_20261129/venv/bin/sander": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/C-C.skf": "dfda7b773cb7891e2275ff284c87daac11167a105ba90bafd783b289715cda0f",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/C-H.skf": "8d5c6aabecfc72271e7a3f56a238cb8cc77fb552685c79b9381412d32e5609f1",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/C-O.skf": "f95f3af65b0f9b7daff8073df90326e795e746e72c91ee7c88792f8b1b684ccc",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/C-N.skf": "3455aea77ce55e836db4165397871726080d52e813a268432f999f4de4ee07cd",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/H-C.skf": "950f61115cf701988b752960b9a56929b090ca66fe4bbdcea46b3272d20027e0",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/H-H.skf": "acdc130b5ac73a9d51c5091b61e448f1de0723648dfb66d4b5cf1ab71bea0b66",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/H-O.skf": "b77a51b690caccfa00bbbb2c3d83073d04dab59a7853ac96586d13138ebd4891",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/H-N.skf": "4782c582e5a39d5f8ef56c3b5bd7b47aee78b43ec421608db8d2cbf930b1d15c",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/O-C.skf": "cbfbf6f0058ca42c9fd8b2ba6db0a3a0e694260abe3f3ea032608d3714212ba0",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/O-H.skf": "911b8644b0a0d6bbd193064ffb962a658c2dc77e911a563194476e5dddf96f45",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/O-O.skf": "3b377938f48ebf8b5a1b79da5befcfe42074ec5b4908cc2e6eb1193f9d748a91",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/O-N.skf": "785a2dcab1575282eb6d5d85eaa65a4157c55edf2e7cd6771340dae4176e72dc",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/N-C.skf": "f0b04e6bcee02be99d4f1b2068488f5e62157d8cd41c8424813b6ce21a6f1257",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/N-H.skf": "c25aa3eaf8d05f4ee3b97d750b4c37c74b00d44f427750162bee58031f104e03",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/N-O.skf": "31ab322d2dc25ae28f1e567d1e25c7485c2d38732327c754db33208022b05bec",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/dat/slko/3ob-3-1/N-N.skf": "f96f6a07430f4d472cc21e0614cda8478c82a25d3d7734331cd65149f0d58906",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/lib/liblapack.so.3": "851bb1fc5833ede9ed704b4417a251a899976d5e0915de40452615187a65278f",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/lib/libblas.so.3": "e748efcae5753fe4a652877fccdb5895ac6f7605668a2db878b19c914e78e3a8"
+  },
+  "input_sha256": {
+    "probe.mdin": "c2f33207ea8cedcd54f38b0dbc8e46e944fa88d3c59ddf77025b14841447de18",
+    "minimize.mdin": "b7fa9cae574d4c19f86bc6ef16d0828d6fada6b32ca853690b39b00af6496220",
+    "system.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+    "model_frozen_source.ncrst": "cabd58f2f70c42a26860c28aa9c79349487f88354ad7157ee9559f6234988634",
+    "dftb_scc_validation.py": "06cbe3afc480b9d9e2e481aa0c1e5c554e13438e18d58e773c794e4259fe908f",
+    "postcheck.py": "3934ba4b766c0b4d01d3afb56a1bf7e9e4d9420a4ae825a1c7e9d956f4fe85b9",
+    "probecheck.py": "d65dcc3c651912f217c1122cd4c7ca61e51caea4a00ea7d1339921ee21e06363",
+    "run.sh": "3d5bdb2e25cb11320c28d02732f2c882bf5351e476af7f2524f0aa88c8a28abb"
+  },
+  "start": "ORIGINAL90.2psframe; not a restart of Geranium optimizer history",
+  "CPU": 10,
+  "SMT_sibling": 138,
+  "zero_probe_reference_DFTB_SCF_kcal_mol": -11245.924197941247
+}

@@ -1,0 +1,49 @@
+{
+  "runtime_source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest122_review_20261129_1424/source_adapters/geranium_mixing6/A026_original/prepared.json",
+  "runtime_source_sha256": "45557fd844bec0338f16bbf46647d30bf1343385589ce257cd1ad2fc5a7d015c",
+  "environment": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "CUDA_VISIBLE_DEVICES": "",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "runtime_sha256": {
+    "/data/jpc/code/ambertools26/venv/bin/sander": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e",
+    "/data/jpc/code/ambertools26/venv/bin/python": "5ed67a71dd6835ae971d547a628b0d676f14b7bd524403be257a8617a30e647c",
+    "/lib/x86_64-linux-gnu/libfftw3.so.3": "b5cc02c4d360b5b20111cb0a251f8368af8c9ce3145357f5ba54c51ac4ca9b35",
+    "/lib/x86_64-linux-gnu/liblapack.so.3": "1e82245607c58d13405580c71b9b0134b5a952686ac861f979fc7a886ebd4229",
+    "/lib/x86_64-linux-gnu/libblas.so.3": "8ba4a98f44d763c2e648755ef452025919e28633339f23ff605044de3483a25d",
+    "/lib/x86_64-linux-gnu/libm.so.6": "5dcc4d25466e29ca390ed6fabb371c69b65dff6fa4e91c34561057a020d6994a",
+    "/lib/x86_64-linux-gnu/libmvec.so.1": "0d658201b7db51447c7b860f3d9eddb04017439955f7b13d28541d609012c32d",
+    "/lib/x86_64-linux-gnu/libstdc++.so.6": "1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11",
+    "/lib/x86_64-linux-gnu/libgfortran.so.5": "342618ccfebe840446e4ef2b7893f4161b2084845e570f42d68a70bfde58a58d",
+    "/lib/x86_64-linux-gnu/libgcc_s.so.1": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb",
+    "/lib/x86_64-linux-gnu/libc.so.6": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+    "/lib/x86_64-linux-gnu/libopenblas.so.0": "bfc7492adbf84a8f567720a9e1fae2afc18f3d817da233e7f4d453683485308e",
+    "/lib64/ld-linux-x86-64.so.2": "5fc0940888e9d2e1a00e66d6b1a559c36364ee867683652e1074fa576952cc3f",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-C.skf": "dfda7b773cb7891e2275ff284c87daac11167a105ba90bafd783b289715cda0f",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-H.skf": "8d5c6aabecfc72271e7a3f56a238cb8cc77fb552685c79b9381412d32e5609f1",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-N.skf": "3455aea77ce55e836db4165397871726080d52e813a268432f999f4de4ee07cd",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-O.skf": "f95f3af65b0f9b7daff8073df90326e795e746e72c91ee7c88792f8b1b684ccc",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-C.skf": "950f61115cf701988b752960b9a56929b090ca66fe4bbdcea46b3272d20027e0",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-H.skf": "acdc130b5ac73a9d51c5091b61e448f1de0723648dfb66d4b5cf1ab71bea0b66",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-N.skf": "4782c582e5a39d5f8ef56c3b5bd7b47aee78b43ec421608db8d2cbf930b1d15c",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-O.skf": "b77a51b690caccfa00bbbb2c3d83073d04dab59a7853ac96586d13138ebd4891",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-C.skf": "f0b04e6bcee02be99d4f1b2068488f5e62157d8cd41c8424813b6ce21a6f1257",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-H.skf": "c25aa3eaf8d05f4ee3b97d750b4c37c74b00d44f427750162bee58031f104e03",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-N.skf": "f96f6a07430f4d472cc21e0614cda8478c82a25d3d7734331cd65149f0d58906",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-O.skf": "31ab322d2dc25ae28f1e567d1e25c7485c2d38732327c754db33208022b05bec",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-C.skf": "cbfbf6f0058ca42c9fd8b2ba6db0a3a0e694260abe3f3ea032608d3714212ba0",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-H.skf": "911b8644b0a0d6bbd193064ffb962a658c2dc77e911a563194476e5dddf96f45",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-N.skf": "785a2dcab1575282eb6d5d85eaa65a4157c55edf2e7cd6771340dae4176e72dc",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-O.skf": "3b377938f48ebf8b5a1b79da5befcfe42074ec5b4908cc2e6eb1193f9d748a91"
+  },
+  "input_sha256": {
+    "probe.mdin": "c2f33207ea8cedcd54f38b0dbc8e46e944fa88d3c59ddf77025b14841447de18",
+    "system.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+    "model_frozen_source.ncrst": "cabd58f2f70c42a26860c28aa9c79349487f88354ad7157ee9559f6234988634"
+  }
+}

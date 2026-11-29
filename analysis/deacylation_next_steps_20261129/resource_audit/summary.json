@@ -1,0 +1,314 @@
+{
+  "audit_utc": "2026-11-29T22:30:38.967816+00:00",
+  "hosts": [
+    {
+      "host": "violet",
+      "utc": "2026-11-29T22:30:37.837108+00:00",
+      "physical_cores": 24,
+      "logical_cpus": 48,
+      "load1": 46.0048828125,
+      "own_sander_count": 42,
+      "quiet_physical_cores_2s": 0,
+      "candidate_quiet_cores": [],
+      "other_active_users": {},
+      "gpu": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "queue_check": {}
+    },
+    {
+      "host": "azalea",
+      "utc": "2026-11-29T22:30:37.993818+00:00",
+      "physical_cores": 28,
+      "logical_cpus": 56,
+      "load1": 29.1650390625,
+      "own_sander_count": 28,
+      "quiet_physical_cores_2s": 0,
+      "candidate_quiet_cores": [],
+      "other_active_users": {},
+      "gpu": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "queue_check": {}
+    },
+    {
+      "host": "verbena",
+      "utc": "2026-11-29T22:30:38.049373+00:00",
+      "physical_cores": 16,
+      "logical_cpus": 32,
+      "load1": 16.0263671875,
+      "own_sander_count": 16,
+      "quiet_physical_cores_2s": 0,
+      "candidate_quiet_cores": [],
+      "other_active_users": {},
+      "gpu": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "queue_check": {}
+    },
+    {
+      "host": "bsd-a100",
+      "utc": "2026-11-29T22:30:38.837337+00:00",
+      "physical_cores": 128,
+      "logical_cpus": 256,
+      "load1": 18.71240234375,
+      "own_sander_count": 8,
+      "quiet_physical_cores_2s": 105,
+      "candidate_quiet_cores": [
+        {
+          "socket": 0,
+          "core": 0,
+          "logical_cpus": [
+            0,
+            128
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 1,
+          "logical_cpus": [
+            1,
+            129
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 10,
+          "logical_cpus": [
+            10,
+            138
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 11,
+          "logical_cpus": [
+            11,
+            139
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 12,
+          "logical_cpus": [
+            12,
+            140
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 13,
+          "logical_cpus": [
+            13,
+            141
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 14,
+          "logical_cpus": [
+            14,
+            142
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 15,
+          "logical_cpus": [
+            15,
+            143
+          ],
+          "max_busy_pct": 0.0
+        }
+      ],
+      "other_active_users": {
+        "4pz": {
+          "cpu_pct": 500.3,
+          "processes": 24,
+          "active_commands": {
+            "python3": 5
+          }
+        },
+        "kpm": {
+          "cpu_pct": 199.1,
+          "processes": 13,
+          "active_commands": {
+            "python": 2
+          }
+        }
+      },
+      "gpu": {
+        "returncode": 0,
+        "stdout": "3292876, /raid/kpm/Work/Antibody-VHH-dgx-20261119/.venv/bin/python, 21052 MiB\n3515449, /raid/kpm/Work/Antibody-VHH-dgx-20261119/.venv/bin/python, 21352 MiB\n3819816, /raid/4pz/geneexp_gpt_code/.venv/bin/python3, 11862 MiB\n3820496, /raid/4pz/geneexp_gpt_code/.venv/bin/python3, 11966 MiB\n3819817, /raid/4pz/geneexp_gpt_code/.venv/bin/python3, 11862 MiB\n3858840, /raid/4pz/geneexp_gpt_code/.venv/bin/python3, 10216 MiB\n3819819, /raid/4pz/geneexp_gpt_code/.venv/bin/python3, 11862 MiB\n",
+        "stderr": ""
+      },
+      "queue_check": {}
+    },
+    {
+      "host": "geranium",
+      "utc": "2026-11-29T22:30:38.041249+00:00",
+      "physical_cores": 24,
+      "logical_cpus": 48,
+      "load1": 2.0400390625,
+      "own_sander_count": 0,
+      "quiet_physical_cores_2s": 21,
+      "candidate_quiet_cores": [
+        {
+          "socket": 0,
+          "core": 1,
+          "logical_cpus": [
+            1,
+            25
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 2,
+          "logical_cpus": [
+            2,
+            26
+          ],
+          "max_busy_pct": 0.5
+        },
+        {
+          "socket": 0,
+          "core": 3,
+          "logical_cpus": [
+            3,
+            27
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 4,
+          "logical_cpus": [
+            4,
+            28
+          ],
+          "max_busy_pct": 0.5
+        },
+        {
+          "socket": 0,
+          "core": 5,
+          "logical_cpus": [
+            5,
+            29
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 6,
+          "logical_cpus": [
+            6,
+            30
+          ],
+          "max_busy_pct": 0.5
+        },
+        {
+          "socket": 0,
+          "core": 7,
+          "logical_cpus": [
+            7,
+            31
+          ],
+          "max_busy_pct": 0.0
+        },
+        {
+          "socket": 0,
+          "core": 8,
+          "logical_cpus": [
+            8,
+            32
+          ],
+          "max_busy_pct": 0.0
+        }
+      ],
+      "other_active_users": {
+        "sxo": {
+          "cpu_pct": 199.9,
+          "processes": 19,
+          "active_commands": {
+            "python": 2
+          }
+        }
+      },
+      "gpu": {
+        "returncode": 0,
+        "stdout": "3988876, python, 454 MiB\n3989590, python, 454 MiB\n",
+        "stderr": ""
+      },
+      "queue_check": {}
+    }
+  ],
+  "hydration": [
+    {
+      "replica": "replica_02_from_26ps_extend04",
+      "inherited_ps": 26,
+      "new_target_ps": 25,
+      "accepted_new_ps": 5.0,
+      "live_new_unaccepted_ps": 1.55,
+      "live_stage": "extend_06",
+      "live_pid": [
+        1027528
+      ],
+      "native_step": 3100,
+      "native_time_ps": 32.55,
+      "temperature_K": 298.66,
+      "current_seconds_per_step": 2.94355,
+      "conditional_hours_to25": 30.17,
+      "conditional_eta_utc": "2026-12-01T04:40:55.962816+00:00",
+      "accepted_new_candidate_observations": 0,
+      "candidate_count_method": "sum per_water_summary stages over accepted new stages",
+      "water_summary_type": "dict",
+      "water_summary_entries": 28245,
+      "conditional_eta_EST": "2026-11-30T23:40:55.962816-05:00"
+    },
+    {
+      "replica": "replica_03_from_41ps_extend07",
+      "inherited_ps": 41,
+      "new_target_ps": 25,
+      "accepted_new_ps": 5.0,
+      "live_new_unaccepted_ps": 1.55,
+      "live_stage": "extend_09",
+      "live_pid": [
+        1034754
+      ],
+      "native_step": 3100,
+      "native_time_ps": 47.55,
+      "temperature_K": 300.72,
+      "current_seconds_per_step": 2.85443,
+      "conditional_hours_to25": 29.26,
+      "conditional_eta_utc": "2026-12-01T03:46:07.434816+00:00",
+      "accepted_new_candidate_observations": 0,
+      "candidate_count_method": "sum per_water_summary stages over accepted new stages",
+      "water_summary_type": "dict",
+      "water_summary_entries": 28245,
+      "conditional_eta_EST": "2026-11-30T22:46:07.434816-05:00"
+    }
+  ],
+  "accepted_distinct_ps": 111.0,
+  "resource_recommendation": "Geranium has 1\u20134 readily spare physical CPU cores for bounded CPU-only work under PI authorization; use a fresh check and bind one logical CPU per separate physical core, avoiding observed other-user GPU feeder activity. Shared host means zero impact cannot be guaranteed. DGX has much larger technical headroom, but approved eight cores2\u20139 are occupied; additional allocation beyond2\u20139 needs explicit scope confirmation. Violet/Azalea/Verbena have no defensible spare physical cores.",
+  "limitations": [
+    "2s utilization is a snapshot; ps CPU percentages are lifetime averages",
+    "No scheduler command installed when queued object empty; tmux/user processes were inspected",
+    "No jobs started/stopped or affinity changed",
+    "Long branch ETA assumes current measured rate and no candidate/failure gate; previous interrupted wall times are not throughput",
+    "Analysis includes accepted segments only; live partial frames not accepted or analyzed"
+  ]
+}

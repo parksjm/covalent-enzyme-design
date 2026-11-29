@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "host": "bsd-a100",
+  "SCC": {
+    "passed": true,
+    "history_observed": true,
+    "verified_scc_history": true,
+    "recovered_trials": [],
+    "recovered_trial_count": 0,
+    "unresolved_trials": [],
+    "fatal_markers": [],
+    "temperature_changes": []
+  },
+  "DFTB_SCF_kcal_mol": -11245.92419794121,
+  "reference_Geranium_DFTB_SCF_kcal_mol": -11245.924197941247,
+  "same_coordinates": true,
+  "same_box": true,
+  "finite_coordinates": true,
+  "full_force_vector_verified": false,
+  "passed": true
+}

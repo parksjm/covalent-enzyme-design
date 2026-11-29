@@ -28,15 +28,36 @@
 Read the current resume note before calculations. TI1 protonation/connectivity,
 measured product identities, and parameter quality are scientific requirements.
 
-For this Nyl12 campaign, start with `docs/NYL12_THROUGH_NOV30.md` for active
-priorities and compact status/evidence links; consult the long historical
-roadmap/handoff only for the relevant unresolved question. From 1 December,
-prefer deterministic checkpoint summaries and milestone/decision reviews to
-routine repeated LLM monitoring, preserving scientific checks and provenance.
+For this Nyl12 campaign, start with `./scripts/nyl12_status.sh` (or its
+referenced latest JSON) and the opening sections of `docs/NYL12_EXECUTION_PLAN.md`.
+Use `docs/NYL12_THROUGH_NOV30.md` as a historical index; retrieve only the
+specific evidence needed for a new decision. From 1 December, prefer
+deterministic checkpoint summaries and milestone/decision reviews to routine
+repeated LLM monitoring, preserving scientific checks and provenance.
 The initial repository import is a development snapshot; it does not certify
 the existing topologies for MD or the current coordinates as optimized.
 
 ## Research efficiency
+
+- Scope routine work to one explicit milestone: goal, evidence inputs, authorized
+  host/resource/time budget, acceptance gate and stop conditions. Reserve deep
+  lead-model reasoning for unresolved chemistry, statistical validity and design
+  promotion. Cheap extraction or known mechanical checks use scripts first.
+- Journal one declared bounded batch with intent/outcome records and its exact
+  commands/results, hashes and failures; avoid a model turn per shell primitive.
+  Independently gated mutations require separate records. Logging failure still
+  stops dependent actions; no actions or failures may be omitted.
+- Bound search and tool output. Use explicit workstream paths and summary fields;
+  avoid exhaustive untracked-file listings or whole-tree status dumps across
+  scientific outputs. For tracked-change summaries use scoped paths or
+  `git status --short --untracked-files=no`; discover new files only where needed.
+- Keep one authoritative native JSON state per run and render status views from
+  it. Label static prose with its observation time; do not treat an old summary
+  as current execution evidence. Never edit a running source-pinned release.
+- Organize handoff by indexed workstream, host/path, parent, protocol digest,
+  authorization, process/scientific states and next gate. Preserve live and
+  historical run paths; no bulk moves, deletion or whole-filesystem scans for
+  cosmetic cleanup. Transfer only manifest-listed artifacts with hashes.
 
 - Delegate bounded scripting, extraction, plotting and monitoring to lower-cost
   models. Give explicit inputs, outputs and checks; avoid full-history forks.
@@ -145,6 +166,10 @@ the existing topologies for MD or the current coordinates as optimized.
   success and an idle GPU do not establish CUDA architecture compatibility.
   Recover the exact successful host-specific command, hash and environment;
   never rediscover this by launching another generic-binary campaign.
+- For new deacylation diagnostics, the PI's 29 November preference is bsd-a100,
+  because another user is using Geranium. Use audited idle CPU cores on the DGX,
+  existing validated runtime and /home/jpc/code or /home/jpc/projects paths;
+  preserve existing relay workers and the standing maximum of two GPUs.
 - Geranium and tulip are shared: use both simultaneously
   only for work expected to finish within a few hours. Before each launch,
   verify that nobody else is

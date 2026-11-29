@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/collect.py": "48b10dde742f4416bbb10a7cc4328dc69151cedfa1d6ad88d41645105456bf3c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/report_nyl12_milestones_snapshot.py": "adbef50ac7ec034ed58447d43d43a25ae6c508ae4cd5553312ca5e07ce7f6365",
+    "/data/jpc/covalent-enzyme-design/configs/nyl12_continuation_20261129_release02.json": "5e26a5bcf662245cb8330f3d0fb358d6142ef489cc223c8266beb628a81f8ce5",
+    "/data/jpc/mechanism-agent/deployment/notifications.toml": "5679e92fbf0b4b947da90aff0f8aca12eff4cc8081a37179e33c86deda2c39e8",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/water_qm_preparation_20261129/baseline_relaxation_bsd_a100_20261129_attempt01/terminal_collector/run.sh": "b19f7369409bdd092380947223d42f54a7ca69d2fd5a614a1294a2e882238810"
+  },
+  "poll_seconds": 60,
+  "max_seconds": 1200,
+  "LLM_calls": 0,
+  "notification_retries": 0,
+  "event_authorization": "PI-authorized completed/error notifications through existing mechanism-agent notify CLI; lead explicitly requested one collector",
+  "hash_note": "Hashes finalized after Ruff formatting, matching files executed at collector launch; no active source edits."
+}
