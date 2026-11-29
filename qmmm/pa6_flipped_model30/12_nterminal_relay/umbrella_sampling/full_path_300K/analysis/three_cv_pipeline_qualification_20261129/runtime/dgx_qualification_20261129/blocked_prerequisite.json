@@ -1,0 +1,25 @@
+{
+  "native_qualified": false,
+  "production_launched": false,
+  "host": "bsd-a100",
+  "status": "prerequisite_failed",
+  "missing_native_libraries": [
+    "liblapack.so.3",
+    "libblas.so.3"
+  ],
+  "engine_launched": false,
+  "selected_cpus": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gpus_requested": 0,
+  "free_disk_after_staging_bytes": 27617857536,
+  "minimum_reserve_bytes": 15000000000,
+  "root_decision_pending": "CopyexistingVioletresolvedlibraries versus use24Verbena4Azalea"
+}

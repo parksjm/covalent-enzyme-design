@@ -1,0 +1,36 @@
+{
+  "qualified": true,
+  "controller_launched": false,
+  "native_md_launched": false,
+  "tests_passed": 6,
+  "coverage_percent": {
+    "transport": 90,
+    "monitor": 84,
+    "combined": 87
+  },
+  "ruff_passed": true,
+  "qualified_scientific_core_copied_byte_identically": [
+    "collection.py",
+    "checkpoint.py"
+  ],
+  "properties": [
+    "Explicit canonical cohort registry, including full28configuration on each deployment host",
+    "Disjoint label assignments union to every canonical cohort label",
+    "Remote configuration physics, topology, allstagebiases/stages/protoninventory and allnativepayloadhashes equal canonical configuration",
+    "Actual canonical frozen input bytes verified; qualified live remote configuration hash checked before transfer",
+    "Explicit SSH strict known-hosts per host and pinned qualification gate predicates",
+    "Rsync assigned label directories only; prepared.json and prepared.sha256 excluded; no delete",
+    "Byte-preserved compact JSON/CSV/DAT receipts/sourceproof/process observables into canonical labels",
+    "Existing qualified mixed-CV collection and run_registry_checkpoint reused; fixed10/15ps common prefixes and fixed5psdiscardonce",
+    "Prospective baseline must bind sources.json/weights.npz plus explicit history/frame closure; rootuses latest122139200frames",
+    "300second polls, atmost72hours; append-only intent/outcome journaling; explicit terminal errors",
+    "No MD launch, MD signals, manual CSV merge or old frozen sidecar edits"
+  ],
+  "sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/source/checkpoint.py": "b1b1f111d90a6f1ebe3a93f984b4f0d771bc56acc7dde7a8268fb01702ba9e2a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/source/collection.py": "4f9e971ba95788de4b13c8fd27af8e00dc57698823249c221b2580add1bf6d21",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/source/joint_return_monitor.py": "b3d654a026c9b23b41a7914b222f586016f3bb9a83cd66673ac3da63749f3cdf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/source/joint_return_transport.py": "11a6abf32a0e2d6a6b2c7ff3b31d5f3001bfb17f426a552c8c882dce4adb679e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/source/test_joint_return.py": "c220264d7ed228511ce37a5b6dbf390cb748494f438d824deb5d4ec55fca6e5c"
+  }
+}

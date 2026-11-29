@@ -1,0 +1,62 @@
+{
+  "host": "verbena",
+  "labels": [
+    "activation_05_Nalpha",
+    "activation_06_Nalpha",
+    "activation_05_OG1",
+    "activation_06_OG1",
+    "bridge_05_Nalpha",
+    "bridge_06_Nalpha",
+    "bridge_05_OG1",
+    "bridge_06_OG1",
+    "activation_07_Nalpha",
+    "activation_04_OG1",
+    "bridge_07_Nalpha",
+    "bridge_04_OG1",
+    "activation_08_Nalpha",
+    "activation_03_OG1",
+    "bridge_08_Nalpha",
+    "bridge_03_OG1"
+  ],
+  "all_assignments": {
+    "verbena": [
+      "activation_05_Nalpha",
+      "activation_06_Nalpha",
+      "activation_05_OG1",
+      "activation_06_OG1",
+      "bridge_05_Nalpha",
+      "bridge_06_Nalpha",
+      "bridge_05_OG1",
+      "bridge_06_OG1",
+      "activation_07_Nalpha",
+      "activation_04_OG1",
+      "bridge_07_Nalpha",
+      "bridge_04_OG1",
+      "activation_08_Nalpha",
+      "activation_03_OG1",
+      "bridge_08_Nalpha",
+      "bridge_03_OG1"
+    ],
+    "azalea": [
+      "activation_04_Nalpha",
+      "activation_07_OG1",
+      "bridge_04_Nalpha",
+      "bridge_07_OG1"
+    ],
+    "bsd-a100": [
+      "activation_09_Nalpha",
+      "activation_02_OG1",
+      "bridge_09_Nalpha",
+      "bridge_02_OG1",
+      "activation_10_Nalpha",
+      "activation_01_OG1",
+      "bridge_10_Nalpha",
+      "bridge_01_OG1"
+    ]
+  },
+  "remote_root": "/data/jpc/projects/covalent-enzyme-design",
+  "remote_prepared": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/prepared.json",
+  "remote_source": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot",
+  "sha256": "bd79961d28157a2363ff8b00b7d1e39c8304df812ad460a16abd8cc24be7a2af",
+  "native_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/runtime/crosshost_acceptance.json"
+}

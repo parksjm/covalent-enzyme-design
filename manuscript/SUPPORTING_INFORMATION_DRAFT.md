@@ -1,5 +1,54 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Targeted simultaneous three-coordinate umbrella sampling
+
+To resolve proton-state dependence under the earlier two-coordinate biases,
+we added simultaneous restraints on all three previously defined distance
+differences, q_acyl, q_act and q_del. Twenty centers and eight opposite-start
+replicates give 28 separate histories. Ten equally spaced q_act centers span
+−0.9 to +0.9 Å (0.2 Å spacing). One set follows the observed early proton
+activation region, interpolating q_acyl=−2.35…−1.85 Å and
+q_del=−2.70…−3.15 Å. The second set holds q_acyl=−0.50 and q_del=−1.15 Å
+to connect the separated OG1-HG1 and N-terminal-HG1 configurations. At each
+set's central four centers, both starting proton configurations are retained
+as distinct histories with explicit source restart identities and velocity seeds.
+
+The potential is E_bias=Σᵢkᵢ(qᵢ−qᵢ,₀)², k=(25,50,25)
+kcal mol⁻¹ Å⁻², in the stated coordinate order. After excluded approach
+stages and 5 ps equilibration, each history samples 15 ps production; the first
+5 ps production is discarded once. Approach-center increments were chosen
+from the measured initial seed displacement; their bound is not an assumption
+of exact subsequent structural tracking. The physical Hamiltonian, 98 real QM
+atoms, charge −2, 12 Å movable region, 4,165 movable atoms, temperature 300 K
+and 0.5 fs integration step remain unchanged. Proton-owner changes are
+monitored and are not grounds for frame censorship.
+
+Across the 28 accepted starting restarts, frozen-atom coordinates differ by at
+most 5×10⁻⁸ Å between source serializations; the unchanged checkpoint tolerance
+is 10⁻⁶ Å. Periodic boxes are identical. No frozen coordinates were adjusted
+to create the new seeds.
+
+Generalized native-output parsing and MBAR cross-bias evaluation were qualified
+against retained engine data. All 122 legacy bias-matrix rows remained bitwise
+unchanged. The native self-energy audit included 12,078 legacy evaluations;
+three-coordinate zero-step energy errors were below 3×10⁻⁵ kcal/mol. Four
+full-Hamiltonian evaluations on each intended host reproduce the reference
+forces exactly; short MD canaries establish native three-CV/coordinate parity
+and SCC convergence. Canary observations never enter production PMFs.
+Mixed two-/three-coordinate loader, lineage bookkeeping and uncertainty tests
+include 200 explicitly synthetic bootstrap refits; no synthetic data enter a
+scientific PMF.
+
+The automatic analysis retains all 24 earlier corrective histories and the 28
+new histories against an immutable 122-history/139,200-observation baseline.
+At common 10/15 ps production prefixes, all 174 histories are refitted using
+their exact native bias potentials. Fixed hard, BGP and physical-coordinate
+reporters use the same globally unbiased weights, with matching conditional
+uncertainty at the eligible 15 ps checkpoint. Numerical qualification and
+global overlap do not establish ergodicity, endpoint-reference adequacy or
+starting-history independence. Source/input/environment hashes and native
+acceptance records are retained with the computational archive.
+
 ## Endpoint and joint-proton-coordinate diagnosis — 29 November 2026
 
 The endpoint audit used all 139,200 retained native observations with unchanged

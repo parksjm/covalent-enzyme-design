@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "concurrency": 16,
+      "steps_each": 20,
+      "batch_wall_seconds": 23.88274449110031,
+      "aggregate_steps_per_wall_second": 13.398795105782131,
+      "steady_last10_step_median_ms": 1080.4850000000001,
+      "steady_last10_step_range_ms": [
+        1059.7,
+        1094.96
+      ],
+      "all_processes_passed": true,
+      "total_recovered_SCC_trials": 0
+    },
+    {
+      "concurrency": 28,
+      "steps_each": 20,
+      "batch_wall_seconds": 46.29138694610447,
+      "aggregate_steps_per_wall_second": 12.097282819630994,
+      "steady_last10_step_median_ms": 1774.4050000000002,
+      "steady_last10_step_range_ms": [
+        1339.09,
+        2200.91
+      ],
+      "all_processes_passed": true,
+      "total_recovered_SCC_trials": 0
+    }
+  ],
+  "concurrency28_over16_aggregate_ratio": 0.9028634831807018,
+  "limits": "Short20step exactsame-seed benchmark, one replicate perconcurrency, no sampling claim; final10step native timings exclude initialization; totalwall includes startup and output.",
+  "production_launched": false
+}

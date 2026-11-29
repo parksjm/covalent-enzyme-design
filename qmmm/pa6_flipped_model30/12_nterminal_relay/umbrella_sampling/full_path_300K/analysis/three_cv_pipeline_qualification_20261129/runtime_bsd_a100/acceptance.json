@@ -1,0 +1,32 @@
+{
+  "qualified": true,
+  "passed": true,
+  "host": "bsd-a100",
+  "native_qualified": true,
+  "full_hamiltonian_crosshost_parity_passed": true,
+  "native_three_cv_canaries_passed": true,
+  "native_engine_sha256": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e",
+  "native_runtime_files": 17,
+  "extra_exact_runtime_dependency_files": 2,
+  "selected_physical_cpus": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gpus_requested": 0,
+  "disk_free_bytes_at_qualification": 27559452672,
+  "disk_reserve_bytes": 15000000000,
+  "full_evidence_root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/runtime/dgx_qualification_20261129",
+  "production_launched_by_qualification": false,
+  "science_evidence_sha256": {
+    "crosshost_acceptance.json": "85a31297bd62b37991dffbc6625ff64501909aa017b8e62a4e2e21bb3910c773",
+    "canary_acceptance.json": "88645f2b91a1c7558c9d52696132ff3bed8943a1e126a3befa61a8b36af891bb",
+    "production_runtime_pins.json": "22cd275413db4fe436e0daf3a31ed35daab24a1b2866ea5fd8a7c2581ab52c4f",
+    "runtime_extra_dependencies_sha256.json": "48fd926bc743e12f76f217a373a978ab86b926051bf6e372bacf5446315775c4"
+  }
+}

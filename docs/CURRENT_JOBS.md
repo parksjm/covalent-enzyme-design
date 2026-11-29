@@ -1,5 +1,39 @@
 # Current jobs and tests
 
+**29 November, 16:10 EST — joint three-coordinate sampling launched.**
+All **28 new Sander processes are live**, in individual persistent tmux
+sessions: **16 on Verbena, four on Azalea and eight on bsd-a100** (physical
+CPU cores 2–9; zero GPUs). These are 20 new umbrella centers and eight additional
+opposite-proton-state starting histories. Existing US was neither stopped nor
+signalled. The first stages are excluded approach/equilibration, not eligible
+PMF production. All three hosts passed full native energy/force comparisons
+and short three-coordinate dynamics checks before launch.
+
+The additional 12 physical cores avoid a second long queue on Verbena.
+Verbena has 16 physical cores/32 hardware threads: its measured 28-worker
+throughput was 12.10 steps/s versus 13.40 at 16 workers, so SMT oversubscription
+was rejected. Azalea's four previously unused physical cores and eight spare
+DGX cores supply the extra capacity. The DGX campaign uses an isolated runtime,
+less than approximately 6 GB planned output, and a 15 GiB free-space gate
+before every new stage. Only copied existing BLAS/LAPACK dependencies were
+needed; no new scientific method or engine build was substituted.
+
+Read-only collector **`relay_joint_return52_20261129`** is running on Violet.
+Its first poll passed: 52 corrective histories, 122 accepted geometry stages,
+no failures. It preserves the 24 existing controls and adds the 28 new
+histories to an exact **122-history/139,200-frame baseline**. Automatic common
+10/15 ps production checkpoints will therefore contain 174 histories; discard
+the first 5 ps production once per new history. At 15 ps, paired 200-refit
+conditional intervals are generated. The older 146-history controlled
+comparison remains separate. No convergence or final kinetic barrier is claimed.
+
+New inputs, runtime proofs, source snapshots, startup process audits and
+controller receipts: `analysis/three_cv_pipeline_qualification_20261129/`
+under the existing relay campaign. See `controller/run_20261129/` for current
+collection status and `deployment/` for the host assignments. Verbena needs
+no new Desktop connection or Miniforge installation; its isolated Python
+environment was created with `uv` from the existing lockfile.
+
 **29 November, 15:00 EST review:** existing relay production is unchanged.
 The new three-coordinate restraint **native preflight is complete**, with
 four zero-step Sander calculations, two opposite HG1-owner seeds, passing

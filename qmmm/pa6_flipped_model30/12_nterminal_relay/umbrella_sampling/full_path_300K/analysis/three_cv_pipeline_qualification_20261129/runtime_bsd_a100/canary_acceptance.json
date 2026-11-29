@@ -1,0 +1,178 @@
+{
+  "passed": true,
+  "canaries": [
+    {
+      "label": "original",
+      "passed": true,
+      "frames": 4,
+      "native3CV_interior_frames": 3,
+      "max_native_coordinate_cv_error_A": 0.00046462664479685056,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 5,
+          "native_dumpave_bias_kcal_mol": 0.39323127163923693,
+          "analytic_coordinate_bias_kcal_mol": 0.3894621900113567,
+          "absolute_error_kcal_mol": 0.0037690816278802552,
+          "tolerance_kcal_mol": 0.005990846972864225,
+          "passed": true
+        },
+        {
+          "step": 10,
+          "native_dumpave_bias_kcal_mol": 0.08646610934538651,
+          "analytic_coordinate_bias_kcal_mol": 0.08489490762296294,
+          "absolute_error_kcal_mol": 0.0015712017224235736,
+          "tolerance_kcal_mol": 0.002983472350441072,
+          "passed": true
+        },
+        {
+          "step": 15,
+          "native_dumpave_bias_kcal_mol": 0.1404953153245629,
+          "analytic_coordinate_bias_kcal_mol": 0.14055209893014117,
+          "absolute_error_kcal_mol": 5.67836055782589e-05,
+          "tolerance_kcal_mol": 0.002902973264744648,
+          "passed": true
+        }
+      ],
+      "bias_source": "three_independent_native_DUMPAVE_CVs",
+      "mdout_energy_pairing": "Not paired: same NSTEP is not the qualified coordinate-energy clock; rejected interpretation retained separately",
+      "instantaneous_temperature_K": [
+        292.26,
+        292.07,
+        295.56,
+        295.42
+      ],
+      "every_integration_step_SCC_converged": true,
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/home/jpc/code/ambertools26_joint_20261129/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 20,
+        "elapsed_seconds": 41.77656555175781,
+        "inputs_sha256": {
+          "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+          "run.mdin": "c1e6ba0005bd8da5a6d6f9fa9d1342320663d4d095f2b13dd5c1cd795b606582",
+          "umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    },
+    {
+      "label": "late",
+      "passed": true,
+      "frames": 4,
+      "native3CV_interior_frames": 3,
+      "max_native_coordinate_cv_error_A": 0.0004582808340229949,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 5,
+          "native_dumpave_bias_kcal_mol": 0.3157866663901653,
+          "analytic_coordinate_bias_kcal_mol": 0.3172431054184674,
+          "absolute_error_kcal_mol": 0.0014564390283021145,
+          "tolerance_kcal_mol": 0.005820825377429432,
+          "passed": true
+        },
+        {
+          "step": 10,
+          "native_dumpave_bias_kcal_mol": 0.1646964907461428,
+          "analytic_coordinate_bias_kcal_mol": 0.1664312350311649,
+          "absolute_error_kcal_mol": 0.0017347442850220995,
+          "tolerance_kcal_mol": 0.002899144438983271,
+          "passed": true
+        },
+        {
+          "step": 15,
+          "native_dumpave_bias_kcal_mol": 0.41416645576715744,
+          "analytic_coordinate_bias_kcal_mol": 0.4160081140368849,
+          "absolute_error_kcal_mol": 0.0018416582697274864,
+          "tolerance_kcal_mol": 0.004439363349028788,
+          "passed": true
+        }
+      ],
+      "bias_source": "three_independent_native_DUMPAVE_CVs",
+      "mdout_energy_pairing": "Not paired: same NSTEP is not the qualified coordinate-energy clock; rejected interpretation retained separately",
+      "instantaneous_temperature_K": [
+        299.98,
+        300.56,
+        300.21,
+        298.42
+      ],
+      "every_integration_step_SCC_converged": true,
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/home/jpc/code/ambertools26_joint_20261129/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 20,
+        "elapsed_seconds": 42.27481412887573,
+        "inputs_sha256": {
+          "input.ncrst": "aca7633d7a29ecf0076e15c24062b015a6138bdc658d675ce0c1be684229ebd5",
+          "run.mdin": "157d7710460f855e0120541735f98f620bc10b50f5dd7cdb2f8d1d1654372b09",
+          "umbrella.RST": "d186eed4207baa2973e2b2e3cfd17cf9d4ddc22f8c46dd1f4186d1cce614f8fd",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    }
+  ],
+  "PMF_inclusion": false,
+  "sampling_converged": false,
+  "production_launched": false
+}

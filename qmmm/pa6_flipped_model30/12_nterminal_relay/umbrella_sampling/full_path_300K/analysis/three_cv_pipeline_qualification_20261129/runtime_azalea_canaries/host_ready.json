@@ -1,0 +1,29 @@
+{
+  "intended_host_ready": true,
+  "host": "azalea",
+  "native_four_case_parity": true,
+  "native_full_forces_bitwise_equal": true,
+  "matching_SKF_files": 16,
+  "engine": "/data/jpc/code/ambertools26/venv/bin/sander",
+  "engine_sha256": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+  "python": "/data/jpc/projects/covalent-enzyme-design/.venv/bin/python",
+  "canaries": 2,
+  "integration_steps_per_canary": 100,
+  "duration_ps_per_canary": 0.05,
+  "total_finite_coordinate_frames": 20,
+  "native_three_cv_parity_interior_frames": 18,
+  "SCC_converged_steps": 200,
+  "max_CV_error_A": 0.000496955965199275,
+  "max_bias_error_kcal_mol": 0.0064921756585213375,
+  "PMF_inclusion": false,
+  "PMF_exclusion_permanent": true,
+  "sampling_converged": false,
+  "production_launched": false,
+  "MDOUT_same_NSTEP_energy_pairing_claimed": false,
+  "evidence_sha256": {
+    "canary_acceptance.json": "03d9714a97085407763a0f69b8a36d24d6736656832dd57bb9f1fc2a5cf0ea28",
+    "job/status.json": "5f77502dfd710c3ea296d411f47e7f7c9c5ba8db2f43733064013b5e4d9506dc",
+    "../runtime_azalea/acceptance.json": "325543008a4269ad2f5dbfc9bacefb3f234166fba2abbb65caf761f6c54403c7",
+    "canary_input_source_sha256.json": "0fe8445e9ec9f474193dc32bbeaad367c64a617863a74013298a7b252ecffd4d"
+  }
+}

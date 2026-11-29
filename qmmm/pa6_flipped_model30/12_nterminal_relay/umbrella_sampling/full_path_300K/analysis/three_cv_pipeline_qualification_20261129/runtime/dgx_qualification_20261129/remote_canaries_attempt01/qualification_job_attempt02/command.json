@@ -1,0 +1,34 @@
+{
+  "command": [
+    "/usr/bin/taskset",
+    "-c",
+    "2,3,4,5,6,7,8,9",
+    "/usr/bin/bash",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/run_all_qualification_attempt02.sh"
+  ],
+  "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime",
+  "ended_utc": null,
+  "env_overrides": {
+    "AMBERHOME": "/home/jpc/code/ambertools26_joint_20261129/venv",
+    "CUDA_VISIBLE_DEVICES": "",
+    "LD_LIBRARY_PATH": "/home/jpc/code/ambertools26_joint_20261129/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/src"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/home/jpc/code/ambertools26_joint_20261129/venv/lib/libblas.so.3": "e748efcae5753fe4a652877fccdb5895ac6f7605668a2db878b19c914e78e3a8",
+    "/home/jpc/code/ambertools26_joint_20261129/venv/lib/liblapack.so.3": "851bb1fc5833ede9ed704b4417a251a899976d5e0915de40452615187a65278f",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/canary_plan.json": "da60d59fdfca4337e55dc6e74b7476db3981d219d37dfb64a9c1a30e3a7164a1",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/cpu_selection.json": "8873fbaf3b39d59979285c8fc4bbac4fa49c11f506c90d7f573a9ee21d6d7dc2",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/run_all_qualification_attempt02.sh": "32a79b043875020ddab4d3a42f197ed1f21085b1f2772c12bd87b2b6f4b979be",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/run_canaries.py": "5bf274c1bc4f56ca9897cf594aa2458cdeec8c31e0a874f7d101d6f8730c6c78",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/run_crosshost.py": "d5ff81ceeadac5197c093b234950ecec4c53b10b8df8c249f8f23b38a319c421",
+    "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/runtime_expected_sha256.json": "0ab9221ea43ae7db6ba9811599e0ff3c48b45215d2e7fa13c4cbc06f3be2bd61"
+  },
+  "log": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qualification/runtime/qualification_job_attempt02/job.log",
+  "session_name": "dgx_joint_native_qualification_attempt02_20261129",
+  "started_utc": null
+}

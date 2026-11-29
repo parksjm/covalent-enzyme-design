@@ -1,0 +1,37 @@
+{
+  "launch_accepted": true,
+  "workers": 28,
+  "hosts": {
+    "verbena": 16,
+    "azalea": 4,
+    "bsd-a100": 8
+  },
+  "GPUs_used": 0,
+  "existing_US_signalled": false,
+  "production_eligible_frames": 0,
+  "sampling_converged": false,
+  "native_and_source_gates": "Allpassed;actualend-to-endfrozendiagnosticsalsopassedonrealcanary",
+  "analysis_baseline": {
+    "histories": 122,
+    "retained_frames": 139200
+  },
+  "corrective_histories": 52,
+  "future_total_histories": 174,
+  "automatic_checkpoints_production_ps": [
+    10,
+    15
+  ],
+  "validation": {
+    "shared_analysis_tests": 47,
+    "prospective_tests": 7,
+    "runner_tests": 11,
+    "collector_tests": 6,
+    "full_suite": {
+      "passed": 3407,
+      "skipped": 17,
+      "failures": 2,
+      "resolution": "Two preexistingstale inspection-downloadmockscorrected;29relatedtestsnowpass;nofullrerunafterfixture-onlyfix"
+    },
+    "deployment_orchestration_coverage": "Unmeasured;explicitinput/hashgates,nativeprobesandprocesschecksretained"
+  }
+}

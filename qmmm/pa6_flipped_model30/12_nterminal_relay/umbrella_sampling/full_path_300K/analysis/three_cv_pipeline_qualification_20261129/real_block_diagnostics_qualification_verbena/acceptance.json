@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "host": "verbena",
+  "native_acceptance": true,
+  "checkpoint": {
+    "checkpoint_sha256": "9117293aeb79e7868d789421144e46d8e8a2019c0633f6c1af5d08d13fbf8bc2",
+    "frozen_outer_max_displacement_A": 0.0
+  },
+  "ensure_diagnostics": true,
+  "load_block": true,
+  "validate_parity": {
+    "evaluated_frames": 9,
+    "unevaluated_terminal_frames": 1,
+    "native_bias_source": "amber_dumpave_independent_CVs",
+    "maximum_energy_error_kcal_mol": 0.0064921756585215595,
+    "maximum_energy_bound_kcal_mol": 0.0088781563729044,
+    "CV_bound_A": 0.0005264289979182263
+  },
+  "frames": 10,
+  "native_cv_shape": [
+    10,
+    3
+  ],
+  "frozen_import_path": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot/src/nyl12_covalent/relay_umbrella_diagnostics.py",
+  "frozen_module_sha256": "7af379dd8a30c8a6fb8afdc6d9d2eebb067df95a836cd1f81adbcfc419ae1727",
+  "PMF_inclusion": false,
+  "native_MD_rerun": false,
+  "prepared_sha256": "ecf75c8fa7e268a5297f247ca5a3627c973080bfd79c808f321f3a44fc8d4f1d",
+  "analysis_receipt_sha256": "a69089044098a72fa67cf737aeed1cee8b4e5a53a8554653aa7223ade9eb6be0"
+}

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/data/jpc/projects/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/run_canaries.py"
+  ],
+  "cwd": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime",
+  "ended_utc": null,
+  "env_overrides": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_plan.json": "40747ae9210f2f94a0578a327d4baf81eeaa6e42ddae2f007a3626a714a9dcb1",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/run_canaries.py": "182ef180075c38b3e5a8819d5ed3b450ba61e606b18b29c5aaf313ee0bd691a8"
+  },
+  "log": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_job/job.log",
+  "session_name": "verbena_3cv_canaries_20261129",
+  "started_utc": null
+}

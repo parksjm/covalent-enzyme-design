@@ -2,7 +2,7 @@
 
 The functions here are adapters for the existing QM/MM umbrella workflow.
 They retain the historical ``q_acyl``/``q_h`` default while allowing the
-N-terminal relay charts to choose any two named features from the same set.
+N-terminal relay charts to choose two or three named features from the same set.
 """
 
 from __future__ import annotations
@@ -89,16 +89,21 @@ DEFAULT_BIAS_FEATURES = ("q_acyl", "q_h")
 
 @dataclass(frozen=True)
 class RelayBiasWindow:
-    """An immutable pair of named Amber distance-difference restraints."""
+    """Two or three named Amber distance-difference restraints."""
 
-    feature_names: tuple[str, str] = DEFAULT_BIAS_FEATURES
-    centers_A: tuple[float, float] = (0.0, 0.0)
-    force_constants: tuple[float, float] = (100.0, 100.0)
+    feature_names: tuple[str, ...] = DEFAULT_BIAS_FEATURES
+    centers_A: tuple[float, ...] = (0.0, 0.0)
+    force_constants: tuple[float, ...] = (100.0, 100.0)
     outer_extent_A: float = 10.0
 
     def __post_init__(self) -> None:
-        if len(self.feature_names) != 2 or self.feature_names[0] == self.feature_names[1]:
-            raise ValueError("Each window needs two distinct named CVs")
+        count = len(self.feature_names)
+        if count not in (2, 3) or len(set(self.feature_names)) != count:
+            raise ValueError("Each window needs two or three distinct named CVs")
+        if len(self.centers_A) != count or len(self.force_constants) != count:
+            raise ValueError(
+                "CV names, centers and force constants must have equal lengths"
+            )
         if any(name not in FEATURES for name in self.feature_names):
             raise ValueError("Window refers to an unsupported distance-difference CV")
         numbers = (*self.centers_A, *self.force_constants, self.outer_extent_A)
@@ -108,7 +113,7 @@ class RelayBiasWindow:
             raise ValueError("Force constants and outer extent must be positive")
 
     def restraint_text(self) -> str:
-        """Return both native Amber restraint records in declared CV order."""
+        """Return native Amber restraint records in declared CV order."""
         return "".join(
             FEATURES[name].amber_restraint(center, force, self.outer_extent_A)
             for name, center, force in zip(
@@ -130,8 +135,7 @@ def raw_features(
     API.
     """
     return {
-        name: FEATURES[name].value(xyz, box)
-        for name in (*RAW_FEATURE_NAMES, "q_h")
+        name: FEATURES[name].value(xyz, box) for name in (*RAW_FEATURE_NAMES, "q_h")
     }
 
 
@@ -148,7 +152,9 @@ def iter_raw_features(
         yield raw_features(xyz, box)
 
 
-def amber_bias_energy(value_A: float, center_A: float, force: float, extent_A: float) -> float:
+def amber_bias_energy(
+    value_A: float, center_A: float, force: float, extent_A: float
+) -> float:
     """Return native Amber's harmonic center and tangent-linear tail energy."""
     if not all(math.isfinite(value) for value in (value_A, center_A, force, extent_A)):
         raise ValueError("Bias inputs must be finite")
@@ -178,7 +184,11 @@ def cross_bias_energies(
         raise ValueError(f"Missing frame features for cross-bias: {sorted(missing)}")
     arrays = {name: np.asarray(features_by_frame[name], dtype=float) for name in names}
     lengths = {array.size for array in arrays.values()}
-    if len(lengths) != 1 or not lengths or any(array.ndim != 1 for array in arrays.values()):
+    if (
+        len(lengths) != 1
+        or not lengths
+        or any(array.ndim != 1 for array in arrays.values())
+    ):
         raise ValueError("Each cross-bias feature must be a same-length 1D array")
     if any(not np.isfinite(array).all() for array in arrays.values()):
         raise ValueError("Cross-bias features must be finite")

@@ -1,5 +1,18 @@
 # Nyl12: active plan through 30 November 2026
 
+**29 November, 16:10 EST execution update:** the three-coordinate US/MBAR
+pipeline is qualified and **all 28 new histories are running concurrently**:
+Verbena 16, Azalea four, DGX eight CPU cores, zero GPUs. Existing US continues.
+The two targeted sets resolve early proton activation and the separated HG1
+configurations, with all q_acyl/q_act/q_del restraints represented explicitly
+in the mixed-bias MBAR matrix. Automatic 10/15 ps checkpoints combine the
+28 new histories, 24 existing controls and frozen latest 122-history baseline
+(174 total). The prior older-baseline comparison is preserved separately.
+Next decisions depend on opposite-start agreement, physical-coordinate support,
+native bias parity and overlap—not visual smoothness. Endpoint reference
+extension and final convergence remain unresolved. See the
+[live register](CURRENT_JOBS.md) and [protocol/qualification](NYL12_UPDATE_20261129.md#three-coordinate-launch--29-november-2026).
+
 **29 November, 15:00 EST priorities:** resolve HG1-state branching with
 targeted joint q_acyl/q_act/q_del sampling after production-analysis
 qualification; native three-restraint energy/force parity has passed, but no

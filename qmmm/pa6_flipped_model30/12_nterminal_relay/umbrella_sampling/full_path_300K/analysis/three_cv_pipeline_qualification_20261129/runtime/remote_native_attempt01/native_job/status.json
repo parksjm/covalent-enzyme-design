@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/data/jpc/projects/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/run_crosshost.py"
+  ],
+  "cwd": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime",
+  "ended_utc": "2026-11-29T20:47:25.203078Z",
+  "env_overrides": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/run_crosshost.py": "5641c6d52a45ee49b9567725e2e887c917b826b51e838428b2e2bc2eed7e1857",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/runtime_expected_sha256.json": "3f07b5682515172109f9c985ad37dd52f98057ffbc27cd6089a0276d945a2120"
+  },
+  "log": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/native_job/job.log",
+  "session_name": "verbena_native_crosshost_20261129",
+  "started_utc": "2026-11-29T20:47:16.206736Z"
+}

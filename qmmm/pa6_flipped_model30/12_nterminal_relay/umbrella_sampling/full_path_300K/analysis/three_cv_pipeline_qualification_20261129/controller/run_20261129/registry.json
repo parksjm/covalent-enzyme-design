@@ -1,0 +1,106 @@
+{
+  "expected_workers": 52,
+  "cohorts": [
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/late_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "7150576d836d0d3a23adb95d93ba3efc893edc7f2950aa70cc385505db9d10fc",
+      "workers": 4,
+      "labels": [
+        "late_center1_before",
+        "late_center1_after",
+        "late_center2_before",
+        "late_center2_after"
+      ],
+      "feature_names": [
+        "q_acyl",
+        "q_del"
+      ]
+    },
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "deac65f3c702dbdf775ae9d0a0d56c7e4439baa16f0cf32b0e2adb5963a85ea0",
+      "workers": 16,
+      "labels": [
+        "bridge_original_d_m265",
+        "bridge_original_d_m240",
+        "bridge_original_d_m215",
+        "bridge_original_d_m190",
+        "bridge_original_d_m165",
+        "bridge_original_d_m140",
+        "bridge_original_d_m115",
+        "bridge_original_d_m090",
+        "bridge_late_d_m265",
+        "bridge_late_d_m240",
+        "bridge_late_d_m215",
+        "bridge_late_d_m190",
+        "bridge_late_d_m165",
+        "bridge_late_d_m140",
+        "bridge_late_d_m115",
+        "bridge_late_d_m090"
+      ],
+      "feature_names": [
+        "q_acyl",
+        "q_del"
+      ]
+    },
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/confined_direct_qdel_controls_azalea/prepared.json",
+      "sha256": "60cd482efe54865475b2fd2e6ed97aca1b31981d41a8569356902d20265c2eb0",
+      "workers": 4,
+      "labels": [
+        "confined_center1_before",
+        "confined_center1_after",
+        "confined_center2_before",
+        "confined_center2_after"
+      ],
+      "feature_names": [
+        "q_acyl",
+        "q_del"
+      ]
+    },
+    {
+      "prepared": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/prepared.json",
+      "sha256": "7a29ba24da55ee4ff15a4a5e7427a19bbb9f5126366eccc0a90ad5768dbba5b8",
+      "workers": 28,
+      "labels": [
+        "activation_01_OG1",
+        "activation_02_OG1",
+        "activation_03_OG1",
+        "activation_04_OG1",
+        "activation_04_Nalpha",
+        "activation_05_OG1",
+        "activation_05_Nalpha",
+        "activation_06_OG1",
+        "activation_06_Nalpha",
+        "activation_07_OG1",
+        "activation_07_Nalpha",
+        "activation_08_Nalpha",
+        "activation_09_Nalpha",
+        "activation_10_Nalpha",
+        "bridge_01_OG1",
+        "bridge_02_OG1",
+        "bridge_03_OG1",
+        "bridge_04_OG1",
+        "bridge_04_Nalpha",
+        "bridge_05_OG1",
+        "bridge_05_Nalpha",
+        "bridge_06_OG1",
+        "bridge_06_Nalpha",
+        "bridge_07_OG1",
+        "bridge_07_Nalpha",
+        "bridge_08_Nalpha",
+        "bridge_09_Nalpha",
+        "bridge_10_Nalpha"
+      ],
+      "feature_names": [
+        "q_acyl",
+        "q_act",
+        "q_del"
+      ]
+    }
+  ],
+  "baseline_sha256": {
+    "sources.json": "c861a7c1e5becdc78dbfcdf0f6a56358d868d3ece4253e2044169a42d1bd8234",
+    "weights.npz": "e8ef372a53bf3d8921df7fe9b541bd41e537af249a52604b06b69b43170c68ae"
+  }
+}

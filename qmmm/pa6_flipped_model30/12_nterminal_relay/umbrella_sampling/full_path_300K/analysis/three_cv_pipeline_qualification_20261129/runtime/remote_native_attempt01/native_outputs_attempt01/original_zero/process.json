@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/data/jpc/code/ambertools26/venv/bin/sander",
+    "-O",
+    "-i",
+    "run.mdin",
+    "-p",
+    "topology.prmtop",
+    "-c",
+    "input.ncrst",
+    "-o",
+    "run.mdout",
+    "-r",
+    "restart.ncrst",
+    "-x",
+    "coordinates.nc",
+    "-frc",
+    "forces.nc",
+    "-inf",
+    "mdinfo"
+  ],
+  "exit_status": 0,
+  "integration_steps": 0,
+  "elapsed_seconds": 1.7132434844970703,
+  "inputs_sha256": {
+    "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+    "run.mdin": "e8b9b7a0b87bc8ee9fcedce713da33fc27ee80469391ced79bdf690978bc8de5",
+    "umbrella.RST": "6d823f6047acb8be5c228584b06902a25c7c5c099cc7fd2da6761b6621548714",
+    "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+  }
+}

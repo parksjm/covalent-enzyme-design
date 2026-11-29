@@ -1,0 +1,34 @@
+{
+  "command": [
+    "/data/jpc/code/ambertools26/venv/bin/sander",
+    "-O",
+    "-i",
+    "run.mdin",
+    "-p",
+    "topology.prmtop",
+    "-c",
+    "input.ncrst",
+    "-o",
+    "run.mdout",
+    "-r",
+    "restart.ncrst",
+    "-x",
+    "coordinates.nc",
+    "-inf",
+    "mdinfo"
+  ],
+  "exit_status": 0,
+  "elapsed_seconds": 23.39751744014211,
+  "completed_20_steps": true,
+  "scc": {
+    "passed": true,
+    "history_observed": true,
+    "verified_scc_history": true,
+    "recovered_trials": [],
+    "recovered_trial_count": 0,
+    "unresolved_trials": [],
+    "fatal_markers": [],
+    "temperature_changes": []
+  },
+  "steady_last10_step_ms": 1067.19
+}

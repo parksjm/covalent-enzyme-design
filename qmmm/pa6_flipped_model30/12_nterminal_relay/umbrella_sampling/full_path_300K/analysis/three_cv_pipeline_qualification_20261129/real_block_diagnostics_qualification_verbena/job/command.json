@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/usr/bin/nice",
+    "-n",
+    "10",
+    "/data/jpc/projects/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/qualify_real_block.py"
+  ],
+  "cwd": "/data/jpc/projects/covalent-enzyme-design",
+  "ended_utc": null,
+  "env_overrides": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot/src"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/projects/covalent-enzyme-design/qualification/qualify_real_block.py": "4c15fb94937d72d19ef27fb396fa10e1a1d07a4c8eb73eb7cecc62c4a55af692"
+  },
+  "log": "/data/jpc/projects/covalent-enzyme-design/qualification/real_block_diag_job/job.log",
+  "session_name": "nyl12_real_3cv_block_diag_20261129",
+  "started_utc": null
+}

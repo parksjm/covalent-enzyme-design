@@ -1,0 +1,36 @@
+{
+  "command": [
+    "/data/jpc/code/ambertools26/venv/bin/sander",
+    "-O",
+    "-i",
+    "run.mdin",
+    "-p",
+    "topology.prmtop",
+    "-c",
+    "input.ncrst",
+    "-o",
+    "run.mdout",
+    "-r",
+    "restart.ncrst",
+    "-x",
+    "coordinates.nc",
+    "-frc",
+    "forces.nc",
+    "-inf",
+    "mdinfo"
+  ],
+  "exit_status": 0,
+  "integration_steps": 100,
+  "elapsed_seconds": 76.0104763507843,
+  "inputs_sha256": {
+    "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+    "run.mdin": "7b4da76b3b0ba19524414f567ca63405910ef02b7526c35e2f744e8410b0296c",
+    "umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+    "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+  },
+  "ended_utc": "2026-11-29T20:51:30.876330Z",
+  "ended_utc_semantics": "Accepted batch closure upper bound; individual native exit0 retained separately",
+  "original_process_sha256": "54a611908156e79be0be5820527bc6a9d83992a7df2a605aad760ffa37996b24",
+  "batch_process_sha256": "089849d0ea44a80d88be762f4ead79e6660e2d2d69fc0014c0c223c9720aa4f4",
+  "native_outputs_cloned_without_rerun": true
+}

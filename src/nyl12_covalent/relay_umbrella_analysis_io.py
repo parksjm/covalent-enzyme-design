@@ -115,12 +115,19 @@ def load_block(
             "Require independently emitted Amber DUMPAVE CV parity evidence"
         )
     if parity["native_bias_source"] == "amber_dumpave_independent_CVs":
+        native_columns = [
+            name
+            for name in rows[0]
+            if name.startswith("native_cv_") and name.endswith("_A")
+        ]
+        if native_columns not in (
+            ["native_cv_1_A", "native_cv_2_A"],
+            ["native_cv_1_A", "native_cv_2_A", "native_cv_3_A"],
+        ):
+            raise ValueError("Native CV columns must be an ordered pair or triple")
         parity["native_cv_values_A"] = np.array(
             [
-                [
-                    float(row[name]) if evaluated else np.nan
-                    for name in ("native_cv_1_A", "native_cv_2_A")
-                ]
+                [float(row[name]) if evaluated else np.nan for name in native_columns]
                 for row, evaluated in zip(rows, mask, strict=True)
             ]
         )

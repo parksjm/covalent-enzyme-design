@@ -1,0 +1,286 @@
+{
+  "passed": true,
+  "canaries": [
+    {
+      "label": "original",
+      "passed": true,
+      "frames": 10,
+      "native3CV_interior_frames": 9,
+      "max_native_coordinate_cv_error_A": 0.000496955965199275,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 10,
+          "native_dumpave_bias_kcal_mol": 0.08646610934538651,
+          "analytic_coordinate_bias_kcal_mol": 0.08489490762296294,
+          "absolute_error_kcal_mol": 0.0015712017224235736,
+          "tolerance_kcal_mol": 0.002983472350441072,
+          "passed": true
+        },
+        {
+          "step": 20,
+          "native_dumpave_bias_kcal_mol": 0.15956457040328834,
+          "analytic_coordinate_bias_kcal_mol": 0.15994602529234025,
+          "absolute_error_kcal_mol": 0.0003814548890519187,
+          "tolerance_kcal_mol": 0.0035888656980470326,
+          "passed": true
+        },
+        {
+          "step": 30,
+          "native_dumpave_bias_kcal_mol": 0.6788430401934309,
+          "analytic_coordinate_bias_kcal_mol": 0.6802891685041719,
+          "absolute_error_kcal_mol": 0.0014461283107409795,
+          "tolerance_kcal_mol": 0.007351298297153664,
+          "passed": true
+        },
+        {
+          "step": 40,
+          "native_dumpave_bias_kcal_mol": 0.7696131479042864,
+          "analytic_coordinate_bias_kcal_mol": 0.7661325336154935,
+          "absolute_error_kcal_mol": 0.0034806142887928715,
+          "tolerance_kcal_mol": 0.006252526735814656,
+          "passed": true
+        },
+        {
+          "step": 50,
+          "native_dumpave_bias_kcal_mol": 0.7911527823501702,
+          "analytic_coordinate_bias_kcal_mol": 0.7846606066916488,
+          "absolute_error_kcal_mol": 0.0064921756585213375,
+          "tolerance_kcal_mol": 0.009009549640596071,
+          "passed": true
+        },
+        {
+          "step": 60,
+          "native_dumpave_bias_kcal_mol": 0.2624146183152658,
+          "analytic_coordinate_bias_kcal_mol": 0.2650437606951958,
+          "absolute_error_kcal_mol": 0.002629142379930005,
+          "tolerance_kcal_mol": 0.005094382940394558,
+          "passed": true
+        },
+        {
+          "step": 70,
+          "native_dumpave_bias_kcal_mol": 0.4199389091885326,
+          "analytic_coordinate_bias_kcal_mol": 0.42154862716878394,
+          "absolute_error_kcal_mol": 0.001609717980251335,
+          "tolerance_kcal_mol": 0.006351083201109027,
+          "passed": true
+        },
+        {
+          "step": 80,
+          "native_dumpave_bias_kcal_mol": 0.15495943083700253,
+          "analytic_coordinate_bias_kcal_mol": 0.15487645790804916,
+          "absolute_error_kcal_mol": 8.297292895337316e-05,
+          "tolerance_kcal_mol": 0.00406265179617344,
+          "passed": true
+        },
+        {
+          "step": 90,
+          "native_dumpave_bias_kcal_mol": 0.17147632399250945,
+          "analytic_coordinate_bias_kcal_mol": 0.1715314062733477,
+          "absolute_error_kcal_mol": 5.5082280838253395e-05,
+          "tolerance_kcal_mol": 0.004483794994508021,
+          "passed": true
+        }
+      ],
+      "bias_source": "three_independent_native_DUMPAVE_CVs",
+      "mdout_energy_pairing": "Not paired: same NSTEP is not the qualified coordinate-energy clock; rejected interpretation retained separately",
+      "instantaneous_temperature_K": [
+        292.07,
+        295.42,
+        296.99,
+        295.65,
+        290.35,
+        294.7,
+        293.93,
+        295.63,
+        298.14,
+        292.86
+      ],
+      "every_integration_step_SCC_converged": true,
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 100,
+        "elapsed_seconds": 76.0104763507843,
+        "inputs_sha256": {
+          "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+          "run.mdin": "7b4da76b3b0ba19524414f567ca63405910ef02b7526c35e2f744e8410b0296c",
+          "umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    },
+    {
+      "label": "late",
+      "passed": true,
+      "frames": 10,
+      "native3CV_interior_frames": 9,
+      "max_native_coordinate_cv_error_A": 0.0004518973649879632,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 10,
+          "native_dumpave_bias_kcal_mol": 0.1646964907461428,
+          "analytic_coordinate_bias_kcal_mol": 0.1664312350311649,
+          "absolute_error_kcal_mol": 0.0017347442850220995,
+          "tolerance_kcal_mol": 0.002899144438983271,
+          "passed": true
+        },
+        {
+          "step": 20,
+          "native_dumpave_bias_kcal_mol": 1.0961923088500731,
+          "analytic_coordinate_bias_kcal_mol": 1.0978402727576069,
+          "absolute_error_kcal_mol": 0.0016479639075337449,
+          "tolerance_kcal_mol": 0.010269150409838442,
+          "passed": true
+        },
+        {
+          "step": 30,
+          "native_dumpave_bias_kcal_mol": 1.0888958483054054,
+          "analytic_coordinate_bias_kcal_mol": 1.0923496189639514,
+          "absolute_error_kcal_mol": 0.003453770658546018,
+          "tolerance_kcal_mol": 0.009045617080813265,
+          "passed": true
+        },
+        {
+          "step": 40,
+          "native_dumpave_bias_kcal_mol": 1.2514364027484737,
+          "analytic_coordinate_bias_kcal_mol": 1.2513219904601571,
+          "absolute_error_kcal_mol": 0.00011441228831654549,
+          "tolerance_kcal_mol": 0.010626489331406646,
+          "passed": true
+        },
+        {
+          "step": 50,
+          "native_dumpave_bias_kcal_mol": 1.4690199873427203,
+          "analytic_coordinate_bias_kcal_mol": 1.4646640510393354,
+          "absolute_error_kcal_mol": 0.004355936303384933,
+          "tolerance_kcal_mol": 0.009415702636194725,
+          "passed": true
+        },
+        {
+          "step": 60,
+          "native_dumpave_bias_kcal_mol": 1.9447067762305423,
+          "analytic_coordinate_bias_kcal_mol": 1.9419944121495278,
+          "absolute_error_kcal_mol": 0.0027123640810144956,
+          "tolerance_kcal_mol": 0.01002109598380068,
+          "passed": true
+        },
+        {
+          "step": 70,
+          "native_dumpave_bias_kcal_mol": 1.892296323020521,
+          "analytic_coordinate_bias_kcal_mol": 1.8877930617747263,
+          "absolute_error_kcal_mol": 0.0045032612457946986,
+          "tolerance_kcal_mol": 0.011310847028700336,
+          "passed": true
+        },
+        {
+          "step": 80,
+          "native_dumpave_bias_kcal_mol": 1.6495177153965674,
+          "analytic_coordinate_bias_kcal_mol": 1.6475638902834793,
+          "absolute_error_kcal_mol": 0.00195382511308817,
+          "tolerance_kcal_mol": 0.010177439426337453,
+          "passed": true
+        },
+        {
+          "step": 90,
+          "native_dumpave_bias_kcal_mol": 1.718766006333122,
+          "analytic_coordinate_bias_kcal_mol": 1.7147504778374825,
+          "absolute_error_kcal_mol": 0.004015528495639575,
+          "tolerance_kcal_mol": 0.00937422111337745,
+          "passed": true
+        }
+      ],
+      "bias_source": "three_independent_native_DUMPAVE_CVs",
+      "mdout_energy_pairing": "Not paired: same NSTEP is not the qualified coordinate-energy clock; rejected interpretation retained separately",
+      "instantaneous_temperature_K": [
+        300.56,
+        298.42,
+        293.9,
+        299.73,
+        298.78,
+        296.81,
+        294.08,
+        297.42,
+        299.47,
+        300.24
+      ],
+      "every_integration_step_SCC_converged": true,
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 100,
+        "elapsed_seconds": 74.64427495002747,
+        "inputs_sha256": {
+          "input.ncrst": "aca7633d7a29ecf0076e15c24062b015a6138bdc658d675ce0c1be684229ebd5",
+          "run.mdin": "62c22234addcfd6b3ed3b3999ba2525297d295a4cd66740a6066c1d1bdf66ac2",
+          "umbrella.RST": "d186eed4207baa2973e2b2e3cfd17cf9d4ddc22f8c46dd1f4186d1cce614f8fd",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    }
+  ],
+  "PMF_inclusion": false,
+  "sampling_converged": false,
+  "production_launched": false
+}

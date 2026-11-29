@@ -1,0 +1,64 @@
+{
+  "host": "bsd-a100",
+  "labels": [
+    "activation_09_Nalpha",
+    "activation_02_OG1",
+    "bridge_09_Nalpha",
+    "bridge_02_OG1",
+    "activation_10_Nalpha",
+    "activation_01_OG1",
+    "bridge_10_Nalpha",
+    "bridge_01_OG1"
+  ],
+  "all_assignments": {
+    "verbena": [
+      "activation_05_Nalpha",
+      "activation_06_Nalpha",
+      "activation_05_OG1",
+      "activation_06_OG1",
+      "bridge_05_Nalpha",
+      "bridge_06_Nalpha",
+      "bridge_05_OG1",
+      "bridge_06_OG1",
+      "activation_07_Nalpha",
+      "activation_04_OG1",
+      "bridge_07_Nalpha",
+      "bridge_04_OG1",
+      "activation_08_Nalpha",
+      "activation_03_OG1",
+      "bridge_08_Nalpha",
+      "bridge_03_OG1"
+    ],
+    "azalea": [
+      "activation_04_Nalpha",
+      "activation_07_OG1",
+      "bridge_04_Nalpha",
+      "bridge_07_OG1"
+    ],
+    "bsd-a100": [
+      "activation_09_Nalpha",
+      "activation_02_OG1",
+      "bridge_09_Nalpha",
+      "bridge_02_OG1",
+      "activation_10_Nalpha",
+      "activation_01_OG1",
+      "bridge_10_Nalpha",
+      "bridge_01_OG1"
+    ]
+  },
+  "remote_root": "/home/jpc/projects/covalent-enzyme-design-joint-20261129",
+  "remote_prepared": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/prepared.json",
+  "remote_source": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot",
+  "sha256": "a3c4aa5c2f597c3c20e2acf40748833d473f8bf4ebe910e4050c3c62360958ec",
+  "native_gate": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/runtime_bsd_a100/acceptance.json",
+  "cpu_by_label": {
+    "activation_09_Nalpha": 2,
+    "activation_02_OG1": 3,
+    "bridge_09_Nalpha": 4,
+    "bridge_02_OG1": 5,
+    "activation_10_Nalpha": 6,
+    "activation_01_OG1": 7,
+    "bridge_10_Nalpha": 8,
+    "bridge_01_OG1": 9
+  }
+}

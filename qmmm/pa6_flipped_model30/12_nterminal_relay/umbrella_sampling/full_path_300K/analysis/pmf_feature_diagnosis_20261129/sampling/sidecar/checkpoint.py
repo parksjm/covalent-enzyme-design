@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from collection import collect
+from collection import collect, plans, read
 from nyl12_covalent.relay_pooled_analysis import plot_report, write
 from nyl12_covalent.relay_pooled_estimator import paired_bootstrap, point
 from nyl12_covalent.relay_umbrella_analysis_io import digest
@@ -22,7 +22,18 @@ def run_checkpoint(workers: list, frozen: Path, output: Path, horizon: int) -> N
     q = np.concatenate([old["q"], new["q"]])
     counts = np.r_[old["counts"], new["counts"]]
     states = sources["states"] + new["states"]
-    expected = 122 + len(workers)
+    baseline_states = len(sources["states"])
+    baseline_frames = len(old["q"])
+    expected = baseline_states + len(workers)
+    if (
+        len(old["counts"]) != baseline_states
+        or old["counts"].sum() != baseline_frames
+        or any(
+            s["retained_frames"] != int(n)
+            for s, n in zip(sources["states"], old["counts"], strict=True)
+        )
+    ):
+        raise ValueError("Frozen baseline state/frame count closure failed")
     if (
         len(states) != expected
         or len(counts) != expected
@@ -30,7 +41,7 @@ def run_checkpoint(workers: list, frozen: Path, output: Path, horizon: int) -> N
         or np.any(counts <= 0)
         or len({s["state_id"] for s in states}) != expected
     ):
-        raise ValueError("Explicit122+registered-state count closure failed")
+        raise ValueError("Explicit baseline+registered-state count closure failed")
     eligible = bool(np.all(counts >= 200) and np.all(counts % 100 == 0))
     if eligible != (horizon == 15):
         raise ValueError("Incorrect two5ps-block uncertainty eligibility")
@@ -53,7 +64,15 @@ def run_checkpoint(workers: list, frozen: Path, output: Path, horizon: int) -> N
             all_states=states,
             bootstrap_eligible=eligible,
             primary_replacement=False,
-            baseline_scope="Frozen122histories135200frames; not all later campaign returns",
+            baseline_scope=dict(
+                histories=baseline_states,
+                frames=baseline_frames,
+                state_ids=[s["state_id"] for s in sources["states"]],
+                production_horizons_ps=[
+                    s["production_horizon_ps"] for s in sources["states"]
+                ],
+                scope="Exact explicit frozen accepted-source pool; no implicit latest discovery",
+            ),
         ),
     )
     report, definitions, reduced, lw = point(data)
@@ -96,7 +115,8 @@ def run_checkpoint(workers: list, frozen: Path, output: Path, horizon: int) -> N
         dict(
             process_complete=True,
             connected=True,
-            old_histories=122,
+            old_histories=baseline_states,
+            old_frames=baseline_frames,
             new_histories=len(workers),
             frames=len(q),
             new_production_ps=horizon,
@@ -105,5 +125,41 @@ def run_checkpoint(workers: list, frozen: Path, output: Path, horizon: int) -> N
             sampling_converged=False,
             stationarity_not_established=True,
             primary_replacement=False,
+        ),
+    )
+
+
+def run_registry_checkpoint(
+    registry_path: Path, frozen: Path, output: Path, horizon: int
+) -> None:
+    """Run a separate mixed-CV checkpoint against an explicitly frozen baseline.
+
+    Args:
+        registry_path: Existing cohort registry with exact prepared hashes,
+            labels, worker counts, and explicit feature_names for three-CV cohorts.
+            baseline_sha256 must bind sources.json and weights.npz.
+        frozen: New controller's immutable accepted baseline directory.
+        output: New attempt directory, never an existing result directory.
+        horizon: All registered new histories' exact10or15ps production prefix.
+
+    Raises:
+        ValueError: If baseline identities differ or worker inventory is invalid.
+    """
+    registry = read(registry_path)
+    identities = registry["baseline_sha256"]
+    if set(identities) != {"sources.json", "weights.npz"}:
+        raise ValueError("Baseline registry must bind sources.json and weights.npz")
+    if any(digest(frozen / name) != sha for name, sha in identities.items()):
+        raise ValueError("Frozen baseline identity changed")
+    sources = read(frozen / "sources.json")
+    workers = plans(registry, sources["config"])
+    run_checkpoint(workers, frozen, output, horizon)
+    write(
+        output / "registry_identity.json",
+        dict(
+            registry=str(registry_path.resolve()),
+            registry_sha256=digest(registry_path),
+            baseline_sha256=identities,
+            expected_workers=registry["expected_workers"],
         ),
     )

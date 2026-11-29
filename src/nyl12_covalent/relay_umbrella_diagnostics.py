@@ -184,20 +184,22 @@ def _step_origin_from_mdin(mdin: str, restart_time_ps: float) -> int:
     return int(round(restart_time_ps / DT_PS))
 
 
-def _read_dumpave(path: Path) -> dict[int, tuple[float, float]]:
-    """Read native Amber step and two restraint CVs, preserving native precision."""
-    values: dict[int, tuple[float, float]] = {}
+def _read_dumpave(path: Path, cv_count: int = 2) -> dict[int, tuple[float, ...]]:
+    """Read native Amber step and declared restraint CVs, preserving native precision."""
+    if cv_count not in (2, 3):
+        raise ValueError("DUMPAVE requires two or three declared CVs")
+    values: dict[int, tuple[float, ...]] = {}
     for line_number, line in enumerate(path.read_text().splitlines(), start=1):
         fields = line.split()
         if not fields:
             continue
-        if len(fields) != 3:
+        if len(fields) != cv_count + 1:
             raise ValueError(
-                f"Expected step and two DUMPAVE CVs at {path}:{line_number}"
+                f"Expected step and {cv_count} DUMPAVE CVs at {path}:{line_number}"
             )
         try:
             step = int(fields[0])
-            cv_values = (float(fields[1]), float(fields[2]))
+            cv_values = tuple(float(value) for value in fields[1:])
         except ValueError as error:
             raise ValueError(
                 f"Invalid DUMPAVE record at {path}:{line_number}"
@@ -219,14 +221,14 @@ def _read_dumpave(path: Path) -> dict[int, tuple[float, float]]:
 
 def _native_bias_records(
     feature_records: list[dict[str, float]],
-    dumpave: Mapping[int, tuple[float, float]],
+    dumpave: Mapping[int, tuple[float, ...]],
     window: RelayBiasWindow,
     serialization_tolerance_A: float,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray, float]:
     """Evaluate bias from native DUMPAVE CVs and check them against NetCDF."""
     count = len(feature_records)
     bias = np.full(count, np.nan)
-    native_cvs = np.full((count, 2), np.nan)
+    native_cvs = np.full((count, len(window.feature_names)), np.nan)
     bounds = np.full(count, np.nan)
     evaluated = np.zeros(count, dtype=bool)
     epsilon_A = 0.0005 + serialization_tolerance_A
@@ -331,6 +333,9 @@ def _write_features_csv(
         )
     ):
         raise ValueError("Observable, CV and native-bias frame counts differ")
+    if native_cvs.ndim != 2 or native_cvs.shape[1] not in (2, 3):
+        raise ValueError("Native CV array must contain two or three columns")
+    native_columns = [f"native_cv_{i + 1}_A" for i in range(native_cvs.shape[1])]
     with output.open("x", newline="") as stream:
         fieldnames = [
             *source_rows[0].keys(),
@@ -341,8 +346,7 @@ def _write_features_csv(
             "native_bias_kcal_mol",
             "native_bias_evaluated",
             "native_cv_evaluated",
-            "native_cv_1_A",
-            "native_cv_2_A",
+            *native_columns,
             "native_bias_error_bound_kcal_mol",
             "computed_bias_kcal_mol",
         ]
@@ -380,12 +384,12 @@ def _write_features_csv(
                     else "",
                     "native_bias_evaluated": int(native_bias_evaluated[index]),
                     "native_cv_evaluated": int(native_bias_evaluated[index]),
-                    "native_cv_1_A": float(native_cvs[index, 0])
-                    if native_bias_evaluated[index]
-                    else "",
-                    "native_cv_2_A": float(native_cvs[index, 1])
-                    if native_bias_evaluated[index]
-                    else "",
+                    **{
+                        name: float(native_cvs[index, col])
+                        if native_bias_evaluated[index]
+                        else ""
+                        for col, name in enumerate(native_columns)
+                    },
                     "native_bias_error_bound_kcal_mol": float(
                         native_bias_error_bound[index]
                     )
@@ -477,7 +481,9 @@ def block_diagnostics(
         if candidate["label"] == row["label"]
     )
     sampled_window = windows[window_index]
-    dumpave = _read_dumpave(stage / "umbrella_coordinate.dat")
+    dumpave = _read_dumpave(
+        stage / "umbrella_coordinate.dat", len(sampled_window.feature_names)
+    )
     native_bias, native_cvs, native_bound, native_evaluated, epsilon_A = (
         _native_bias_records(
             feature_records, dumpave, sampled_window, serialization_tolerance_A
@@ -507,7 +513,15 @@ def block_diagnostics(
         q_h_A=feature_arrays["q_h"],
         window_labels=np.asarray([candidate["label"] for candidate in cfg["windows"]]),
         window_feature_names=np.asarray(
-            [candidate["biased_cv_names"] for candidate in cfg["windows"]]
+            [
+                list(window.feature_names)
+                + [""]
+                * (
+                    max(len(w.feature_names) for w in windows)
+                    - len(window.feature_names)
+                )
+                for window in windows
+            ]
         ),
         bias_kcal_mol=cross_bias,
         u_kn_bias_only=beta * cross_bias,

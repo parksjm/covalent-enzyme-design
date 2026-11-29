@@ -1,4 +1,4 @@
-"""Validate and collect feature-named native two-CV pilot observations."""
+"""Validate and collect feature-named native two/three-CV pilot observations."""
 
 from __future__ import annotations
 
@@ -34,8 +34,10 @@ def plans(registry: dict, reference: dict) -> list[tuple[dict, dict, Path]]:
         ):
             raise ValueError("Pilot physical method/temperature/worker count differs")
         for row in cfg["windows"]:
-            if row["bias"]["feature_names"] != ["q_acyl", "q_del"]:
-                raise ValueError("New pilot must use explicit qacyl/qdel bias")
+            declared = cohort.get("feature_names", ["q_acyl", "q_del"])
+            if row["bias"]["feature_names"] != declared:
+                raise ValueError("Pilot bias differs from explicit registry CV order")
+            RelayBiasWindow(**row["bias"])
             workers.append((cfg, row, path.parent))
     ids = [str(base / row["label"]) for _, row, base in workers]
     if len(workers) != registry["expected_workers"] or len(set(ids)) != len(ids):

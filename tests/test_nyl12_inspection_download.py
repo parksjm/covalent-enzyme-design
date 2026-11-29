@@ -354,6 +354,10 @@ def test_rsync_dry_run_and_arguments(tmp_path: Path) -> None:
         'printf "0000000000000000000000000000000000000000000000000000000000000000  '
         'Nyl12_PA6_progress_20261123.pptx\\n" > "$destination/MANIFEST.sha256"; '
         ': > "$destination/Nyl12_PA6_progress_20261123.pptx";; '
+        '*nyl12_progress_20261129/) mkdir -p "$destination"; '
+        'printf "0000000000000000000000000000000000000000000000000000000000000000  '
+        'Nyl12_PA6_progress_20261129.pptx\\n" > "$destination/DOWNLOAD.sha256"; '
+        ': > "$destination/Nyl12_PA6_progress_20261129.pptx";; '
         "esac;; esac\n"
     )
     for name, body in {
@@ -362,7 +366,7 @@ def test_rsync_dry_run_and_arguments(tmp_path: Path) -> None:
             "#!/bin/sh\n"
             "# Optional immutable publications are absent in this fixture.\n"
             'case "$*" in *latest_verified*|'
-            "*current_eligible_progress_20261127/current*) exit 1;; esac\n"
+            "*analysis/main100_continuation_20261127/current_ext100/current*) exit 1;; esac\n"
             "exit 0\n"
         ),
         "shasum": "#!/bin/sh\nexit 0\n",
@@ -464,6 +468,10 @@ def test_rsync_executable_uses_current_user_and_violet_by_default(
         'printf "0000000000000000000000000000000000000000000000000000000000000000  '
         'Nyl12_PA6_progress_20261123.pptx\\n" > "$destination/MANIFEST.sha256"; '
         ': > "$destination/Nyl12_PA6_progress_20261123.pptx";; '
+        '*nyl12_progress_20261129/) mkdir -p "$destination"; '
+        'printf "0000000000000000000000000000000000000000000000000000000000000000  '
+        'Nyl12_PA6_progress_20261129.pptx\\n" > "$destination/DOWNLOAD.sha256"; '
+        ': > "$destination/Nyl12_PA6_progress_20261129.pptx";; '
         "esac\n"
     )
     for name, body in {
@@ -472,7 +480,7 @@ def test_rsync_executable_uses_current_user_and_violet_by_default(
             "#!/bin/sh\n"
             "# Optional immutable publications are absent in this fixture.\n"
             'case "$*" in *latest_verified*|'
-            "*current_eligible_progress_20261127/current*) exit 1;; esac\n"
+            "*analysis/main100_continuation_20261127/current_ext100/current*) exit 1;; esac\n"
             "exit 0\n"
         ),
         "shasum": "#!/bin/sh\nexit 0\n",

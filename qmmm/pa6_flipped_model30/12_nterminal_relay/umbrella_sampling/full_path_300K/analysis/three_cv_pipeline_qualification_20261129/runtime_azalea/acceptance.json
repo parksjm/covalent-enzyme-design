@@ -1,0 +1,172 @@
+{
+  "qualified": true,
+  "host": "azalea",
+  "engine": "/data/jpc/code/ambertools26/venv/bin/sander",
+  "engine_sha256": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+  "engine_differs_from_violet": true,
+  "parameter_files": 16,
+  "all_parameter_hashes_match_violet": true,
+  "actual_runtime_sha256": {
+    "/data/jpc/code/ambertools26/venv/bin/sander": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-C.skf": "dfda7b773cb7891e2275ff284c87daac11167a105ba90bafd783b289715cda0f",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-H.skf": "8d5c6aabecfc72271e7a3f56a238cb8cc77fb552685c79b9381412d32e5609f1",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-O.skf": "f95f3af65b0f9b7daff8073df90326e795e746e72c91ee7c88792f8b1b684ccc",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-N.skf": "3455aea77ce55e836db4165397871726080d52e813a268432f999f4de4ee07cd",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-C.skf": "950f61115cf701988b752960b9a56929b090ca66fe4bbdcea46b3272d20027e0",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-H.skf": "acdc130b5ac73a9d51c5091b61e448f1de0723648dfb66d4b5cf1ab71bea0b66",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-O.skf": "b77a51b690caccfa00bbbb2c3d83073d04dab59a7853ac96586d13138ebd4891",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-N.skf": "4782c582e5a39d5f8ef56c3b5bd7b47aee78b43ec421608db8d2cbf930b1d15c",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-C.skf": "cbfbf6f0058ca42c9fd8b2ba6db0a3a0e694260abe3f3ea032608d3714212ba0",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-H.skf": "911b8644b0a0d6bbd193064ffb962a658c2dc77e911a563194476e5dddf96f45",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-O.skf": "3b377938f48ebf8b5a1b79da5befcfe42074ec5b4908cc2e6eb1193f9d748a91",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-N.skf": "785a2dcab1575282eb6d5d85eaa65a4157c55edf2e7cd6771340dae4176e72dc",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-C.skf": "f0b04e6bcee02be99d4f1b2068488f5e62157d8cd41c8424813b6ce21a6f1257",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-H.skf": "c25aa3eaf8d05f4ee3b97d750b4c37c74b00d44f427750162bee58031f104e03",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-O.skf": "31ab322d2dc25ae28f1e567d1e25c7485c2d38732327c754db33208022b05bec",
+    "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-N.skf": "f96f6a07430f4d472cc21e0614cda8478c82a25d3d7734331cd65149f0d58906"
+  },
+  "native_cases": [
+    {
+      "label": "original_biased",
+      "passed": true,
+      "energy_error_kcal_mol": {
+        "Etot": 0.0,
+        "EPtot": 0.0,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": 0.0
+      },
+      "maximum_force_error_kcal_mol_A": 0.0,
+      "all_forces_bitwise_equal": true,
+      "force_shape": [
+        1,
+        104922,
+        3
+      ],
+      "input_sha256": {
+        "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+        "run.mdin": "e8b9b7a0b87bc8ee9fcedce713da33fc27ee80469391ced79bdf690978bc8de5",
+        "umbrella.RST": "31a5da49a13387a3fa09ad62cb0e7cacf390c36d49c3d0d4bec141cfd4bc875e"
+      },
+      "native_energies_kcal_mol": {
+        "Etot": -1630697.7494,
+        "EPtot": -1634370.2734,
+        "RESTRAINT": 39.2203,
+        "DFTBESCF": -10952.509
+      },
+      "mdout_sha256": "bc9979eb996f7f0a67e51ffd10bce8493edac030beb36a48832f85845a78bea0",
+      "forces_sha256": "2f69e9e4a4103222517d42f9be101f2b1fa9b03b3b441bc7e8fd7d9d79e6951a"
+    },
+    {
+      "label": "original_zero",
+      "passed": true,
+      "energy_error_kcal_mol": {
+        "Etot": 0.0,
+        "EPtot": 0.0,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": 0.0
+      },
+      "maximum_force_error_kcal_mol_A": 0.0,
+      "all_forces_bitwise_equal": true,
+      "force_shape": [
+        1,
+        104922,
+        3
+      ],
+      "input_sha256": {
+        "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+        "run.mdin": "e8b9b7a0b87bc8ee9fcedce713da33fc27ee80469391ced79bdf690978bc8de5",
+        "umbrella.RST": "6d823f6047acb8be5c228584b06902a25c7c5c099cc7fd2da6761b6621548714"
+      },
+      "native_energies_kcal_mol": {
+        "Etot": -1630736.9697,
+        "EPtot": -1634409.4937,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": -10952.509
+      },
+      "mdout_sha256": "e4f48c29e63c29a8982953ba236502457a5b480c3686ec4f160a2e93e70eedab",
+      "forces_sha256": "015ee203b3fb75d8a76d796bce265d5303899113f59646ad3e95a5933a540a55"
+    },
+    {
+      "label": "late_biased",
+      "passed": true,
+      "energy_error_kcal_mol": {
+        "Etot": 0.0,
+        "EPtot": 0.0,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": 0.0
+      },
+      "maximum_force_error_kcal_mol_A": 0.0,
+      "all_forces_bitwise_equal": true,
+      "force_shape": [
+        1,
+        104922,
+        3
+      ],
+      "input_sha256": {
+        "input.ncrst": "aca7633d7a29ecf0076e15c24062b015a6138bdc658d675ce0c1be684229ebd5",
+        "run.mdin": "dec539c80e23fe3ec6e5b12f7c3f5870f15f5a7c2beb54e4e5241519ae8712a2",
+        "umbrella.RST": "31a5da49a13387a3fa09ad62cb0e7cacf390c36d49c3d0d4bec141cfd4bc875e"
+      },
+      "native_energies_kcal_mol": {
+        "Etot": -1630560.6798,
+        "EPtot": -1634310.3225,
+        "RESTRAINT": 58.1482,
+        "DFTBESCF": -11007.0076
+      },
+      "mdout_sha256": "665eb9b8187b3f95fa3f1be54e1e3653f9ef46a3e72ac646d4ea3e9c33667c25",
+      "forces_sha256": "9a8aa9fc222f4e3d9a83761aed218c6c2b19ebd3ebb2a444e128e9817ba25a74"
+    },
+    {
+      "label": "late_zero",
+      "passed": true,
+      "energy_error_kcal_mol": {
+        "Etot": 0.0,
+        "EPtot": 0.0,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": 0.0
+      },
+      "maximum_force_error_kcal_mol_A": 0.0,
+      "all_forces_bitwise_equal": true,
+      "force_shape": [
+        1,
+        104922,
+        3
+      ],
+      "input_sha256": {
+        "input.ncrst": "aca7633d7a29ecf0076e15c24062b015a6138bdc658d675ce0c1be684229ebd5",
+        "run.mdin": "dec539c80e23fe3ec6e5b12f7c3f5870f15f5a7c2beb54e4e5241519ae8712a2",
+        "umbrella.RST": "6d823f6047acb8be5c228584b06902a25c7c5c099cc7fd2da6761b6621548714"
+      },
+      "native_energies_kcal_mol": {
+        "Etot": -1630618.828,
+        "EPtot": -1634368.4707,
+        "RESTRAINT": 0.0,
+        "DFTBESCF": -11007.0076
+      },
+      "mdout_sha256": "a8353d2b03a7dc3a3e5cbac266c72e530532d3fc27e09a7eb680af1259b99e23",
+      "forces_sha256": "7790bcd34018a861a1abd407bbab7b7d51b2f023b2b25688966bba8c4d16f62a"
+    }
+  ],
+  "native_three_cv_restraint_parity": [
+    {
+      "label": "original",
+      "error_kcal_mol": 2.8908120306425644e-05
+    },
+    {
+      "label": "late",
+      "error_kcal_mol": 1.388365512866585e-05
+    }
+  ],
+  "maximum_full_force_error_kcal_mol_A": 0.0,
+  "process_complete": true,
+  "production_md_launched": false,
+  "qualification_scope": "Fourexactnativezero-stepcases;physicalHamiltonian/fullforceand3CVrestraintparity",
+  "environment": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "process_sha256": "be91def1dbbef37701c8301a1ad51e63b78ac47bd4c31fe75dfe56626e07b1c2"
+}

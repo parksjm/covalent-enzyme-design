@@ -1,0 +1,55 @@
+{
+  "preparation_passed": true,
+  "native_md_launched": false,
+  "sampling_converged": false,
+  "history_count": 28,
+  "coordinate_order": [
+    "q_acyl",
+    "q_act",
+    "q_del"
+  ],
+  "coefficients_no_half_kcal_mol_A2": [
+    25,
+    50,
+    25
+  ],
+  "production_ps": 420.0,
+  "excluded_equilibration_ps": 140.0,
+  "excluded_approach_ramp_ps": 42.0,
+  "production_discard_once_ps": 5.0,
+  "maximum_initial_bias_kcal_mol": 55.04049330064909,
+  "restart_native_csv_tolerance_A": 0.0001,
+  "all_selected_restart_native_csv_parity_passed": true,
+  "all_selected_restart_owner_checks_passed": true,
+  "tests": {
+    "passed": 11,
+    "command": "PYTHONPATH=src:tests uv run pytest -q tests/test_relay_joint.py --cov=nyl12_covalent.relay_joint_prepare --cov=nyl12_covalent.relay_joint_runtime --cov=nyl12_covalent.relay_joint_portability --cov-report=term-missing",
+    "coverage_percent": {
+      "preparation": 93,
+      "runtime": 94,
+      "portability": 98,
+      "combined": 94
+    },
+    "ruff_passed": true
+  },
+  "deployment": {
+    "status": "root_owns_runtime_host_parity_full_source_freeze_schedule_and_launch",
+    "queue_concurrency_is_deployment_metadata": true,
+    "original_queue_workers": 16,
+    "no_hardcoded_runtime_worker_constraint": true,
+    "remote_project_root": "/data/jpc/projects/covalent-enzyme-design",
+    "runtime_root": "/data/jpc/code/ambertools26/venv"
+  },
+  "sha256": {
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/relay_joint_prepare.py": "0d2938c5517f4f1f182ae60411b0501085a63cb61552069daaeaa330522f69d5",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/relay_joint_runtime.py": "0558d82c6e73d5ab1f858b39a5f3dd92cf176b94e20efbc95e1a843a338c1889",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/relay_joint_portability.py": "ec9332a77a56ba43474c92438283e51295962c72d8e9312026d18909f94b6e02",
+    "/data/jpc/covalent-enzyme-design/scripts/run_relay_joint.py": "9bb01310a6e36a3fb97c02a0cd8732f66c034b5e372de975ba6ef3ee1d07a74c",
+    "/data/jpc/covalent-enzyme-design/tests/test_relay_joint.py": "c4b891b7fef2902940643efeef6ba08f9beb2200dff99dfe1a48db16640ad4cf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/build_plan.py": "4fc25cc9ea396cfb8fa6618cc02337c627397ff198cfaf24dbe9c836a7a37b9e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/plan.json": "fb5c79457f97b520ee5288e50a5849587d16cac8645469318ca5996782851d6e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/queue.json": "3a2bae74400d39f80e16450680c3654111b9f7bf9ac58d7da4ade67da0698db9",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/seed_inventory.json": "54cc81cae8a858e9813b41de3ccfb722a55f3605dcce4864c3f31902fd581aa7",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/prepared.json": "49df2ce412ebeaabe373bba8d88b49a562fe572e9e1b7f9a4a770217e6612e65"
+  }
+}

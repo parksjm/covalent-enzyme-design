@@ -1,0 +1,29 @@
+{
+  "command": [
+    "/data/jpc/projects/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/benchmark_native.py"
+  ],
+  "cwd": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime",
+  "ended_utc": "2026-11-29T20:55:08.308601Z",
+  "env_overrides": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/projects/covalent-enzyme-design/src"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/benchmark_native.py": "50aee2d6ed54472e15b189ad3416b35ad556409f24610f849002dbcee913374e",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_acceptance.json": "4c4dcece5309c3846b6785429b505ffa4f339e9d1bef0b5154d36b58b5d289f4",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_inputs/original/input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_inputs/original/run.mdin": "7b4da76b3b0ba19524414f567ca63405910ef02b7526c35e2f744e8410b0296c",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/canary_inputs/original/umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+    "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/native_inputs/topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+    "/data/jpc/projects/covalent-enzyme-design/src/nyl12_covalent/dftb_scc_validation.py": "06cbe3afc480b9d9e2e481aa0c1e5c554e13438e18d58e773c794e4259fe908f"
+  },
+  "log": "/data/jpc/projects/covalent-enzyme-design/qualification/runtime/benchmark_job/job.log",
+  "session_name": "verbena_16vs28_benchmark_20261129",
+  "started_utc": "2026-11-29T20:53:58.009808Z"
+}

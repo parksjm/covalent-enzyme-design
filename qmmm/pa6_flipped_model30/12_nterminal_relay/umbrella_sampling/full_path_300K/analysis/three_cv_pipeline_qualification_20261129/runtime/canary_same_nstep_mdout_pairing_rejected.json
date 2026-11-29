@@ -1,0 +1,272 @@
+{
+  "passed": false,
+  "canaries": [
+    {
+      "label": "original",
+      "passed": false,
+      "frames": 10,
+      "native3CV_interior_frames": 9,
+      "max_native_coordinate_cv_error_A": 0.000496955965199275,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 10,
+          "printed_kcal_mol": 0.1411,
+          "analytic_kcal_mol": 0.08489490762296294,
+          "absolute_error_kcal_mol": 0.056205092377037066,
+          "tolerance_kcal_mol": 0.0002512498885648528,
+          "passed": false
+        },
+        {
+          "step": 20,
+          "printed_kcal_mol": 0.1354,
+          "analytic_kcal_mol": 0.15994602529234025,
+          "absolute_error_kcal_mol": 0.024546025292340262,
+          "tolerance_kcal_mol": 0.0002835383137877011,
+          "passed": false
+        },
+        {
+          "step": 30,
+          "printed_kcal_mol": 0.5792,
+          "analytic_kcal_mol": 0.6802891685041719,
+          "absolute_error_kcal_mol": 0.10108916850417182,
+          "tolerance_kcal_mol": 0.0004719048520470932,
+          "passed": false
+        },
+        {
+          "step": 40,
+          "printed_kcal_mol": 0.779,
+          "analytic_kcal_mol": 0.7661325336154935,
+          "absolute_error_kcal_mol": 0.012867466384506532,
+          "tolerance_kcal_mol": 0.0004166166501376022,
+          "passed": false
+        },
+        {
+          "step": 50,
+          "printed_kcal_mol": 0.7748,
+          "analytic_kcal_mol": 0.7846606066916488,
+          "absolute_error_kcal_mol": 0.009860606691648788,
+          "tolerance_kcal_mol": 0.0005530787022192164,
+          "passed": false
+        },
+        {
+          "step": 60,
+          "printed_kcal_mol": 0.2806,
+          "analytic_kcal_mol": 0.2650437606951958,
+          "absolute_error_kcal_mol": 0.01555623930480421,
+          "tolerance_kcal_mol": 0.0003593167040450312,
+          "passed": false
+        },
+        {
+          "step": 70,
+          "printed_kcal_mol": 0.5318,
+          "analytic_kcal_mol": 0.42154862716878394,
+          "absolute_error_kcal_mol": 0.11025137283121611,
+          "tolerance_kcal_mol": 0.0004224027607661733,
+          "passed": false
+        },
+        {
+          "step": 80,
+          "printed_kcal_mol": 0.1446,
+          "analytic_kcal_mol": 0.15487645790804916,
+          "absolute_error_kcal_mol": 0.010276457908049152,
+          "tolerance_kcal_mol": 0.00030628361998598217,
+          "passed": false
+        },
+        {
+          "step": 90,
+          "printed_kcal_mol": 0.1971,
+          "analytic_kcal_mol": 0.1715314062733477,
+          "absolute_error_kcal_mol": 0.025568593726652294,
+          "tolerance_kcal_mol": 0.0003272827185670157,
+          "passed": false
+        },
+        {
+          "step": 100,
+          "printed_kcal_mol": 0.113,
+          "analytic_kcal_mol": 0.08518431711973125,
+          "absolute_error_kcal_mol": 0.027815682880268755,
+          "tolerance_kcal_mol": 0.0002569533148224481,
+          "passed": false
+        }
+      ],
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 100,
+        "elapsed_seconds": 76.0104763507843,
+        "inputs_sha256": {
+          "input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+          "run.mdin": "7b4da76b3b0ba19524414f567ca63405910ef02b7526c35e2f744e8410b0296c",
+          "umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    },
+    {
+      "label": "late",
+      "passed": false,
+      "frames": 10,
+      "native3CV_interior_frames": 9,
+      "max_native_coordinate_cv_error_A": 0.0004518973649879632,
+      "native_coordinate_cv_tolerance_A": 0.0005264289979182263,
+      "serialization_tolerance_A": 2.6428997918226276e-05,
+      "energies": [
+        {
+          "step": 10,
+          "printed_kcal_mol": 0.1715,
+          "analytic_kcal_mol": 0.1664312350311649,
+          "absolute_error_kcal_mol": 0.005068764968835127,
+          "tolerance_kcal_mol": 0.0002488431739557026,
+          "passed": false
+        },
+        {
+          "step": 20,
+          "printed_kcal_mol": 0.9157,
+          "analytic_kcal_mol": 1.0978402727576069,
+          "absolute_error_kcal_mol": 0.1821402727576069,
+          "tolerance_kcal_mol": 0.0006177406892606806,
+          "passed": false
+        },
+        {
+          "step": 30,
+          "printed_kcal_mol": 1.0492,
+          "analytic_kcal_mol": 1.0923496189639514,
+          "absolute_error_kcal_mol": 0.04314961896395153,
+          "tolerance_kcal_mol": 0.0005569316505413401,
+          "passed": false
+        },
+        {
+          "step": 40,
+          "printed_kcal_mol": 1.2944,
+          "analytic_kcal_mol": 1.2513219904601571,
+          "absolute_error_kcal_mol": 0.043078009539842865,
+          "tolerance_kcal_mol": 0.0006364325101206843,
+          "passed": false
+        },
+        {
+          "step": 50,
+          "printed_kcal_mol": 1.473,
+          "analytic_kcal_mol": 1.4646640510393354,
+          "absolute_error_kcal_mol": 0.008335948960664696,
+          "tolerance_kcal_mol": 0.0005748745485132996,
+          "passed": false
+        },
+        {
+          "step": 60,
+          "printed_kcal_mol": 1.8823,
+          "analytic_kcal_mol": 1.9419944121495278,
+          "absolute_error_kcal_mol": 0.059694412149527754,
+          "tolerance_kcal_mol": 0.0006049410895664951,
+          "passed": false
+        },
+        {
+          "step": 70,
+          "printed_kcal_mol": 1.8683,
+          "analytic_kcal_mol": 1.8877930617747263,
+          "absolute_error_kcal_mol": 0.019493061774726206,
+          "tolerance_kcal_mol": 0.0006698255491841327,
+          "passed": false
+        },
+        {
+          "step": 80,
+          "printed_kcal_mol": 1.6317,
+          "analytic_kcal_mol": 1.6475638902834793,
+          "absolute_error_kcal_mol": 0.015863890283479343,
+          "tolerance_kcal_mol": 0.0006116538149621176,
+          "passed": false
+        },
+        {
+          "step": 90,
+          "printed_kcal_mol": 1.7203,
+          "analytic_kcal_mol": 1.7147504778374825,
+          "absolute_error_kcal_mol": 0.005549522162517473,
+          "tolerance_kcal_mol": 0.0005731554568352275,
+          "passed": false
+        },
+        {
+          "step": 100,
+          "printed_kcal_mol": 2.1695,
+          "analytic_kcal_mol": 2.1539441113003397,
+          "absolute_error_kcal_mol": 0.015555888699660514,
+          "tolerance_kcal_mol": 0.0006188151837701397,
+          "passed": false
+        }
+      ],
+      "scc": {
+        "passed": true,
+        "history_observed": true,
+        "verified_scc_history": true,
+        "recovered_trials": [],
+        "recovered_trial_count": 0,
+        "unresolved_trials": [],
+        "fatal_markers": [],
+        "temperature_changes": []
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "coordinates.nc",
+          "-frc",
+          "forces.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "exit_status": 0,
+        "integration_steps": 100,
+        "elapsed_seconds": 74.64427495002747,
+        "inputs_sha256": {
+          "input.ncrst": "aca7633d7a29ecf0076e15c24062b015a6138bdc658d675ce0c1be684229ebd5",
+          "run.mdin": "62c22234addcfd6b3ed3b3999ba2525297d295a4cd66740a6066c1d1bdf66ac2",
+          "umbrella.RST": "d186eed4207baa2973e2b2e3cfd17cf9d4ddc22f8c46dd1f4186d1cce614f8fd",
+          "topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+        }
+      }
+    }
+  ],
+  "PMF_inclusion": false,
+  "sampling_converged": false,
+  "production_launched": false
+}

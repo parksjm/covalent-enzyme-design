@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "analysis_pipeline_qualified": true,
+  "process_complete": true,
+  "mixed_native_bias_matrix_pass": true,
+  "native_matrix_shape": [
+    123,
+    139202
+  ],
+  "old_histories_preserved": 122,
+  "old_frames_preserved": 139200,
+  "old_bias_bitwise_equal": true,
+  "old_native_self_energy_histories": 122,
+  "old_native_evaluated_frames": 12078,
+  "three_cv_native_energy_error_kcal_mol": [
+    2.8908120306425644e-05,
+    1.388365512866585e-05
+  ],
+  "loader_native_csv_roundtrip_pass": true,
+  "registry_two_three_cv_pass": true,
+  "fixed_production_discard_once_ps": 5,
+  "independent_history_bootstrap_pass": true,
+  "synthetic_mixed_mbar_bootstrap_refits": 200,
+  "focused_tests_passed": 47,
+  "prospective_sidecar_tests_passed": 7,
+  "core_coverage_percent": 88.82978723404256,
+  "ruff_pass": true,
+  "production_three_cv_frames": 0,
+  "sampling_converged": false,
+  "production_launch_authorized_by_this_receipt": false,
+  "remaining_runtime_gate": "Lead must confirm intended-host native3CVMDcanaries and frozen deployed source identity; analysis evidence alone does not authorize launch.",
+  "future_entrypoint": "sampling/sidecar/checkpoint.py::run_registry_checkpoint",
+  "existing_frozen_sidecar_modified": false,
+  "primary_pmf_replaced": false,
+  "evidence_sha256": {
+    "native_matrix_acceptance.json": "c3ce3230d930a06adf65a6f1090c378f1e9d1176e891a0639f5169544e9b6184",
+    "coverage.json": "e60c15c26a0e57cd2e83860e10f0d08c8d116ba68df0884ad5de1dc46d9aafc4",
+    "test_evidence.json": "f91b7c7171005b0a13ee013381089ee6228fbddc99da6b069acca48cdb86dcd9",
+    "qualified_source_sha256.json": "7a1e12bf889f712a5db1b5dcfef5deb003b91a67ef8e5a482bf27a6543e897d6",
+    "native_job/status.json": "14be2c5e6976a5afea1399c5b39c273ada973cd549bac74bf89f730e0d1004e0"
+  }
+}

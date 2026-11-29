@@ -1,0 +1,72 @@
+{
+  "acceptance": {
+    "accepted": true,
+    "checkpoint_sha256": "9117293aeb79e7868d789421144e46d8e8a2019c0633f6c1af5d08d13fbf8bc2",
+    "completed_steps": 100,
+    "electronic_history": {
+      "fatal_markers": [],
+      "history_observed": true,
+      "passed": true,
+      "recovered_trial_count": 0,
+      "recovered_trials": [],
+      "temperature_changes": [],
+      "unresolved_trials": [],
+      "verified_scc_history": true
+    },
+    "every_integration_step_SCC_converged": true,
+    "final_temperature_K": 292.86,
+    "finite_energy_temperature": true,
+    "frozen_outer_max_displacement_A": 0.0,
+    "temperature_gate_K": [
+      225.0,
+      375.0
+    ]
+  },
+  "analysis_request_sha256": "81ae76b799337c55b7e4e45546a13295449656741e8d4953d6deb42d549daf49",
+  "coordinate_serialization_tolerance_A": 2.6428997918226276e-05,
+  "input_identity": {
+    "environment": {
+      "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+      "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "seed_source": "Unchanged accepted original native canary; no new MD",
+    "sha256": {
+      "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/real_block_diagnostics_qualification_verbena/canary_original/01_native_canary_excluded/input.ncrst": "c54aa7ec0bce95ee03552a680a7d3763385becc978cd31a11685f78c1d1664b7",
+      "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/real_block_diagnostics_qualification_verbena/canary_original/01_native_canary_excluded/run.mdin": "7b4da76b3b0ba19524414f567ca63405910ef02b7526c35e2f744e8410b0296c",
+      "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/real_block_diagnostics_qualification_verbena/canary_original/01_native_canary_excluded/umbrella.RST": "e1898dbb0542f2d8707dc3069011322e87e63505d6c0921dc037eedc93ff3f81",
+      "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/real_block_diagnostics_qualification_verbena/prepared.json": "ecf75c8fa7e268a5297f247ca5a3627c973080bfd79c808f321f3a44fc8d4f1d",
+      "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/real_block_diagnostics_qualification_verbena/topology.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+    }
+  },
+  "native_artifacts_sha256": {
+    "canary_original/01_native_canary_excluded/observables/observables.csv": "b1d7d853cf619e89792c14e739d57452b2eea832764ac98b78027ba55b9abb6e",
+    "canary_original/01_native_canary_excluded/observables/observables.json": "9ec12cc45fdf6a44511f36f1d2696a6b0342c55660947a92212a1013144f3ee1",
+    "canary_original/01_native_canary_excluded/restart.ncrst": "9117293aeb79e7868d789421144e46d8e8a2019c0633f6c1af5d08d13fbf8bc2",
+    "canary_original/01_native_canary_excluded/run.mdout": "be3dbd8008b23e30c13d0849a552d2161cf9966cdb1df95ca089a85163ae6447",
+    "canary_original/01_native_canary_excluded/trajectory.nc": "a56829ce85894dc50099d80de6d8a54e18453e7610c2eab0ec09e099459f2f69",
+    "canary_original/01_native_canary_excluded/umbrella_coordinate.dat": "2ea2b223a0ddaec76aeace417e3922103f85e8c11730899217403b3500351d99"
+  },
+  "native_bias_evaluated_frames": 9,
+  "native_bias_feature_names": [
+    "q_acyl",
+    "q_act",
+    "q_del"
+  ],
+  "native_bias_source": "amber_dumpave_independent_CVs",
+  "native_bias_unevaluated_terminal_frames": 1,
+  "native_cv_quantization_A": 0.0005,
+  "native_cv_total_tolerance_A": 0.0005264289979182263,
+  "physical_hamiltonian_sha256": "927a6e26d45b5db018db2dbb2b9bf5ce12b4f25e4b7e91b10a4d615903f9f5f0",
+  "prepared_sha256": "ecf75c8fa7e268a5297f247ca5a3627c973080bfd79c808f321f3a44fc8d4f1d",
+  "prepared_sha256_sidecar": "ecf75c8fa7e268a5297f247ca5a3627c973080bfd79c808f321f3a44fc8d4f1d",
+  "schema_version": 1,
+  "source_evidence_sha256": {
+    "source_evidence/canary_batch_process.json": "089849d0ea44a80d88be762f4ead79e6660e2d2d69fc0014c0c223c9720aa4f4",
+    "source_evidence/native_process_original.json": "54a611908156e79be0be5820527bc6a9d83992a7df2a605aad760ffa37996b24"
+  },
+  "source_snapshot_sha256": {},
+  "window": "canary_original"
+}

@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "coordinate_serialization_tolerance_A": 2.6428997918226276e-05,
+  "coordinates_finite": true,
+  "csv_file": "raw_features.csv",
+  "csv_sha256": "50772c493273e91740c799a51acbcd3f6d194523f35dda8251183f4640b4b825",
+  "electronic_history": {
+    "fatal_markers": [],
+    "history_observed": true,
+    "passed": true,
+    "recovered_trial_count": 0,
+    "recovered_trials": [],
+    "temperature_changes": [],
+    "unresolved_trials": [],
+    "verified_scc_history": true
+  },
+  "energies_finite": true,
+  "exit_status": 0,
+  "final_temperature_K": 292.86,
+  "frames": 10,
+  "frames_censored": 0,
+  "native_artifacts_sha256": {
+    "canary_original/01_native_canary_excluded/observables/observables.csv": "b1d7d853cf619e89792c14e739d57452b2eea832764ac98b78027ba55b9abb6e",
+    "canary_original/01_native_canary_excluded/observables/observables.json": "9ec12cc45fdf6a44511f36f1d2696a6b0342c55660947a92212a1013144f3ee1",
+    "canary_original/01_native_canary_excluded/restart.ncrst": "9117293aeb79e7868d789421144e46d8e8a2019c0633f6c1af5d08d13fbf8bc2",
+    "canary_original/01_native_canary_excluded/run.mdout": "be3dbd8008b23e30c13d0849a552d2161cf9966cdb1df95ca089a85163ae6447",
+    "canary_original/01_native_canary_excluded/trajectory.nc": "a56829ce85894dc50099d80de6d8a54e18453e7610c2eab0ec09e099459f2f69",
+    "canary_original/01_native_canary_excluded/umbrella_coordinate.dat": "2ea2b223a0ddaec76aeace417e3922103f85e8c11730899217403b3500351d99"
+  },
+  "native_bias_evaluated_frames": 9,
+  "native_bias_source": "amber_dumpave_independent_CVs",
+  "native_bias_unevaluated_terminal_frames": 1,
+  "native_cv_quantization_A": 0.0005,
+  "native_cv_total_tolerance_A": 0.0005264289979182263,
+  "physical_hamiltonian_sha256": "927a6e26d45b5db018db2dbb2b9bf5ce12b4f25e4b7e91b10a4d615903f9f5f0",
+  "process_file": "process.json",
+  "process_sha256": "156608d53b2a8320eb75969fc2b653ef798c606e8f0a9f2172bb179df55c25b0",
+  "sampled_duration_ps": 0.05,
+  "source_sha256": {
+    "sourceproof.json": "c89dcd38bcbe12f599d9d57ba1fab0325d38a61a4bba2fddc96cd9238bec048d",
+    "umbrella_coordinate.dat": "2ea2b223a0ddaec76aeace417e3922103f85e8c11730899217403b3500351d99"
+  },
+  "temperature_K": 300.0,
+  "window": "canary_original"
+}

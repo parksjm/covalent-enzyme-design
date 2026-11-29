@@ -17,7 +17,15 @@ def test_global_checkpoint_count_and_ci_gate(
     frozen = tmp_path / "frozen"
     frozen.mkdir()
     bias = dict(feature_names=["q_acyl", "q_act"])
-    states = [dict(state_id=f"old/{i}", bias=bias) for i in range(122)]
+    states = [
+        dict(
+            state_id=f"old/{i}",
+            bias=bias,
+            retained_frames=200,
+            production_horizon_ps=15,
+        )
+        for i in range(122)
+    ]
     (frozen / "sources.json").write_text(json.dumps(dict(config={}, states=states)))
     np.savez(frozen / "weights.npz", q=np.zeros((24400, 3)), counts=np.full(122, 200))
     n = (horizon - 5) * 20
@@ -62,3 +70,42 @@ def test_global_checkpoint_count_and_ci_gate(
     new["counts"][0] = 0
     with pytest.raises(ValueError, match="closure"):
         cp.run_checkpoint([None] * 24, frozen, tmp_path / "bad", horizon)
+
+
+def test_registry_checkpoint_binds_exact_baseline(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Future controllers bind exact baselines without changing frozen old controllers."""
+    frozen = tmp_path / "baseline"
+    frozen.mkdir()
+    (frozen / "sources.json").write_text(json.dumps(dict(config={"method": "fixed"})))
+    (frozen / "weights.npz").write_text("synthetic identity proof")
+    registry = dict(
+        baseline_sha256={
+            name: cp.digest(frozen / name) for name in ["sources.json", "weights.npz"]
+        },
+        expected_workers=28,
+        cohorts=[],
+    )
+    path = tmp_path / "registry.json"
+    path.write_text(json.dumps(registry))
+    monkeypatch.setattr(cp, "plans", lambda reg, ref: ["explicit28registry"])
+    calls = []
+
+    def run(workers: list, base: Path, output: Path, horizon: int) -> None:
+        calls.append((workers, base, horizon))
+        output.mkdir()
+
+    monkeypatch.setattr(cp, "run_checkpoint", run)
+    output = tmp_path / "result"
+    cp.run_registry_checkpoint(path, frozen, output, 15)
+    proof = json.loads((output / "registry_identity.json").read_text())
+    assert proof["expected_workers"] == 28
+    assert calls == [(["explicit28registry"], frozen, 15)]
+    (frozen / "weights.npz").write_text("changed")
+    with pytest.raises(ValueError, match="identity changed"):
+        cp.run_registry_checkpoint(path, frozen, tmp_path / "bad", 15)
+    registry["baseline_sha256"].pop("weights.npz")
+    path.write_text(json.dumps(registry))
+    with pytest.raises(ValueError, match="must bind"):
+        cp.run_registry_checkpoint(path, frozen, tmp_path / "bad", 15)

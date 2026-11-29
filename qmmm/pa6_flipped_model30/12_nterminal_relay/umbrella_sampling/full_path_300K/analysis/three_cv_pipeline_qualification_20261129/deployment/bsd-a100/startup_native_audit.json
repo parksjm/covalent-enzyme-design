@@ -1,0 +1,136 @@
+{
+  "host": "bsd-a100",
+  "registered": 8,
+  "native_processes": [
+    {
+      "pid": 3665946,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/activation_09_Nalpha/01_equilibration_1ps_excluded",
+      "affinity": [
+        2
+      ]
+    },
+    {
+      "pid": 3665947,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/activation_02_OG1/01_equilibration_1ps_excluded",
+      "affinity": [
+        3
+      ]
+    },
+    {
+      "pid": 3665986,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/bridge_10_Nalpha/01_equilibration_1ps_excluded",
+      "affinity": [
+        8
+      ]
+    },
+    {
+      "pid": 3665991,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/bridge_01_OG1/01_approach_ramp_excluded",
+      "affinity": [
+        9
+      ]
+    },
+    {
+      "pid": 3665993,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/bridge_09_Nalpha/01_equilibration_1ps_excluded",
+      "affinity": [
+        4
+      ]
+    },
+    {
+      "pid": 3665997,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/bridge_02_OG1/01_approach_ramp_excluded",
+      "affinity": [
+        5
+      ]
+    },
+    {
+      "pid": 3665999,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/activation_10_Nalpha/01_equilibration_1ps_excluded",
+      "affinity": [
+        6
+      ]
+    },
+    {
+      "pid": 3666003,
+      "cwd": "/home/jpc/projects/covalent-enzyme-design-joint-20261129/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/preparation/joint_controls/activation_01_OG1/01_equilibration_1ps_excluded",
+      "affinity": [
+        7
+      ]
+    }
+  ],
+  "histories": [
+    {
+      "label": "activation_09_Nalpha",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "activation_02_OG1",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "bridge_09_Nalpha",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "bridge_02_OG1",
+      "state": {
+        "status": "running",
+        "stage": "01_approach_ramp_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "activation_10_Nalpha",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "activation_01_OG1",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "bridge_10_Nalpha",
+      "state": {
+        "status": "running",
+        "stage": "01_equilibration_1ps_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    },
+    {
+      "label": "bridge_01_OG1",
+      "state": {
+        "status": "running",
+        "stage": "01_approach_ramp_excluded"
+      },
+      "latest_reported_step": 0,
+      "error_markers": []
+    }
+  ]
+}

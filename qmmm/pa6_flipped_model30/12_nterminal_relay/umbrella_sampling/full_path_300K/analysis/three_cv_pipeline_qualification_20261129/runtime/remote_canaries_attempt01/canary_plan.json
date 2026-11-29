@@ -1,0 +1,48 @@
+[
+  {
+    "label": "original",
+    "centers_A": [
+      -0.46495865395693015,
+      0.8844854231433417,
+      -1.2043721701442003
+    ],
+    "force_constants": [
+      25,
+      50,
+      25
+    ],
+    "integration_steps": 100,
+    "dt_ps": 0.0005,
+    "output_stride": 10,
+    "PMF_inclusion": false,
+    "raw_seed_features": {
+      "q_acyl": -0.46495865395693015,
+      "q_act": 0.8844854231433417,
+      "q_del": -1.2043721701442003,
+      "q_h": -0.3198867470008586
+    }
+  },
+  {
+    "label": "late",
+    "centers_A": [
+      -0.899503235576623,
+      -1.0395150567013307,
+      -1.0782879794422668
+    ],
+    "force_constants": [
+      25,
+      50,
+      25
+    ],
+    "integration_steps": 100,
+    "dt_ps": 0.0005,
+    "output_stride": 10,
+    "PMF_inclusion": false,
+    "raw_seed_features": {
+      "q_acyl": -0.899503235576623,
+      "q_act": -1.0395150567013307,
+      "q_del": -1.0782879794422668,
+      "q_h": -2.1178030361435978
+    }
+  }
+]
