@@ -1,0 +1,82 @@
+{
+  "name": "maximum_bin_validation_03",
+  "accepted": true,
+  "protein_rows": 1312,
+  "missing_backbone_rows": 0,
+  "ligand_heavy_atoms": 33,
+  "fixed_rows": 404,
+  "mutable_rows": 908,
+  "ties": 227,
+  "exact_source_heavy_coordinates": true,
+  "matches_original01_03_sequence": true,
+  "ligand_order_matches_original_contract": true,
+  "cif_roundtrip": true,
+  "mutable_sidechains_masked": true,
+  "fixed_Thr_OG1_retained": true,
+  "feature_shapes": {
+    "mask_XY": [
+      1,
+      1312
+    ],
+    "Y": [
+      1,
+      1312,
+      25,
+      3
+    ],
+    "Y_t": [
+      1,
+      1312,
+      25
+    ],
+    "Y_m": [
+      1,
+      1312,
+      25
+    ],
+    "R_idx": [
+      1,
+      1312
+    ],
+    "R_idx_original": [
+      1,
+      1312
+    ],
+    "chain_labels": [
+      1,
+      1312
+    ],
+    "S": [
+      1,
+      1312
+    ],
+    "chain_mask": [
+      1,
+      1312
+    ],
+    "mask": [
+      1,
+      1312
+    ],
+    "X": [
+      1,
+      1312,
+      4,
+      3
+    ],
+    "xyz_37": [
+      1,
+      1312,
+      37,
+      3
+    ],
+    "xyz_37_m": [
+      1,
+      1312,
+      37
+    ]
+  },
+  "source_heavy_sha256": "99f2c83865827b2c5d27b3d362605373ffc3390384d936afff9e7ec6bac1fc31",
+  "pdb_sha256": "738cd5bf7466b3615ca3037d90d2eb23bef0aa39b131a6f3e101f21b3304c313",
+  "cif_sha256": "f380f290c8b0931735d9292b6844f171ae6564c4d9be417847e03191a3983051"
+}

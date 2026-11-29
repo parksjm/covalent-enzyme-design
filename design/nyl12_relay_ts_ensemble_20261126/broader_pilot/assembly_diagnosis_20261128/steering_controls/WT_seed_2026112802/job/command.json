@@ -1,0 +1,29 @@
+{
+  "command": [
+    "/data/jpc/enzyme-substrate-modeling/.pixi/envs/boltz/bin/python",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/steering_native.py",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802",
+    "--gpu",
+    "1"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "ended_utc": null,
+  "env_overrides": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "NYL12_PROJECT_ROOT": "/data/jpc/covalent-enzyme-design",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": null,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/control_plan.json": "7e6f649e68ee490999145ec8f997bc29814b76f107ed5c69955ca37be032612a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/prepared_manifest.json": "00456a79049f7b415ba2f96b6358175612e5a40c254e1408fa315fb9acadf786",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/steering_native.py": "a1034d045cb05be6879d47dfd401c10da1d689affdb2f9fa3d4f6faaa0828b4f"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/job/job.log",
+  "session_name": "nyl12_WT_potentials_gpu1_20261128",
+  "started_utc": null
+}

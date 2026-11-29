@@ -1,5 +1,38 @@
 # Methods — working draft
 
+## Superseding Boltz protocol audit and parent qualification — 28 November late evening 2026
+
+The established working mature eight-chain/four-copy Boltz protocol used both
+`--use_potentials` and `--no_kernels`; the recent native runner retained the
+latter but omitted the former. The corrected comparison restores this established
+physicality setting with WT seeds 2026112801/2026112802, preserving the paired
+MSAs, sequences, ligand graph, checkpoint, three recycles and 200 sampling steps.
+Boltz 2.2.1 and the checkpoint are common to the recent matched predictions.
+Actual protein asym/entity/symmetry IDs, residue/token indexing and symmetric/
+connected-chain tensors match a known working eight-chain/four-NMA unrestrained
+input. NMA chemistry and historical MSA construction differ and remain explicit.
+
+Current inputs intentionally contain four unguided L4 molecules. The original
+model30-family input instead contained one L4 with forced E1–C54 and A186–O49
+contacts; these contacts and the single-ligand assumption were not silently
+restored. The physicality flag couples lower bounds on repeated-chain centers
+of mass with interchain van der Waals overlap regularization and other stock
+potentials; it does not impose exact D2 coordinates. The approved positive-phi
+reference/sign convention remains unchanged. Native identity, raw clashes,
+eight-protein-chain contact connectivity, all 48 amide/site measurements,
+one-to-one four-site assignment and subsequent Amber checks are separate gates.
+See [input/native-tensor audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/README.md) and
+[phase2 source release](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/release_manifest.json).
+
+Four additional parent structures—three sampled projected-maximum-bin frames
+and one earlier shoulder—passed native LigandMPNN parsing/featurization,
+trained-feature controls, finite full native-sequence encoder/decoder forwards
+and matched ligand-context perturbation checks (4/4). No sequence was sampled
+and the existing 12-sequence production pool was unchanged. These coordinate/
+element-context qualifications do not validate TS energetics, a stationary
+point or a TI1 assignment for the shoulder. See [readiness](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/readiness.json)
+and [full-forward acceptance](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/full_forward_acceptance.json).
+
 ## Targeted whole-path support expansion — 28 November evening 2026
 
 Following a complete 60-bin support audit (s edges −0.25 to 1.25), two bounded

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sequence": "MKAKSENGVLKFDFPEIKMGDAVDPSGPTGITILYFPKGVQCSVVIQGGSVGTFFTQEKMQQGEYYLDGIAFTGGGILGLEALAGIISAYFASLKKNEVQFRNMPLITGAVLFDYIARNNMKYPTKEMGVEAFKNLSSGSFKQGRHGAGVSAVVGKLLGEGYQLSGVGAAYMEMGELKVLVVTVVNPVGLITDEKGEIVWGRPEGFTKENLNKVVLELLKQPKKPFWPEPKN",
+        "msa": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/msas/relay_prot101_07/alpha_paired.csv"
+      }
+    },
+    {
+      "protein": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "sequence": "TTLAVVVTNQKMNPRHLKQLARQVHHAMSQVIHPFATILDGDVLYTCTTREVTSDIYAEGADIESDLNAKFIYLGMVAGELAHEAIWNAVGWKYEP",
+        "msa": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/msas/relay_prot101_07/beta_paired.csv"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "I",
+          "J",
+          "K",
+          "L"
+        ],
+        "smiles": "[NH3+]CCCCCC(NCCCCCC(NCCCCCC(NCCCCCC([O-])=O)=O)=O)=O"
+      }
+    }
+  ]
+}

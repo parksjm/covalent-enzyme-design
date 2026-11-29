@@ -1,0 +1,31 @@
+{
+  "historical_fourcopy_yaml": "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml",
+  "historical_executed_command": "Command: /home/jpc/.pixi/bin/pixi run --manifest-path /data/jpc/enzyme-substrate-modeling/pixi.toml --as-is -e boltz python /data/jpc/enzyme-substrate-modeling/src/run_boltz_cli.py predict /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml --model boltz2 --output_format pdb --use_potentials --no_kernels --cache /data/jpc/code/boltz --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1 --seed 2026100800 --out_dir /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/model_0/output",
+  "historical_l4_model30_family_yaml": "/data/jpc/enzyme-substrate-modeling/output_nyl12_distributed_static_20261011/bundle/inputs/pa6_l4z_l2/pa6_l4z_l2_nyl12_wt.yaml",
+  "sha256": {
+    "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml": "cdf2014721b101437c2f154f95cbd470669baa37ea1c85c09dbe6eeb021583f2",
+    "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/logs/nma_fourcopy_unrestrained_nyl12_wt_model_0.log": "600aa204c334734153df138e9c15c22057daca618d9df2866e5d6054560d557b",
+    "/data/jpc/enzyme-substrate-modeling/output_nyl12_distributed_static_20261011/bundle/inputs/pa6_l4z_l2/pa6_l4z_l2_nyl12_wt.yaml": "60c6a59ecd5f0dfc0469b80a4119e79e2312ecc9e006d37fd4015a5004f3eb14"
+  },
+  "same_fourcopy_representation": [
+    "alphaA-D232aa",
+    "betaE-H96aa",
+    "ligandsI-L",
+    "templates absent",
+    "contacts absent"
+  ],
+  "historical_nma_vs_current_l4_differences": [
+    "NMA versus zwitterionic L4",
+    "historical cached full separate-chain MSAs versus current explicitly precursor-paired MSAs",
+    "output PDB versus mmCIF",
+    "seed"
+  ],
+  "confirmed_runtime_regression": "Current omitted --use_potentials used by historical executed command; --no_kernels already identical",
+  "model30_differences": [
+    "one L4 ligand I rather than four I-L",
+    "forced E1-I:C54 max3.0Angstrom",
+    "forced A186-I:O49 max3.2Angstrom",
+    "affinity binder I"
+  ],
+  "interpretation": "Restore established physical steering in two matched WT controls; this is protocol restoration. Do not silently restore different ligand-count/contact assumptions from original model30."
+}

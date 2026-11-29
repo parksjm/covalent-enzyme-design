@@ -1,11 +1,13 @@
 # Current jobs and tests
 
-**Snapshot: 28 November 2026, 19:11 EST (00:11 UTC November 29).**
+**Sampling snapshot: 28 November 2026, 19:11 EST (00:11 UTC November 29).**
+**Design correction update: 28 November, 19:52 EST.**
 This register supersedes earlier running/queued snapshots. Scientific sampling,
 automatic analysis, software tests, and paused work are separate below.
 [Authoritative inventory](../provenance/job_inventory_20261128_evening.json) retains
-host states, native receipts, commands and source hashes. No jobs were launched,
-stopped or restarted for this audit. Other users' work was preserved.
+host states, native receipts, commands and source hashes. No sampling jobs were launched,
+stopped or restarted for the 19:11 audit. The later corrected Boltz controls
+are recorded separately below. Other users' work was preserved.
 
 ## Active sampling
 
@@ -32,6 +34,26 @@ At inspection Violet GPUs were 0%/0% (38/15 MiB), Geranium GPUs 89%/69%
 averages are retained in JSON; they include stopped history and are not an
 instantaneous utilization measurement. No private external job arguments are recorded.
 
+## Corrected Boltz controls and design inputs
+
+The recent runner omitted historical `--use_potentials`; restored controls retain
+`--no_kernels`, three recycles, 200 steps, independent one-sample seeds,
+precursor-derived paired MSAs and four unguided PA6 L4 molecules. Exact input
+and native-feature comparisons are in the
+[protocol audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/README.md).
+The omission was a runner regression, not evidence that these assemblies cannot
+be modeled. Potentials do not impose exact D2 thermal coordinates.
+
+| Work / host | Actual state | Next gate / receipt |
+| --- | --- | --- |
+| Violet WT seeds 2026112801/2026112802, GPUs 0/1 | Native predictions finished exit 0 at 19:47 EST; **both pass** native identity/assembly checks, zero interchain heavy contacts below 1 Å | Automatic canonicalization, ipSAE2 and matched Amber force/positive-phi all-four-site checks in progress. `nyl12_WT_followthrough_gpu0_20261128`, `nyl12_WT_followthrough_gpu1_20261128`; [records](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/) |
+| Matched design03/07 corrected follow-up | Two source-pinned conditional workers launched and waiting; no design prediction launched early | Both WT controls must pass physical/force gates, with at least one positive-phi Tier A/B WT site; failed gate records HOLD. tmux `nyl12_conditional_0307_gpu0_20261128` and `nyl12_conditional_0307_gpu1_20261128` |
+| Three actual PMF-maximum parents plus one shoulder | **4/4** native LigandMPNN parsing, 101-position protection/four-copy ties, trained-model forwards and ligand-context sensitivity passed; zero new sequences generated | Inputs qualified for later bounded sampling; not validated saddle points. [Acceptance](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/README.md) |
+
+All phase1/phase2 sources are independently frozen. No active QM/MM or US source
+was edited. The earlier 19:11 idle-GPU observation above is historical; the
+corrected controls and their dependent Amber workers use those two GPU slots.
+
 ## Automatic analysis and queued milestones
 
 | Host / purpose | State / next action | tmux or authoritative receipt |
@@ -55,10 +77,10 @@ mean additional atoms were immobilized.
 | Work | Status / evidence |
 | --- | --- |
 | Direct-route US + hydration replicas 02/03 | PI-paused. Stopped processes and tmux sessions are deliberately retained; no restart. Original main hydration route above is separate. |
-| LigandMPNN original-backbone pool | Generation complete: 12 eligible sequences, `relay_prot101_01–12`, from two original MD/TS parents with the 101-position protections and four-copy sequence ties. Historical RFD3-parent designs are excluded. Designs 03/05/06/07 were modeled; 01/02/04/08/09/10/11/12 remain unmodeled and are not automatically queued. No Boltz/LigandMPNN process found in the fresh Violet/Azalea check. |
-| Earlier WT/03/06 matched predictions | WT seed 20261126 relaxed to four positive-phi Tier A sites. Design03 relaxed to three Tier B sites in one seed and zero A/B sites in the other. WT's second seed and both design06 predictions failed assembly checks. [Comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/comparison/update_20261128/README.md) |
-| WT/05/07 matched predictions | All six complete; five native assembly/clash rejects. Sole assembly-accepted 05 seed 2026112801 force-converged in Amber, 0/4 positive-phi Tier A/B sites. [Comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md) |
-| Updated TS-like templates | Three actual PMF-maximum-bin structures plus one shoulder structure are coordinate/restart verified. LigandMPNN input-parser/protection qualification remains pending; no new sequences have been generated from them. No design currently establishes improved activity over WT. |
+| LigandMPNN original-backbone pool | Generation complete: 12 eligible sequences, `relay_prot101_01–12`, from two original MD/TS parents with the 101-position protections and four-copy sequence ties. Historical RFD3-parent designs are excluded. Designs 03/05/06/07 were modeled; 01/02/04/08/09/10/11/12 remain unmodeled and are not automatically queued. No prediction was active at 19:11; the later corrected WT controls are tracked above. |
+| Earlier unsteered WT/03/06 diagnostics | WT seed 20261126 relaxed to four positive-phi Tier A sites. Design03 relaxed to three Tier B sites in one seed and zero A/B sites in the other. WT's second seed and both design06 predictions failed assembly checks. [Comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/comparison/update_20261128/README.md) |
+| Unsteered WT/05/07 diagnostics | All six complete; five native assembly/clash rejects. Sole assembly-accepted 05 seed 2026112801 force-converged in Amber, 0/4 positive-phi Tier A/B sites. [Comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/README.md) |
+| Updated TS-like templates | Three actual PMF-maximum-bin structures plus one shoulder passed coordinate/restart and native trained-LigandMPNN input qualification (4/4). No new sequences generated; no design currently establishes improved activity over WT. |
 | NylC pKa controls | Three `rerun_20261123/job/status.json` receipts (5XYG/7YU0/7YU1) finished exit 0 Nov23; no active process found. Process success alone does not certify pKa interpretation. |
 | TS/Hessian/NEB | Earlier first-order TS verification unresolved; no Hessian follow-up queued in last explicit record. No running campaign engine found outside the sampling cohorts above. Historical NEB/PES maxima are not verified barriers. [Preserved prior evidence](clutter/CURRENT_JOBS_before_evening_register_20261128.md) |
 | Retrieval/Nano mechanism-agent checks | Retrieval benchmark finished0 Nov26 19:04 EST; supervised handoff controller finished0 Nov26. Scope remains supervised read-only citation/synthesis, no scientific dispatch. Receipts in inventory reference `/data/jpc/mechanism-agent/`. |
@@ -66,9 +88,13 @@ mean additional atoms were immobilized.
 | Attack-tail preparation pytest | Previously passed 15 focused tests, 89% measured core coverage; return monitor eight passed. Completed qualification, not running sampling. |
 | Delivery preparation pytest | Previously passed 22 focused tests, 87% integration coverage; return monitor eight passed. Native energy/gradient parity <7×10⁻¹⁰, source-frame/CV checks and Ruff passed. |
 | New122 monitor pytest | Previously passed 13 focused tests, 94% measured collector coverage. |
+| Corrected Boltz control workflow | **53 focused tests passed**: phase1 16 (90% core), phase2 23 (91% worker/83% collector/98% native gate), phase3 14 (80% conditional runner/91% adapter); Ruff passed. Four parent inputs separately passed native integration forwards; operational parent-script coverage unmeasured. |
 | Matched Amber validator pytest | Previously passed 29 focused tests, 97% coverage. |
 | Whole-path overlap diagnostic | Seven pytest checks passed, 100% core coverage; cached Oij parity 2.28×10⁻¹⁵ and Ruff passed. Analysis uses 106 histories/98,000 frames, main80 ps + initial boundary-six10 ps, distinct from native main85 ps. Good overlap does not establish local weight support or convergence. [Acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/whole_path_overlap_20261128_evening/acceptance.json) |
 | Current software tests | **No pytest process identified** in the bounded three-host campaign process audit. This documentation-only update runs JSON/link/diff validation; it does not rerun completed software tests or calculate new code coverage. |
+
+All earlier unsteered design predictions remain diagnostic after the protocol
+regression; their metrics cannot establish a fair variant ranking or inactivity.
 
 History is preserved verbatim in [the dated archive](clutter/CURRENT_JOBS_before_evening_register_20261128.md).
 Its SHA-256 is recorded in the inventory. The retained [read-only collector](../provenance/job_inventory_20261128_evening_collector.py)

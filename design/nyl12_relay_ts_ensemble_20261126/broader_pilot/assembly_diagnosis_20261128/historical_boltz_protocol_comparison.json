@@ -1,0 +1,248 @@
+{
+  "timestamp_EST": "2026-11-28T19:37:39.488745-05:00",
+  "status": "historical protocol omission identified; launch remains held pending lead release",
+  "finding": "Historical executed mature8chain four-copy NMA and PA6 substrate campaigns explicitly used --use_potentials; current exact WT seed2026112801/02 receipts omit it. Both historical and current explicitly use --no_kernels,3 recycling steps,200 diffusion steps,single independent sample, Boltz2 and same weight cache.",
+  "entity_representation": "Historical NMA YAML: alpha232 residues ids[A,B,C,D], beta96 ids[E,F,G,H], ligand NMA ids[I,J,K,L]; mature8chain not four uncleaved precursor chains; no templates/contacts in this selected NMA example.",
+  "msas": "Historical NMA cached full alpha/beta CSV paths; no MSA depth reduction in runner. Redesigner sequence-hash cache injects full files without truncation/cropping; source grep/read gives no evidence of a wrapper MSA cap. Current precursor paired/split MSA audit remains assembly-agent responsibility.",
+  "wrapper_difference": "Historical ESM uses run_boltz_cli.py which only supplies RDKit AllChem.Descriptors compatibility alias then invokes stock boltz.main.cli; current invokes stock executable directly.",
+  "caveats": [
+    "Production redesigner examples often use contact restraints despite no templates; do not imply those exact conditions match current unrestrained YAML.",
+    "Redesigner shell default potentials flag is0 but inspected actual production configs explicitly true.",
+    "Historical NMA ligand differs from current PA6 L4; historical PA6 log corroborates same potentials flag.",
+    "Not proof that potentials omission is sole causal explanation; matched replay pending."
+  ],
+  "sources": [
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/scripts/run_nyl12_nma_fourcopy_incremental_boltz.py",
+      "sha256": "195cca5977ebfd5aabb60b9fb85ed175ccbdacbb0c0f37872960fb34bdd0cc2a",
+      "excerpts": [
+        {
+          "line": 29,
+          "text": "def write_yaml(path: Path, alpha_msa: Path, beta_msa: Path) -> None:"
+        },
+        {
+          "line": 34,
+          "text": "      id: [A, B, C, D]"
+        },
+        {
+          "line": 36,
+          "text": "      msa: {alpha_msa}"
+        },
+        {
+          "line": 38,
+          "text": "      id: [E, F, G, H]"
+        },
+        {
+          "line": 40,
+          "text": "      msa: {beta_msa}"
+        },
+        {
+          "line": 42,
+          "text": "      id: [I, J, K, L]"
+        },
+        {
+          "line": 84,
+          "text": "        '--use_potentials',"
+        },
+        {
+          "line": 85,
+          "text": "        '--no_kernels',"
+        },
+        {
+          "line": 87,
+          "text": "        '--recycling_steps', str(args.recycling_steps),"
+        },
+        {
+          "line": 88,
+          "text": "        '--sampling_steps', str(args.sampling_steps),"
+        },
+        {
+          "line": 95,
+          "text": "        handle.write('Command: ' + ' '.join(cmd) + '\\n')"
+        },
+        {
+          "line": 125,
+          "text": "        f'Uses cached full MSA CSVs from the initial failed run, compact ligand-list YAML, and independent Boltz invocations with `diffusion_samples=1`, `sampling_steps={args.sampling_steps}`, `recycling_steps={args.recycling_steps}`, and explicit seeds. This avoids the previous OOM-prone multi-sample invocation without reducing MSA depth.\\n\\n'"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/src/run_boltz_cli.py",
+      "sha256": "bbdcb0f03c1403846b38d99b37204820a1a5cc728777d7f98eb9a7d3a13a81a6",
+      "excerpts": []
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/examples/pa6_l4z/config/config.yaml",
+      "sha256": "2124f8bb12aab888404d6b6fb208fe7a2cb07991c6d62bf424c93720a1f242ff",
+      "excerpts": [
+        {
+          "line": 61,
+          "text": "      use_potentials: true"
+        },
+        {
+          "line": 65,
+          "text": "      recycling_steps: 3"
+        },
+        {
+          "line": 66,
+          "text": "      sampling_steps: 200"
+        },
+        {
+          "line": 70,
+          "text": "      no_kernels: true"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/configs/prod_20260716_agentic_pa6_l2_start.yaml",
+      "sha256": "7dc170a7bea5edc8f937a33e358d887d1528be4799fed23762c6495b706a36e0",
+      "excerpts": [
+        {
+          "line": 25,
+          "text": "boltz_recycling_steps: 3"
+        },
+        {
+          "line": 26,
+          "text": "boltz_sampling_steps: 200"
+        },
+        {
+          "line": 27,
+          "text": "boltz_use_potentials: true"
+        },
+        {
+          "line": 28,
+          "text": "boltz_no_kernels: true"
+        },
+        {
+          "line": 237,
+          "text": "- boltz_recycling_steps"
+        },
+        {
+          "line": 238,
+          "text": "- boltz_sampling_steps"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/configs/prod_20260717_agentic_sparse_pa6_l2_start.yaml",
+      "sha256": "3c90e8d0fb9ff1e12127bcf1f11a4ba731f77307e1e0ffd6a79ad955b37a7c0e",
+      "excerpts": [
+        {
+          "line": 25,
+          "text": "boltz_recycling_steps: 3"
+        },
+        {
+          "line": 26,
+          "text": "boltz_sampling_steps: 200"
+        },
+        {
+          "line": 27,
+          "text": "boltz_use_potentials: true"
+        },
+        {
+          "line": 28,
+          "text": "boltz_no_kernels: true"
+        },
+        {
+          "line": 215,
+          "text": "- boltz_recycling_steps"
+        },
+        {
+          "line": 216,
+          "text": "- boltz_sampling_steps"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/run_boltz.sh",
+      "sha256": "9938041c29010ee50473d46bfa5b3ea76bd13682d0ea48d213d1d22a9c430872",
+      "excerpts": [
+        {
+          "line": 136,
+          "text": "        cmd_ref+=(--recycling_steps \"$BOLTZ_RECYCLING_STEPS\")"
+        },
+        {
+          "line": 139,
+          "text": "        cmd_ref+=(--sampling_steps \"$BOLTZ_SAMPLING_STEPS\")"
+        },
+        {
+          "line": 142,
+          "text": "        cmd_ref+=(--use_potentials)"
+        },
+        {
+          "line": 145,
+          "text": "        cmd_ref+=(--no_kernels)"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/scripts/lib/boltz_inputs/rendering.py",
+      "sha256": "bd8459870f51bcb9e503a00eb41ddcddda5ceef9a75b869a0f59b7c514f77c66",
+      "excerpts": [
+        {
+          "line": 85,
+          "text": "    if protein_msa_mode == \"empty\":"
+        },
+        {
+          "line": 86,
+          "text": "        lines.insert(5, \"      msa: empty\")"
+        },
+        {
+          "line": 87,
+          "text": "        lines.insert(9, \"      msa: empty\")"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/code/redesigner-agent/scripts/lib/boltz_msa_cache.py",
+      "sha256": "1742d7e72c115b7837ef6809454fee7536c4f94fcd3c3767716eb1a335ba7aac",
+      "excerpts": []
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml",
+      "sha256": "cdf2014721b101437c2f154f95cbd470669baa37ea1c85c09dbe6eeb021583f2",
+      "excerpts": [
+        {
+          "line": 4,
+          "text": "      id: [A, B, C, D]"
+        },
+        {
+          "line": 6,
+          "text": "      msa: /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_20261008/0_boltz/output/boltz_results_nma_fourcopy_unrestrained_nyl12_wt/msa/nma_fourcopy_unrestrained_nyl12_wt_0.csv"
+        },
+        {
+          "line": 8,
+          "text": "      id: [E, F, G, H]"
+        },
+        {
+          "line": 10,
+          "text": "      msa: /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_20261008/0_boltz/output/boltz_results_nma_fourcopy_unrestrained_nyl12_wt/msa/nma_fourcopy_unrestrained_nyl12_wt_1.csv"
+        },
+        {
+          "line": 12,
+          "text": "      id: [I, J, K, L]"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/logs/nma_fourcopy_unrestrained_nyl12_wt_model_0.log",
+      "sha256": "600aa204c334734153df138e9c15c22057daca618d9df2866e5d6054560d557b",
+      "excerpts": [
+        {
+          "line": 1,
+          "text": "Command: /home/jpc/.pixi/bin/pixi run --manifest-path /data/jpc/enzyme-substrate-modeling/pixi.toml --as-is -e boltz python /data/jpc/enzyme-substrate-modeling/src/run_boltz_cli.py predict /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/0_boltz/input/yaml/nma_fourcopy_unrestrained_nyl12_wt.yaml --model boltz2 --output_format pdb --use_potentials --no_kernels --cache /data/jpc/code/boltz --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1 --seed 2026100800 --out_dir /data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/model_0/output"
+        }
+      ]
+    },
+    {
+      "path": "/data/jpc/enzyme-substrate-modeling/output_nyl12_pa6_l5_mirror_wt_smiles_ds20_20260723/0_boltz/incremental_runs/logs/pa6_l5z_l3_mirror_nyl12_wt_model_0.log",
+      "sha256": "5df6b4db7f874d42fc05e5d61756867fdfbb9bf16ccc7c9bb0cefca46a0fda66",
+      "excerpts": [
+        {
+          "line": 1,
+          "text": "Command: pixi run --manifest-path /data/jpc/enzyme-substrate-modeling/pixi.toml --as-is -e boltz python /data/jpc/enzyme-substrate-modeling/src/run_boltz_cli.py predict /data/jpc/enzyme-substrate-modeling/output_nyl12_pa6_l5_mirror_wt_smiles_ds20_20260723/0_boltz/input/yaml_incremental_msa/pa6_l5z_l3_mirror_nyl12_wt.yaml --model boltz2 --output_format pdb --cache /data/jpc/code/boltz --recycling_steps 3 --sampling_steps 200 --diffusion_samples 1 --seed 2026072375 --out_dir /data/jpc/enzyme-substrate-modeling/output_nyl12_pa6_l5_mirror_wt_smiles_ds20_20260723/0_boltz/incremental_runs/model_0/pa6_l5z_l3_mirror_nyl12_wt/output --use_potentials --diffusion_samples_affinity 1 --affinity_mw_correction --no_kernels"
+        }
+      ]
+    }
+  ]
+}

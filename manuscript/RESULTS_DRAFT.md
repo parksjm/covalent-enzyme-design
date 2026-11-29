@@ -1,3 +1,33 @@
+## Superseding native-prediction protocol audit — 28 November late evening 2026
+
+An audit against established working examples identified an omitted
+`--use_potentials` flag in the recent runner; `--no_kernels` was already retained.
+The rejected predictions contain folded repeated protein chains nearly
+superposed in the original native coordinates, before canonicalization or Amber.
+Good and bad recent WT models share actual identity/MSA tensors, Boltz 2.2.1
+and the same checkpoint. The mature eight-chain identity/indexing and symmetry
+representation also match the known working four-NMA unrestrained example.
+This identifies a protocol regression; the previous off-protocol design
+comparisons remain diagnostic and cannot establish WT/design inactivity or
+improved activity.
+
+Two corrected same-seed WT native runs were launched to restore the established
+setting. Both passed the native identity/assembly gates, with zero interchain
+heavy-atom pairs below 1 Å and connected eight-protein-chain contact graphs.
+This rescues native assembly in both tested seeds; canonical 48-amide/four-site,
+ipSAE2 and Amber checks remain in progress. Force convergence and catalytic
+utility remain unclaimed. The current four unguided L4 inputs intentionally differ from the
+historical one-L4 contact-guided model30 input; the positive-phi policy is
+unchanged. Evidence: [protocol audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/README.md) and
+[released follow-through](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/release_manifest.json).
+
+Separately, all four additional parent structures passed native LigandMPNN
+input and full-forward qualification: three projected-maximum-bin frames and
+one earlier shoulder (4/4). These are qualified design inputs, not verified
+stationary transition states or a verified TI1. No new sequences were generated;
+the original 12-sequence pool remains unchanged. See [readiness](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/readiness.json)
+and [native forward acceptance](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/full_forward_acceptance.json).
+
 ## Current sampling and matched design checkpoint — 28 November evening 2026
 
 ## Matched supplemental-discard sensitivity — 28 November 2026

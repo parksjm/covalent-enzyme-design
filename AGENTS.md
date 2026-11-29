@@ -81,6 +81,16 @@ the existing topologies for MD or the current coordinates as optimized.
   and alignment records alone do not prove effective template visibility.
   Test all matched conditions and preserve source coordinates; see the
   27 November native-feature correction in `docs/NYL12_THROUGH_NOV30.md`.
+- For current mature eight-chain/four-L4 Boltz predictions, preserve the
+  established `--use_potentials --no_kernels` settings, three recycling steps,
+  200 sampling steps and one sample per independent seed. Omitting potentials
+  requires an explicitly labelled diagnostic; the recent omission caused a
+  protocol regression under investigation. Check actual native arguments
+  against working examples in enzyme-substrate-modeling/redesigner-agent.
+  Preserve the approved four unguided L4 molecules: historical model30's
+  single substrate and contact restraints constitute a different experiment.
+  Physicality potentials do not impose exact D2 coordinates. Inspect native
+  assemblies before canonicalization/Amber; retain rejected raw structures.
 - For the current Nyl12 E–S design campaign, the PI-approved Boltz pose is
   **positive phi** under the unchanged projected-angle definition. Require an
   explicit `target_phi_sign=+1` and the approved reference manifest; the earlier

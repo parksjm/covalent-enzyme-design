@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "native_input_qualification_complete": true,
+  "parents": 4,
+  "parser_featurize_pass": 4,
+  "trained_feature_mask_control_pass": 4,
+  "trained_native_sequence_full_forward_pass": 4,
+  "ligand_context_influence_pass": 4,
+  "current_pool12_unchanged": true,
+  "sampled_sequences": 0,
+  "gpu_used": false,
+  "production_source_changes": false,
+  "remaining_before_generation": [
+    "Lead/PI decision after WT control review"
+  ],
+  "scientific_limits": [
+    "Coordinate/element context is not a bond-order/TS energetic model",
+    "PES stationary point, committor and US/PMF convergence unverified",
+    "Separate shoulder must not be labelled a verified TI1"
+  ],
+  "historical_failures": [
+    "full_forward_job_attempt01 missing symmetry caller key",
+    "full_forward_job_attempt02 diagnostic NLL gather index dtype"
+  ],
+  "coverage": "Operational scripts; pytest code coverage not measured",
+  "receipts": {
+    "qualification.json": "c91029f27c453830f450a995156a26f3023d40c471326289fc93511ac0fcf820",
+    "model_feature_controls.json": "a887da33ba6e262222bf16a1585be65e9c59b0dc1adb17570d123865730411ae",
+    "full_forward_acceptance.json": "9983dde045c85e5ce1045d7b4893c0a63856d8e3980dfbb827c7934d2df8d019"
+  }
+}

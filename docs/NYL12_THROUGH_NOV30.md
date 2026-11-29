@@ -4,6 +4,45 @@
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
 
+**Boltz protocol correction, 28 November evening (supersedes earlier design status):**
+The PI requested comparison with established working inputs. Historical executed
+mature eight-chain/four-ligand examples in enzyme-substrate-modeling and PA6
+production configurations in redesigner-agent explicitly enabled
+`--use_potentials`; the recent runner omitted it. `--no_kernels`, three recycles,
+200 sampling steps, one sample per seed, protein entity mapping and checkpoint
+were already consistent. Native failed CIFs contain nearly superposed folded
+copies, so canonicalization did not introduce the clashes. The omitted flag is
+a confirmed protocol regression. Both same-seed corrected WT native predictions
+completed at 19:47 EST and passed the assembly gate, with zero interchain
+heavy-atom contacts below 1 Å across all 12 chains. This resolves the severe
+native overlaps in both tested controls; Amber force convergence and catalytic
+geometry remain separate checks in progress. Prior unsteered WT/design results are diagnostic
+and do not establish variant inactivity or a fair design ranking.
+
+Two WT reruns with seeds 2026112801/2026112802 started on Violet GPUs 0/1 at
+19:38:59 EST, using the same YAML/MSA/features/weights and restored potentials.
+Two persistent followthrough workers perform native sequence/ligand and assembly
+checks, canonicalization, ipSAE2 scoring and matched Amber relaxation. Eligibility
+for the matched design03/07 follow-up requires both physical WT controls and at
+least one positive-phi Tier A/B WT site. A separate immutable runner is now
+released in two tmux workers, waiting for that decision before predicting
+03 then 07 at the same two seeds. Failures preserve evidence and stop
+progression. No active QM/MM or US source snapshot was changed.
+
+The PI-approved four unguided PA6 L4 molecules remain intentional. Original
+model30 used one L4 and contact restraints; those are not silently reinstated.
+The physicality bundle supplies overlap penalties and lower bounds on separation
+of identical-chain centers of mass, not exact tetramer coordinate symmetry.
+Four new TS-like design parents (three actual PMF maximum-bin representatives,
+one shoulder) passed native LigandMPNN parsing, protected-position/tie checks
+and full trained-model forwards, including ligand-context sensitivity. This
+qualifies inputs; it does not establish a PES saddle, PMF convergence or increased
+activity. The existing 12 eligible sequences remain the current design pool.
+
+Evidence: [historical protocol audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/README.md),
+[corrected WT jobs](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/),
+[new parent qualification](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/README.md).
+
 **Latest whole-path sampling decision, 28 November evening (supersedes earlier execution status):**
 The 12 new E–S attack-tail histories are running in Geranium tmux
 `nyl12_attack_tail12_20261128`; four late-delivery histories are running in

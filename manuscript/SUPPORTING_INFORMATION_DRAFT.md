@@ -1,5 +1,39 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Superseding protocol and parent-input receipts — 28 November late evening 2026
+
+[Historical input/argv audit](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/known_good_input_audit.json) records the
+established `--use_potentials --no_kernels` configuration and the recent omission
+of physicality steering. [Cached native-feature comparison](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/known_good_native_comparison.json)
+confirms the working four-NMA example's protein asym/entity/symmetry IDs,
+residue/token indexing and symmetric/connected-chain tensors match the current
+mature eight-chain representation. Recent good/bad WT actual identity and MSA
+tensors are identical; Boltz 2.2.1 and checkpoint hashes are retained in
+[diagnostic provenance](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/diagnostic_receipt.json). Raw native chain-pair
+clashes and centers of mass are retained in [pair tables](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/pairs.csv).
+Folded-copy superposition precedes canonicalization; prior unsteered comparisons
+remain diagnostic rather than activity evidence.
+
+The historical model30-family input has one L4 and forced E1–C54/A186–O49
+contacts, whereas the current approved arm has four unguided L4 copies.
+Restoring the flag preserves this intentional difference and positive-phi
+policy. Its coupled COM lower bounds/VDW regularization do not enforce exact
+D2 coordinates. Both corrected WT same-seed native models passed identity,
+zero interchain heavy-atom pairs below 1 Å and connected protein-contact-graph
+gates, establishing native assembly rescue for these two seeds;
+[phase2 checks are released](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/release_manifest.json)
+and canonical/48-amide, ipSAE2 and Amber work remains in progress. Native
+acceptance does not establish force convergence or improved activity.
+
+The additional [four-parent readiness receipt](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/readiness.json) records
+4/4 passes for parsing/featurization, trained-feature masking, full native-sequence
+forwards and ligand-context influence, with zero sampled sequences. The
+[full-forward receipt](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/full_forward_acceptance.json) distinguishes three
+maximum-bin parents from the earlier-shoulder parent and retains source/model
+hashes and failed attempts. The shoulder is not a verified TI1; coordinate/
+element visibility does not establish TS energetic competence. Existing US
+results and the original 12-sequence pool remain unchanged.
+
 ## Whole-path support and new-input receipt — 28 November evening 2026
 
 The authoritative 60-bin axis spans −0.25≤s≤1.25. Eleven populated bins meet

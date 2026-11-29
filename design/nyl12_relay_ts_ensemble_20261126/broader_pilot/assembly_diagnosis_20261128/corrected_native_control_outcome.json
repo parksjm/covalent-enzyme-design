@@ -1,0 +1,50 @@
+{
+  "snapshot_utc": "2026-11-29T00:49:44.994954+00:00",
+  "hypothesis": "Restore historical --use_potentials with otherwise matched native science settings",
+  "same_seed_native_assembly_rescue": true,
+  "controls": [
+    {
+      "seed": 2026112801,
+      "native_status": "native_prediction_completed",
+      "native_exit_status": 0,
+      "native_ended_utc": "2026-11-29T00:47:13.896592+00:00",
+      "native_receipt": "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112801/native_prediction.json",
+      "native_receipt_sha256": "425774d0124bc4527f392031a932462f5a066c2cec43d6b32b47ed16272d70a7",
+      "native_gate": "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/native_gate/native_gate.json",
+      "native_gate_sha256": "155489276cf646c1dab994b1c7958375089c4210671adca5ad5cef69369f242f",
+      "native_accepted": true,
+      "clashes": {
+        "threshold_angstrom": 1.0,
+        "interchain_heavy_pairs_below_threshold": 0,
+        "accepted": true,
+        "examples": []
+      },
+      "amber_status": "Automatic followthrough in progress; no force or geometry outcome claimed at this snapshot"
+    },
+    {
+      "seed": 2026112802,
+      "native_status": "native_prediction_completed",
+      "native_exit_status": 0,
+      "native_ended_utc": "2026-11-29T00:47:17.776585+00:00",
+      "native_receipt": "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/native_prediction.json",
+      "native_receipt_sha256": "3675ed80866ffa95feba51724d3e601240faaaf69c7767371d27c68e7e58c832",
+      "native_gate": "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/native_gate/native_gate.json",
+      "native_gate_sha256": "cf435f5824198e5e8868602273bc2a79f5c81dbd5641a772fcfcbd1f6eb2aa6c",
+      "native_accepted": true,
+      "clashes": {
+        "threshold_angstrom": 1.0,
+        "interchain_heavy_pairs_below_threshold": 0,
+        "accepted": true,
+        "examples": []
+      },
+      "amber_status": "Automatic followthrough in progress; no force or geometry outcome claimed at this snapshot"
+    }
+  ],
+  "limits": [
+    "Two tested seeds; no universal failure-free guarantee",
+    "Prior failed raw structures preserved",
+    "Both physicality bundle and separation penalties enabled together; no individual potential ablation",
+    "Distinct Amber force and all-four-site geometry checks remain in progress"
+  ],
+  "relay_scientific_jobs": "No launch/stop/source edits by this bounded Boltz test"
+}

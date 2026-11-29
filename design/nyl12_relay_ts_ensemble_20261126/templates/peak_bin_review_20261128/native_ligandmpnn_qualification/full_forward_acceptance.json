@@ -1,0 +1,95 @@
+{
+  "accepted": true,
+  "parents": [
+    {
+      "name": "maximum_bin_primary_01",
+      "accepted": true,
+      "finite_native_logits": true,
+      "native_sequence_unchanged": true,
+      "matched_decoding_order": true,
+      "ligand_translation_A": [
+        0.5,
+        0,
+        0
+      ],
+      "max_absolute_ligand_perturbation_logit_change": 1.5574796199798584,
+      "mean_absolute_ligand_perturbation_logit_change": 0.002991028595715761,
+      "native_full_mean_nll": 1.5135838985443115,
+      "native_mutable_mean_nll": 1.2579107284545898,
+      "output_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_primary_01/native_sequence_forward.pt",
+      "output_sha256": "26693651e86ddb34bced131c2cae50900999b5f678b1c2fb4750606bbbf5359a"
+    },
+    {
+      "name": "maximum_bin_validation_02",
+      "accepted": true,
+      "finite_native_logits": true,
+      "native_sequence_unchanged": true,
+      "matched_decoding_order": true,
+      "ligand_translation_A": [
+        0.5,
+        0,
+        0
+      ],
+      "max_absolute_ligand_perturbation_logit_change": 1.6757426261901855,
+      "mean_absolute_ligand_perturbation_logit_change": 0.0030772285535931587,
+      "native_full_mean_nll": 1.5063680410385132,
+      "native_mutable_mean_nll": 1.2601035833358765,
+      "output_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_validation_02/native_sequence_forward.pt",
+      "output_sha256": "2ab981fcc7c14403242b2fcaf2f08ecec92d73e6cf8487d68afef9a4fdf2715a"
+    },
+    {
+      "name": "maximum_bin_validation_03",
+      "accepted": true,
+      "finite_native_logits": true,
+      "native_sequence_unchanged": true,
+      "matched_decoding_order": true,
+      "ligand_translation_A": [
+        0.5,
+        0,
+        0
+      ],
+      "max_absolute_ligand_perturbation_logit_change": 1.5341107845306396,
+      "mean_absolute_ligand_perturbation_logit_change": 0.0026684522163122892,
+      "native_full_mean_nll": 1.4973328113555908,
+      "native_mutable_mean_nll": 1.2485885620117188,
+      "output_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_validation_03/native_sequence_forward.pt",
+      "output_sha256": "8e5229c543758dd7d01c3224bff19c0ea04cb8da5138d370136edab08b3978fa"
+    },
+    {
+      "name": "earlier_shoulder_primary_04",
+      "accepted": true,
+      "finite_native_logits": true,
+      "native_sequence_unchanged": true,
+      "matched_decoding_order": true,
+      "ligand_translation_A": [
+        0.5,
+        0,
+        0
+      ],
+      "max_absolute_ligand_perturbation_logit_change": 0.9631576538085938,
+      "mean_absolute_ligand_perturbation_logit_change": 0.0027106048073619604,
+      "native_full_mean_nll": 1.5101051330566406,
+      "native_mutable_mean_nll": 1.2498146295547485,
+      "output_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/earlier_shoulder_primary_04/native_sequence_forward.pt",
+      "output_sha256": "682e95504540360a5690d880bccf70c7447ae199cc18931a0e0b5c567550cec5"
+    }
+  ],
+  "device": "cpu",
+  "cuda_visible_devices": "",
+  "seed": 20261128,
+  "full_encoder_decoder_executed": true,
+  "sampled_sequences": 0,
+  "context": "Coordinate/element cloud only; no bond-order or energetic model",
+  "checkpoint_metadata": {
+    "num_edges": 32,
+    "noise_level": 0.1,
+    "atom_context_num": 25
+  },
+  "source_hashes": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/full_forward.py": "8e14980e4a80f26ad4bce26b988cb260e3e246e5ac7e4df2931a95d110926430",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/qualify.py": "d36d89174a6df698b994d7348a829cfd6b7b5cdd55e31f84206125aa8da5b2d6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/inputs/ligandmpnn_v_32_010_25.pt": "161cd264061fda9680cbb940255522ae42f2966c552d045d87913d9452a80970",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/data_utils.py": "a39c4674977786f9fa697f962d4e91ec79989ede30a79ad389d698291d0484c8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/model_utils.py": "5ad8f6992f83cdd1c97103e19c80833afff2bff201662a23bcb06eae669f0f95"
+  }
+}

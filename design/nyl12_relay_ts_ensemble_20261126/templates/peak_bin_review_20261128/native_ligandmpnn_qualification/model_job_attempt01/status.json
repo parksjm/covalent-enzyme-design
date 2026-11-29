@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/data/jpc/code/LigandMPNN/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/model_controls.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "ended_utc": "2026-11-29T00:34:02.731942Z",
+  "env_overrides": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "LD_LIBRARY_PATH": "/data/jpc/code/pmemd26/lib:",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/model_controls.py": "08f6d4066e9ca5dad66e11189bec210f85105be49153bfec3e20e51ceb3a3f86",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/qualify.py": "d36d89174a6df698b994d7348a829cfd6b7b5cdd55e31f84206125aa8da5b2d6"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/model_job_attempt01/job.log",
+  "session_name": "nyl12_newts_modelcontrols_20261128",
+  "started_utc": "2026-11-29T00:33:09.286421Z"
+}

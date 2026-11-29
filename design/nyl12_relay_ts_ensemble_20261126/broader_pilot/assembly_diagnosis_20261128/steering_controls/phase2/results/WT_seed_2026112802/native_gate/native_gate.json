@@ -1,0 +1,352 @@
+{
+  "accepted": true,
+  "raw_cif": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/runs/boltz_results_WT_seed_2026112802/predictions/WT_seed_2026112802/WT_seed_2026112802_model_0.cif",
+  "case_input": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/case.json",
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/WT_seed_2026112802/runs/boltz_results_WT_seed_2026112802/predictions/WT_seed_2026112802/WT_seed_2026112802_model_0.cif": "58983754e647575bd32aa807a7ae64a17fa1937053e816566df70252eaf98c72",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/case.json": "d5328e279cdb0d678b4dd4218e5c2e33e0d35ff6644403d8c401bcaf627ece88",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/prediction_preparation/ligand_graph_manifest.json": "4d33cecf7f2730dc15cdcfacd193ff3cab9bf3e5426fb8027b8fe46f3ae94dd9"
+  },
+  "identity": {
+    "software_graph_acceptance": true,
+    "protein_chains": 8,
+    "ligand_chains": 4,
+    "heavy_ligand_atoms_per_chain": 33,
+    "finite_coordinates": true,
+    "ligand_atom_maps": {
+      "I": {
+        "N79": "N56",
+        "C78": "C64",
+        "C77": "C72",
+        "C76": "C76",
+        "C69": "C68",
+        "C62": "C60",
+        "C55": "C52",
+        "N58": "N58",
+        "C65": "C66",
+        "C72": "C74",
+        "C75": "C78",
+        "C68": "C70",
+        "C61": "C62",
+        "C54": "C54",
+        "N57": "N59",
+        "C64": "C67",
+        "C71": "C75",
+        "C74": "C79",
+        "C67": "C71",
+        "C60": "C63",
+        "C53": "C55",
+        "N56": "N57",
+        "C63": "C65",
+        "C70": "C73",
+        "C73": "C77",
+        "C66": "C69",
+        "C59": "C61",
+        "C52": "C53",
+        "O51": "O48",
+        "O47": "O51",
+        "O48": "O50",
+        "O49": "O49",
+        "O50": "O47"
+      },
+      "J": {
+        "N79": "N56",
+        "C78": "C64",
+        "C77": "C72",
+        "C76": "C76",
+        "C69": "C68",
+        "C62": "C60",
+        "C55": "C52",
+        "N58": "N58",
+        "C65": "C66",
+        "C72": "C74",
+        "C75": "C78",
+        "C68": "C70",
+        "C61": "C62",
+        "C54": "C54",
+        "N57": "N59",
+        "C64": "C67",
+        "C71": "C75",
+        "C74": "C79",
+        "C67": "C71",
+        "C60": "C63",
+        "C53": "C55",
+        "N56": "N57",
+        "C63": "C65",
+        "C70": "C73",
+        "C73": "C77",
+        "C66": "C69",
+        "C59": "C61",
+        "C52": "C53",
+        "O51": "O48",
+        "O47": "O51",
+        "O48": "O50",
+        "O49": "O49",
+        "O50": "O47"
+      },
+      "K": {
+        "N79": "N56",
+        "C78": "C64",
+        "C77": "C72",
+        "C76": "C76",
+        "C69": "C68",
+        "C62": "C60",
+        "C55": "C52",
+        "N58": "N58",
+        "C65": "C66",
+        "C72": "C74",
+        "C75": "C78",
+        "C68": "C70",
+        "C61": "C62",
+        "C54": "C54",
+        "N57": "N59",
+        "C64": "C67",
+        "C71": "C75",
+        "C74": "C79",
+        "C67": "C71",
+        "C60": "C63",
+        "C53": "C55",
+        "N56": "N57",
+        "C63": "C65",
+        "C70": "C73",
+        "C73": "C77",
+        "C66": "C69",
+        "C59": "C61",
+        "C52": "C53",
+        "O51": "O48",
+        "O47": "O51",
+        "O48": "O50",
+        "O49": "O49",
+        "O50": "O47"
+      },
+      "L": {
+        "N79": "N56",
+        "C78": "C64",
+        "C77": "C72",
+        "C76": "C76",
+        "C69": "C68",
+        "C62": "C60",
+        "C55": "C52",
+        "N58": "N58",
+        "C65": "C66",
+        "C72": "C74",
+        "C75": "C78",
+        "C68": "C70",
+        "C61": "C62",
+        "C54": "C54",
+        "N57": "N59",
+        "C64": "C67",
+        "C71": "C75",
+        "C74": "C79",
+        "C67": "C71",
+        "C60": "C63",
+        "C53": "C55",
+        "N56": "N57",
+        "C63": "C65",
+        "C70": "C73",
+        "C73": "C77",
+        "C66": "C69",
+        "C59": "C61",
+        "C52": "C53",
+        "O51": "O48",
+        "O47": "O51",
+        "O48": "O50",
+        "O49": "O49",
+        "O50": "O47"
+      }
+    },
+    "geometric_utility": "Not evaluated; separate any-amide metrics; no WT-contact gate"
+  },
+  "clashes": {
+    "threshold_angstrom": 1.0,
+    "interchain_heavy_pairs_below_threshold": 0,
+    "accepted": true,
+    "examples": []
+  },
+  "protein_contact_graph": {
+    "cutoff_angstrom": 4.5,
+    "edges": [
+      {
+        "chain_a": "A",
+        "chain_b": "B",
+        "heavy_contacts": 87,
+        "minimum_distance": 2.555206786113406
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "C",
+        "heavy_contacts": 5,
+        "minimum_distance": 2.6511436804896107
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "D",
+        "heavy_contacts": 20839,
+        "minimum_distance": 2.4183902981942365
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "E",
+        "heavy_contacts": 1116,
+        "minimum_distance": 2.452463147674191
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "F",
+        "heavy_contacts": 35,
+        "minimum_distance": 2.5240197286471435
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "G",
+        "heavy_contacts": 21,
+        "minimum_distance": 2.4959312784009104
+      },
+      {
+        "chain_a": "A",
+        "chain_b": "H",
+        "heavy_contacts": 1770,
+        "minimum_distance": 2.4426269033563024
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "C",
+        "heavy_contacts": 20922,
+        "minimum_distance": 2.4151494419600636
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "D",
+        "heavy_contacts": 165,
+        "minimum_distance": 2.527861837304405
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "E",
+        "heavy_contacts": 445,
+        "minimum_distance": 2.4483447709013526
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "F",
+        "heavy_contacts": 421,
+        "minimum_distance": 2.4316111269279888
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "G",
+        "heavy_contacts": 1641,
+        "minimum_distance": 2.4334685640459774
+      },
+      {
+        "chain_a": "B",
+        "chain_b": "H",
+        "heavy_contacts": 150,
+        "minimum_distance": 2.503865884786963
+      },
+      {
+        "chain_a": "C",
+        "chain_b": "D",
+        "heavy_contacts": 84,
+        "minimum_distance": 2.5668165652808153
+      },
+      {
+        "chain_a": "C",
+        "chain_b": "E",
+        "heavy_contacts": 26,
+        "minimum_distance": 2.4879136283038448
+      },
+      {
+        "chain_a": "C",
+        "chain_b": "F",
+        "heavy_contacts": 1696,
+        "minimum_distance": 2.455533332333324
+      },
+      {
+        "chain_a": "C",
+        "chain_b": "G",
+        "heavy_contacts": 1202,
+        "minimum_distance": 2.4225331448093765
+      },
+      {
+        "chain_a": "C",
+        "chain_b": "H",
+        "heavy_contacts": 41,
+        "minimum_distance": 2.5681045806976006
+      },
+      {
+        "chain_a": "D",
+        "chain_b": "E",
+        "heavy_contacts": 1645,
+        "minimum_distance": 2.454145914569872
+      },
+      {
+        "chain_a": "D",
+        "chain_b": "F",
+        "heavy_contacts": 166,
+        "minimum_distance": 2.5055091897057573
+      },
+      {
+        "chain_a": "D",
+        "chain_b": "G",
+        "heavy_contacts": 438,
+        "minimum_distance": 2.454434168866625
+      },
+      {
+        "chain_a": "D",
+        "chain_b": "H",
+        "heavy_contacts": 464,
+        "minimum_distance": 2.433603474048309
+      },
+      {
+        "chain_a": "E",
+        "chain_b": "F",
+        "heavy_contacts": 304,
+        "minimum_distance": 2.46806641744099
+      },
+      {
+        "chain_a": "E",
+        "chain_b": "G",
+        "heavy_contacts": 58,
+        "minimum_distance": 2.6422059413679326
+      },
+      {
+        "chain_a": "E",
+        "chain_b": "H",
+        "heavy_contacts": 9956,
+        "minimum_distance": 2.407219335478177
+      },
+      {
+        "chain_a": "F",
+        "chain_b": "G",
+        "heavy_contacts": 9912,
+        "minimum_distance": 2.4165807009491744
+      },
+      {
+        "chain_a": "F",
+        "chain_b": "H",
+        "heavy_contacts": 1008,
+        "minimum_distance": 2.4384912970113306
+      },
+      {
+        "chain_a": "G",
+        "chain_b": "H",
+        "heavy_contacts": 290,
+        "minimum_distance": 2.465399672527763
+      }
+    ],
+    "components": [
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    ],
+    "connected": true
+  }
+}

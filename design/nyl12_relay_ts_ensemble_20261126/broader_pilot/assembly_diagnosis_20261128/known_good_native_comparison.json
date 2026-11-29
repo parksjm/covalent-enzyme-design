@@ -1,0 +1,116 @@
+{
+  "historical_processed": "/data/jpc/enzyme-substrate-modeling/output_nyl12_nma_fourcopy_unrestrained_boltz_incremental_20261008/incremental_runs/model_0/output/boltz_results_nma_fourcopy_unrestrained_nyl12_wt/processed",
+  "templates": "[]",
+  "inference_options": "InferenceOptions(pocket_constraints=[], contact_constraints=[])",
+  "protein_identity_comparison": {
+    "asym_id": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "entity_id": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "sym_id": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "mol_type": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "residue_index": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "token_index": {
+      "shape": [
+        1332
+      ],
+      "same_protein_values_as_current": true,
+      "values": null
+    },
+    "symmetric_chain_index": {
+      "shape": [
+        2,
+        18
+      ],
+      "same_protein_values_as_current": true,
+      "values": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          4,
+          4,
+          4,
+          5,
+          5,
+          6,
+          8,
+          8,
+          8,
+          9,
+          9,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          3,
+          3,
+          5,
+          6,
+          7,
+          6,
+          7,
+          7,
+          9,
+          10,
+          11,
+          10,
+          11,
+          11
+        ]
+      ]
+    },
+    "connected_chain_index": {
+      "shape": [
+        2,
+        0
+      ],
+      "same_protein_values_as_current": true,
+      "values": [
+        [],
+        []
+      ]
+    }
+  },
+  "chains": "[('A', 0, 0, 0,  0,    0, 1736,    0, 232, 0)\n ('B', 0, 0, 1,  1, 1736, 1736,  232, 232, 0)\n ('C', 0, 0, 2,  2, 3472, 1736,  464, 232, 0)\n ('D', 0, 0, 3,  3, 5208, 1736,  696, 232, 0)\n ('E', 0, 1, 0,  4, 6944,  744,  928,  96, 0)\n ('F', 0, 1, 1,  5, 7688,  744, 1024,  96, 0)\n ('G', 0, 1, 2,  6, 8432,  744, 1120,  96, 0)\n ('H', 0, 1, 3,  7, 9176,  744, 1216,  96, 0)\n ('I', 3, 2, 0,  8, 9920,    5, 1312,   1, 0)\n ('J', 3, 2, 1,  9, 9925,    5, 1313,   1, 0)\n ('K', 3, 2, 2, 10, 9930,    5, 1314,   1, 0)\n ('L', 3, 2, 3, 11, 9935,    5, 1315,   1, 0)]",
+  "msa_shape": [
+    4824,
+    1332
+  ],
+  "historical_msa_paired_rows": 2,
+  "note": "NMA versus L4 chemistry changes ligand token count; full MSA sequences/depth also differ. Protein IDs/grouping and cuts compared exactly. Current actual paired MSA audited separately."
+}
