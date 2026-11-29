@@ -1,0 +1,109 @@
+{
+  "accepted": true,
+  "parents": [
+    {
+      "name": "later_shoulder_provisional",
+      "accepted": true,
+      "protein_rows": 1312,
+      "missing_backbone_rows": 0,
+      "ligand_heavy_atoms": 33,
+      "fixed_rows": 404,
+      "mutable_rows": 908,
+      "ties": 227,
+      "exact_source_heavy_coordinates": true,
+      "matches_original01_03_sequence": true,
+      "ligand_order_matches_original_contract": true,
+      "cif_roundtrip": true,
+      "mutable_sidechains_masked": true,
+      "fixed_Thr_OG1_retained": true,
+      "feature_shapes": {
+        "mask_XY": [
+          1,
+          1312
+        ],
+        "Y": [
+          1,
+          1312,
+          25,
+          3
+        ],
+        "Y_t": [
+          1,
+          1312,
+          25
+        ],
+        "Y_m": [
+          1,
+          1312,
+          25
+        ],
+        "R_idx": [
+          1,
+          1312
+        ],
+        "R_idx_original": [
+          1,
+          1312
+        ],
+        "chain_labels": [
+          1,
+          1312
+        ],
+        "S": [
+          1,
+          1312
+        ],
+        "chain_mask": [
+          1,
+          1312
+        ],
+        "mask": [
+          1,
+          1312
+        ],
+        "X": [
+          1,
+          1312,
+          4,
+          3
+        ],
+        "xyz_37": [
+          1,
+          1312,
+          37,
+          3
+        ],
+        "xyz_37_m": [
+          1,
+          1312,
+          37
+        ]
+      },
+      "source_heavy_sha256": "382cd7640dfae37d897c67cb59777a9084f3bbf9f6246d4050ea1d389c9dc027",
+      "pdb_sha256": "f4f13e8eda40e448871f1051bd140f612d34a0fd52ea35410ad94b4127ebf6b6",
+      "cif_sha256": "51a2e782b803ec18a596fc48081f7ab00cba74a9d8a614c2415e838a57aff325"
+    }
+  ],
+  "source_hashes": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/manifest.json": "7eb261a10bacd4046e083ead8cd523b27e283bba9555513da1490444d9a08795",
+    "/data/jpc/covalent-enzyme-design/docs/figures/nyl12_sequence_protection_20261127/canonical_protection_restored_K156_20261127.json": "ab33632afbb4bb08b04c172c45b7cf04fd8cb1139d07af3e3a60cc40a6d530c8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/backbone_qualification/exports_adapter_20261127_parent01_t5/derived_coordinates_and_typed_graph.json": "e10c796267c4b55b587657ae292d4ef39814c37b6a1a8cb0df7380e62ac28206",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/backbone_qualification/exports_adapter_20261127_parent03_t5/derived_coordinates_and_typed_graph.json": "31ebc31f34813a7d4dbd200a365eab59661c23515ec7d52f3db87cc34880f44e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/native_ligandmpnn_qualification/qualify.py": "86fdd5b153cd3dfb8a93bb0eb20ddc591de1031d4bd2cc47ccaf985d8be5635b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/data_utils.py": "a39c4674977786f9fa697f962d4e91ec79989ede30a79ad389d698291d0484c8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/model_utils.py": "5ad8f6992f83cdd1c97103e19c80833afff2bff201662a23bcb06eae669f0f95",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/run.py": "10c588aeb8eb7280289b317bbbc78caab98760c15cf19a4c09517dd8eeeb1bd1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/inputs/ligandmpnn_v_32_010_25.pt": "161cd264061fda9680cbb940255522ae42f2966c552d045d87913d9452a80970"
+  },
+  "native_python": "/data/jpc/code/LigandMPNN/.venv/bin/python",
+  "native_torch_version": "2.2.1+cu121",
+  "gpu_used": false,
+  "sampled_sequences": 0,
+  "model_forward_executed": false,
+  "checkpoint_loaded": false,
+  "remaining": [
+    "No trained model forward or perturbation control executed on this plateau parent",
+    "US sampling convergence, PES saddle and committor unverified"
+  ],
+  "graph_semantics": "Native parser/featurize consumes coordinates, atom elements/masks and chain indices; no covalent bond-order tensor. Reference graph sidecars preserve mature ends and substrate identities, not a TS graph certification."
+}

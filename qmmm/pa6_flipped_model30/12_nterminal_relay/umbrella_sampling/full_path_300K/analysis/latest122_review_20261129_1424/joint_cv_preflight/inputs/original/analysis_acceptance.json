@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "coordinate_serialization_tolerance_A": 2.6428997918226276e-05,
+  "coordinates_finite": true,
+  "csv_file": "raw_features.csv",
+  "csv_sha256": "7d921883280b3d1c941cc81286c301ddd6932cfac01e08ea34d39eb6784daeb3",
+  "electronic_history": {
+    "fatal_markers": [],
+    "history_observed": true,
+    "passed": true,
+    "recovered_trial_count": 0,
+    "recovered_trials": [],
+    "temperature_changes": [],
+    "unresolved_trials": [],
+    "verified_scc_history": true
+  },
+  "energies_finite": true,
+  "exit_status": 0,
+  "final_temperature_K": 293.4,
+  "frames": 20,
+  "frames_censored": 0,
+  "native_artifacts_sha256": {
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/observables/observables.csv": "4c26379c793d32a3c85b6f7bae0caf00228d8046727133e5ee498e34af0b8244",
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/observables/observables.json": "5b3c18f71458babc0919f3bcf6167204c62d9a38178a177a114218542a32c8fa",
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/restart.ncrst": "78227db5383921523942bb090ccbc9c2db33d0197ff4847ef4ca27a4df9b834e",
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/run.mdout": "00a9e27cf9787ad3b4e1b65a8ad934f0ea76709ea106c11ecb8bd9deda56a731",
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/trajectory.nc": "f3a1c7c7841b866909e1de344c2139cf1b0e5e57e2be810167c9de56ec984050",
+    "bridge_original_d_m115/05_equilibration_1ps_excluded/umbrella_coordinate.dat": "73b863105c197ff9a0901771cabef45255c00b3e35f5421b4faa01d6d98bdbba"
+  },
+  "native_bias_evaluated_frames": 19,
+  "native_bias_source": "amber_dumpave_independent_CVs",
+  "native_bias_unevaluated_terminal_frames": 1,
+  "native_cv_quantization_A": 0.0005,
+  "native_cv_total_tolerance_A": 0.0005264289979182263,
+  "physical_hamiltonian_sha256": "927a6e26d45b5db018db2dbb2b9bf5ce12b4f25e4b7e91b10a4d615903f9f5f0",
+  "process_file": "process.json",
+  "process_sha256": "f38e90899cda852b34f8d0d3147a6f8142a6f9d0e168883956d938a0766cc6da",
+  "sampled_duration_ps": 1.0,
+  "source_sha256": {
+    "sourceproof.json": "83f42dc35ff4f38da274a38524081f970de1ed74e2ea66a9763d4d14b51726d6",
+    "umbrella_coordinate.dat": "73b863105c197ff9a0901771cabef45255c00b3e35f5421b4faa01d6d98bdbba"
+  },
+  "temperature_K": 300.0,
+  "window": "bridge_original_d_m115"
+}

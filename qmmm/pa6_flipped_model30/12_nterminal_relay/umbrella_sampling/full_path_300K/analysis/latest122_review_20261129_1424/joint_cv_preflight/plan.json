@@ -1,0 +1,163 @@
+{
+  "status": "planned_not_launched",
+  "reason": "Endpoint diagnostic/report priority completed; independent three-CV native I/O wrapper and tests not yet implemented. No claim that production protocol is qualified.",
+  "purpose": "Native zero-step energy/full-Cartesian-gradient parity for a proposed three-coordinate bias; no MD, no sampling campaign, no forced proton owner.",
+  "coordinate_order": [
+    "q_acyl",
+    "q_act",
+    "q_del"
+  ],
+  "centers_A": [
+    -0.5,
+    0,
+    -1.15
+  ],
+  "force_coefficients_no_half_kcal_mol_A2": [
+    25,
+    50,
+    25
+  ],
+  "independent_expected_bias": {
+    "pair_1": {
+      "features": [
+        "q_acyl",
+        "q_act"
+      ],
+      "centers": [
+        -0.5,
+        0
+      ],
+      "coefficients": [
+        25,
+        25
+      ]
+    },
+    "pair_2": {
+      "features": [
+        "q_act",
+        "q_del"
+      ],
+      "centers": [
+        0,
+        -1.15
+      ],
+      "coefficients": [
+        25,
+        25
+      ]
+    },
+    "energy": "sum cross_bias_energies(pair1,pair2)",
+    "Cartesian_gradient": "native_bias_probe.cartesian_gradient(pair1)+cartesian_gradient(pair2)"
+  },
+  "native_restraints": "Three unique FEATURES[name].amber_restraint records with coefficients25/50/25. Add a small native-I/O function accepting RST text; do not pretend a pair wrapper accepts3features.",
+  "zero_control": "Regex-substitute all rk2/rk3 values to0 and assert exactly6matches. Do not use a literal25 replacement because q_act coefficient50 would remain.",
+  "bounded_evaluations": {
+    "minimum": 4,
+    "description": "Each of two copied opposite-owner seeds: one zero-restraint and one biased zero-step Sander evaluation. Full Cartesian forces retained. Optional independent +/-0.001A displacements raise total to12calls only after parity passes."
+  },
+  "checks": [
+    "Verify actual copied seed geometry raw_features and HG1/H1/H2 inventory; native CSV final rows are supporting evidence, not substitute for restart geometry.",
+    "Keep98QM atoms,charge\u22122,4165active/12A,T300,telec0 and all other Hamiltonian settings identical to each accepted stage.",
+    "Check all native filename arguments<256bytes, relative to explicit short working directory.",
+    "Use render_input/read_evaluation; validate native process0,nstlim0,finite full-force arrays, immutable source/input hashes.",
+    "Compare native biased-minus-zero restraint energies and negative force differences with independent two-valid-pair sums.",
+    "Require energy error<0.00011kcal/mol and full-Cartesian gradient maxerror<0.003kcal/mol/A for both opposite-owner seeds.",
+    "Meaningful synthetic harmonic energy/gradient tests before native calls; ensure3feature duplicated-q_act pair sum equals unique3record energy and central finite differences.",
+    "Separate process acceptance from native parity and from sampling convergence."
+  ],
+  "runtime": {
+    "host": "violet",
+    "executable": "/data/jpc/code/ambertools26/venv/bin/sander",
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "nice": 5,
+    "persistent": "unique tmux session via scripts/run_nyl12_job.py with explicit input/source hashes"
+  },
+  "seeds": [
+    {
+      "label": "original",
+      "files": {
+        "restart.ncrst": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m115/05_equilibration_1ps_excluded/restart.ncrst",
+          "exists": false,
+          "sha256": null
+        },
+        "run.mdin": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m115/05_equilibration_1ps_excluded/run.mdin",
+          "exists": true,
+          "sha256": "bb6299185b33a92ba02c26a3f71fb2b3e4e27ffadbb859d55d877e8059a2d0b4"
+        },
+        "raw_features.csv": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_original_d_m115/05_equilibration_1ps_excluded/raw_features.csv",
+          "exists": true,
+          "sha256": "7d921883280b3d1c941cc81286c301ddd6932cfac01e08ea34d39eb6784daeb3"
+        }
+      },
+      "native_equilibration_HG1_owner_counts": {
+        "13905": 20
+      },
+      "last_native_row": {
+        "q_acyl_A": "-0.46495498096583265",
+        "q_act_A": "0.8844839328928373",
+        "q_del_A": "-1.2043708308818128",
+        "hg1_owner": "13905",
+        "nalpha_h1_owner": "13905",
+        "nalpha_h2_owner": "13905"
+      }
+    },
+    {
+      "label": "late",
+      "files": {
+        "restart.ncrst": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m115/05_equilibration_1ps_excluded/restart.ncrst",
+          "exists": false,
+          "sha256": null
+        },
+        "run.mdin": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m115/05_equilibration_1ps_excluded/run.mdin",
+          "exists": true,
+          "sha256": "5cb5c008e1b7c3cb9f94e13c91d35c1f6d30d9fa9b8bcbef0bc6d82a6ba4f3fd"
+        },
+        "raw_features.csv": {
+          "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/bridge_direct_qdel_controls_azalea/bridge_late_d_m115/05_equilibration_1ps_excluded/raw_features.csv",
+          "exists": true,
+          "sha256": "c6e9f676e37af4b2c12a550d2dff96d546dc4928427687b53bd070e71402aff9"
+        }
+      },
+      "native_equilibration_HG1_owner_counts": {
+        "13916": 20
+      },
+      "last_native_row": {
+        "q_acyl_A": "-0.8995002295255743",
+        "q_act_A": "-1.039516459268782",
+        "q_del_A": "-1.078289009062451",
+        "hg1_owner": "13916",
+        "nalpha_h1_owner": "13905",
+        "nalpha_h2_owner": "13905"
+      }
+    }
+  ],
+  "prerequisites": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop": {
+      "exists": true,
+      "sha256": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+    },
+    "/data/jpc/code/ambertools26/venv/bin/sander": {
+      "exists": true,
+      "sha256": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/pmf_feature_diagnosis_20261129/corrective/source_v2/native_bias_probe.py": {
+      "exists": true,
+      "sha256": "50ef3b9f3a1219c8fb1fab1f647fcab4185b7618bf739679cf910834e1c2d215"
+    }
+  },
+  "production_not_qualified": [
+    "Generalized three-CV source/config/bias loader",
+    "Exact all-state reduced-potential construction for mixed2/3CV histories",
+    "Energy/native parity in every intended bias convention",
+    "Bootstrap refitting and frozen-selection/provenance integration",
+    "Sampling design and acceptance milestones for opposite-start proton/orthogonal mixing"
+  ]
+}

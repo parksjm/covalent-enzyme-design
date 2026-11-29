@@ -1246,19 +1246,19 @@ for relaxation_case in af3_template_seed20261126 boltz_template_seed20261126; do
 done
 
 # Current dated presentation: compact verified release, no calculation caches.
-current_deck_relative=docs/presentations/nyl12_progress_20261127
+current_deck_relative=docs/presentations/nyl12_progress_20261129
 current_deck_source="/data/jpc/covalent-enzyme-design/$current_deck_relative"
 current_deck_destination="$destination/$current_deck_relative"
 if ssh "$remote" test -f "$current_deck_source/DOWNLOAD.sha256"; then
     if [[ $dry_run -eq 0 ]]; then mkdir -p "$current_deck_destination"; fi
     rsync "${vmd_rsync_args[@]}" \
-        --include='/Nyl12_PA6_progress_20261127.pptx' \
-        --include='/Nyl12_PA6_progress_20261127.pdf' \
+        --include='/Nyl12_PA6_progress_20261129.pptx' \
+        --include='/Nyl12_PA6_progress_20261129.pdf' \
         --include='/DOWNLOAD_README.md' --include='/DOWNLOAD.sha256' \
         --exclude='*' "$remote:$current_deck_source/" "$current_deck_destination/"
     if [[ $dry_run -eq 0 ]]; then
         (cd "$current_deck_destination" && "${checksum[@]}" DOWNLOAD.sha256)
-        echo "Current Nyl12 presentation: $current_deck_destination/Nyl12_PA6_progress_20261127.pptx"
+        echo "Current Nyl12 presentation: $current_deck_destination/Nyl12_PA6_progress_20261129.pptx"
     fi
 fi
 

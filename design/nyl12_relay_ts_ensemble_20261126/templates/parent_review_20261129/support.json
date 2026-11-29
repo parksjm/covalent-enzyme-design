@@ -1,0 +1,83 @@
+{
+  "dataset_frames": 139200,
+  "histories": 122,
+  "coordinate": "fixed153-node BGP lambda56.36835607868901; same latest MBAR weights",
+  "strata": {
+    "maximum": {
+      "interval": [
+        0.675,
+        0.7
+      ],
+      "upper_exclusive": true,
+      "frames": 1801,
+      "global_probability_mass": 4.064895996842116e-22,
+      "weight_ESS": 601.9850702997248,
+      "maximum_single_frame_fraction": 0.0214809034672797,
+      "history_fractions": {
+        "main57/activation_full_031": 0.008431235432598543,
+        "main57/delivery_full_006": 0.01025689390408995,
+        "main57/delivery_full_007": 0.1628468471058522,
+        "main57/delivery_full_008": 0.35904677412857633,
+        "main57/delivery_full_009": 0.2519892048474578,
+        "main57/delivery_full_010": 0.04680319107331782,
+        "main57/delivery_full_011": 0.000431066450085709,
+        "geranium_mixing6/D008_from_D010": 0.11460489179307262,
+        "geranium_mixing6/D009_from_D007": 0.045589895264949075
+      }
+    },
+    "addition_shoulder": {
+      "interval": [
+        0.4,
+        0.45
+      ],
+      "upper_exclusive": true,
+      "frames": 1702,
+      "global_probability_mass": 1.3419997128195121e-17,
+      "weight_ESS": 197.3159615153364,
+      "maximum_single_frame_fraction": 0.03260799631091177,
+      "history_fractions": {
+        "main57/activation_full_024": 0.11723419965037651,
+        "main57/activation_full_025": 0.4678252474281312,
+        "main57/activation_full_026": 0.10361092112079467,
+        "main57/activation_full_027": 0.12378110400416517,
+        "main57/activation_full_028": 0.028369321041287046,
+        "main57/activation_full_029": 0.0044989716972571505,
+        "main57/activation_full_030": 9.744995730650891e-05,
+        "main57/delivery_full_001": 0.003413614134102172,
+        "main57/delivery_full_002": 0.003327676146196241,
+        "main57/delivery_full_003": 0.0001048263701172729,
+        "geranium_mixing6/A026_original": 0.13934241268876607,
+        "geranium_mixing6/A026_late": 0.0009402216405935511,
+        "geranium_mixing6/A028_original": 0.0074540341209061315
+      }
+    },
+    "later_shoulder": {
+      "interval": [
+        0.55,
+        0.6
+      ],
+      "upper_exclusive": true,
+      "frames": 4129,
+      "global_probability_mass": 4.65737199478521e-19,
+      "weight_ESS": 2794.162185539639,
+      "maximum_single_frame_fraction": 0.0029454018015015715,
+      "history_fractions": {
+        "main57/activation_full_026": 0.0004541257225158928,
+        "main57/activation_full_027": 0.003961063984254764,
+        "main57/activation_full_028": 0.006874358123888808,
+        "main57/activation_full_029": 0.058746815071475854,
+        "main57/activation_full_030": 0.07594409370973032,
+        "main57/activation_full_031": 0.055073586427609775,
+        "main57/delivery_full_001": 0.17057233144071285,
+        "main57/delivery_full_002": 0.16641130160871967,
+        "main57/delivery_full_003": 0.2460716419632069,
+        "main57/delivery_full_004": 0.15944163683812354,
+        "main57/delivery_full_005": 0.029301415676766824,
+        "main57/delivery_full_006": 0.005779781483974717,
+        "main57/delivery_full_008": 8.045898689636165e-05,
+        "geranium_mixing6/A026_original": 0.001934470768820347,
+        "geranium_mixing6/A028_original": 0.01935291819330336
+      }
+    }
+  }
+}

@@ -1,5 +1,51 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Endpoint and joint-proton-coordinate diagnosis — 29 November 2026
+
+The endpoint audit used all 139,200 retained native observations with unchanged
+MBAR weights, source hashes and bias definitions. An explicit geometrical
+E–S contact/proton mask gives 90.9707% of its conditional weight in the first
+BGP bin [0,0.025); the product mask gives 99.0666% in the final bin. Of those
+endpoint ensembles, 76.6527% and 96.5322% lie outside the original hard path
+at s<0 and s>1, respectively. This motivates geometry-defined reference
+extensions, not post hoc removal of sampled configurations. Definitions,
+numerical masks and per-bin arrays are retained in the endpoint audit.
+
+Across BGP bins 0.2875→0.3125, ΔF=8.0686 kcal/mol. Weighted medians, rather
+than arithmetic means, were used to describe the associated proton transfer.
+Weight ESS is 199.65/142.62 and the largest individual-frame weight is
+approximately 5.0%/3.9%. One history contributes 70.79% of activated-bin weight;
+effective history support is 1.90 and this history shows no HG1-owner switches.
+Weight ESS is not a substitute for temporal independence or starting-history
+agreement. Physical two-dimensional cell support and the q-space mapping
+gradient were evaluated separately; a mapping-gradient change alone does not
+explain the chemical-state populations.
+
+For the final accepted 1 ps equilibration, raw q_del histograms used 0.05 Å
+bins. Weak/confined intersections are 0.025 at q_acyl=0.75 Å and 0.075 at
+0.85 Å. Fractions in the intended q_del=0.43–0.64 Å region are 0.025/0
+for weak and 0.95/0.775 for confined controls. These comparisons diagnose
+restraint response only; full mixed-bias MBAR overlap requires production.
+
+We qualified native simultaneous restraints on q_acyl=d(C,N_sub)−d(C,OG1),
+q_act=d(OG1,HG1)−d(N_term,HG1), and q_del=d(N_term,HG1)−d(N_sub,HG1).
+At the diagnostic center (−0.50,0,−1.15) Å, coefficients (25,50,25)
+kcal mol⁻¹ Å⁻² use Amber's E=ΣkΔq² convention, without a one-half factor.
+Two exact accepted seeds have opposite HG1 owners and retained N-terminal
+H1/H2. Four zero-step native evaluations, biased and zeroed for each seed,
+agree with an independent analytic sum of two validated pair potentials:
+maximum energy error 2.90×10⁻⁵ kcal/mol and maximum Cartesian-gradient error
+7.24×10⁻⁶ kcal/mol/Å. Three focused checks include Cartesian finite differences.
+The successful native retry used the established CPU Amber library environment;
+an earlier loader failure is preserved separately. This preflight does not
+qualify production MD, mixed-bias MBAR/bootstrap loading or equilibrium mixing.
+
+Complete reports and source hashes are under
+`analysis/latest122_review_20261129_1424/endpoint_jump_review/` and
+`joint_cv_preflight/` in the relay campaign. The three exploratory parent
+qualification receipts and frame mappings are under
+`design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/`.
+
 ## Afternoon targeted-window and full-profile checkpoint — 29 November 2026
 
 The refreshed older-122-history pool contains 139,200 post-discard frames,

@@ -1,5 +1,19 @@
 # Current jobs and tests
 
+**29 November, 15:00 EST review:** existing relay production is unchanged.
+The new three-coordinate restraint **native preflight is complete**, with
+four zero-step Sander calculations, two opposite HG1-owner seeds, passing
+energy/full-force parity and three focused tests. The first attempt failed
+before input reading because of a missing Amber library; the retained retry
+used the established CPU library environment and passed. **No three-CV MD is
+running or queued yet**: production loader, mixed-bias MBAR and bootstrap
+qualification remain launch prerequisites. Existing 24 two-coordinate pilots
+continue to the authorized 15 ps production target; weak late histories are
+not marked for automatic extension. Native input qualification is complete
+for all three exploratory design parents (BGP s=0.421/0.579/0.687); no new
+sequences or prediction jobs were launched by this review. The updated
+29-slide PPTX/PDF is available in `docs/presentations/nyl12_progress_20261129/`.
+
 **29 November, 14:20 EST update:** all 24 corrective engines are healthy,
 each has accepted 5 ps equilibration, and first production blocks are
 1.6–2.7 ps underway. None yet supplies data beyond the fixed initial 5 ps

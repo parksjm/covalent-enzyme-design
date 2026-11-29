@@ -1,0 +1,73 @@
+{
+  "accepted": true,
+  "parents": [
+    {
+      "name": "later_shoulder_provisional",
+      "accepted": true,
+      "all_native_features_identical_after_100A_mutable_sidechain_perturbation": true,
+      "native_features_change_after_1A_fixed_Thr_OG1_perturbation": true,
+      "fixed_perturbation_max_abs_differences": [
+        2.964200109243393,
+        0.0,
+        0.0,
+        3.3174349069595337,
+        5.411783695220947,
+        0.0
+      ],
+      "feature_shapes": [
+        [
+          1,
+          1312,
+          25,
+          128
+        ],
+        [
+          1,
+          1312,
+          32,
+          128
+        ],
+        [
+          1,
+          1312,
+          32
+        ],
+        [
+          1,
+          1312,
+          25,
+          128
+        ],
+        [
+          1,
+          1312,
+          25,
+          25,
+          128
+        ],
+        [
+          1,
+          1312,
+          25
+        ]
+      ]
+    }
+  ],
+  "model_state_loaded": true,
+  "full_encoder_decoder_executed": false,
+  "feature_forward_executed": true,
+  "gpu_used": false,
+  "sampled_sequences": 0,
+  "checkpoint_metadata": {
+    "num_edges": 32,
+    "noise_level": 0.1,
+    "atom_context_num": 25
+  },
+  "hashes": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/native_ligandmpnn_qualification/model_controls.py": "4002974246ebf6d844c013750d81b6262e09134ef3943d2594ad64f59bbbab60",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/native_ligandmpnn_qualification/qualify.py": "86fdd5b153cd3dfb8a93bb0eb20ddc591de1031d4bd2cc47ccaf985d8be5635b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/inputs/ligandmpnn_v_32_010_25.pt": "161cd264061fda9680cbb940255522ae42f2966c552d045d87913d9452a80970",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/model_utils.py": "5ad8f6992f83cdd1c97103e19c80833afff2bff201662a23bcb06eae669f0f95",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/source_snapshot/native_generation/ligandmpnn/data_utils.py": "a39c4674977786f9fa697f962d4e91ec79989ede30a79ad389d698291d0484c8"
+  }
+}

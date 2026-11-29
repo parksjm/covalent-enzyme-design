@@ -1,3 +1,28 @@
+## Early proton activation and endpoint compression require separate treatment
+
+In the 139,200-observation pool, the BGP profile rises by 8.07 kcal/mol between
+s=0.2875 and 0.3125. Weighted median OG1–HG1 and N-terminal N–HG1 distances
+change from 1.004/1.881 Å to 2.115/1.040 Å, respectively. The substrate C–N
+bond remains intact (1.368/1.357 Å), while C–OG1 remains noncovalent
+(3.752/3.177 Å). This feature therefore accompanies proton transfer before
+covalent addition. However, one history contributes 70.8% of activated-bin
+weight without observed HG1-owner transitions; equilibrium activation
+thermodynamics cannot yet be assigned from this feature.
+
+The absence of a resolved initial well does not establish instability of the
+E–S complex. Of the geometrically defined E–S contact population, 90.97% maps
+to the first bounded BGP bin; 99.07% of the product population maps to the last.
+Reference coverage of the physical endpoint basins must therefore be extended
+and qualified before final basin-referenced interpretation. The coordinate
+must not be selected to enforce a well or a lower barrier.
+
+Three structures at BGP s=0.420701, 0.578820 and 0.687415 have passed native
+LigandMPNN input qualification. The last lies inside the actual current
+maximum bin; the others represent chemically distinct shoulder configurations.
+They are exploratory multistate design inputs, not verified stationary points
+or an established transition-state ensemble. Sampling convergence and candidate
+activity remain separate acceptance questions.
+
 ## Persistent PMF features include a projection artifact and slow reorganization
 
 A 155.33° reversal of the reference path near s=0.538 coincides with the small

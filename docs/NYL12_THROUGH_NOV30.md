@@ -1,5 +1,19 @@
 # Nyl12: active plan through 30 November 2026
 
+**29 November, 15:00 EST priorities:** resolve HG1-state branching with
+targeted joint q_acyl/q_act/q_del sampling after production-analysis
+qualification; native three-restraint energy/force parity has passed, but no
+three-CV MD has launched. The rise near s=0.3 coincides with OG1→N-terminal
+proton transfer before covalent addition. Endpoint ensembles are compressed
+into the bounded progress coordinate's first/last bins; qualify geometry-based
+reference extensions rather than imposing free-energy wells. Let the existing
+24 pilots finish; use confined late controls to assess gap support and do not
+automatically extend the four ineffective weak controls. Three qualified
+exploratory design parents now cover s=0.421, 0.579 and the actual maximum bin
+(parent s=0.687). Sequence-input preparation can proceed alongside sampling;
+no converged barrier, verified TS or improved design is claimed. See the
+[quantitative diagnosis and acceptance gates](NYL12_UPDATE_20261129.md#1500-est-decision-resolve-chemical-branching-and-endpoint-coverage).
+
 **Current runs, tests and next checkpoints:** [canonical job register](CURRENT_JOBS.md).
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
