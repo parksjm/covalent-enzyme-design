@@ -3686,7 +3686,7 @@
     }
   ],
   "source_hashes": {
-    "docs/CURRENT_JOBS.md": "793e374085344c221938cf413c942fd6265b55990d207e004e473cf9b2ace5ec",
+    "docs/CURRENT_JOBS.md": "082145e7f198e4ca9abda411c9817c2a65d362a5703c78fa6ef853ca6125e760",
     "docs/NYL12_THROUGH_NOV30.md": "6b6f639f3bde8968a9f843c33d967314fe786b5e40e33424fcb7422edc273051",
     "provenance/job_inventory_20261128_evening_collector.py": "5f14d3c30c3153c5857b1f203b4efa87df16bc0a3f81d1a736573d334fde069e",
     "provenance/job_inventory_20261128_evening_collector_executed.txt": "f1a9068ae9757f82fda793a1ae6c7425516f42d9f13e51a479623078b8c639e9"
@@ -3698,5 +3698,32 @@
     "collector_coverage_percent": 97,
     "fixture_only": true,
     "note": "Native snapshot unchanged; corrected collector not executed against live hosts."
+  },
+  "design_status_review": {
+    "reviewed_EST": "2026-11-28T19:24:56.626843-05:00",
+    "eligible_sequences": 12,
+    "modeled_designs": [
+      "03",
+      "05",
+      "06",
+      "07"
+    ],
+    "unmodeled_designs": [
+      "01",
+      "02",
+      "04",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12"
+    ],
+    "modeling_processes_violet_azalea": [],
+    "sources_sha256": {
+      "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/original_backbone_triage_20261127/ranking.csv": "429ec43c79dfcc9cd39868d4431bf71a36ab59a3f977cc3c92f471a827b45ac5",
+      "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/comparison/update_20261128/README.md": "8b3bbc0406407f97fa7bacf0ecd9686e92cdca801ee63eb02d00264866f482a5",
+      "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/amber_recovery_matched_seeds_20261128/comparison/summary.json": "23c0487f85727f2bbe6d17e702f4924066600f8b13e808f565f5a957f7af8253"
+    },
+    "native_sampling_snapshot_unchanged": true
   }
 }
