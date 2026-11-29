@@ -3686,8 +3686,8 @@
     }
   ],
   "source_hashes": {
-    "docs/CURRENT_JOBS.md": "27bf11e4cc5517288fb5838ad33f51657dbde948a41fe2e733ac474b85e90851",
-    "docs/NYL12_THROUGH_NOV30.md": "87a5c238db0aa8a9d9b847e3ce99bd51ef1cb64b2445e4910a00451ccb02414f",
+    "docs/CURRENT_JOBS.md": "5ef1372ddd89c255145d4551ed10a6e310599223f45956c0495d2b96c3f16f44",
+    "docs/NYL12_THROUGH_NOV30.md": "10dcc800547cd1b629abffa9455d7b1642237f8940ad3f3329842bad7cbe2754",
     "provenance/job_inventory_20261128_evening_collector.py": "5f14d3c30c3153c5857b1f203b4efa87df16bc0a3f81d1a736573d334fde069e",
     "provenance/job_inventory_20261128_evening_collector_executed.txt": "f1a9068ae9757f82fda793a1ae6c7425516f42d9f13e51a479623078b8c639e9"
   },
@@ -3700,7 +3700,7 @@
     "note": "Native snapshot unchanged; corrected collector not executed against live hosts."
   },
   "design_status_review": {
-    "reviewed_EST": "2026-11-28T19:48:44.486350-05:00",
+    "reviewed_EST": "2026-11-28T20:38:11.121001-05:00",
     "eligible_sequences": 12,
     "modeled_designs": [
       "03",
@@ -3718,29 +3718,7 @@
       "11",
       "12"
     ],
-    "modeling_processes_violet_azalea": [
-      {
-        "host": "violet",
-        "stage": "corrected WT native predictions completed; phase2 processing active",
-        "seeds": [
-          2026112801,
-          2026112802
-        ],
-        "native_assembly_accepted": [
-          true,
-          true
-        ],
-        "interchain_heavy_pairs_below_1A": [
-          0,
-          0
-        ],
-        "jobs": [
-          "nyl12_WT_followthrough_gpu0_20261128",
-          "nyl12_WT_followthrough_gpu1_20261128",
-          "nyl12_WT_progression_gate_20261128"
-        ]
-      }
-    ],
+    "modeling_processes_violet_azalea": [],
     "sources_sha256": {
       "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/k156_protected_pilot_20261127/original_backbone_triage_20261127/ranking.csv": "429ec43c79dfcc9cd39868d4431bf71a36ab59a3f977cc3c92f471a827b45ac5",
       "design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/comparison/update_20261128/README.md": "8b3bbc0406407f97fa7bacf0ecd9686e92cdca801ee63eb02d00264866f482a5",
@@ -3756,7 +3734,7 @@
       "claim_limit": "Input qualification, not PES saddle or sampling convergence"
     },
     "conditional_corrected_design_queue": {
-      "state": "launched_waiting_WT_scientific_gate",
+      "state": "both_stopped_WT_gate",
       "candidates": [
         "relay_prot101_03",
         "relay_prot101_07"
@@ -3769,7 +3747,23 @@
         "nyl12_conditional_0307_gpu0_20261128",
         "nyl12_conditional_0307_gpu1_20261128"
       ],
-      "no_design_native_receipt_at_startup": true
+      "no_design_native_receipt_at_startup": true,
+      "design_predictions_launched": 0
+    },
+    "corrected_WT_amber": {
+      "2026112801": {
+        "force_converged": true,
+        "rms_gradient": 0.04976,
+        "positive_tierA_before": 4,
+        "positive_tierA_after": 4
+      },
+      "2026112802": {
+        "force_converged": false,
+        "rms_gradient": 875.63,
+        "positive_tierAB_before": 0,
+        "positive_tierAB_after": 0,
+        "native_failure": "REPEATED LINMIN FAILURE, step1597"
+      }
     }
   }
 }

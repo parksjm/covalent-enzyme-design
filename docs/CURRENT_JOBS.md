@@ -1,7 +1,7 @@
 # Current jobs and tests
 
 **Sampling snapshot: 28 November 2026, 19:11 EST (00:11 UTC November 29).**
-**Design correction update: 28 November, 19:52 EST.**
+**Design correction update: 28 November 2026, 20:38 EST.**
 This register supersedes earlier running/queued snapshots. Scientific sampling,
 automatic analysis, software tests, and paused work are separate below.
 [Authoritative inventory](../provenance/job_inventory_20261128_evening.json) retains
@@ -46,13 +46,14 @@ be modeled. Potentials do not impose exact D2 thermal coordinates.
 
 | Work / host | Actual state | Next gate / receipt |
 | --- | --- | --- |
-| Violet WT seeds 2026112801/2026112802, GPUs 0/1 | Native predictions finished exit 0 at 19:47 EST; **both pass** native identity/assembly checks, zero interchain heavy contacts below 1 Å | Automatic canonicalization, ipSAE2 and matched Amber force/positive-phi all-four-site checks in progress. `nyl12_WT_followthrough_gpu0_20261128`, `nyl12_WT_followthrough_gpu1_20261128`; [records](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/) |
-| Matched design03/07 corrected follow-up | Two source-pinned conditional workers launched and waiting; no design prediction launched early | Both WT controls must pass physical/force gates, with at least one positive-phi Tier A/B WT site; failed gate records HOLD. tmux `nyl12_conditional_0307_gpu0_20261128` and `nyl12_conditional_0307_gpu1_20261128` |
+| Violet WT seeds 2026112801/2026112802, GPUs 0/1 | Native assembly passes both. **Amber seed01 force-converged**, RMS 0.04976, four positive-phi Tier A sites; **seed02 failed**, repeated LINMIN failure, RMS 875.63, zero A/B sites | Canonicalization/ipSAE2 completed; both terminal scientific outcomes recorded. Seed02 has no accepted optimized endpoint. `nyl12_WT_followthrough_gpu0_20261128`, `nyl12_WT_followthrough_gpu1_20261128`; [records](../design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/) |
+| Matched design03/07 corrected follow-up | Both conditional workers ended `stopped_WT_gate`; **zero design predictions launched** | Both WT controls must pass physical/force gates; seed02 force failure triggers HOLD. Diagnose/repair that minimization before release. tmux `nyl12_conditional_0307_gpu0_20261128` and `nyl12_conditional_0307_gpu1_20261128` |
 | Three actual PMF-maximum parents plus one shoulder | **4/4** native LigandMPNN parsing, 101-position protection/four-copy ties, trained-model forwards and ligand-context sensitivity passed; zero new sequences generated | Inputs qualified for later bounded sampling; not validated saddle points. [Acceptance](../design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/README.md) |
 
 All phase1/phase2 sources are independently frozen. No active QM/MM or US source
-was edited. The earlier 19:11 idle-GPU observation above is historical; the
-corrected controls and their dependent Amber workers use those two GPU slots.
+was edited. The earlier GPU observations are historical. Corrected WT processing and the
+conditional gate workers have now ended; this record does not claim a fresh
+GPU-allocation audit.
 
 ## Automatic analysis and queued milestones
 

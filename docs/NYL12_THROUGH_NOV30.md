@@ -4,6 +4,19 @@
 Its dated inventory separates active sampling, automatic analyses, paused work
 and completed checks; earlier execution-status entries below are retained history.
 
+**Corrected WT Amber outcome — 28 November 2026, 20:38 EST:** both processes ended, but only
+seed 2026112801 force-converged (RMS 0.04976 kcal mol⁻¹ Å⁻¹). Its AE/BF/CG/DH
+sites are all positive-phi Tier A before and after relaxation; after φ is
++98.77/+89.25/+87.19/+89.52°, and OG1–C is 2.983/2.925/2.905/2.901 Å.
+Seed 2026112802 has no positive-phi Tier A/B site and explicitly ended with
+`REPEATED LINMIN FAILURE` at step 1597, RMS 875.63 and GMAX 30450.
+Its zero process exit is not scientific success; it has no accepted optimized
+endpoint. The two conditional design03/07 workers correctly recorded
+`stopped_WT_gate`, with **zero design predictions launched**. Repair/qualify the
+second WT minimization before releasing that matched comparison. Relay engines
+remain active (Violet 34 including main hydration; Azalea 57; Geranium 22); no
+worker was stopped or source changed for this check.
+
 **Boltz protocol correction, 28 November evening (supersedes earlier design status):**
 The PI requested comparison with established working inputs. Historical executed
 mature eight-chain/four-ligand examples in enzyme-substrate-modeling and PA6

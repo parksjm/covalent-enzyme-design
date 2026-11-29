@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "seed": 2026112801,
+      "case": "WT_seed_2026112801",
+      "status": "completed",
+      "amber_launched": true,
+      "final_rms_gradient": 0.04976,
+      "force_converged": true,
+      "positive_ab_before": 4,
+      "positive_ab_after": 4,
+      "native_thr_policy": "diagnostic only",
+      "postprocess": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess",
+      "physical_alpha_to_beta": {
+        "A": "E",
+        "B": "F",
+        "C": "G",
+        "D": "H"
+      },
+      "metric": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/case_postprocessing.json",
+      "canonical_pdbs": [
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/crystal_reference.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_after/canonical_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_after/canonical_precursor.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_after/amber_export_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_before/canonical_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_before/canonical_precursor.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/canonical_before_after/WT_seed_2026112801_before/amber_export_mature_local.pdb"
+      ],
+      "native_pairing": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/physical_pairing.json",
+      "actual_to_derived_beta_chain": {
+        "E": "E",
+        "F": "F",
+        "G": "G",
+        "H": "H"
+      }
+    },
+    {
+      "seed": 2026112802,
+      "case": "WT_seed_2026112802",
+      "status": "completed",
+      "amber_launched": true,
+      "final_rms_gradient": 875.63,
+      "force_converged": false,
+      "positive_ab_before": 0,
+      "positive_ab_after": 0,
+      "native_thr_policy": "diagnostic only",
+      "postprocess": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess",
+      "physical_alpha_to_beta": {
+        "A": "H",
+        "B": "G",
+        "C": "F",
+        "D": "E"
+      },
+      "metric": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/case_postprocessing.json",
+      "canonical_pdbs": [
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/crystal_reference.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_after/canonical_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_after/canonical_precursor.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_after/amber_export_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_before/canonical_mature_local.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_before/canonical_precursor.pdb",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/canonical_before_after/WT_seed_2026112802_before/amber_export_mature_local.pdb"
+      ],
+      "native_pairing": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/physical_pairing.json",
+      "actual_to_derived_beta_chain": {
+        "H": "E",
+        "G": "F",
+        "F": "G",
+        "E": "H"
+      }
+    }
+  ],
+  "diagnosis": {
+    "aggregation_bug": false,
+    "WT_both_process_completed": true,
+    "WT_both_force_converged": false,
+    "WT2802_failure": {
+      "final_step": 1597,
+      "requested_maxcyc": 10000,
+      "requested_ncyc": 1000,
+      "RMS": 875.63,
+      "GMAX": 30450,
+      "GMAX_atom": {
+        "index_1based": 17245,
+        "atom_name": "O",
+        "residue_name": "GLY",
+        "residue_index_1based": 1141,
+        "bond_partners": [
+          {
+            "index_1based": 17244,
+            "name": "C",
+            "residue": "GLY",
+            "resid1": 1141
+          }
+        ]
+      },
+      "termination": "REPEATED LINMIN FAILURE",
+      "total_wall_seconds": 10,
+      "vdw_overflow": true,
+      "interpretation": "Explicit minimization failure; endpoint geometry is diagnostic only, not a relaxed accepted model."
+    },
+    "design03_07_started": false,
+    "design_native_receipts": 0,
+    "correct_gate": {
+      "both_wt_physically_accepted": false,
+      "one_wt_positive_ab_retained": true,
+      "matched_design_followup_scientifically_eligible": false,
+      "design_followup_launched": false,
+      "release_requirement": "Separate immutable design runner release required",
+      "interpretation": "Bounded method qualification; no activity improvement claim"
+    },
+    "smallest_next_step": "Keep false WT gate. Before any rerun, inspect seed02 dry starting topology/restart around GMAX O17245 and large 1-4 VDW terms; verify atom ordering/bonded geometry and short-range intra-chain contacts after hydrogen/topology construction. Native all-interchain<1A gate did not inspect these. If topology mapping is valid, prepare a separately reviewed new isolated minimization attempt from original dry coordinates using an explicitly qualified clash-removal schedule; do not blindly extend failed endpoint or bypass gate."
+  },
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/postprocess/case_postprocessing.json": "4377341ed360201d87c0b1d1138317b61d2005e49a26f6d963ba87cc02c6f638",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber_result.json": "b9068ad15d822cc3602f8c2ade547f6ab66e107d8243f3976ce970ec53e8c944",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/physical_pairing.json": "df41762109e032cab41862c5c4ba4c08352d0a3f0a0a791136c55d15bf051634",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/relaxation/minimization/min.out": "6c3d113de34f231cd5d02a028709d92567b2d4a3350f2ea07fe3583dd04405ec",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112801/amber/relaxation/minimization/min.in": "7d4cfaafeec6ea06fbc09c0096c930577f40ba59deebdc0b0bbd65adef4acf47",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/postprocess/case_postprocessing.json": "ac9cfaac4d92b2bb82f24859e419039e216c567c24969698ac6468c7b1d8646f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber_result.json": "6514ea1f61e542965c58ae25ea502f2175c2dd53a93c1304e6a5d4840bc3644c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/physical_pairing.json": "4cd81542792ddf77d7b7a3128ecc51b6521c1e63569f7e8ac88086012fa10a66",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.out": "bc12389d08648b719301c6381ae5ce9019f7a5679d4c409a34050c14bbd22f4e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/assembly_diagnosis_20261128/steering_controls/phase2/results/WT_seed_2026112802/amber/relaxation/minimization/min.in": "c77c433984dd7230d4610ff515e6fc7e7438a9fcd7cbffb3b143f39a490210c1"
+  }
+}
