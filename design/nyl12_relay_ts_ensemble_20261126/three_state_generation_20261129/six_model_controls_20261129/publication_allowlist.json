@@ -1,0 +1,35 @@
+{
+  "scope": "Explicit local source and nonsequence qualification only; root chooses files individually",
+  "safe_code_files": [
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/dispatch_controls.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/input_adapter.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/test_dispatch_controls.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/test_input_adapter.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/baseline_predict_case.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/campaign_common.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/prepare_native_msas.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/assess_case.py",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/source/confidence_metrics.py"
+  ],
+  "safe_nonsequence_qualification_files": [
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/validation.json",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_readiness.json",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt01/coverage.json",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt01/native_WT_control_replay/replay_acceptance.json"
+  ],
+  "exclude_sequence_payloads_relative_to_package": [
+    "config.json",
+    "inputs/*.yaml",
+    "msa_queries/*.yaml",
+    "fresh_server_msa_request.json",
+    "fresh_server_msa/**",
+    "commands/*.json",
+    "predictions/**",
+    "all generated/design raw_samples.json, deduplicated_pool.json, ranked_candidates.json and sequence/substitution CSV files"
+  ],
+  "notes": [
+    "Tests depend on retained local sequence fixtures; no payload fixtures are included in this allowlist",
+    "No glob staging of entire six-model package",
+    "Review final staged diff before public push"
+  ]
+}

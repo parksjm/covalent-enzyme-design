@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-11-29 17:30 EST",
+  "authorization": "Direct PI reply: Approve MSA submission and six predictions",
+  "scope": [
+    "WT",
+    "relay20261129_22",
+    "relay20261129_04"
+  ],
+  "destination": "https://api.colabfold.com",
+  "matched_prediction_count": 6,
+  "prediction_seeds": [
+    2026113001,
+    2026113002
+  ],
+  "tmux_session": "nyl12_controls6_upstream_attempt02_20261129",
+  "native_startup": {
+    "dispatcher_pid": 1114005,
+    "official_msa_preparer_pid": 1114027,
+    "WT_server_stage": "complete",
+    "first_design_server_stage": "pending",
+    "gpu_predictions": "await completed MSAs and resource gate"
+  },
+  "retained_attempt01_failure": "MSA CLI required --request; positional invocation exited before external request; unchanged failed attempt retained",
+  "correction": "Isolated attempt02 dispatcher uses actual --request CLI; six dispatch tests passed, 81 percent coverage",
+  "scientific_jobs_interrupted": false,
+  "Amber_or_MD_launched": false,
+  "sequence_payloads_in_this_public_checkpoint": false,
+  "corrected_source_sha256": {
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt02/source/dispatch_controls.py": "64f6513a642ba26dd4394353448477da60d471a926ff263810f9c164f35b4f51",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt02/source/test_dispatch_controls_attempt02.py": "2f1adcf54a99178d77322044c1f041580bf306361f99e179b31e4a7f8246bf70",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt02/coverage.json": "6fada56304a39057854c3883cfa9fe517faf84fc2fad313b95b6af678f62cb0c",
+    "design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt01/human_approval_20261129.json": "7a42f36c9a41bef587bde7a3711f9944cb6767f56185877b8666c7d960bf8044"
+  }
+}

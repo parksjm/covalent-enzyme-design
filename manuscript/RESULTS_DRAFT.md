@@ -1654,3 +1654,25 @@ formed tetrahedral adduct. Distances alone assign neither electronic bond order
 nor a first-order saddle point. These are provisional US-derived design-input
 candidates; native design-parser qualification and sampling/TS validation are
 separate acceptance gates. No new sequences were generated from these exports.
+
+## Current sampling and hydration checkpoint — 29 November 2026
+
+All 57 original relay windows reached 100 ps production and all 65 earlier
+supplemental histories reached 30 ps. These sources contain 140,800 observations
+after the once-only 5 ps production discard. The ongoing controlled corrective
+comparison uses an explicitly frozen 139,200-observation baseline; it is not
+the final canonical merge of every later accepted observation. New histories
+remain in their initial finite allocation, and sampling convergence is unresolved.
+
+The main acylenzyme hydration trajectory completed 101 ps. Two forked replicas
+each contributed 5 ps distinct accepted sampling at the audit, giving 111 ps
+and 2,221 distinct saved frames; summing their full inherited time axes would
+double-count shared prefixes. No observation met both O_water–C_acyl≤3.5 Å
+and attack angle 95–125°. The closest approach was 3.9436 Å at 80.08° and also
+lacked a suitable direct base contact. These data do not establish a reactive
+deacylation configuration or barrier. Waters remained in the MM subsystem;
+reactive calculations require an explicitly validated QM-water model.
+
+A three-parent exploratory LigandMPNN pilot generated 24 unique sequences
+that passed sequence-protection and four-copy tie checks. These are provisional
+designs, not experimentally or computationally validated activity improvements.

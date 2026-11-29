@@ -1,0 +1,33 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "--no-sync",
+    "python",
+    "/data/jpc/covalent-enzyme-design/analysis/low_interaction_readiness_20261129/deacylation/extract_audit.py"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/src"
+  },
+  "uv_version": "uv 0.8.18",
+  "process_acceptance": {
+    "exit_code": 0,
+    "started_utc": "2026-11-29T21:36:54Z",
+    "ended_utc": "2026-11-29T21:36:55Z"
+  },
+  "scientific_acceptance": {
+    "near_attack_candidate_found": false,
+    "sampling_converged": false,
+    "new_reaction_authorized_or_launched": false
+  },
+  "checks": [
+    "Ruff lint passed",
+    "Ruff format check passed",
+    "Distinct accepted time111ps and unique saved frames2221 verified"
+  ],
+  "coverage": "not measured; isolated evidence extraction, no production changes"
+}

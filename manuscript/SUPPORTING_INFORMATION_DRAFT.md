@@ -1,5 +1,38 @@
 # Supporting information draft: N-terminal-relay acylation
 
+## Sampling inventory and acylenzyme hydration audit
+
+At the 29 November native audit, the original 57 relay histories each contained
+100 ps production and all 65 older supplements 30 ps. With the common 5 ps
+discard, this gives 7,040 ps retained (140,800 saved observations at 0.05 ps
+spacing). The controlled 174-history corrective comparison retains its separate
+139,200-frame freeze; later canonical pooling must include the additional
+80 ps without changing any prior controlled comparison. The new 24 two-CV
+and 28 three-CV histories initially target 15 ps production each, retaining
+10 ps after the fixed discard. That allocation is a pilot, not a convergence
+certification or a 100 ps target for every history.
+
+The hydration main trajectory contributes 101 ps, including 1 ps initial
+heating. The two replicas fork at 26 and 41 ps and each add 5 accepted ps;
+the distinct union is 111 ps, not 178 ps obtained by summing inherited horizons.
+All accepted segments were already analyzed. Their 2,221 unique frames contain
+zero qualifying near-attack observations under the stated distance/angle gates.
+At main time 90.2 ps, extend_17 native frame 84, WAT23286 O85435 approaches
+to 3.94358 Å with an 80.081° angle. O_water–N_terminal is 6.941 Å and the
+closest water-H···N_terminal geometry is 7.296 Å/64.71°, failing a direct
+base contact; corresponding Asp contacts are also remote. Replica-only new
+sampling has closest approaches of 5.26994 Å/42.90° and 5.20198 Å/55.15°.
+
+The original topology-derived leaving-N hydrogen list omits transferred HG1.
+Native-coordinate verification instead gives leaving-N–HG1=1.027 Å and
+leaving-N–HN=1.002 Å at the reported main frame; N-terminal H1/H2 distances
+are 1.017/1.031 Å. Thus that amine product is NH₂ and the N terminus is NH₂
+in this model. Legacy report annotations must not override this proton inventory.
+All waters are MM; absence of water reaction is therefore not a kinetic result.
+Adding one neutral water to QM would nominally produce 101 real QM atoms,
+eight link H and charge −2, which requires a new explicit model audit before
+chemical simulations. No classical covalent Thr-acyl force field is assumed.
+
 ## Targeted simultaneous three-coordinate umbrella sampling
 
 To resolve proton-state dependence under the earlier two-coordinate biases,
@@ -1513,3 +1546,16 @@ relaxed endpoints cannot be interpreted as enzyme inactivity. The 1.0 setting
 rescued the tested WT outputs and is not a general solution. Numerical, package
 and preprocessing causes remain unresolved; fresh-processing tests must retain
 awareness that preprocessing consumes RNG after the initial CLI seeding.
+
+### Reactive-water subsystem preparation (29 November checkpoint)
+
+A neutral water was added intact to the QM selection of the 90.2 ps hydration
+frame as an explicitly nonreactive preorganization starting model, not as a
+demonstration of a near-attack configuration. The preparation preserved all
+104,922 atoms, the eight QM/MM link cuts, charge −2 and 4,165 movable atoms;
+real QM atoms increased from 98 to 101 and the electron count including link
+hydrogens from 368 to 378. Topology, proton inventory, atom mapping and source
+precision were audited. Native SCC convergence and complete energy/force
+acceptance were not yet tested. Energies or PMFs with the two QM selections
+cannot be joined directly; comparison requires a common Hamiltonian or a
+specified reference/free-energy cycle.

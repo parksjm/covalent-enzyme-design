@@ -1,0 +1,44 @@
+{
+  "command": [
+    "/usr/bin/timeout",
+    "--signal=TERM",
+    "--kill-after=30s",
+    "12h",
+    "/usr/bin/nice",
+    "-n",
+    "5",
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/run_deacylation_hydration.py",
+    "--run",
+    "--campaign",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance"
+  ],
+  "cwd": "/data/jpc/covalent-enzyme-design",
+  "ended_utc": "2026-11-24T18:56:38.348100Z",
+  "env_overrides": {
+    "AMBERHOME": "/data/jpc/code/ambertools26/venv",
+    "LD_LIBRARY_PATH": "/data/jpc/code/ambertools26/venv/lib",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exit_status": 0,
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/endpoint_water_audit.json": "82644ef96aca969c7d32f107381dd5f14f2beb84b553b02ee84bf1dc10195bd1",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/config.json": "fe7b1a824a2d454edc6a034e125d48fc8f677f016b3e8b17190b66035ac747d6",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/endpoint.ncrst": "05f2f7dabbdd01c5580a44c3d591fa133f9e8ddb550c72c4dadebb8f4691ef97",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/equil.mdin": "2c7f3c59de0e808495ea90893b3f11dcc1726a192d42c3d2d833668b376c0cc1",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/heat.mdin": "42f3d3dc4d7719a59a41db785ffe80c9e64c9796854d2033fb85ff7cc0b175e7",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/source.mdin": "fd9e2ae192059c190aa10b35875a8b730b17f2204551d102c9dd9f24be663daf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/inputs/system.prmtop": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/nyl12_covalent/__init__.py": "86cb5f4f90da993944828b63c01af5ce5c3182e8786e7746d225a99dc70cf204",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/nyl12_covalent/deacylation_hydration.py": "b235a3330fc6317eda457b5396a89ff1b69a47377009b2791a5455d6cf3b7e18",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/nyl12_covalent/deacylation_hydration_prepare.py": "948f114ab587b8b0138456d092117403123c5da714e075c8620adc2fcded3368",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/nyl12_covalent/dftb_scc_validation.py": "06cbe3afc480b9d9e2e481aa0c1e5c554e13438e18d58e773c794e4259fe908f",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/nyl12_covalent/neb_umbrella_inputs.py": "af1d8adb8c11466ac3ccce107c269b89e998df23e9b5f7913e30bd7edc626999",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/source_snapshot/run_deacylation_hydration.py": "609f89ea43b38fd31a7528fae9bc079ee54e03b56897b95c0fc55cf8ce304c8f"
+  },
+  "log": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/job/job.log",
+  "session_name": "nyl12_deacylation_hydration_20261124",
+  "started_utc": "2026-11-24T13:51:42.221453Z"
+}

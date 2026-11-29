@@ -1,0 +1,29 @@
+{
+  "status": "accepted",
+  "segment": 13,
+  "duration_ps": 5.0,
+  "predecessor": "extend_12",
+  "start_restart_sha256": "b9cd10e6d58a88b962ffb7468b7911b3c27a4a6bbbd5d749ea33db4c492b8f0b",
+  "started_utc": "2026-11-27T11:47:30.458153+00:00",
+  "exit_code": 0,
+  "command": [
+    "/data/jpc/code/ambertools26/venv/bin/sander",
+    "-O",
+    "-i",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/inputs/segment.mdin",
+    "-p",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/inputs/system.prmtop",
+    "-c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/inputs/restart.ncrst",
+    "-o",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/run.mdout",
+    "-r",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/restart.ncrst",
+    "-x",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/trajectory.nc",
+    "-inf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_13/mdinfo"
+  ],
+  "ended_utc": "2026-11-27T17:38:46.723363+00:00",
+  "restart_sha256": "ae85a642d419e7da0abf75dc2b169d88e9724fe55ad861d2b2b2b253b6eacfd6"
+}

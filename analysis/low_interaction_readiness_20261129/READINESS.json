@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-11-29 EST; sampling native audit 16:35; redesign cross-scoring completed 17:00",
+  "authoritative_plan": "docs/NYL12_EXECUTION_PLAN.md",
+  "status_command": "./scripts/nyl12_status.sh",
+  "routine_LLM_calls": 0,
+  "relay": {
+    "execution": "running",
+    "original_histories": 57,
+    "original_production_ps": 100,
+    "older_supplements": 65,
+    "older_production_ps": 30,
+    "new_histories": 52,
+    "new_target_production_ps": 15,
+    "blanket100ps": false,
+    "sampling_converged": false,
+    "native_latest_older_frames": 140800,
+    "controlled_baseline_frames": 139200,
+    "next_gate": "common10/15ps;physicalsupport,oppositestarts,endpointbasins",
+    "continuation_release": "named-historyplanandacceptancerequired;noautomaticextension"
+  },
+  "direct": {
+    "execution": "40nativeworkersrunning",
+    "historical_paused_prose": "supersededbynativePID/cwdaudit",
+    "analysis": "fixed-protocolwatcherrunning",
+    "channel_purity": "notestablished"
+  },
+  "deacylation": {
+    "main_ps": 101,
+    "distinct_accepted_ps": 111,
+    "replicas": "twoactivefinite25psbranches",
+    "candidate_water_frames": 0,
+    "water_treatment": "MM",
+    "chemical_path_and_PMF": "notqualified",
+    "next_gate": "water/base/protoninventory,expandedQM,connectedpath",
+    "QM_water_preparation": "101-real-QM input prepared and audited; native SCC/energy/full-force gate held; geometrically nonreactive seed"
+  },
+  "redesign": {
+    "new_unique_sequences_accepted": 24,
+    "protections_and_ties": true,
+    "crossscores": "completed: 24 finite, protected, four-copy-tied sequences; no activity claim",
+    "next_release": "approved six-model tmux queue attempt02 running; official WT MSA stage complete, first design pending at server; no predictions/Amber/MD yet",
+    "max_design_sequences": 2,
+    "matched_WT": true,
+    "activity_improvement_established": false,
+    "proposed_controls": [
+      "relay20261129_22",
+      "relay20261129_04"
+    ],
+    "tmux_session": "nyl12_controls6_upstream_attempt02_20261129"
+  },
+  "human_decisions": [
+    "newchemistry/CV/Hamiltonian/subsystem",
+    "selectedextensions/finalconvergence",
+    "expensivepromotion",
+    "experimentalnomination"
+  ],
+  "remaining_release_work": [
+    "canonical merge including newer 80 ps",
+    "three-CV continuation qualification if needed",
+    "six-model prediction/native QC and new-label Amber follow-through qualification",
+    "deacylation native QM-water energy/force qualification and connected reactive path"
+  ]
+}

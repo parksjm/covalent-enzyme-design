@@ -2611,3 +2611,23 @@ relaxed endpoints cannot be interpreted as enzyme inactivity. The 1.0 setting
 rescued the tested WT outputs and is not a general solution. Numerical, package
 and preprocessing causes remain unresolved; fresh-processing tests must retain
 awareness that preprocessing consumes RNG after the initial CLI seeding.
+## Reproducible execution and checkpoint review
+
+Scientific jobs were executed through source- and input-pinned scripts with
+explicit environments, finite allocations, retained native logs and separate
+process/scientific acceptance records. Deterministic monitors collected
+accepted trajectory prefixes and triggered analyses at predeclared checkpoints.
+No language-model inference was required for routine execution or monitoring.
+Milestone notifications were separated from scientific acceptance; protocol,
+chemical-state and subsystem changes required explicit review. Numerical
+completion, native SCC convergence, chemical retention, geometric support and
+free-energy convergence were evaluated separately.
+
+For the targeted relay supplements, initial allocations were 5 ps equilibration
+plus 15 ps production, with additional approach stages excluded and the first
+5 ps production discarded once per history. The original relay windows reached
+100 ps production and earlier supplemental histories 30 ps. Uniform 100 ps
+sampling of all supplementary histories was not a prescribed convergence
+criterion; subsequent allocation depends on measured overlap, physical-state
+support, starting-history agreement and time-block stability. All reported
+comparisons retain exact source identities and common statistical conventions.

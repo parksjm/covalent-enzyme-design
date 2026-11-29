@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "source_base": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04",
+  "topology": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/inputs/system.prmtop",
+  "endpoint": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/inputs/endpoint.ncrst",
+  "trajectory_sources": [
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/heat/trajectory.nc",
+      "stage": "heat"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/equil/trajectory.nc",
+      "stage": "equil_300K"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_01/trajectory.nc",
+      "stage": "extend_01"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_02/trajectory.nc",
+      "stage": "extend_02"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_03/trajectory.nc",
+      "stage": "extend_03"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_04/trajectory.nc",
+      "stage": "extend_04"
+    },
+    {
+      "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "stage": "extend_05"
+    }
+  ],
+  "frame_count_including_endpoint": 621,
+  "frame_count_by_stage": {
+    "endpoint": 1,
+    "heat": 20,
+    "equil_300K": 100,
+    "extend_01": 100,
+    "extend_02": 100,
+    "extend_03": 100,
+    "extend_04": 100,
+    "extend_05": 100
+  },
+  "pending_extension_segments": [
+    {
+      "segment": "extend_06",
+      "status": "prepared"
+    },
+    {
+      "segment": "extend_07",
+      "status": "prepared"
+    },
+    {
+      "segment": "extend_08",
+      "status": "prepared"
+    },
+    {
+      "segment": "extend_09",
+      "status": "prepared"
+    }
+  ],
+  "time_units": "ps",
+  "endpoint_time_ps": 0.0,
+  "criteria": {
+    "near_attack_O_C_A_max": 3.5,
+    "attack_angle_deg": [
+      95,
+      125
+    ],
+    "hbond_DA_A_max": 3.5,
+    "hbond_DHA_deg_min": 135,
+    "interpretation": "exploratory geometry annotation only; does not establish reactivity or proton transfer; water-H...Nalpha distances are descriptive and do not establish protonation; interpret them against each accepted segment's proton inventory"
+  },
+  "validated_mapping": {
+    "attack_C": 19916,
+    "carbonyl_O": 19917,
+    "Nalpha": 13905,
+    "OG1": 13916,
+    "leaving_N": 19929,
+    "Asp_residue_indices": [
+      968,
+      970
+    ],
+    "Nalpha_H_atom_indices_1based": [
+      13906,
+      13907
+    ],
+    "Nleaving_H_atom_indices_1based": [
+      19937
+    ]
+  },
+  "top5_waters": [
+    {
+      "water_residue_index_1based": 23286,
+      "water_residue_name": "WAT",
+      "oxygen_atom_index_1based": 85435,
+      "hydrogen_atom_indices_1based": [
+        85436,
+        85437
+      ],
+      "min_attack_distance_A": 5.269941982614952,
+      "min_attack_angle_deg": 42.903415522389146,
+      "near_attack_frame_count": 0,
+      "first_near_attack_time_ps": null,
+      "stages": {
+        "endpoint": 0,
+        "heat": 0,
+        "equil_300K": 0,
+        "extend_01": 0,
+        "extend_02": 0,
+        "extend_03": 0,
+        "extend_04": 0,
+        "extend_05": 0
+      },
+      "_min_distance": 5.269941982614952,
+      "min_distance_frame_index": 612,
+      "min_distance_time_ps": 30.600000381469727,
+      "near_attack_fraction_by_stage": {
+        "endpoint": 0.0,
+        "heat": 0.0,
+        "equil_300K": 0.0,
+        "extend_01": 0.0,
+        "extend_02": 0.0,
+        "extend_03": 0.0,
+        "extend_04": 0.0,
+        "extend_05": 0.0
+      }
+    },
+    {
+      "water_residue_index_1based": 22254,
+      "water_residue_name": "WAT",
+      "oxygen_atom_index_1based": 82339,
+      "hydrogen_atom_indices_1based": [
+        82340,
+        82341
+      ],
+      "min_attack_distance_A": 9.169123718085341,
+      "min_attack_angle_deg": 66.6379068260263,
+      "near_attack_frame_count": 0,
+      "first_near_attack_time_ps": null,
+      "stages": {
+        "endpoint": 0,
+        "heat": 0,
+        "equil_300K": 0,
+        "extend_01": 0,
+        "extend_02": 0,
+        "extend_03": 0,
+        "extend_04": 0,
+        "extend_05": 0
+      },
+      "_min_distance": 9.169123718085341,
+      "min_distance_frame_index": 129,
+      "min_distance_time_ps": 6.449999809265137,
+      "near_attack_fraction_by_stage": {
+        "endpoint": 0.0,
+        "heat": 0.0,
+        "equil_300K": 0.0,
+        "extend_01": 0.0,
+        "extend_02": 0.0,
+        "extend_03": 0.0,
+        "extend_04": 0.0,
+        "extend_05": 0.0
+      }
+    },
+    {
+      "water_residue_index_1based": 8602,
+      "water_residue_name": "WAT",
+      "oxygen_atom_index_1based": 41383,
+      "hydrogen_atom_indices_1based": [
+        41384,
+        41385
+      ],
+      "min_attack_distance_A": 9.72579910823496,
+      "min_attack_angle_deg": 58.688140153529574,
+      "near_attack_frame_count": 0,
+      "first_near_attack_time_ps": null,
+      "stages": {
+        "endpoint": 0,
+        "heat": 0,
+        "equil_300K": 0,
+        "extend_01": 0,
+        "extend_02": 0,
+        "extend_03": 0,
+        "extend_04": 0,
+        "extend_05": 0
+      },
+      "_min_distance": 9.72579910823496,
+      "min_distance_frame_index": 232,
+      "min_distance_time_ps": 11.600000381469727,
+      "near_attack_fraction_by_stage": {
+        "endpoint": 0.0,
+        "heat": 0.0,
+        "equil_300K": 0.0,
+        "extend_01": 0.0,
+        "extend_02": 0.0,
+        "extend_03": 0.0,
+        "extend_04": 0.0,
+        "extend_05": 0.0
+      }
+    },
+    {
+      "water_residue_index_1based": 17455,
+      "water_residue_name": "WAT",
+      "oxygen_atom_index_1based": 67942,
+      "hydrogen_atom_indices_1based": [
+        67943,
+        67944
+      ],
+      "min_attack_distance_A": 10.356420831924517,
+      "min_attack_angle_deg": 63.95172084870361,
+      "near_attack_frame_count": 0,
+      "first_near_attack_time_ps": null,
+      "stages": {
+        "endpoint": 0,
+        "heat": 0,
+        "equil_300K": 0,
+        "extend_01": 0,
+        "extend_02": 0,
+        "extend_03": 0,
+        "extend_04": 0,
+        "extend_05": 0
+      },
+      "_min_distance": 10.356420831924517,
+      "min_distance_frame_index": 525,
+      "min_distance_time_ps": 26.25,
+      "near_attack_fraction_by_stage": {
+        "endpoint": 0.0,
+        "heat": 0.0,
+        "equil_300K": 0.0,
+        "extend_01": 0.0,
+        "extend_02": 0.0,
+        "extend_03": 0.0,
+        "extend_04": 0.0,
+        "extend_05": 0.0
+      }
+    },
+    {
+      "water_residue_index_1based": 22513,
+      "water_residue_name": "WAT",
+      "oxygen_atom_index_1based": 83116,
+      "hydrogen_atom_indices_1based": [
+        83117,
+        83118
+      ],
+      "min_attack_distance_A": 10.548886281534273,
+      "min_attack_angle_deg": 88.27077117831887,
+      "near_attack_frame_count": 0,
+      "first_near_attack_time_ps": null,
+      "stages": {
+        "endpoint": 0,
+        "heat": 0,
+        "equil_300K": 0,
+        "extend_01": 0,
+        "extend_02": 0,
+        "extend_03": 0,
+        "extend_04": 0,
+        "extend_05": 0
+      },
+      "_min_distance": 10.548886281534273,
+      "min_distance_frame_index": 345,
+      "min_distance_time_ps": 17.25,
+      "near_attack_fraction_by_stage": {
+        "endpoint": 0.0,
+        "heat": 0.0,
+        "equil_300K": 0.0,
+        "extend_01": 0.0,
+        "extend_02": 0.0,
+        "extend_03": 0.0,
+        "extend_04": 0.0,
+        "extend_05": 0.0
+      }
+    }
+  ],
+  "water_count": 28245,
+  "files": {
+    "per_frame_metrics": "per_frame_metrics.csv",
+    "nearest_water_per_frame": "nearest_water_per_frame.csv",
+    "per_water_summary": "per_water_summary.json",
+    "report_markdown": "report.md"
+  }
+}

@@ -1,5 +1,26 @@
 # Nyl12: active plan through 30 November 2026
 
+**Current plan and December continuation:** use
+[NYL12_EXECUTION_PLAN.md](NYL12_EXECUTION_PLAN.md) and the deterministic
+`./scripts/nyl12_status.sh` snapshot first. Original 57 relay windows are
+100 ps each; all 65 older supplements now reach 30 ps. New corrective groups
+target 15 ps production, not blanket 100 ps. The first full corrective
+10/15 ps checkpoints are projected for 30 November noon–14:00 / 18:00–20:00
+EST, plus analysis, with convergence still an open scientific question.
+The older native pool has 140,800 retained frames; the controlled comparison
+freeze remains 139,200 and must not be silently relabelled.
+
+The main hydration trajectory completed 101 ps; two active forks add 5 ps each
+so far. No qualifying attacking water was found. Deacylation chemical-path/US
+release remains gated. In parallel, a new 24-unique-sequence LigandMPNN pilot
+passed protections/ties and completed cross-scoring; prepare at most two
+designs plus WT in a six-model matched prediction release. No RFD3 branch.
+
+The new half-hour evidence watcher uses no LLM and emits only new decision,
+completion or error notifications. From December, favor milestone reviews
+over repeated GPT status polling. The following dated material is historical;
+read only sections needed to resolve an explicit question.
+
 **29 November, 16:10 EST execution update:** the three-coordinate US/MBAR
 pipeline is qualified and **all 28 new histories are running concurrently**:
 Verbena 16, Azalea four, DGX eight CPU cores, zero GPUs. Existing US continues.

@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-11-29 approximately 16:35 EST",
+  "original": {
+    "histories": 57,
+    "accepted_production_ps_each": 100,
+    "retained_ps_each": 95
+  },
+  "older_supplements": {
+    "histories": 65,
+    "accepted_production_ps_each": 30,
+    "retained_ps_each": 25
+  },
+  "native_latest_older_pool_retained_frames": 140800,
+  "controlled_frozen_baseline_retained_frames": 139200,
+  "new_controls": {
+    "histories": 24,
+    "accepted_production_ps_each": 5,
+    "live_production_range_ps": [
+      7.45,
+      8.55
+    ],
+    "target_production_ps_each": 15
+  },
+  "new_three_coordinate_histories": {
+    "histories": 28,
+    "stage": "excluded approach/equilibration",
+    "target_production_ps_each": 15
+  },
+  "convergence_established": false,
+  "raw_native_evidence_retained_locally": [
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_azalea_mdinfo.json",
+      "sha256": "353bc16aa7f337b7ba45b8d3f83399180aa6e7013e69c55b4bfd292258df3bd2",
+      "bytes": 595286
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_azalea_retry.json",
+      "sha256": "358d932cbf0b8e7830688fe67ed0f5b890907f3ee0fd1af06b5b91bde819d634",
+      "bytes": 2351241
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_bsd-a100.json",
+      "sha256": "aab5496ef78bc498a1bada45cd9bef30a51d9b376f676c25df177ce716744fec",
+      "bytes": 51670
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_bsd-a100_mdinfo.json",
+      "sha256": "bc804ccc79fb8530974ac88795c96cb5a06b278b854bc96b3666bff7fb29b7be",
+      "bytes": 64245
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_configs.json",
+      "sha256": "c2fd821239d40f8bf5299553e714d9c911b7b38f90bbff32acdbe26e0dc77c75",
+      "bytes": 7896
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_configs_retry.json",
+      "sha256": "5143a464e72d9af07d4c242c36db48d018ca425b89a9e7d2d661c2fe38e8563e",
+      "bytes": 2184
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_geranium.json",
+      "sha256": "bbeaecd6c382a7352df51711ddbac610428b3828054e5a214875bb698f175e01",
+      "bytes": 809
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_geranium_failed_path.json",
+      "sha256": "bbeaecd6c382a7352df51711ddbac610428b3828054e5a214875bb698f175e01",
+      "bytes": 809
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_geranium_retry.json",
+      "sha256": "8d913521ed13f53399d4c2eb41e1bac8e3a9a8afaf2fd46b0d0a3a56a9b12f3a",
+      "bytes": 397402
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_verbena.json",
+      "sha256": "59c77ba6518a7f2303c4759476699c47bc7d98465f34e16fa39be870950659c3",
+      "bytes": 109247
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_verbena_mdinfo.json",
+      "sha256": "8ae0b10646988759455b88cc9b95b5c069fded453773237b4435ee3719479ee7",
+      "bytes": 152846
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/native_violet_retry.json",
+      "sha256": "98d4cb1ce018cae0d1a785b08ba735fc8386a349ce7734797bff017e37d5047f",
+      "bytes": 471006
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/old_targets30_receipts.json",
+      "sha256": "336a86798cada9e314c2fdf76fd5da27650859f3d6aab1c162b2611f4ad75dda",
+      "bytes": 12074
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/sampling_audit.json",
+      "sha256": "b860172a15a91b5137a1121858b8c97e2410a99955bf9980f343f20a1aa22b09",
+      "bytes": 5029777
+    },
+    {
+      "path": "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/violet_all_sander_processes.json",
+      "sha256": "3539ddc146ec661fa59e1ae004bea2cee8984772da2e2d0b344fd2bddb955a7d",
+      "bytes": 27950
+    }
+  ]
+}

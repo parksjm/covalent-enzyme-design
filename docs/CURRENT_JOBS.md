@@ -1,5 +1,43 @@
 # Current jobs and tests
 
+**Authoritative native audit — 29 November, approximately 16:35 EST:**
+
+- Relay original 57: **100 ps production each**, complete; older 65 supplements:
+  **30 ps each**, complete. Latest native older pool is **140,800 retained frames**.
+- Earlier 24 corrective histories: 5 ps production accepted, approximately
+  7.5–8.6 ps live; target 15 ps. New 28 joint histories: approach/equilibration,
+  then 15 ps production. All 52 native engines are running.
+- Violet actually has **40 direct-US engines and two hydration engines active**.
+  Older prose describing them as paused is superseded by native PID/cwd evidence.
+- Main acylenzyme hydration: 101 ps complete; replicas add 5 accepted ps each,
+  still running. **111 distinct accepted ps, zero qualifying attacking-water frames**.
+- New three-parent design pilot: **24 unique protected/tied sequences and finite
+  cross-scores accepted**. The six-model prediction plan remains
+  a gated next release, not a currently running prediction campaign.
+- Evidence-only watcher `nyl12_december_milestones_20261129_v2` is running:
+  half-hour status updates, event-only PI notifications, zero LLM calls.
+
+Read the [compact execution plan](NYL12_EXECUTION_PLAN.md) and use
+`./scripts/nyl12_status.sh`. The controlled 174-history analysis retains its
+139,200-frame baseline; final canonical pooling must include the newer 80 ps.
+Expected common 10/15 ps corrective checkpoints: **30 November 12:00–14:00 /
+18:00–20:00 EST**, plus validation/analysis. No final convergence ETA is claimed.
+
+### Redesign release gate, 29 November 17:25 EST
+
+The 24-sequence finite cross-scoring run completed successfully. The proposed
+six-model controls are WT, relay20261129_22 and relay20261129_04, each with two
+matched seeds. Input/execution/native-QC qualification passed. External MSA
+submission to api.colabfold.com and all six predictions were subsequently
+explicitly approved by the PI; the reviewed tmux queue
+nyl12_controls6_upstream_attempt02_20261129 is running on Violet; WT MSA preparation is complete and the first design is pending.
+New-label Amber follow-through remains unqualified. Full sequence/query
+artifacts stay local rather than entering this public-Git checkpoint. See docs/NYL12_EXECUTION_PLAN.md.
+
+## Historical dated entries
+
+Entries below preserve prior observations and do not override the native audit above.
+
 **29 November, 16:10 EST — joint three-coordinate sampling launched.**
 All **28 new Sander processes are live**, in individual persistent tmux
 sessions: **16 on Verbena, four on Azalea and eight on bsd-a100** (physical

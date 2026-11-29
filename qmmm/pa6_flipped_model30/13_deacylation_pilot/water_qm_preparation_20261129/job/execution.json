@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "process_acceptance": {
+    "preparation_exit_code": 0,
+    "started_utc": "2026-11-29T22:18:33Z",
+    "ended_utc": "2026-11-29T22:19:15Z"
+  },
+  "scientific_acceptance": {
+    "preparation_passed": true,
+    "native_SCC_evaluated": false,
+    "native_full_force_evaluated": false,
+    "optimized": false,
+    "near_attack_candidate": false
+  },
+  "checks": {
+    "pytest_command": "COVERAGE_FILE=/tmp/deacyl_qm_water_20261129.coverage uv run --no-sync pytest tests/test_deacylation_qm_water.py --cov=nyl12_covalent.deacylation_qm_water --cov-report=term-missing -q",
+    "pytest": "18 passed",
+    "combined_coverage_percent": 92,
+    "unit_only_coverage_percent": 56,
+    "ruff_lint_format": "passed"
+  },
+  "environment": {
+    "PYTHONPATH": "/data/jpc/covalent-enzyme-design/src",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

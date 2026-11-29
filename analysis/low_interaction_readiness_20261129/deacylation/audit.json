@@ -1,0 +1,483 @@
+{
+  "observed_utc": "2026-11-29T21:36:55.463818+00:00",
+  "campaigns": [
+    {
+      "name": "hydration_reconnaissance",
+      "base": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance",
+      "fork_time_ps": 0,
+      "accepted_horizon_ps": 101.0,
+      "distinct_added_ps": 101,
+      "unique_saved_frames": 2021,
+      "new_accepted_segments": [
+        "extend_01",
+        "extend_02",
+        "extend_03",
+        "extend_04",
+        "extend_05",
+        "extend_06",
+        "extend_07",
+        "extend_08",
+        "extend_09",
+        "extend_10",
+        "extend_11",
+        "extend_12",
+        "extend_13",
+        "extend_14",
+        "extend_15",
+        "extend_16",
+        "extend_17",
+        "extend_18",
+        "extend_19"
+      ],
+      "status_by_segment": {
+        "extend_01": "accepted",
+        "extend_02": "accepted",
+        "extend_03": "accepted",
+        "extend_04": "accepted",
+        "extend_05": "accepted",
+        "extend_06": "accepted",
+        "extend_07": "accepted",
+        "extend_08": "accepted",
+        "extend_09": "accepted",
+        "extend_10": "accepted",
+        "extend_11": "accepted",
+        "extend_12": "accepted",
+        "extend_13": "accepted",
+        "extend_14": "accepted",
+        "extend_15": "accepted",
+        "extend_16": "accepted",
+        "extend_17": "accepted",
+        "extend_18": "accepted",
+        "extend_19": "accepted"
+      },
+      "all_accepted_segments_analyzed": true,
+      "near_attack_water_frames": 0,
+      "near_attack_longest_saved_run_ps": 0,
+      "best_new_sampling_row": {
+        "frame_index": "1804",
+        "stage": "extend_17",
+        "time_ps": "90.19999694824219",
+        "water_residue_index_1based": "23286",
+        "water_oxygen_atom_index_1based": "85435",
+        "is_frame_nearest": "True",
+        "is_near_attack": "False",
+        "O_C_A": "3.943579515071828",
+        "O_C_Ocarbonyl_angle_deg": "80.08127224681317",
+        "O_Nalpha_A": "6.940866709280087",
+        "O_OG1_A": "5.052274824623559",
+        "O_Nleaving_A": "3.6491887043580236",
+        "C_OG1_A": "1.3178332283174796",
+        "C_Nleaving_A": "4.437028931965065",
+        "Nalpha_NH_bond_lengths_A": "{\"H1\": 1.0170766984086201, \"H2\": 1.0306279250909562}",
+        "Nleaving_NH_bond_lengths_A": "{\"HN\": 1.0015458055625694}",
+        "waterO_Nalpha_D_A": "6.940866709280087",
+        "waterH_Nalpha_A_A": "7.295919572495764",
+        "waterO_H_Nalpha_angle_deg": "64.71068796380256",
+        "waterH_Nalpha_closest_acceptor_atom_index_1based": "13905",
+        "waterO_Asp272_D_A": "7.585982318026635",
+        "waterH_Asp272_A_A": "7.675784230643053",
+        "waterO_H_Asp272_angle_deg": "81.04910497855387",
+        "waterH_Asp272_closest_acceptor_atom_index_1based": "14559",
+        "waterO_Asp274_D_A": "9.857247124301479",
+        "waterH_Asp274_A_A": "10.197124278470792",
+        "waterO_H_Asp274_angle_deg": "66.68578989916165",
+        "waterH_Asp274_closest_acceptor_atom_index_1based": "14578",
+        "O_Asp968_nearestO_A": "7.585982318026635",
+        "O_Asp970_nearestO_A": "9.857247124301479"
+      },
+      "best_native_frame_1based": 84,
+      "best_native_trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/extend_17/trajectory.nc",
+      "best_native_proton_distances": {
+        "Nalpha_H1_A": 1.0170766984086201,
+        "Nalpha_H2_A": 1.0306279250909562,
+        "Nleave_HG1_A": 1.0269066262443223,
+        "Nleave_HN_A": 1.0015458055625694,
+        "OG1_HG1_A": 5.224563494220713
+      },
+      "C_OG1_range_A": [
+        1.2565695037642126,
+        1.4416630860909487
+      ],
+      "C_Nleaving_range_A": [
+        2.445562097210822,
+        6.769291351522034
+      ],
+      "latest_acceptance": {
+        "numeric": {
+          "completed_steps": 10000,
+          "final_temperature_K": 299.45,
+          "electronic_history": {
+            "passed": true,
+            "history_observed": true,
+            "verified_scc_history": true,
+            "recovered_trials": [],
+            "recovered_trial_count": 0,
+            "unresolved_trials": [],
+            "fatal_markers": [],
+            "temperature_changes": []
+          }
+        },
+        "boundary": {
+          "frozen_max_displacement_A": 0.0,
+          "box_unchanged": true
+        },
+        "C_OG_A": 1.323060648164235,
+        "finite_temperature_passed": true,
+        "acyl_retained": true,
+        "scc_verified": true,
+        "native_process_passed": true,
+        "sampling_converged": false
+      },
+      "execution": {
+        "status": "completed_101ps_review_required",
+        "sampling_converged": false
+      }
+    },
+    {
+      "name": "replica_02_from_26ps_extend04",
+      "base": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04",
+      "fork_time_ps": 26,
+      "accepted_horizon_ps": 31.0,
+      "distinct_added_ps": 5,
+      "unique_saved_frames": 100,
+      "new_accepted_segments": [
+        "extend_05"
+      ],
+      "status_by_segment": {
+        "extend_01": "accepted",
+        "extend_02": "accepted",
+        "extend_03": "accepted",
+        "extend_04": "accepted",
+        "extend_05": "accepted",
+        "extend_06": "running",
+        "extend_07": "prepared",
+        "extend_08": "prepared",
+        "extend_09": "prepared"
+      },
+      "all_accepted_segments_analyzed": true,
+      "near_attack_water_frames": 0,
+      "near_attack_longest_saved_run_ps": 0,
+      "best_new_sampling_row": {
+        "frame_index": "612",
+        "stage": "extend_05",
+        "time_ps": "30.600000381469727",
+        "water_residue_index_1based": "23286",
+        "water_oxygen_atom_index_1based": "85435",
+        "is_frame_nearest": "True",
+        "is_near_attack": "False",
+        "O_C_A": "5.269941982614952",
+        "O_C_Ocarbonyl_angle_deg": "42.903415522389146",
+        "O_Nalpha_A": "7.610127758438821",
+        "O_OG1_A": "6.262672541502279",
+        "O_Nleaving_A": "3.7709129464646955",
+        "C_OG1_A": "1.3551541043195376",
+        "C_Nleaving_A": "6.008274494701307",
+        "Nalpha_NH_bond_lengths_A": "{\"H1\": 1.0384406371942714, \"H2\": 1.0185742304711571}",
+        "Nleaving_NH_bond_lengths_A": "{\"HN\": 1.0157500305265594}",
+        "waterO_Nalpha_D_A": "7.610127758438821",
+        "waterH_Nalpha_A_A": "8.045283284881277",
+        "waterO_H_Nalpha_angle_deg": "61.18538719352089",
+        "waterH_Nalpha_closest_acceptor_atom_index_1based": "13905",
+        "waterO_Asp272_D_A": "8.894692680046454",
+        "waterH_Asp272_A_A": "9.55838840611651",
+        "waterO_H_Asp272_angle_deg": "45.64947698356716",
+        "waterH_Asp272_closest_acceptor_atom_index_1based": "14559",
+        "waterO_Asp274_D_A": "10.534156607536234",
+        "waterH_Asp274_A_A": "10.908676209996411",
+        "waterO_H_Asp274_angle_deg": "65.74801236171187",
+        "waterH_Asp274_closest_acceptor_atom_index_1based": "14578",
+        "O_Asp968_nearestO_A": "8.894692680046454",
+        "O_Asp970_nearestO_A": "10.534156607536234"
+      },
+      "best_native_frame_1based": 92,
+      "best_native_trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_05/trajectory.nc",
+      "best_native_proton_distances": {
+        "Nalpha_H1_A": 1.0384406371942714,
+        "Nalpha_H2_A": 1.0185742304711571,
+        "Nleave_HG1_A": 1.0481591701048976,
+        "Nleave_HN_A": 1.0157500305265594,
+        "OG1_HG1_A": 6.906129181106789
+      },
+      "C_OG1_range_A": [
+        1.2666590330447531,
+        1.4078896987561833
+      ],
+      "C_Nleaving_range_A": [
+        5.6507869584037556,
+        6.988846403205781
+      ],
+      "latest_acceptance": {
+        "numeric": {
+          "completed_steps": 10000,
+          "final_temperature_K": 303.19,
+          "electronic_history": {
+            "passed": true,
+            "history_observed": true,
+            "verified_scc_history": true,
+            "recovered_trials": [],
+            "recovered_trial_count": 0,
+            "unresolved_trials": [],
+            "fatal_markers": [],
+            "temperature_changes": []
+          }
+        },
+        "boundary": {
+          "frozen_max_displacement_A": 0.0,
+          "box_unchanged": true
+        },
+        "C_OG_A": 1.32148721546047,
+        "finite_temperature_passed": true,
+        "acyl_retained": true,
+        "scc_verified": true,
+        "native_process_passed": true,
+        "sampling_converged": false
+      },
+      "execution": {
+        "status": "running",
+        "plan_sha256": "6de399fea4a18575156a2ea478e0e3dce1b5ff3e4b3f0709c2383f5190cdd675",
+        "started_utc": "2026-11-26T22:03:14.188407+00:00",
+        "accepted_new_segments": [
+          "extend_05"
+        ]
+      }
+    },
+    {
+      "name": "replica_03_from_41ps_extend07",
+      "base": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07",
+      "fork_time_ps": 41,
+      "accepted_horizon_ps": 46.0,
+      "distinct_added_ps": 5,
+      "unique_saved_frames": 100,
+      "new_accepted_segments": [
+        "extend_08"
+      ],
+      "status_by_segment": {
+        "extend_01": "accepted",
+        "extend_02": "accepted",
+        "extend_03": "accepted",
+        "extend_04": "accepted",
+        "extend_05": "accepted",
+        "extend_06": "accepted",
+        "extend_07": "accepted",
+        "extend_08": "accepted",
+        "extend_09": "running",
+        "extend_10": "prepared",
+        "extend_11": "prepared",
+        "extend_12": "prepared"
+      },
+      "all_accepted_segments_analyzed": true,
+      "near_attack_water_frames": 0,
+      "near_attack_longest_saved_run_ps": 0,
+      "best_new_sampling_row": {
+        "frame_index": "860",
+        "stage": "extend_08",
+        "time_ps": "43.0",
+        "water_residue_index_1based": "23286",
+        "water_oxygen_atom_index_1based": "85435",
+        "is_frame_nearest": "True",
+        "is_near_attack": "False",
+        "O_C_A": "5.20198147425095",
+        "O_C_Ocarbonyl_angle_deg": "55.14972431553946",
+        "O_Nalpha_A": "7.5526451659193645",
+        "O_OG1_A": "6.340559991360969",
+        "O_Nleaving_A": "4.213210768216732",
+        "C_OG1_A": "1.325811579430257",
+        "C_Nleaving_A": "4.2494894740780875",
+        "Nalpha_NH_bond_lengths_A": "{\"H1\": 0.9936347436312754, \"H2\": 1.0243182330679408}",
+        "Nleaving_NH_bond_lengths_A": "{\"HN\": 1.035731402690081}",
+        "waterO_Nalpha_D_A": "7.5526451659193645",
+        "waterH_Nalpha_A_A": "7.6143381758729225",
+        "waterO_H_Nalpha_angle_deg": "82.70023781085041",
+        "waterH_Nalpha_closest_acceptor_atom_index_1based": "13905",
+        "waterO_Asp272_D_A": "8.53574295918822",
+        "waterH_Asp272_A_A": "8.966289284014477",
+        "waterO_H_Asp272_angle_deg": "61.22587443493508",
+        "waterH_Asp272_closest_acceptor_atom_index_1based": "14559",
+        "waterO_Asp274_D_A": "10.792669207318177",
+        "waterH_Asp274_A_A": "10.834969544376397",
+        "waterO_H_Asp274_angle_deg": "84.93323000403933",
+        "waterH_Asp274_closest_acceptor_atom_index_1based": "14578",
+        "O_Asp968_nearestO_A": "8.53574295918822",
+        "O_Asp970_nearestO_A": "10.792669207318177"
+      },
+      "best_native_frame_1based": 40,
+      "best_native_trajectory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_08/trajectory.nc",
+      "best_native_proton_distances": {
+        "Nalpha_H1_A": 0.9936347436312754,
+        "Nalpha_H2_A": 1.0243182330679408,
+        "Nleave_HG1_A": 1.0570524392735297,
+        "Nleave_HN_A": 1.035731402690081,
+        "OG1_HG1_A": 5.394659518087383
+      },
+      "C_OG1_range_A": [
+        1.2577096172615037,
+        1.385508805261552
+      ],
+      "C_Nleaving_range_A": [
+        3.4167097073190504,
+        5.118550977008081
+      ],
+      "latest_acceptance": {
+        "numeric": {
+          "completed_steps": 10000,
+          "final_temperature_K": 301.06,
+          "electronic_history": {
+            "passed": true,
+            "history_observed": true,
+            "verified_scc_history": true,
+            "recovered_trials": [],
+            "recovered_trial_count": 0,
+            "unresolved_trials": [],
+            "fatal_markers": [],
+            "temperature_changes": []
+          }
+        },
+        "boundary": {
+          "frozen_max_displacement_A": 0.0,
+          "box_unchanged": true
+        },
+        "C_OG_A": 1.3722079291050768,
+        "finite_temperature_passed": true,
+        "acyl_retained": true,
+        "scc_verified": true,
+        "native_process_passed": true,
+        "sampling_converged": false
+      },
+      "execution": {
+        "status": "running",
+        "plan_sha256": "bd9fabe3a57739779989e41d371cf8fe9e125c6e24236156fee2bf9dc54e66db",
+        "started_utc": "2026-11-26T22:03:14.664880+00:00",
+        "accepted_new_segments": [
+          "extend_08"
+        ]
+      }
+    }
+  ],
+  "distinct_accepted_ps": 111,
+  "distinct_saved_frames_including_original_endpoint": 2221,
+  "criteria": {
+    "near_attack_O_C_A_max": 3.5,
+    "attack_angle_deg": [
+      95,
+      125
+    ],
+    "hbond_DA_A_max": 3.5,
+    "hbond_DHA_deg_min": 135,
+    "interpretation": "exploratory geometry annotation only; does not establish reactivity or proton transfer; water-H...Nalpha distances are descriptive and do not establish protonation; interpret them against each accepted segment's proton inventory"
+  },
+  "native_processes": [
+    {
+      "pid": 1027528,
+      "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06",
+      "exe": "/data/jpc/code/ambertools26/venv/bin/sander",
+      "cmdline": "/data/jpc/code/ambertools26/venv/bin/sander -O -i /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/inputs/segment.mdin -p /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/inputs/system.prmtop -c /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/inputs/restart.ncrst -o /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/run.mdout -r /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/restart.ncrst -x /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/trajectory.nc -inf /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_02_from_26ps_extend04/extend_06/mdinfo ",
+      "stat": "1027528 (sander) R 1027447 3521844 3521844 34861 3521844 4194304 185907 0 0 0 617487 91 0 0 30 10 1 0 155945381 2562519040 55857 18446744073709551615 104325484081152 104325491384249 140735600411008 0 0 0 0 3145728 1098908924 0 0 0 17 17 0 0 0 0 0 104325492352296 104325493248088 104326353883136 140735600417036 140735600418284 140735600418284 140735600422860 0\n"
+    },
+    {
+      "pid": 1034754,
+      "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09",
+      "exe": "/data/jpc/code/ambertools26/venv/bin/sander",
+      "cmdline": "/data/jpc/code/ambertools26/venv/bin/sander -O -i /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/inputs/segment.mdin -p /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/inputs/system.prmtop -c /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/inputs/restart.ncrst -o /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/run.mdout -r /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/restart.ncrst -x /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/trajectory.nc -inf /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_reconnaissance/replicas/replica_03_from_41ps_extend07/extend_09/mdinfo ",
+      "stat": "1034754 (sander) R 1034700 3521852 3521852 34862 3521852 4194304 185905 0 0 0 581102 88 0 0 30 10 1 0 155981745 2562519040 55913 18446744073709551615 102445170008064 102445177311161 140736996423040 0 0 0 0 3145728 1098908924 0 0 0 17 13 0 0 0 0 0 102445178279208 102445179175000 102446461603840 140736996428044 140736996429292 140736996429292 140736996433868 0\n"
+    }
+  ],
+  "endpoint_audit": {
+    "scope": "Original 98-QM retained-product acyl-enzyme hydration audit; no water promotion or dynamics performed",
+    "source_model_root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05",
+    "precision_library_directory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/library_build",
+    "files": {
+      "endpoint_restart": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/diagnostic_followup_20261121/candidate_descents/plus/optimized.ncrst",
+        "sha256": "05f2f7dabbdd01c5580a44c3d591fa133f9e8ddb550c72c4dadebb8f4691ef97"
+      },
+      "source_topology": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05/inputs/system.prmtop",
+        "sha256": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+      },
+      "endpoint_native_mdin": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/diagnostic_followup_20261121/candidate_descents/plus/minimize.mdin",
+        "sha256": "fd9e2ae192059c190aa10b35875a8b730b17f2204551d102c9dd9f24be663daf"
+      },
+      "endpoint_native_acceptance": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/diagnostic_followup_20261121/candidate_descents/plus/diagnostic_acceptance.json",
+        "sha256": "a7f19ad958e65cfdf371af15a7f9c9610f3fafecf57fd384115572d8bdcb863d"
+      },
+      "independent_gradient_diagnosis": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/diagnostic_repeat_20261123/results_with_amberhome/diagnosis.json",
+        "sha256": "0cc5e841861646fb0441f06d1e6b11d4844e3e08261f13332e3c11339c410838"
+      },
+      "model_native_mdin": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05/inputs/dimer.mdin",
+        "sha256": "9261a571ab4cc284a8fc968d7583ed696cdddf5a9daa83cc5c49fb3616aa7f5d"
+      },
+      "model_topology": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05/inputs/system.prmtop",
+        "sha256": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63"
+      },
+      "model_calibration_acceptance": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/verified_frame_validation_attempt05/inputs/scientific_acceptance.json",
+        "sha256": "a47a078c02935d75a216f8ca8f35222564b180f011ac5f44f0c29f4b47de1c66"
+      },
+      "precision_library": {
+        "path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/ts_image08_attempt1/validation_loop_20261121/library_build/libdlfind.so",
+        "sha256": "eed2339e4dc1fdabce5f20392c66a399f2b1deebdd057c1cac2413e2c48ef3b9"
+      },
+      "sander": {
+        "path": "/data/jpc/code/ambertools26/venv/bin/sander",
+        "sha256": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e"
+      }
+    },
+    "independent_acceptance": {
+      "force_max_hartree_per_bohr": 9.509204989302225e-06,
+      "force_converged": true,
+      "electronic_history_passed": true,
+      "source_diagnostic_electronic_gate_legacy": false,
+      "ts_verified": false,
+      "formal_irc": false
+    },
+    "native_model": {
+      "atom_count": 104922,
+      "qm_atoms": 98,
+      "qmcharge": -2,
+      "link_atoms": 8,
+      "active_atoms": 4165,
+      "active_shell_A": 12,
+      "qmmask": "@1621-1655,2727-2734,13905-13931,14555-14560,14574-14579,19914-19917,19925-19931,19937-19941",
+      "active_mask": ":27-32,34,43-56,61,70-81,83,108-124,141,144-170,181-192,199-201,211,215,222-230,232,277,279,736-738,750-758,760-765,783,787,790,792-805,929-934,946,948-974,1006-1019,1037,1039-1040,1042-1051,1053-1054,1080-1097,1099-1100,1313-1316,1580,1639,1962,2010,2779,2942,3012,3152,3327,3528,4023,4079,4165,4529,4883,4917,4938,5084,5706,5709,5795,6363,6578,6687,6850,7060,7157,7321,7526,7766,8129,8194,8313,8357,8519,8530,8602,8607,8626,8632,8643,8695,8801,8826,8842,9270,9368,9381,9575,9845,9914,9980,10148,10260,10591,10594,10630,10664-10665,10669,10834,10881,11029,11088,11091,11108,11121,11137,11141,11523,11543,11609,11803,11818,12165,12507,12521,12889,13192,13712,13717,14449,14521,14601,14619,14694,14706,14860,15096,15728,15741,15909,15945,16110,16175,16273,16299,16403,16467,16499,16512,16585,16640,16651,16662,16670,16680,16783,16919,17370,17435,17448,17454-17455,17462,17486,17491,17497,17515,17564,17588-17589,17789,17827,18240,18323,18789,19041,19620,19919,20400,20505,21023,21288,21305,21674,21682,21697,21702,21713,21744,21792,21847,21873,21879,22201,22246,22254,22259,22352,22355,22373,22377,22382,22392,22396,22412,22414,22422,22473-22474,22504,22513,22535,22591,22622,22646,22658,22665,22676,22696,22708,22763,23143,23173,23182,23204,23217,23241,23266,23286,23335,23424,25439,25441,25664,25896,25954,26056,26160,26298,26361,26543,26714,26814,26993,26996,27090,27118,27154,27186,27219,27222,27231,27662,28155,28979,29147,29459,29695",
+      "frozen_exterior": "All atoms outside active mask fixed to endpoint_restart coordinates; do not splice other seed exteriors."
+    },
+    "proton_inventory_A": {
+      "Nalpha_13905_to_H1_13906": 1.019,
+      "Nalpha_13905_to_H2_13907": 1.04,
+      "leaving_N_19929_to_HG1_13917": 1.019,
+      "leaving_N_19929_to_HN_19937": 1.023,
+      "C19916_OG13916": 1.329,
+      "C19916_Nleave19929": 3.062,
+      "C19916_O19917": 1.25
+    },
+    "nearest_water": {
+      "residue_1based": 23286,
+      "O_H1_H2_atom_ids_1based": [
+        85435,
+        85436,
+        85437
+      ],
+      "all_atoms_active": true,
+      "in_original_qm": false,
+      "O_to_carbonyl_C_A": 6.246,
+      "O_to_Nalpha_A": 8.571,
+      "O_to_OG1_A": 7.138,
+      "distance_method": "triclinic minimum image using 27 nearby lattice translations",
+      "interpretation": "Nearest existing hydration candidate; not reaction-ready and cannot participate in QM proton transfer while MM."
+    },
+    "pilot_conditions": "Retain amine product and original proton inventory; no inserted water or reaction restraints. Short hydration is exploratory, not equilibrium sampling. A participating water requires separately reviewed QM promotion and reoptimization; do not splice energies across exteriors or compositions."
+  },
+  "water_treatment": "All waters remain MM, including WAT23286; no QM attack or proton transfer possible for them.",
+  "limitations": [
+    "Zero near-attack observations; this is not a converged hydration probability or exclusion proof.",
+    "MD is not a stationary-point force-convergence calculation.",
+    "Existing analysis criteria incorrectly call Nalpha protonated; accepted inventory is neutral NH2.",
+    "Topology-bond-derived Nleaving_H list omits transferred HG1; native coordinate checks above explicitly include HG1.",
+    "Shared prefixes are excluded from additional independent branch sampling; branches remain correlated at fork."
+  ]
+}
