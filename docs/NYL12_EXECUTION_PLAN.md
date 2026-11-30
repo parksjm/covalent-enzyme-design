@@ -1,5 +1,16 @@
 # Nyl12 execution plan from December 2026
 
+**Paired activation ETA, 29 November 20:07 EST audit:** common 10 ps production
+is estimated near **30 November 02:10 EST**, with a **01:30–03:25 EST**
+throughput-scenario range plus fitting/validation. Automatic paired-start and
+full-profile analyses are required; do not wait for late-delivery histories.
+The first 5 ps is discarded once. Distinguish frozen controlled comparisons
+from a canonical fit including all accepted data without duplicated prefixes.
+The corrected collector and canonical publication follower are both running;
+native prefix-replacement and real estimator-to-plot integration checks pass.
+No additional PI request is needed to trigger the first fit or later matched
+uncertainty analysis. Sampling convergence remains a separate scientific gate.
+
 **Current activation correction:** [protocol and result](RELAY_ACTIVATION_RESOLUTION_20261129.md).
 Physical-coordinate analysis gives a continuous, uphill conditional
 proton-transfer profile where historical s switches populations. Its

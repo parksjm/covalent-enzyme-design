@@ -2654,3 +2654,14 @@ chemical-domain surfaces are labelled accordingly and are not concatenated
 as unrestricted activation barriers. Full basin transitions within each
 strongly restrained window are not required; connected restrained-ensemble
 support and orthogonal starting-state consistency are assessed instead.
+
+The new umbrellas include all three distance differences simultaneously, with
+Amber coefficients 25, 50 and 25 kcal mol⁻¹ Å⁻² for q_acyl, q_act and q_del,
+respectively. Every retained configuration is cross-evaluated under the actual
+old and new bias functions in a single MBAR fit. Separate proton coordinates
+therefore enter both sampling and statistical unbiasing; no conditional
+proton-transfer free-energy offset is added to the full acylation profile.
+Opposite-start comparisons use identical bias targets and report proton
+populations and absolute reactive-distance distributions. Common-prefix
+diagnostics and canonical most-extensive pooling are identified separately;
+longer prefixes replace their shorter counterparts without duplicate samples.

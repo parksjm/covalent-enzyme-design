@@ -1,0 +1,21 @@
+{
+  "observed_utc": "2026-11-30T01:18:40.399629+00:00",
+  "process_accepted": true,
+  "scientific_acceptance": false,
+  "session": "relay_canonical_activation_20261129",
+  "actual_pid": 1222275,
+  "config_sha256": "d5a2b38d36937d85db8ae919a4630171e313629564d87446c2ecb1a92da926eb",
+  "initial_status": {
+    "completed": [],
+    "process_state": "waiting",
+    "sampling_converged": false
+  },
+  "logical_histories": 52,
+  "native_failed": [],
+  "no_MD_processes_signalled": true,
+  "triggers": [
+    "paired8accepted10ps globalcanonicalpoint",
+    "all52accepted15ps matching200refitCI"
+  ],
+  "publication": "curated C/plots PNG/PDF and sourceJSON with actualNewYorkdate"
+}

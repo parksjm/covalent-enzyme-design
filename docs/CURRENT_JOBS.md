@@ -1,5 +1,30 @@
 # Current jobs and tests
 
+**Canonical full-PMF publication is running:** tmux
+relay_canonical_activation_20261129, PID 1222275, passed its first 52-history
+waiting cycle with no native failures. It uses the accepted latest 146-history
+baseline, exact-prefix replacements for all 24 longer controls and every
+eligible new history. The required eight activation histories gate its first
+full-path publication. PNG/PDF figures and source JSON go automatically to
+the curated plots directory used by the laptop pull. At the all-15 ps
+checkpoint, matching 200-refit intervals are computed from the canonical fit.
+
+**29 November, 20:14 EST — automatic activation checkpoint corrected:** the
+read-only collector is now tmux relay_joint_recovery52_attempt02_20261129,
+PID 1218899. Its first automatic cycle passed all 52 histories without
+failures. Only the prior verified collector was replaced; no US/MD process
+was signalled. A latent full-profile plotting metadata error was caught before
+the first fit, fixed in an isolated release, and tested with real MBAR through
+unmocked plotting and final acceptance (19 tests, 97% coverage).
+
+The eight paired activation04–07 histories are forecast to reach 10 ps
+production near **30 November 02:10 EST** (01:30–03:25 throughput scenarios),
+plus fitting/validation. Opposite-start distance/proton comparisons and
+complete E–S→acylenzyme profiles run automatically. The canonical full-data
+follower additionally preserves the latest historical data and replaces each
+10 ps supplemental prefix with its accepted 15 ps continuation, without
+duplicating observations; its launch receipt supersedes preparation prose.
+
 **29 November evening — early activation recovery:** all eight DGX workers
 hit the 15 GiB disk reserve (exit 75), not an SCC failure. Eight native Sander
 continuations now run on Azalea from accepted third excluded-stage restarts;

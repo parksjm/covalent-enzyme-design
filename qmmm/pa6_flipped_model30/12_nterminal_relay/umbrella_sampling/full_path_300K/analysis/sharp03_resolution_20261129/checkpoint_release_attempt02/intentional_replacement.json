@@ -1,0 +1,15 @@
+{
+  "observed_utc": "2026-11-30T01:13:22.534689+00:00",
+  "reason": "Intentional read-onlycollector replacement after plotting integration correction; not an MD/chemistryfailure",
+  "old_pid": 1209279,
+  "old_exact_argv": [
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/checkpoint_release/recovery_monitor.py",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/checkpoint_release/config.json"
+  ],
+  "old_no_fit_outputs": true,
+  "root_reviewed": true,
+  "no_md_signals": true,
+  "signal": "SIGTERM",
+  "new_launch_argv": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/checkpoint_release_attempt02/launch_argv.json"
+}

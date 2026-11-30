@@ -1,0 +1,249 @@
+{
+  "observed_utc_min": "2026-11-30T01:07:06.083210+00:00",
+  "observed_utc_max": "2026-11-30T01:07:06.102126+00:00",
+  "native_health_52": {
+    "completed": 24,
+    "running": 28
+  },
+  "native_health_28_three_cv": {
+    "running": 28,
+    "failed": 0
+  },
+  "paired_histories": 8,
+  "limiting_history": "activation_05_OG1",
+  "cohort10ps_eta_EST": "2026-11-30T02:08:16.256785-05:00",
+  "cohort10ps_range_EST": [
+    "2026-11-30T01:29:47.222170-05:00",
+    "2026-11-30T03:23:49.914259-05:00"
+  ],
+  "histories": [
+    {
+      "label": "activation_05_Nalpha",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 0.55,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 9.45,
+      "recent_completed_steps_s": [
+        0.8909788369592426,
+        0.9033028033997986,
+        0.8906420651472893
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8924454270312793,
+      "mdinfo_age_s": 11.145257949829102,
+      "throughput_ps_h": 1.60508183759147,
+      "eta_point_EST": "2026-11-30T02:05:21.283084-05:00",
+      "eta_range_EST": [
+        "2026-11-30T01:26:07.207914-05:00",
+        "2026-11-30T03:18:11.568038-05:00"
+      ],
+      "current_stage": "07_production"
+    },
+    {
+      "label": "activation_06_Nalpha",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 1.5,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 8.5,
+      "recent_completed_steps_s": [
+        0.9072102292961154,
+        0.8876317053333928,
+        0.904019781771713
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8926717189862328,
+      "mdinfo_age_s": 107.30297994613647,
+      "throughput_ps_h": 1.6170223506821513,
+      "eta_point_EST": "2026-11-30T01:27:29.773767-05:00",
+      "eta_range_EST": [
+        "2026-11-30T00:53:01.343744-05:00",
+        "2026-11-30T02:37:37.969656-05:00"
+      ],
+      "current_stage": "06_production"
+    },
+    {
+      "label": "activation_05_OG1",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 0.5,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 9.5,
+      "recent_completed_steps_s": [
+        0.8872847069262256,
+        0.8976986388082878,
+        0.8908961535500217
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8867816063697818,
+      "mdinfo_age_s": 103.68695282936096,
+      "throughput_ps_h": 1.6003627744286228,
+      "eta_point_EST": "2026-11-30T02:08:16.256785-05:00",
+      "eta_range_EST": [
+        "2026-11-30T01:29:47.222170-05:00",
+        "2026-11-30T03:22:12.918569-05:00"
+      ],
+      "current_stage": "07_production"
+    },
+    {
+      "label": "activation_06_OG1",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 0.55,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 9.45,
+      "recent_completed_steps_s": [
+        0.8930203857876554,
+        0.9043885420995197,
+        0.8984084750015876
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8841940146262759,
+      "mdinfo_age_s": 61.665637254714966,
+      "throughput_ps_h": 1.6122859747103186,
+      "eta_point_EST": "2026-11-30T02:03:46.577187-05:00",
+      "eta_range_EST": [
+        "2026-11-30T01:25:44.372650-05:00",
+        "2026-11-30T03:21:13.630553-05:00"
+      ],
+      "current_stage": "07_production"
+    },
+    {
+      "label": "activation_07_Nalpha",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 1.55,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 8.45,
+      "recent_completed_steps_s": [
+        0.9068403892820219,
+        0.8870727454317111,
+        0.8989660966650171
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8957436430316473,
+      "mdinfo_age_s": 51.820563316345215,
+      "throughput_ps_h": 1.615238765726998,
+      "eta_point_EST": "2026-11-30T01:25:59.231101-05:00",
+      "eta_range_EST": [
+        "2026-11-30T00:51:28.043117-05:00",
+        "2026-11-30T02:35:39.543463-05:00"
+      ],
+      "current_stage": "06_production"
+    },
+    {
+      "label": "activation_04_OG1",
+      "host": "verbena",
+      "observed_utc": "2026-11-30T01:07:06.102126+00:00",
+      "observed_EST": "2026-11-29T20:07:06.102126-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 0.55,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 9.45,
+      "recent_completed_steps_s": [
+        0.8936118615046683,
+        0.9053618458716132,
+        0.8890065807165266
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 0.8787329751392291,
+      "mdinfo_age_s": 36.94845175743103,
+      "throughput_ps_h": 1.6043565979990755,
+      "eta_point_EST": "2026-11-30T02:05:30.864236-05:00",
+      "eta_range_EST": [
+        "2026-11-30T01:25:23.948674-05:00",
+        "2026-11-30T03:23:49.914259-05:00"
+      ],
+      "current_stage": "07_production"
+    },
+    {
+      "label": "activation_04_Nalpha",
+      "host": "azalea",
+      "observed_utc": "2026-11-30T01:07:06.083210+00:00",
+      "observed_EST": "2026-11-29T20:07:06.083210-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 3.85,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 6.15,
+      "recent_completed_steps_s": [
+        1.3285471854132023,
+        1.3255693253311047,
+        1.3286371510601163
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 1.411072249101326,
+      "mdinfo_age_s": 28.936180114746094,
+      "throughput_ps_h": 2.3914659028259866,
+      "eta_point_EST": "2026-11-29T22:46:24.003205-05:00",
+      "eta_range_EST": [
+        "2026-11-29T22:21:10.424567-05:00",
+        "2026-11-29T23:24:02.591278-05:00"
+      ],
+      "current_stage": "07_production"
+    },
+    {
+      "label": "activation_07_OG1",
+      "host": "azalea",
+      "observed_utc": "2026-11-30T01:07:06.083210+00:00",
+      "observed_EST": "2026-11-29T20:07:06.083210-05:00",
+      "accepted_production_ps": 0.0,
+      "live_unaccepted_production_ps": 2.8000000000000003,
+      "remaining_excluded_ps": 0.0,
+      "remaining_production_to10_ps": 7.199999999999999,
+      "recent_completed_steps_s": [
+        1.3294305886531794,
+        1.3206163751898168,
+        1.3280292694251226
+      ],
+      "live_steps_s_corrected_for_mdinfo_age": 1.4181715580395753,
+      "mdinfo_age_s": 6.211190223693848,
+      "throughput_ps_h": 2.391713872270472,
+      "eta_point_EST": "2026-11-29T23:12:43.499968-05:00",
+      "eta_range_EST": [
+        "2026-11-29T22:42:56.919223-05:00",
+        "2026-11-29T23:55:54.317653-05:00"
+      ],
+      "current_stage": "08_production"
+    }
+  ],
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_0_native.json": "6b0326860664c077bb764a208b46ee739e9932c891b77d37bfae3fd71b926bef",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_1_native.json": "a4193c949ac98268f9acbb91d2a088210f50a3c3eea0df6feb208ed4d3a2d026",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_2_native.json": "8c1faebdbfe0be8ced749b3ab7483255aa57a9c643397ae2934bb1fc4eedaa96",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_3_native.json": "6db05b0f249aa96e8a3e1d701726091abb767c5b04806fb3f242b2064e78e227",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_4_native.json": "e25d0fe1b83b03eefd3541919d29589d68d3e208d9c150b5203113de12f3c078",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/deployment_5_native.json": "dddaf6a991d298bed7929017b5e5b297f5b5e6c627e3dab52c507511bd1fec89",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/native_engine_health.json": "1f2181a1ff5e619a1ba04593dadf94cdf01b59c1f99f14444d1f68f69f95fc70",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/activation_checkpoint_eta_20261129_2006/native_eta_probe.py": "6c13963c5d0c15ded7ffca43b0c0a5d42b347e5a4e192d814fe36904325e991f",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/checkpoint_release/config.json": "bb29d3bc6da71c651b4258523b8fe8a031f2016450459bf16c40860e5a07e391"
+  },
+  "fixed_discard_once_ps": 5,
+  "retained_per_history_at_target_ps": 5,
+  "is_sampling_convergence_claim": false,
+  "assumptions": [
+    "All8paired histories havefinishedexcludedapproach/equil; no remainingexcludedps.",
+    "LiveMDstepsareunaccepteduntilnative5psblockandscientificsource/biaschecksfinish.",
+    "Throughput useslast3completedstagesandliveNSTEP/elapsedadjustedtomdinfoobservationtime.",
+    "Rangeexpandsempiricalrateenvelopefor10%improvement/15%slowdownplus2-15minacceptance/collectorlatency; scenario range, notstatisticalCI or guarantee.",
+    "EightrecoveredBSDhistoriesareflanksactivation01/02/09/10andbridge01/02/09/10, notthepaired04\u201307eight.",
+    "Azalea ratescurrentlymayimproveafterolder24controlscompleted;Verbena16workerssetpairedcohorthorizon."
+  ],
+  "native_engine_health": {
+    "azalea": {
+      "observed_utc": "2026-11-30T01:08:19.734265+00:00",
+      "running_histories": 12,
+      "matched_engines": 12,
+      "unmatched": []
+    },
+    "verbena": {
+      "observed_utc": "2026-11-30T01:08:19.778345+00:00",
+      "running_histories": 16,
+      "matched_engines": 16,
+      "unmatched": []
+    }
+  }
+}

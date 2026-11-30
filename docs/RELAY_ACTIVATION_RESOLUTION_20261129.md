@@ -24,6 +24,61 @@ proton if HG1 is far from both groups or already on the leaving nitrogen.
 Track scissile C–N connectivity, substrate orientation and oxyanion contacts
 as separate diagnostics, not as new post hoc filters on the PMF.
 
+### What explicit proton resolution means in this campaign
+
+DFTB3/MM already permits proton movement. Explicit resolution additionally
+makes the two transfer coordinates separate umbrella variables, rather than
+merely observing proton motion while biasing bond formation. The new three-CV
+windows use W_i=25(q_acyl−a_i)²+50(q_act−b_i)²+25(q_del−c_i)² in kcal/mol
+with coordinates in Å (Amber's convention has no extra factor of one half).
+Centers are stored per window; paired original-OG1 and N-terminal-HG1 starting
+structures experience identical biases. These windows are running but do not
+enter a fit until their accepted production prefixes pass the fixed discard.
+
+For each retained observation, the global estimator evaluates the actual bias
+under every old two-CV and new three-CV umbrella. One MBAR normalization gives
+common unbiased weights. Joint physical-coordinate densities and the full-path
+report are calculated from those weights; the conditional +11.61 kcal/mol
+result is never added to, spliced into or independently aligned with the full
+profile. The historical scalar reporter remains diagnostic until it resolves
+the supported chemical states and endpoint basins.
+
+At the 29 November 20:07 EST native audit, all eight paired activation04–07
+histories had completed excluded preparation and reached 0.50–3.85 ps live
+production. The common 10 ps estimate was 30 November 02:10 EST, with a
+throughput-scenario range 01:30–03:25 EST, followed by analysis. This is an
+observed-rate forecast, not a convergence deadline. Verbena's activation05
+pair was limiting. At 10 ps each contributes 5 ps after the once-only discard.
+
+Automatic analysis compares paired proton populations and reactive-distance/
+proton-coordinate distributions under identical biases, then regenerates full-path
+profiles and joint maps. Common-prefix controlled comparisons are retained
+separately from canonical most-extensive pooling, which must replace overlapping
+history prefixes rather than append duplicates. Production qualification must
+exercise the real estimator through unmocked plotting and final acceptance;
+successful collection or mocked-plot unit tests are insufficient.
+
+### Canonical full-path publication
+
+The controlled 154-state checkpoint retains its originally frozen baseline
+for attribution. It is not the most-extensive publication. A separate
+source-bound canonical merge starts from the accepted 146-history freeze,
+preserves all 122 older histories (including the later historical 80 ps),
+and replaces the 24 overlapping 10 ps histories with their accepted 15 ps
+prefixes. Actual native-data qualification verified exact equality of every
+old coordinate prefix and matching bias, lineage, discard and source hashes.
+Those replacements alone give 146 states/145,600 retained observations.
+Adding the paired eight at 10 ps gives at least 154 states/146,400 observations;
+other new histories enter only when their accepted prefixes become eligible.
+
+The full-data first checkpoint is point-only if any selected history has only
+one retained 5 ps block. A subsequent all-15 ps checkpoint uses the matching
+200-refit paired-block intervals, never intervals from the older controlled
+fit. Published PNG/PDF figures have actual New York publication dates and
+source records containing exact global fit counts/horizons and hashes. All
+publication remains marked as a sampling diagnostic until scientific gates
+pass. Native sampling continues independently of the analysis processes.
+
 ## Analysis and sampling correction
 
 1. Preserve the 146-history/143,200-observation accepted fit and the complete
