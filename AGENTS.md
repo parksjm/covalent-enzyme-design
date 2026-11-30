@@ -24,6 +24,11 @@
   checkpoint procedure. Keep the user informed of meaningful changes.
 - Use descriptive artifact/cache directory names. Keep identity hashes in
   metadata; do not use hashes as the normal user-facing directory names.
+- For Nyl12 candidate reports use the registered informative aliases
+  `N12-v<count>-T9fix/var-L235fix/var-<id>`; v counts allowed mutable
+  positions per precursor and T9 means canonical221–229. Preserve original
+  campaign IDs/paths and identity hashes in the alias registry. Permission to
+  vary a residue does not mean it mutated. See docs/NYL12_LEAD_ALIASES_20261130.md.
 
 Read the current resume note before calculations. TI1 protonation/connectivity,
 measured product identities, and parameter quality are scientific requirements.

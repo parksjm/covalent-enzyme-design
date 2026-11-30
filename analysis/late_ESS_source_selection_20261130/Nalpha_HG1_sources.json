@@ -1,0 +1,39 @@
+{
+  "selection_source": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/selection.json",
+  "selection_sha256": "f130d89facf800ceb24ae124f1e71a40f1cf4384a7f340e543d3a3ccc2a29b9e",
+  "purpose": "Two accepted distinct peak-bin US lineages for opposing N-terminal-HG late starts; actual original frame source. Need full native coordinate extraction and topology/frozen-exterior validation before launch.",
+  "sources": [
+    {
+      "source_host": "geranium",
+      "state_id": "geranium_mixing6/D008_from_D010",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/mixing_checks_20261127/D008_from_D010/06_production_5ps/trajectory.nc",
+      "source_sha256": "b3e0979eb08fbbc9836c237c671bf1350237c4bb4137476ac0cb10621ce2ac2d",
+      "source_frame1based": 72,
+      "receipt": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/final_candidate_20261127/geranium_derived/mixing_checks_20261127/D008_from_D010/06_production_5ps/analysis_acceptance.json",
+      "receipt_sha256": "c420e41c210e51e08ae664b89c0fca9e4df8ec1d544e9c40701aab43e6a660c1",
+      "HG1_owner_1based": 13905,
+      "NThr_HG1_A": 1.167575345025539,
+      "q_A": [
+        0.36619222891855596,
+        1.2498423103274576,
+        -0.322539005627708
+      ]
+    },
+    {
+      "source_host": "azalea",
+      "state_id": "main57/delivery_full_009",
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_009/09_production_5ps/trajectory.nc",
+      "source_sha256": "54b175a03cded9246f83e1877a45204e8bd0fbf2ade248ba5c8af246f50ee08c",
+      "source_frame1based": 80,
+      "receipt": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/delivery_full_009/09_production_5ps/analysis_acceptance.json",
+      "receipt_sha256": "60c1ecedbccf844643240c4a3d5ac82e07b79e755b2544441e536eafc846c33b",
+      "HG1_owner_1based": 13905,
+      "NThr_HG1_A": 1.2097763829828585,
+      "q_A": [
+        0.39291759847503815,
+        1.1234690321358562,
+        -0.28952803130157445
+      ]
+    }
+  ]
+}

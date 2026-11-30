@@ -1419,3 +1419,36 @@ if ssh "$remote" test -f "$quality_review_source/canonical_models/MANIFEST.sha25
     fi
 fi
 # End matched predictor-quality controls.
+
+# Accepted WT/d11/d28 endpoints: additive aliases, six models, explicit file list.
+lead_alias_relative=analysis/design_review_20261130_afternoon/lead_alias_inspection_v2
+lead_alias_source="/data/jpc/covalent-enzyme-design/$lead_alias_relative"
+lead_alias_destination="$destination/$lead_alias_relative"
+if ssh "$remote" test -f "$lead_alias_source/MANIFEST.sha256"; then
+    lead_alias_files=$(ssh "$remote" cat "$lead_alias_source/TRANSFER_FILES.txt")
+    if [[ $dry_run -eq 0 ]]; then mkdir -p "$lead_alias_destination"; fi
+    rsync "${relay_current_rsync_args[@]}" \
+        --files-from=<(printf '%s\n' "$lead_alias_files") \
+        "$remote:$lead_alias_source/" "$lead_alias_destination/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$lead_alias_destination" && "${checksum[@]}" MANIFEST.sha256)
+        echo "Accepted WT/d11/d28 aliases and PyMOL scenes: $lead_alias_destination/README.md"
+    fi
+fi
+
+
+# Immutable, accepted matching 200-refit canonical relay uncertainty publication.
+relay_ci_relative=qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication
+relay_ci_source="/data/jpc/covalent-enzyme-design/$relay_ci_relative"
+relay_ci_destination="$destination/$relay_ci_relative"
+if ssh "$remote" test -f "$relay_ci_source/DOWNLOAD.sha256"; then
+    relay_ci_files=$(ssh "$remote" cat "$relay_ci_source/TRANSFER_FILES.txt")
+    if [[ $dry_run -eq 0 ]]; then mkdir -p "$relay_ci_destination"; fi
+    rsync "${relay_current_rsync_args[@]}" \
+        --files-from=<(printf '%s\n' "$relay_ci_files") \
+        "$remote:$relay_ci_source/" "$relay_ci_destination/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$relay_ci_destination" && "${checksum[@]}" DOWNLOAD.sha256)
+        echo "Matching canonical relay PMF with conditional intervals: $relay_ci_destination/relay_full_path_conditional_CI.png"
+    fi
+fi

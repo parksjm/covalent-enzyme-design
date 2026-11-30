@@ -1,0 +1,30 @@
+{
+  "publication_date_new_york": "30 November 2026",
+  "states": 174,
+  "frames": 151200,
+  "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/results/mirror/full15",
+  "exact_q_counts_states_equal": true,
+  "source_manifest_sha256": "b8af96e8cbf301fd098d1a43c8a0ceab8fe2c52e3ca54fd716975b788e2aaef3",
+  "conditional_ci_sha256": "e2154cd4a18d13d11919c1b27805db70c61024fc2dd7c2b980201436f39d996a",
+  "method": "Existing200 globalMBAR refits; contiguous5ps blocks resampled separately within eachhistory; paired projections; pointwise conditional95%, not simultaneous or convergenceproof",
+  "profiles": {
+    "BGP": {
+      "profile_maximum_kcal_mol": 26.188141599339133,
+      "profile_maximum_conditional_95_kcal_mol": [
+        25.87188160095667,
+        26.548284543601614
+      ],
+      "physical_activation_barrier_claim": false
+    },
+    "hard": {
+      "profile_maximum_kcal_mol": 25.079004981038807,
+      "profile_maximum_conditional_95_kcal_mol": [
+        24.787274671479647,
+        25.360409144881178
+      ],
+      "physical_activation_barrier_claim": false
+    }
+  },
+  "scientific_acceptance": false,
+  "sampling_converged": false
+}

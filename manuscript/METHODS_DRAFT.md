@@ -2853,3 +2853,23 @@ the separate structural RMSD analysis. Per-labeled interprotomer WT differences
 and direction labels are therefore descriptive and permutation-sensitive;
 they must be interpreted with actual contact maps rather than as causal losses
 at matched spatial interfaces.
+
+
+### Directional confidence terminology and design identities
+
+Within-protomer confidence denotes alpha-versus-beta in a mature processed
+heterodimer; these are separate polypeptides, not an intrachain contact.
+Between-protomer confidence compares the four such heterodimers pairwise.
+For ipSAE12, object1 supplies the alignment frame and object2 is scored;
+ipSAE21 reverses them. Report alpha-aligned beta-scored and the reverse
+explicitly, rather than ambiguous12/21 column headings. Native directional
+ipTM is retained separately; interprotomer component means must not be labeled
+as a newly computed grouped ipTM. All confidence refers to the native
+prediction/PAE, independent of subsequent Amber coordinates and energies.
+
+Sequence masks apply across the precursor, with four-copy sequence identity.
+Additive candidate aliases encode the allowed mutable-position count and
+permission to vary221–229(T9) and L235. These encode permissions, not recovered
+mutations. Canonical230–234 stay protected. Original IDs, actual substitutions,
+mask definitions, source-parent lineage and raw file paths remain bound by
+an authoritative alias manifest; historical artifacts are not renamed.

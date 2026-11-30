@@ -1,0 +1,1223 @@
+{
+  "observed_utc": "2026-11-30T20:34:27.620213+00:00",
+  "histories": [
+    {
+      "label": "activation_04_Nalpha",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_Nalpha/01_production/process.json": "15f94ce9d174787ba28a475031bf42e41d16765ecb4efc1e2120f496d35af47e",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_Nalpha/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      23.550  TEMP(K) =   299.39  PRESS =     0.0\n Etot   =  -1630573.1259  EKtot   =      3716.9075  EPtot      =  -1634290.0335\n BOND   =      1549.3193  ANGLE   =      1746.9692  DIHED      =      1283.8481\n 1-4 NB =       836.5413  1-4 EEL =     10466.0973  VDWAALS    =     -3958.7609\n EELEC  =  -1636111.1335  EHBOND  =         0.0000  RESTRAINT  =         0.4692\n DFTBESCF=   -10947.0763\n EAMBER (non-restraint)  =  -1634290.5027\n CMAP   =       843.6927\n Ewald error estimate:   0.9854E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     0.469\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      70.01 Per Step(ms) =     700.10\n|         ns/day =       0.06   seconds/ns = 1400191.00\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3586.98 Per Step(ms) =     703.33\n|         ns/day =       0.06   seconds/ns = 1406658.56\n|\n| Estimated time remaining:      57.4 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.571081+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_Nalpha/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_Nalpha/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "23.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:   14      -123.202855020745616      0.000000000098808      0.000000002055899     5    1625   C      -0.29760",
+        " QMMM SCC-DFTB:   15      -123.202855020664472      0.000000000081144      0.000000000415850     5    1625   C      -0.29760",
+        " QMMM SCC-DFTB:   16      -123.202855020663222      0.000000000001251      0.000000000171965     5    1625   C      -0.29760",
+        " QMMM SCC-DFTB:   17      -123.202855020679166     -0.000000000015945      0.000000000041182    51   13912   C      -0.30062",
+        " QMMM SCC-DFTB:   18      -123.202855020677262      0.000000000001904      0.000000000010249    51   13912   C      -0.30062"
+      ]
+    },
+    {
+      "label": "activation_04_OG1",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_OG1/01_production/process.json": "9e73e9ad2845c2cfedb3c6873dc254aea3e6d9e9dd221ca93e806c299dea929c",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_OG1/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5000   TIME(PS) =      23.500  TEMP(K) =   306.50  PRESS =     0.0\n Etot   =  -1630531.2928  EKtot   =      3805.1911  EPtot      =  -1634336.4838\n BOND   =      1610.6932  ANGLE   =      1748.2751  DIHED      =      1267.8046\n 1-4 NB =       838.7013  1-4 EEL =     10473.4561  VDWAALS    =     -3961.1363\n EELEC  =  -1636209.9032  EHBOND  =         0.0000  RESTRAINT  =         2.6707\n DFTBESCF=   -10953.2255\n EAMBER (non-restraint)  =  -1634339.1545\n CMAP   =       846.1803\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     2.671\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5000 ( 50.0%) | Remaining:      5000\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      68.89 Per Step(ms) =     688.90\n|         ns/day =       0.06   seconds/ns = 1377798.08\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3553.67 Per Step(ms) =     710.73\n|         ns/day =       0.06   seconds/ns = 1421466.66\n|\n| Estimated time remaining:      59.2 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.713654+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_OG1/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_04_OG1/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5000",
+        "23.500"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB: SCC-DFTB for step  5050 converged in  20 cycles.",
+        " QMMM SCC-DFTB:",
+        " QMMM SCC-DFTB:    Atomization Energy (eV)       =   -2862.807645523498",
+        " QMMM SCC-DFTB:    Electronic Energy  (eV)       =   -3358.286730704198",
+        " QMMM SCC-DFTB:    Repulsive Energy   (eV)       =      20.521077559709"
+      ]
+    },
+    {
+      "label": "activation_05_Nalpha",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_Nalpha/01_production/process.json": "c7c3b883fc76bbeaab7746862d770f723fef1545c8ada2f103dd19c93016a145",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_Nalpha/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      23.550  TEMP(K) =   294.99  PRESS =     0.0\n Etot   =  -1630644.6115  EKtot   =      3662.3276  EPtot      =  -1634306.9390\n BOND   =      1567.1058  ANGLE   =      1772.7934  DIHED      =      1285.7257\n 1-4 NB =       840.0600  1-4 EEL =     10480.7381  VDWAALS    =     -3939.9191\n EELEC  =  -1636194.3453  EHBOND  =         0.0000  RESTRAINT  =         1.9926\n DFTBESCF=   -10964.1536\n EAMBER (non-restraint)  =  -1634308.9317\n CMAP   =       843.0634\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     1.993\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.52 Per Step(ms) =     695.20\n|         ns/day =       0.06   seconds/ns = 1390397.04\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3584.97 Per Step(ms) =     702.94\n|         ns/day =       0.06   seconds/ns = 1405872.08\n|\n| Estimated time remaining:      57.4 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.792922+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_Nalpha/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_Nalpha/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "23.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:  It#                    Energy                   Diff              MaxChDiff   At#   Index   Symb   MullikCh",
+        " QMMM SCC-DFTB:    1      -123.393729513152081",
+        " QMMM SCC-DFTB:    2      -123.393305434393156      0.000424078758925      0.007109013929470    95   19938   H       0.06856",
+        " QMMM SCC-DFTB:    3      -123.392416360124244      0.000889074268912      0.002033438001293    92   19930   C       0.02516",
+        " QMMM SCC-DFTB:    4      -123.392487353341366     -0.000070993217122      0.000458471776904    83   19914   C      -0.26097"
+      ]
+    },
+    {
+      "label": "activation_05_OG1",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_OG1/01_production/process.json": "fe1306c0be034d93f1c3b64712bb7e0b20686224c276e2236910f6dac6c24706",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_OG1/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      23.550  TEMP(K) =   296.08  PRESS =     0.0\n Etot   =  -1630737.4553  EKtot   =      3675.8675  EPtot      =  -1634413.3228\n BOND   =      1577.9268  ANGLE   =      1743.4093  DIHED      =      1254.6369\n 1-4 NB =       823.9397  1-4 EEL =     10498.7973  VDWAALS    =     -3938.8161\n EELEC  =  -1636241.7632  EHBOND  =         0.0000  RESTRAINT  =         5.3112\n DFTBESCF=   -10969.4983\n EAMBER (non-restraint)  =  -1634418.6340\n CMAP   =       832.7336\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     5.311\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.43 Per Step(ms) =     694.31\n|         ns/day =       0.06   seconds/ns = 1388620.18\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3588.12 Per Step(ms) =     703.55\n|         ns/day =       0.06   seconds/ns = 1407105.54\n|\n| Estimated time remaining:      57.5 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.996379+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_OG1/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_05_OG1/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "23.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Electronic Energy  (eV)       =   -3357.385495902862",
+        " QMMM SCC-DFTB:    Repulsive Energy   (eV)       =      18.904710980550",
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3338.480784922312",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -475.673139398814",
+        " QMMM SCC-DFTB:"
+      ]
+    },
+    {
+      "label": "activation_06_Nalpha",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_Nalpha/01_production/process.json": "0c6272c95c7e8bf6d63c30673da3240c26869ef35f91b9b5e96636c3dc26278d",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_Nalpha/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      22.550  TEMP(K) =   303.12  PRESS =     0.0\n Etot   =  -1630516.9498  EKtot   =      3763.2760  EPtot      =  -1634280.2258\n BOND   =      1568.6989  ANGLE   =      1777.1540  DIHED      =      1302.0485\n 1-4 NB =       826.9862  1-4 EEL =     10475.0460  VDWAALS    =     -3971.6475\n EELEC  =  -1636138.3569  EHBOND  =         0.0000  RESTRAINT  =         0.8318\n DFTBESCF=   -10969.4580\n EAMBER (non-restraint)  =  -1634281.0576\n CMAP   =       848.4712\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     0.832\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.18 Per Step(ms) =     691.82\n|         ns/day =       0.06   seconds/ns = 1383639.20\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3570.24 Per Step(ms) =     700.05\n|         ns/day =       0.06   seconds/ns = 1400092.70\n|\n| Estimated time remaining:      57.2 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.509534+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_Nalpha/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_Nalpha/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "22.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Electronic Energy  (eV)       =   -3356.846084457059",
+        " QMMM SCC-DFTB:    Repulsive Energy   (eV)       =      19.200120890990",
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3337.645963566069",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -474.838318042571",
+        " QMMM SCC-DFTB:"
+      ]
+    },
+    {
+      "label": "activation_06_OG1",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_OG1/01_production/process.json": "35e35a44a55faf94c491907b465d9e4f7bc9642b1d115ce3c3b76b38a90ba622",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_OG1/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5000   TIME(PS) =      23.500  TEMP(K) =   308.48  PRESS =     0.0\n Etot   =  -1630490.0836  EKtot   =      3829.7595  EPtot      =  -1634319.8431\n BOND   =      1494.8607  ANGLE   =      1766.4079  DIHED      =      1280.0155\n 1-4 NB =       839.3147  1-4 EEL =     10414.7206  VDWAALS    =     -3961.2920\n EELEC  =  -1636062.6206  EHBOND  =         0.0000  RESTRAINT  =         0.3478\n DFTBESCF=   -10939.7907\n EAMBER (non-restraint)  =  -1634320.1909\n CMAP   =       848.1930\n Ewald error estimate:   0.9854E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     0.348\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5000 ( 50.0%) | Remaining:      5000\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      72.83 Per Step(ms) =     728.29\n|         ns/day =       0.06   seconds/ns = 1456587.56\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3533.14 Per Step(ms) =     706.63\n|         ns/day =       0.06   seconds/ns = 1413254.14\n|\n| Estimated time remaining:      58.9 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:37.223438+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_OG1/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_06_OG1/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5000",
+        "23.500"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Electronic Energy  (eV)       =   -3359.300257770687",
+        " QMMM SCC-DFTB:    Repulsive Energy   (eV)       =      22.149745638758",
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3337.150512131929",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -474.342866608431",
+        " QMMM SCC-DFTB:"
+      ]
+    },
+    {
+      "label": "activation_07_Nalpha",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_Nalpha/01_production/process.json": "3165c935ced4549c3b713608d2b4350e047dc000763abe422a2eecdedc556fdd",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_Nalpha/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      22.550  TEMP(K) =   301.48  PRESS =     0.0\n Etot   =  -1630605.2284  EKtot   =      3742.8202  EPtot      =  -1634348.0485\n BOND   =      1544.9530  ANGLE   =      1727.5198  DIHED      =      1266.6508\n 1-4 NB =       847.4022  1-4 EEL =     10459.0514  VDWAALS    =     -3918.5418\n EELEC  =  -1636168.8383  EHBOND  =         0.0000  RESTRAINT  =         0.4732\n DFTBESCF=   -10961.6806\n EAMBER (non-restraint)  =  -1634348.5217\n CMAP   =       854.9619\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     0.473\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.56 Per Step(ms) =     695.58\n|         ns/day =       0.06   seconds/ns = 1391167.24\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3575.72 Per Step(ms) =     701.12\n|         ns/day =       0.06   seconds/ns = 1402243.98\n|\n| Estimated time remaining:      57.3 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.865384+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_Nalpha/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_Nalpha/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "22.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:      Telec :     0.000K",
+        " QMMM SCC-DFTB:  It#                    Energy                   Diff              MaxChDiff   At#   Index   Symb   MullikCh",
+        " QMMM SCC-DFTB:    1      -123.270342274864007",
+        " QMMM SCC-DFTB:    2      -123.270195513756136      0.000146761107871      0.009213984867976    44   13905   N      -0.25930",
+        " QMMM SCC-DFTB:    3      -123.269889830030678      0.000305683725458      0.001425437076958    25    1645   C       0.06797"
+      ]
+    },
+    {
+      "label": "activation_07_OG1",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_OG1/01_production/process.json": "8a26a013cccb4b77fe535654847d9b59f29b0c9d9e1c44864b87938ea565c098",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_OG1/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      24.550  TEMP(K) =   293.40  PRESS =     0.0\n Etot   =  -1630707.7447  EKtot   =      3642.5521  EPtot      =  -1634350.2968\n BOND   =      1548.3437  ANGLE   =      1750.2607  DIHED      =      1268.2629\n 1-4 NB =       844.9160  1-4 EEL =     10451.0647  VDWAALS    =     -3937.3679\n EELEC  =  -1636149.2026  EHBOND  =         0.0000  RESTRAINT  =         1.3990\n DFTBESCF=   -10973.1176\n EAMBER (non-restraint)  =  -1634351.6958\n CMAP   =       845.1442\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     1.399\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.39 Per Step(ms) =     693.89\n|         ns/day =       0.06   seconds/ns = 1387781.90\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3578.01 Per Step(ms) =     701.57\n|         ns/day =       0.06   seconds/ns = 1403140.11\n|\n| Estimated time remaining:      57.3 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.535586+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_OG1/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/activation_07_OG1/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "24.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:   12      -123.381932611766970      0.000000003762665      0.000000027308341     5    1625   C      -0.28951",
+        " QMMM SCC-DFTB:   13      -123.381932616192458     -0.000000004425488      0.000000005004082    49   13910   C       0.34980",
+        " QMMM SCC-DFTB:   14      -123.381932616150991      0.000000000041467      0.000000001359557    18    1638   N      -0.22713",
+        " QMMM SCC-DFTB:   15      -123.381932616171099     -0.000000000020108      0.000000000905066    18    1638   N      -0.22713",
+        " QMMM SCC-DFTB:   16      -123.381932616200331     -0.000000000029232      0.000000000182636    77   14574   C      -0.39736"
+      ]
+    },
+    {
+      "label": "late_center1_after",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_after/01_production/process.json": "d3cfc6bac03f021c86956e829ee338d04e88f89158b6b0db7f58606619893aa0",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_after/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5000   TIME(PS) =      22.500  TEMP(K) =   299.98  PRESS =     0.0\n Etot   =  -1630632.2389  EKtot   =      3724.2346  EPtot      =  -1634356.4735\n BOND   =      1522.7449  ANGLE   =      1774.9211  DIHED      =      1285.2203\n 1-4 NB =       842.1408  1-4 EEL =     10462.7127  VDWAALS    =     -3907.8796\n EELEC  =  -1636215.3128  EHBOND  =         0.0000  RESTRAINT  =         4.2129\n DFTBESCF=   -10972.1104\n EAMBER (non-restraint)  =  -1634360.6864\n CMAP   =       846.8766\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     4.213\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5000 ( 50.0%) | Remaining:      5000\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      72.51 Per Step(ms) =     725.11\n|         ns/day =       0.06   seconds/ns = 1450220.14\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3554.54 Per Step(ms) =     710.91\n|         ns/day =       0.06   seconds/ns = 1421815.93\n|\n| Estimated time remaining:      59.2 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.448894+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_after/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_after/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5000",
+        "22.500"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:   17      -123.431248971189746      0.000000000007844      0.000000000052021     3    1623   C      -0.00007",
+        " QMMM SCC-DFTB:   18      -123.431248971193440     -0.000000000003695      0.000000000010459    49   13910   C       0.17315",
+        " QMMM SCC-DFTB:   19      -123.431248971192616      0.000000000000824      0.000000000001899    65   13926   C      -0.26321",
+        " QMMM SCC-DFTB:   20      -123.431248971192559      0.000000000000057      0.000000000001116    65   13926   C      -0.26321",
+        " QMMM SCC-DFTB:   21      -123.431248971192403      0.000000000000156      0.000000000000190    71   14555   C      -0.45008"
+      ]
+    },
+    {
+      "label": "late_center1_before",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_before/01_production/process.json": "5b40ab08eabba75e7cb8f67866c41cd8dc08edcbf4f2cb95a1cf985e8db4ba84",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_before/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      22.550  TEMP(K) =   302.33  PRESS =     0.0\n Etot   =  -1630610.6915  EKtot   =      3753.4746  EPtot      =  -1634364.1661\n BOND   =      1528.8186  ANGLE   =      1748.6528  DIHED      =      1274.3234\n 1-4 NB =       832.6727  1-4 EEL =     10476.4785  VDWAALS    =     -3847.3218\n EELEC  =  -1636270.0866  EHBOND  =         0.0000  RESTRAINT  =         2.3379\n DFTBESCF=   -10946.1930\n EAMBER (non-restraint)  =  -1634366.5039\n CMAP   =       836.1513\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     2.338\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.63 Per Step(ms) =     696.28\n|         ns/day =       0.06   seconds/ns = 1392551.62\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3554.21 Per Step(ms) =     696.90\n|         ns/day =       0.06   seconds/ns = 1393808.70\n|\n| Estimated time remaining:      56.9 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.675814+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_before/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center1_before/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "22.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:  It#                    Energy                   Diff              MaxChDiff   At#   Index   Symb   MullikCh",
+        " QMMM SCC-DFTB:    1      -123.445954445821982",
+        " QMMM SCC-DFTB:    2      -123.445943667886354      0.000010777935628      0.008066296567810    82   14579   O      -0.77304",
+        " QMMM SCC-DFTB:    3      -123.445931923954461      0.000011743931893      0.001853554570753    59   13920   N      -0.24327",
+        " QMMM SCC-DFTB:    4      -123.445940374981674     -0.000008451027213      0.000444141987461    82   14579   O      -0.77613"
+      ]
+    },
+    {
+      "label": "late_center2_after",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_after/01_production/process.json": "5c4dc7f1bd9003c444617ffeba72289deba46a164e22d9cca6561a94bd411ec9",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_after/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      22.550  TEMP(K) =   301.93  PRESS =     0.0\n Etot   =  -1630500.8356  EKtot   =      3748.4023  EPtot      =  -1634249.2379\n BOND   =      1558.0943  ANGLE   =      1788.7961  DIHED      =      1298.9018\n 1-4 NB =       831.5669  1-4 EEL =     10505.2549  VDWAALS    =     -3951.3802\n EELEC  =  -1636183.2585  EHBOND  =         0.0000  RESTRAINT  =         1.4215\n DFTBESCF=   -10943.6799\n EAMBER (non-restraint)  =  -1634250.6594\n CMAP   =       845.0453\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     1.421\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      68.99 Per Step(ms) =     689.87\n|         ns/day =       0.06   seconds/ns = 1379742.28\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3563.03 Per Step(ms) =     698.63\n|         ns/day =       0.06   seconds/ns = 1397265.07\n|\n| Estimated time remaining:      57.1 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.248474+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_after/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_after/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "22.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:   15      -123.301861591609054     -0.000000000015518      0.000000000743277     5    1625   C      -0.29757",
+        " QMMM SCC-DFTB:   16      -123.301861591631251     -0.000000000022197      0.000000000274487     5    1625   C      -0.29757",
+        " QMMM SCC-DFTB:   17      -123.301861591632218     -0.000000000000966      0.000000000049155    34    1654   C      -0.11654",
+        " QMMM SCC-DFTB:   18      -123.301861591632843     -0.000000000000625      0.000000000015585    28    1648   C      -0.07894",
+        " QMMM SCC-DFTB:   19      -123.301861591633013     -0.000000000000171      0.000000000003095     5    1625   C      -0.29757"
+      ]
+    },
+    {
+      "label": "late_center2_before",
+      "stage": "01_production",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_before/01_production/process.json": "cdcb5809c01a5ac6e55021521452e5ea6354817c01ea9c858b5bedf3e0ba52d7",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_before/window_status.json": "a00b912c4e70e135cf649ce4504a2329b7a379a0e23ed3e8eb4abb7aeb4e0b5e"
+      },
+      "mdinfo": "\n NSTEP =     5100   TIME(PS) =      22.550  TEMP(K) =   297.74  PRESS =     0.0\n Etot   =  -1630629.9750  EKtot   =      3696.4451  EPtot      =  -1634326.4201\n BOND   =      1495.2857  ANGLE   =      1777.8015  DIHED      =      1274.7597\n 1-4 NB =       828.7732  1-4 EEL =     10481.7925  VDWAALS    =     -3964.3676\n EELEC  =  -1636113.1659  EHBOND  =         0.0000  RESTRAINT  =         3.1982\n DFTBESCF=   -10947.1605\n EAMBER (non-restraint)  =  -1634329.6183\n CMAP   =       836.6631\n Ewald error estimate:   0.9854E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     3.198\n===============================================================================\n ------------------------------------------------------------------------------\n| Current Timing Info\n| -------------------\n| Total steps:     10000 | Completed:      5100 ( 51.0%) | Remaining:      4900\n|\n| Average timings for last     100 steps:\n|     Elapsed(s) =      69.49 Per Step(ms) =     694.91\n|         ns/day =       0.06   seconds/ns = 1389816.20\n|\n| Average timings for all steps:\n|     Elapsed(s) =    3565.74 Per Step(ms) =     699.16\n|         ns/day =       0.06   seconds/ns = 1398328.36\n|\n| Estimated time remaining:      57.1 minutes.\n ------------------------------------------------------------------------------\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.760493+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_before/01_production",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_center2_before/seed.ncrst"
+        }
+      },
+      "window_status.json": {
+        "status": "running",
+        "stage": "01_production",
+        "stages": []
+      },
+      "last_step_time": [
+        "5100",
+        "22.550"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:",
+        " QMMM SCC-DFTB:    Atomization Energy (eV)       =   -2862.807645523498",
+        " QMMM SCC-DFTB:    Electronic Energy  (eV)       =   -3354.720761708253",
+        " QMMM SCC-DFTB:    Repulsive Energy   (eV)       =      17.830290693687",
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3336.890471014566"
+      ]
+    },
+    {
+      "label": "late_joint_01_after",
+      "stage": "01_approach_ramp_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/process.json": "46bb4948fe325cb90a0270116332cdb1ce817aeb152957577b78943e1d7c9bec",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/acceptance.json": "3dda712d1e5ba67f6e4a9408ec06b6bcd3c4fe119163f59498f38781bb9c0824",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/analysis_outcome.json": "b8a1e2814af8bb4bfe548c730306283727335b2c17f5a528647161cc3adcd9a3",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   297.98  PRESS =     0.0\n Etot   =  -1630686.9354  EKtot   =      3699.3787  EPtot      =  -1634386.3141\n BOND   =      1566.4006  ANGLE   =      1691.1983  DIHED      =      1300.0627\n 1-4 NB =       847.1685  1-4 EEL =     10464.3579  VDWAALS    =     -3925.9438\n EELEC  =  -1636185.8790  EHBOND  =         0.0000  RESTRAINT  =         2.1112\n DFTBESCF=   -10982.5417\n EAMBER (non-restraint)  =  -1634388.4253\n CMAP   =       836.7511\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     2.111\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      73.10 Per Step(ms) =     731.04\n|         ns/day =       0.06   seconds/ns = 1462070.70\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1431.23 Per Step(ms) =     715.62\n|         ns/day =       0.06   seconds/ns = 1431233.72\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.801252+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:28.683908+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 297.98,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "0cb69e21569b5b2a3a80ce6c8aeff902314e9d46c8083e842cb3d5fc26490197",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/acceptance.json": "3dda712d1e5ba67f6e4a9408ec06b6bcd3c4fe119163f59498f38781bb9c0824",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/process.json": "46bb4948fe325cb90a0270116332cdb1ce817aeb152957577b78943e1d7c9bec",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/restart.ncrst": "0cb69e21569b5b2a3a80ce6c8aeff902314e9d46c8083e842cb3d5fc26490197",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_after/01_approach_ramp_excluded/trajectory.nc": "5b1234fb6744fc1c9119a35ce1c2a7321d30d33adef47347968cf4f4b095e3d3"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3339.046389771403",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -476.238744247904",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1431.23 Per Step(ms) =     715.62",
+        "|         ns/day =       0.06   seconds/ns = 1431233.96"
+      ]
+    },
+    {
+      "label": "late_joint_01_before",
+      "stage": "01_approach_ramp_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/process.json": "bea7bd3920d0f6195f99f32ab02e34ac5d22bdf9bf1036df09690e7a8a00dfcc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/acceptance.json": "6004cb8f284250846d4e549a4d332f8a290533ed0312db2592a22928f4cc40b4",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/analysis_outcome.json": "c5e767b5c43db8ef99d327b5d05e9944b6a4e708b3e240f02edb9f7e2deb692b",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   294.40  PRESS =     0.0\n Etot   =  -1630739.5027  EKtot   =      3655.0026  EPtot      =  -1634394.5053\n BOND   =      1530.7048  ANGLE   =      1664.8410  DIHED      =      1284.9193\n 1-4 NB =       854.0506  1-4 EEL =     10464.4344  VDWAALS    =     -3939.1708\n EELEC  =  -1636143.0091  EHBOND  =         0.0000  RESTRAINT  =         5.7381\n DFTBESCF=   -10958.7522\n EAMBER (non-restraint)  =  -1634400.2434\n CMAP   =       841.7386\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     5.738\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      71.01 Per Step(ms) =     710.12\n|         ns/day =       0.06   seconds/ns = 1420232.64\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1421.83 Per Step(ms) =     710.91\n|         ns/day =       0.06   seconds/ns = 1421826.81\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.201169+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:18.685539+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 294.4,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "4037bd6504b266293fa1d2b0b82e34ab5a423b7213bd03e508587ead2c54666a",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/acceptance.json": "6004cb8f284250846d4e549a4d332f8a290533ed0312db2592a22928f4cc40b4",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/process.json": "bea7bd3920d0f6195f99f32ab02e34ac5d22bdf9bf1036df09690e7a8a00dfcc",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/restart.ncrst": "4037bd6504b266293fa1d2b0b82e34ab5a423b7213bd03e508587ead2c54666a",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_01_before/01_approach_ramp_excluded/trajectory.nc": "3530f786786207f0cf23af53894ef9918ae3f032a7494f1f88825e935e0e01f9"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3338.014800078633",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -475.207154555134",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1421.83 Per Step(ms) =     710.91",
+        "|         ns/day =       0.06   seconds/ns = 1421827.05"
+      ]
+    },
+    {
+      "label": "late_joint_02_after",
+      "stage": "01_approach_ramp_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/process.json": "98bd59b15a7b6270527b0f5c65946f0b8f39b0cb3b67bef94e9dd4c457d539a2",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/acceptance.json": "0b02a5af6c043f044d97035ba4e7a823082de2b79821770099487a49fc2502e3",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/analysis_outcome.json": "1ee69c1f961333990b81faaff2fe040acb68aea618b4f26cfb64a73ca2a0dd83",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   302.13  PRESS =     0.0\n Etot   =  -1630599.7604  EKtot   =      3750.9184  EPtot      =  -1634350.6788\n BOND   =      1563.5602  ANGLE   =      1754.7919  DIHED      =      1299.5167\n 1-4 NB =       861.1067  1-4 EEL =     10472.6432  VDWAALS    =     -3885.0396\n EELEC  =  -1636265.5908  EHBOND  =         0.0000  RESTRAINT  =         2.6073\n DFTBESCF=   -10994.9496\n EAMBER (non-restraint)  =  -1634353.2861\n CMAP   =       840.6752\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     2.607\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      70.16 Per Step(ms) =     701.57\n|         ns/day =       0.06   seconds/ns = 1403136.00\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1434.47 Per Step(ms) =     717.24\n|         ns/day =       0.06   seconds/ns = 1434474.16\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.201160+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:31.320652+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 302.13,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "9881798b9e3c2ff12f6f6aa97d56e43abc03d70508f4e1fc527f5bd4625739f8",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/acceptance.json": "0b02a5af6c043f044d97035ba4e7a823082de2b79821770099487a49fc2502e3",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/process.json": "98bd59b15a7b6270527b0f5c65946f0b8f39b0cb3b67bef94e9dd4c457d539a2",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/restart.ncrst": "9881798b9e3c2ff12f6f6aa97d56e43abc03d70508f4e1fc527f5bd4625739f8",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_after/01_approach_ramp_excluded/trajectory.nc": "a53746d94f0a7104d9a648c411e665f5c1341e7fbbe880188d05fd7648446d7e"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3339.584435656670",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -476.776790133172",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1434.47 Per Step(ms) =     717.24",
+        "|         ns/day =       0.06   seconds/ns = 1434474.39"
+      ]
+    },
+    {
+      "label": "late_joint_02_before",
+      "stage": "01_approach_ramp_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/process.json": "40803e813f45eeda8e4a62cd973af4adcd5e6c9de50feefa18d3329c0370b53f",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/acceptance.json": "4c1fde0c638906b04ae08f3fc04528b84f832ac42cf36608f0abcdb195e1d850",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/analysis_outcome.json": "42ec1c8f9ef0c61570cdc0bd4897c4a473b94277f463fead2c1be76bdbb85bc2",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   301.11  PRESS =     0.0\n Etot   =  -1630527.7190  EKtot   =      3738.2215  EPtot      =  -1634265.9405\n BOND   =      1512.0265  ANGLE   =      1778.1857  DIHED      =      1289.5710\n 1-4 NB =       866.7934  1-4 EEL =     10451.5248  VDWAALS    =     -3977.2172\n EELEC  =  -1636091.1733  EHBOND  =         0.0000  RESTRAINT  =         2.8281\n DFTBESCF=   -10947.1118\n EAMBER (non-restraint)  =  -1634268.7687\n CMAP   =       848.6322\n Ewald error estimate:   0.9854E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     2.828\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      71.10 Per Step(ms) =     711.02\n|         ns/day =       0.06   seconds/ns = 1422039.36\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1427.36 Per Step(ms) =     713.68\n|         ns/day =       0.06   seconds/ns = 1427364.30\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.418288+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:24.436027+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 301.11,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "2bcf2741e2414d8d37cfb590b3282b46d727b79bf6eb97456a6eac362f5f6ecb",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/acceptance.json": "4c1fde0c638906b04ae08f3fc04528b84f832ac42cf36608f0abcdb195e1d850",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/process.json": "40803e813f45eeda8e4a62cd973af4adcd5e6c9de50feefa18d3329c0370b53f",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/restart.ncrst": "2bcf2741e2414d8d37cfb590b3282b46d727b79bf6eb97456a6eac362f5f6ecb",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_02_before/01_approach_ramp_excluded/trajectory.nc": "457e6f134d72fe6c20f5828d30021bf8cff4af3c51b94e8b9e008187688b812c"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3337.510036449221",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -474.702390925723",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1427.36 Per Step(ms) =     713.68",
+        "|         ns/day =       0.06   seconds/ns = 1427364.54"
+      ]
+    },
+    {
+      "label": "late_joint_03_after",
+      "stage": "01_approach_ramp_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/process.json": "209001c5d2cf18de3255f5939389b8bd7f0e0c404f13549a9a179ce58b9a0934",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/acceptance.json": "438b13b155dc45470692b120e3c3df738dd79902b49244e9d3d85d0a578a15d8",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/analysis_outcome.json": "dd96c25864a8f03fe39550dab13e68ac6866da6706931f921251094365eb61a9",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   303.46  PRESS =     0.0\n Etot   =  -1630535.6471  EKtot   =      3767.5099  EPtot      =  -1634303.1571\n BOND   =      1580.0213  ANGLE   =      1772.1379  DIHED      =      1273.6414\n 1-4 NB =       827.4200  1-4 EEL =     10494.5146  VDWAALS    =     -3924.9566\n EELEC  =  -1636216.2861  EHBOND  =         0.0000  RESTRAINT  =         0.9853\n DFTBESCF=   -10957.8518\n EAMBER (non-restraint)  =  -1634304.1424\n CMAP   =       847.2169\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     0.985\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      70.73 Per Step(ms) =     707.34\n|         ns/day =       0.06   seconds/ns = 1414680.08\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1420.62 Per Step(ms) =     710.31\n|         ns/day =       0.06   seconds/ns = 1420616.20\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.286903+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:17.546640+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 303.46,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "726e7764d7999f43b4db3724adab68a17fc5b813d60350352387bcac7f111692",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/acceptance.json": "438b13b155dc45470692b120e3c3df738dd79902b49244e9d3d85d0a578a15d8",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/process.json": "209001c5d2cf18de3255f5939389b8bd7f0e0c404f13549a9a179ce58b9a0934",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/restart.ncrst": "726e7764d7999f43b4db3724adab68a17fc5b813d60350352387bcac7f111692",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_after/01_approach_ramp_excluded/trajectory.nc": "b3d891a1b4337ba00f7f9a27f8288c4089b1d266a7ebbacdf4aebb6b6a85c15e"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3337.975754116702",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -475.168108593204",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1420.62 Per Step(ms) =     710.31",
+        "|         ns/day =       0.06   seconds/ns = 1420616.45"
+      ]
+    },
+    {
+      "label": "late_joint_03_before",
+      "stage": "01_equilibration_1ps_excluded",
+      "files": {
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/process.json": "2299922e0bbe8a2bab7014aa65ea08f19ce5c92efbccc767f1b1b1d901d17573",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/acceptance.json": "94fb2d92ed651dfa7b7cbcda19281e93157c5d3f267a46c85d54023ffea2fb5f",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/chemical_retention.json": "43ca006d2451e85b0529f8fad08ca60cee28fe9367186486adaac60641295cfc",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/analysis_outcome.json": "0c75e155feb9a7589882d5daf981b039a713fbae927d12f7b2e7be5562f8c395",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/window_status.json": "da6f12c07d2963b61872c5cbd8f9aaaf783005d0521cf2a4ac51bdeb66ea4c24"
+      },
+      "mdinfo": "\n NSTEP =     2000   TIME(PS) =       1.000  TEMP(K) =   291.78  PRESS =     0.0\n Etot   =  -1630706.7165  EKtot   =      3622.4012  EPtot      =  -1634329.1177\n BOND   =      1543.0800  ANGLE   =      1718.8609  DIHED      =      1271.1879\n 1-4 NB =       846.2799  1-4 EEL =     10500.3329  VDWAALS    =     -3893.5493\n EELEC  =  -1636200.4957  EHBOND  =         0.0000  RESTRAINT  =         1.5589\n DFTBESCF=   -10949.9817\n EAMBER (non-restraint)  =  -1634330.6766\n CMAP   =       833.6084\n Ewald error estimate:   0.9853E+00\n NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000\n               : Gen. Dist. Coord. =     1.559\n===============================================================================\n\n| Final Performance Info:\n| -----------------------------------------------------\n| Average timings for last     100 steps:\n|     Elapsed(s) =      70.83 Per Step(ms) =     708.34\n|         ns/day =       0.06   seconds/ns = 1416688.72\n|\n| Average timings for all steps:\n|     Elapsed(s) =    1424.07 Per Step(ms) =     712.04\n|         ns/day =       0.06   seconds/ns = 1424070.36\n| -----------------------------------------------------\n\n",
+      "process.json": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T19:34:36.620582+00:00",
+        "cwd": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/system.prmtop",
+          "input.ncrst": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/seed.ncrst"
+        },
+        "exit_status": 0,
+        "ended_utc": "2026-11-30T19:58:21.327897+00:00"
+      },
+      "acceptance.json": {
+        "accepted": true,
+        "completed_steps": 2000,
+        "final_temperature_K": 291.78,
+        "temperature_gate_K": [
+          150.0,
+          450.0
+        ],
+        "finite_energy_temperature": true,
+        "every_integration_step_SCC_converged": true,
+        "electronic_history": {
+          "passed": true,
+          "history_observed": true,
+          "verified_scc_history": true,
+          "recovered_trials": [],
+          "recovered_trial_count": 0,
+          "unresolved_trials": [],
+          "fatal_markers": [],
+          "temperature_changes": []
+        },
+        "checkpoint_sha256": "68080db6b17a6d3bc267a46b3b94b44be9194a70ac3b3b3d6eb60b70c54f9f12",
+        "frozen_outer_max_displacement_A": 0.0
+      },
+      "chemical_retention.json": {
+        "nonreactive_QM_heavy_bond_fragmentation": [],
+        "passed": true,
+        "HG1_allowed_owners": [
+          13916,
+          13905,
+          19929
+        ],
+        "intended_scissile_C_N_change_permitted": true,
+        "no_proton_state_censoring": true,
+        "sampling_converged": false
+      },
+      "analysis_outcome.json": {
+        "status": "failed",
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/prepared.sha256'",
+        "native_sha256": {
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/acceptance.json": "94fb2d92ed651dfa7b7cbcda19281e93157c5d3f267a46c85d54023ffea2fb5f",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/process.json": "2299922e0bbe8a2bab7014aa65ea08f19ce5c92efbccc767f1b1b1d901d17573",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/restart.ncrst": "68080db6b17a6d3bc267a46b3b94b44be9194a70ac3b3b3d6eb60b70c54f9f12",
+          "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/histories_attempt03/late_joint_03_before/01_equilibration_1ps_excluded/trajectory.nc": "f6c114b0d4ab6948e9fabe47f54b0cda67d88005afa593c9771869301edc18a3"
+        }
+      },
+      "window_status.json": {
+        "status": "failed",
+        "stages": [],
+        "error": "RuntimeError: Native bias/proton diagnostics failed"
+      },
+      "last_step_time": [
+        "2000",
+        "1.000"
+      ],
+      "timing_lines": [
+        " QMMM SCC-DFTB:    Total Energy       (eV)       =   -3337.634484300485",
+        " QMMM SCC-DFTB:    SCF Energy         (eV)       =    -474.826838776987",
+        " QMMM SCC-DFTB:",
+        "|     Elapsed(s) =    1424.07 Per Step(ms) =     712.04",
+        "|         ns/day =       0.06   seconds/ns = 1424070.62"
+      ]
+    }
+  ]
+}

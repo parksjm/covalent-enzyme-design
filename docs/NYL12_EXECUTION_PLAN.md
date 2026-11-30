@@ -1,5 +1,23 @@
 # Nyl12 execution plan from December 2026
 
+**Late-ESS repair and expanded follow-up, 30 November:** six late histories
+had normal excluded1ps dynamics but a wrong metadata-directory lookup stopped
+the analysis/collector. Six repaired native workers resumed from that accepted
+checkpoint; twelve healthy continuations are preserved and have a guarded
+metadata-recovery watcher. A new12-history late-support arm is running
+on Verbena (complementary N-terminal-HG1 starts and joint-coordinate bridges).
+If all are accepted, the final expanded pool is192 histories/158,400 retained
+observations. Keep the old180/156,000 target labeled as a subset. New collectors,
+plots and matching uncertainty must use source-bound prefixes and no duplicate
+discard. See the current update and the versioned repair/expanded handoffs.
+
+**Current accepted canonical CI:** all200 exact draws for174/151,200 have
+completed via validated numerical rescue; BGP maximum26.188 with conditional
+95% interval25.872–26.548kcal/mol. The old199/200 worker status is process
+history, not the accepted result. Low late ESS and physical endpoint basins
+remain unresolved. `scripts/nyl12_status.sh` now displays both states explicitly.
+
+
 **Final uncertainty is queued:** Azalea tmux `relay_final180_ci200_20261130`
 waits for native drain and the exact180-history/156,000-observation final
 checkpoint, then runs the original200 seeded5ps-block refits on four CPUs.

@@ -1,0 +1,75 @@
+{
+  "observed_utc": "2026-11-30T20:54:30.719792+00:00",
+  "repair": {
+    "host": "azalea",
+    "root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_repair_20261130/release01",
+    "session": "relay_late6_repair01_20261130",
+    "native_jobs": 6,
+    "first_accepted_native_ps_adopted_once": 1,
+    "diagnostic_error_fixed": "Per-history diagnostic_campaign_root plus prepared hash/request metadata",
+    "source_change": "Frozen snapshot one-line explicit campaign root; no modifications to running originals",
+    "frozen_inputs_sha256": "3801f04d9ed02a5d9eca75b3c7e44158d075f2a60f4568683f6f38dd16fab687",
+    "canary": "All six real1ps stages:20uncensoredframes;load_block/cache/DUMPAVE parity passed; native originalSHA unchanged",
+    "tests": "21 targeted diagnostic/time tests; Ruff passes"
+  },
+  "original12": {
+    "host": "azalea",
+    "watcher_root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_repair_20261130/watcher01",
+    "session": "relay_original12_metadata_watch01_20261130",
+    "adoptions_jsonl": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_repair_20261130/watcher01/adoptions.jsonl",
+    "gate": "Only exact missing prepared.sha256 failure; original worker exited; original native5ps adopted once; actual5ps cache/parity canary before one-history replacement",
+    "tests": "6 ownership/acceptance tests; Ruff passes"
+  },
+  "expansion": {
+    "host": "verbena",
+    "root": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_histories_20261130/release01",
+    "session": "relay_expanded12_native01_20261130",
+    "native_jobs": 12,
+    "native_pids": [
+      1218711,
+      1218712,
+      1218714,
+      1218716,
+      1218717,
+      1218719,
+      1218721,
+      1218723,
+      1218725,
+      1218727,
+      1218729,
+      1218731
+    ],
+    "source_groups": "Six Nalpha-HG late starts from two independent accepted peak native frames; sixbridge histories paired Nalpha/leave",
+    "production_ps_each": 15,
+    "excluded": "Bounded approach\u2264.2A per1ps plus5ps equilibration; first5psproduction discarded once",
+    "force_constants": [
+      25,
+      50,
+      25
+    ],
+    "native_runtime_sha256": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e",
+    "manifest_sha256": "8a540c300bed1a927e1a4c01ff57238a3258293e97d0d81ef773f7e6424cfa5e",
+    "frozen_inputs_sha256": "e2b0524291f77c503ed408b1ddeaf2b859faeddcf45117323e400093d22606d4",
+    "qualification": "Paired100step actual SCC/frozen0A/chemicalretention/cache-load/parity accepted; canaries excluded frompool",
+    "resources": {
+      "CPU_workers": 12,
+      "affinity": "0-11",
+      "GPUs": 0,
+      "wall_cap_hours": 48,
+      "free_disk_reserve_GiB": 15,
+      "maximum_release_output_GiB": 24
+    }
+  },
+  "collection_handoff": {
+    "agent": "expanded_late_collection",
+    "new_root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/release01",
+    "fixed180_preserved_as_labelled_subset": true,
+    "prospective_final_states": 192,
+    "prospective_final_retained_observations": 158400,
+    "pending": "Independent collector agent verifies central cache/fullMBAR/render/200CI stages"
+  },
+  "coverage": "New source-line/function coverage not formally measured; actual adopted-native and new-host physical canaries passed",
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "rollback": "Never edit running source; preserve failed original artifacts and all checkpointSHA. Stop only verified newlylaunched session/childPID when authorized."
+}

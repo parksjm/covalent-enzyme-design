@@ -1,0 +1,130 @@
+{
+  "observed_utc": "2026-11-30T20:47:58.710996+00:00",
+  "process_complete": true,
+  "matching_canonical_CI_complete": true,
+  "new_attempt_needed": false,
+  "states": 174,
+  "frames": 151200,
+  "replicates": 200,
+  "matching_source_q_counts_states": true,
+  "publication": {
+    "publication_date_new_york": "30 November 2026",
+    "states": 174,
+    "frames": 151200,
+    "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/results/mirror/full15",
+    "exact_q_counts_states_equal": true,
+    "source_manifest_sha256": "b8af96e8cbf301fd098d1a43c8a0ceab8fe2c52e3ca54fd716975b788e2aaef3",
+    "conditional_ci_sha256": "e2154cd4a18d13d11919c1b27805db70c61024fc2dd7c2b980201436f39d996a",
+    "method": "Existing200 globalMBAR refits; contiguous5ps blocks resampled separately within eachhistory; paired projections; pointwise conditional95%, not simultaneous or convergenceproof",
+    "profiles": {
+      "BGP": {
+        "profile_maximum_kcal_mol": 26.188141599339133,
+        "profile_maximum_conditional_95_kcal_mol": [
+          25.87188160095667,
+          26.548284543601614
+        ],
+        "physical_activation_barrier_claim": false
+      },
+      "hard": {
+        "profile_maximum_kcal_mol": 25.079004981038807,
+        "profile_maximum_conditional_95_kcal_mol": [
+          24.787274671479647,
+          25.360409144881178
+        ],
+        "physical_activation_barrier_claim": false
+      }
+    },
+    "scientific_acceptance": false,
+    "sampling_converged": false
+  },
+  "projection_support": {
+    "hard": {
+      "point_supported_bins": 50,
+      "all200_supported_bins": 50,
+      "disconnected_replicates": 0,
+      "maximum_index": 37,
+      "maximum_point_kcal_mol": 25.079004981038807,
+      "maximum_pointwise95_kcal_mol": [
+        24.787274671479647,
+        25.360409144881178
+      ],
+      "maximum_supported_CIwidth_kcal_mol": 1.3401342487920722
+    },
+    "BGP": {
+      "point_supported_bins": 40,
+      "all200_supported_bins": 40,
+      "disconnected_replicates": 0,
+      "maximum_index": 27,
+      "maximum_point_kcal_mol": 26.188141599339133,
+      "maximum_pointwise95_kcal_mol": [
+        25.87188160095667,
+        26.548284543601614
+      ],
+      "maximum_supported_CIwidth_kcal_mol": 1.5281579954407896
+    },
+    "physical_q_act": {
+      "point_supported_bins": 34,
+      "all200_supported_bins": 32,
+      "disconnected_replicates": 0,
+      "maximum_index": 41,
+      "maximum_point_kcal_mol": 23.161884092800012,
+      "maximum_pointwise95_kcal_mol": [
+        22.631326417285752,
+        23.87483052566167
+      ],
+      "maximum_supported_CIwidth_kcal_mol": 17.28581508446759
+    },
+    "initial_q_act": {
+      "point_supported_bins": 30,
+      "all200_supported_bins": 28,
+      "disconnected_replicates": 0,
+      "maximum_index": 38,
+      "maximum_point_kcal_mol": 18.622006595591746,
+      "maximum_pointwise95_kcal_mol": [
+        18.12833789353679,
+        19.784407991882286
+      ],
+      "maximum_supported_CIwidth_kcal_mol": 1.656070098345495
+    },
+    "initial_2D": {
+      "point_supported_bins": 322,
+      "all200_supported_bins": 299,
+      "disconnected_replicates": 0,
+      "maximum_index": 311,
+      "maximum_point_kcal_mol": 19.5918770468159,
+      "maximum_pointwise95_kcal_mol": [
+        19.19666564654534,
+        20.163905779329873
+      ],
+      "maximum_supported_CIwidth_kcal_mol": 4.364383603983331
+    }
+  },
+  "fullpoint_max_logweight_delta": 1.4210854715202004e-14,
+  "missing26_fit_seconds": 45.15566411695909,
+  "missing26_gradient_inf": 1.0125233984581428e-10,
+  "missing26_fixedpoint_inf": 2.842170943040401e-14,
+  "original_processes_preserved": [
+    2111229,
+    2112768
+  ],
+  "MD18_unchanged": true,
+  "curated_aliases_modified": false,
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "tests": "13focused tests passed; rescue91%/follower82%coverage; Ruffpassed; no newcode on continuation so no repeat",
+  "visual_review": "PNG legible, diagnostics and conditional uncertainty caveat visible; BGP/hard PMF and ESS shown. Rare late-coordinate support and physical endpoint basins remain unresolved.",
+  "files": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/publication.json": {
+      "sha256": "f38e5799067ebc70ef384b98f0b95bb34a4e3616c21934dc562cc780ee1053a3",
+      "bytes": 1306
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/relay_full_path_conditional_CI.pdf": {
+      "sha256": "fc1e6b9277ce99ccbcd9aab58ab26daa42a63ec892b30c846147153bbd363420",
+      "bytes": 23241
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/relay_full_path_conditional_CI.png": {
+      "sha256": "fa1dd09738cb8f45d48ba6167e10baeba56062fcd94b90dbdb5ceaee9c41c83f",
+      "bytes": 378883
+    }
+  }
+}

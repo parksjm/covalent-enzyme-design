@@ -1,5 +1,22 @@
 # Current jobs and tests
 
+**Latest late-region correction:** the startup18-engine audit was valid then,
+but six new histories subsequently halted at a missing prepared.sha256 lookup
+after normal excluded1ps MD. Six repaired Sander workers have resumed; twelve
+original continuations remain healthy with a guarded post-exit adoption watcher.
+A12-history expansion is running on open Verbena;
+DGX currently refuses SSH. Use repaired/expanded authoritative states, not the
+original failed collector. Exact resource/failure audit:
+`.../full_path_300K/analysis/late_ESS_resource_review_20261130/audit_summary.json`.
+All new work is for the same300K DFTB3/MM Hamiltonian and targets joint late
+support; it is not a claimed converged PMF.
+
+**Canonical CI numerical completion:** accepted200/200, conditional maximum
+interval25.872–26.548kcal/mol. Publication and completion review are in
+`.../analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/`.
+The original worker's199/200 progress is retained as historical process evidence.
+
+
 **30 November afternoon native release:** all18 targeted relay Sander engines
 are running on Azalea in `relay_targeted18_native02_20261130`, with collector
 `relay_targeted18_checkpoints02_20261130`. Twelve logical histories extend15→30ps;

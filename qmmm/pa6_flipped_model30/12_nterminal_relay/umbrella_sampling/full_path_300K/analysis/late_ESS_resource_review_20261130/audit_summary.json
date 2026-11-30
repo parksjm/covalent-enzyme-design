@@ -1,0 +1,78 @@
+{
+  "observed_utc": "2026-11-30T20:34:27.620213+00:00",
+  "scope": "Read-only audit; no jobs or running source files changed",
+  "hosts": {
+    "azalea": {
+      "physical_cores": 28,
+      "logical_cpus": 56,
+      "load_1min": 13.62,
+      "available_ram_MiB": 488255,
+      "data_available_MiB": 2636620,
+      "active_sander": 12,
+      "recommended_additional_single_cpu_workers": 10,
+      "reserve": "Keep >=2 physical cores for analysis/Amber prep; do not saturate SMT siblings",
+      "gpu_status": "NVML driver/library mismatch; unqualified for GPU launch"
+    },
+    "bsd-a100": {
+      "physical_cores": 128,
+      "logical_cpus": 256,
+      "load_1min": 9.72,
+      "available_ram_MiB": 957014,
+      "home_available_bytes": 73240387584,
+      "raid_available_bytes": 3655626919936,
+      "recommended_bounded_single_cpu_workers": 32,
+      "physical_affinity": "Use32 distinct cores e.g32-63 after current-affinity check; do not stop existing work",
+      "disk_gate": "/home currently68.21GiB; retain >=15GiB reserve AFTER projected outputs and other user growth; cannot assert budget without per-run artifact estimate",
+      "gpu_status": "Other users active; no GPU allocation recommended"
+    },
+    "verbena": {
+      "status": "SSH host key verification failed for short name and FQDN; no saved known_hosts match for FQDN/IP; availability unknown; no bypass"
+    }
+  },
+  "native_status": {
+    "continued_histories": 12,
+    "appended_ps_each": [
+      2.5,
+      2.55
+    ],
+    "new_3cv_histories": 6,
+    "new_production_ps": 0,
+    "new_excluded_ps_each": 1,
+    "failure": "Missing histories_attempt03/prepared.sha256 in analysis_outcome.json; first native2000steps pass SCC chemical retention and frozen atoms",
+    "collector": "Exited1 at2026-11-30T19:59:25.907987Z on six failed windows; zero checkpoints",
+    "force_convergence": "Finite-temperature MD; every-step SCC checked on completed excluded stages; stationary-force convergence not an MD acceptance criterion",
+    "bias_parity": "Not established for failed stage analyzer; successful short canary is not production parity proof"
+  },
+  "timing_seconds_per_ps": {
+    "activation_04_Nalpha": 1406.65856,
+    "activation_04_OG1": 1421.4666599999998,
+    "activation_05_Nalpha": 1405.87208,
+    "activation_05_OG1": 1407.10554,
+    "activation_06_Nalpha": 1400.0927,
+    "activation_06_OG1": 1413.25414,
+    "activation_07_Nalpha": 1402.24398,
+    "activation_07_OG1": 1403.14011,
+    "late_center1_after": 1421.81593,
+    "late_center1_before": 1393.8087,
+    "late_center2_after": 1397.2650700000002,
+    "late_center2_before": 1398.3283600000002,
+    "late_joint_01_after": 1431.23372,
+    "late_joint_01_before": 1421.82681,
+    "late_joint_02_after": 1434.47416,
+    "late_joint_02_before": 1427.3643,
+    "late_joint_03_after": 1420.6162,
+    "late_joint_03_before": 1424.0703600000002
+  },
+  "score_mapping": {
+    "intraprotomer": "4 alpha/beta interfaces;12 means native alpha->beta;21 beta->alpha",
+    "interprotomer": "6 physical protomer pairs, labels sorted;12 left->right;21 right->left",
+    "ipsae2_source": "Existing directional ipsae12/ipsae21 raw chain_pairs or protomers rows, remapped by raw chn1/chn2 membership",
+    "iptm_source": "native_iptm12/native_iptm21 chain_pairs raw rows, orientation-remapped",
+    "component_mean": "Intra has1 alpha/beta component; inter has4 directional chain-pair components alpha-alpha alpha-beta beta-alpha beta-beta; arithmetic mean only if all available; absent means None",
+    "interpretation": "Means of raw native chain-pair components, not a separately computed group ipTM or activity validation"
+  },
+  "sources": {
+    "native_audit.json": "511edc900350d4db1b9421678316af0fea4ecc3a993c57558f5e1681ebc34283",
+    "assembly_code": "src/nyl12_covalent/design_assembly_confidence.py"
+  }
+}

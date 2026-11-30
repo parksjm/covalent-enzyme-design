@@ -1945,3 +1945,29 @@ initially assigned to the substrate leaving N in both sets. These must not be
 reported as opposite-proton-owner starts. Chemical-state mixing is assessed
 from actual absolute H distances and explicit proton coordinates; opposite
 activation-start checks remain a separately identified experiment.
+
+
+### Follow-up targeting of low-weight-diversity late configurations
+
+The six new late umbrellas initially reached only excluded1ps segments:
+SCC, chemical retention and frozen-coordinate checks passed, but an analysis
+path assumption failed before production. A separate immutable adapter with
+explicit per-history provenance/diagnostic roots was qualified against all six
+actual segments through native analysis, accepted cache construction, load_block
+and independent DUMPAVE-coordinate parity. Existing native outputs were retained
+and reused; successful molecular dynamics was not reclassified as SCC failure
+or repeated. Existing12 continuations are adopted only after original workers
+exit and the actual5ps block passes that same gate. Failed operational attempts
+remain part of the reproducibility record.
+
+To test missing late conditional populations,12 additional15ps histories are
+allocated: two independent N-terminal-HG1 source lineages at each existing late
+three-coordinate target, plus paired N-terminal/amide-proton starts at bridge
+centers(0.75,1.05,0.35),(0.95,1.00,0.45),(0.90,0.95,0.60)Å. Spring coefficients
+remain25/50/25 in Amber's no-half convention. Source coordinates and the common
+frozen exterior were verified identical to original native snapshots before
+new history preparation. No proton was moved manually. Each new history uses
+excluded target approach/equilibration, fresh recorded300K thermostat seeds,
+and the same once-only5ps production discard. Contributing frames are not
+censored by HG1 owner. Metadata, numerical and chemical acceptance are separate
+from trajectory-distribution agreement and sampling convergence.

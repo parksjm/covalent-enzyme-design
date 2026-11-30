@@ -1,0 +1,17 @@
+{
+  "observed_utc": "2026-11-30T20:41:13Z",
+  "hostname": "verbena",
+  "resolved_ip": "10.158.103.80",
+  "trust": "New unknown host, authorized normal TOFU accept-new using default known_hosts; no existing trust entry replaced",
+  "ssh_ed25519_fingerprint": "SHA256:lX5CYpXSE1rn0vUZPG5YVbJOeCyZqTlJPwHzxL4CNec",
+  "physical_cores": 16,
+  "logical_cpus": 32,
+  "load_1min": 0.05,
+  "available_ram_MiB": 251051,
+  "data_available_MiB": 3634279,
+  "recommended_workers": 12,
+  "maximum_physical_cpu_budget": 16,
+  "processes": "No native Sander/Python scientific workers observed; idle ansible sessions present; no jpc tmux session",
+  "runtime": "Existing Sander requires exact SHA/closure comparison and stage diagnostic canary before new run, no launch performed",
+  "raw_evidence_sha256": "129b5592febb232c2b92580356b64b733c54e5d3dacdc40b9ffcfa38d9373355"
+}
