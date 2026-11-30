@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "draft_not_executed",
+  "observed_utc": "2026-11-30T00:41:27.349203+00:00",
+  "goal": "Diagnose early activation proton-state support without waiting for bridge/late cohorts",
+  "parent_controller": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129",
+  "parent_files_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/config.json": "56f1c5d5e9bf09f5c928bff366718ace673d234e3f7e840291bfd1191c1e25e6",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/registry.json": "f2ebd99b8584d67f91744b916b35b1d195b0c03921bab21b05d775715284a8ab",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/baseline/sources.json": "c861a7c1e5becdc78dbfcdf0f6a56358d868d3ece4253e2044169a42d1bd8234",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/baseline/weights.npz": "e8ef372a53bf3d8921df7fe9b541bd41e537af249a52604b06b69b43170c68ae",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/source/checkpoint.py": "b1b1f111d90a6f1ebe3a93f984b4f0d771bc56acc7dde7a8268fb01702ba9e2a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/controller/run_20261129/source/collection.py": "4f9e971ba95788de4b13c8fd27af8e00dc57698823249c221b2580add1bf6d21"
+  },
+  "additional_pin": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/fixed_burnin_20261126/projection_sensitivity_20261126/projection.py": "4c0e5644369a627d5cae3a1e932995689084c6f1cd70c1381e1598f204396c2a"
+  },
+  "selection": {
+    "paired_core": [
+      "activation_04_OG1",
+      "activation_04_Nalpha",
+      "activation_05_OG1",
+      "activation_05_Nalpha",
+      "activation_06_OG1",
+      "activation_06_Nalpha",
+      "activation_07_OG1",
+      "activation_07_Nalpha"
+    ],
+    "optional_activation_flanks": [
+      "activation_01_OG1",
+      "activation_02_OG1",
+      "activation_03_OG1",
+      "activation_08_Nalpha",
+      "activation_09_Nalpha",
+      "activation_10_Nalpha"
+    ],
+    "policy": "Explicit source-bound decision before fit; include complete opposite-start pair when both accepted >=10ps; preserve unavailable/excluded inventory with reason; no selection based on observed PMF"
+  },
+  "native_api_sequence": [
+    "verify_pins(original_config.pinned_sha256)",
+    "validate_baseline(original_config, original_registry)",
+    "workers=plans(original_registry, frozen_sources.config)",
+    "selected=explicit unique validated subset of workers",
+    "inventories(selected, reference): reject failed or noncontiguous production",
+    "run_checkpoint(selected, frozen, NEW_OUTPUT, horizon=10)"
+  ],
+  "earliest_qualified": {
+    "accepted_production_ps": 10,
+    "discard_once_ps": 5,
+    "retained_frames_per_history": 100,
+    "point_only": true,
+    "live_partial_stage_allowed": false
+  },
+  "mixed_horizons": {
+    "allowed_scientifically": true,
+    "qualified_convenience_entrypoint": false,
+    "implementation": "New isolated wrapper: collect disjoint explicit worker groups at horizon10/15, concatenate in declared state order with exact counts/state metadata/proofs, validate baseline closure, call existing point(data) with bootstrap_eligible=False",
+    "claim": "Activation-focused mixed-horizon diagnostic; not common-prefix controlled comparison",
+    "per_state_horizon_required": true
+  },
+  "gates": {
+    "process_native": [
+      "hash-bound accepted receipts; exact Hamiltonian/temp/proton inventory",
+      "native all-three-CV and energy parity; production bias constant",
+      "strict 0.05ps chronology; first100frames discarded once",
+      "distinct source block identities; complete state/count closure; finite matrix; connected overlap"
+    ],
+    "support": [
+      "fixed-grid local ESS, maximum frame weight, maximum history weight and owner occupancy near s0.3 and physical q_act",
+      "both members of each declared opposite-start pair; compare full biased q distributions and HG1 owner occupancy without censoring",
+      "native owner transitions and physical r_OG1_HG1/r_Nalpha_HG1; do not infer proton transfer from BGP crossing"
+    ],
+    "time": [
+      "10ps production permits one retained5ps block only: stationarity and5ps-block uncertainty unavailable",
+      "15ps production yields two retained5ps blocks; compare5-10vs10-15ps and cumulative horizons at fixed data scope",
+      "CI only when every included state has at least two retained5ps blocks under existing conditional200refit protocol"
+    ],
+    "claims": [
+      "sampling_converged=false",
+      "primary_replacement=false",
+      "scientific acceptance separate from process_complete",
+      "do not substitute global graph connectivity for local overlap or opposite-start agreement"
+    ]
+  },
+  "limitations": [
+    "Projection implementation dynamically imports external helper; explicitly pin added helper hash",
+    "Several opposite-start windows share historical restart seeds; existing per-history bootstrap is conditional, not proof of independent initial ensembles",
+    "No universal ESS/dominance or opposite-start agreement numeric cutoffs currently implemented: report raw values and unresolved status, do not invent acceptance",
+    "No MD launches, signals, new dependencies or edits to running releases authorized by this draft"
+  ]
+}

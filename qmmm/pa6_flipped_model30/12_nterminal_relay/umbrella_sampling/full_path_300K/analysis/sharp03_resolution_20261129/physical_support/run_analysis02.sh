@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+/data/jpc/covalent-enzyme-design/.venv/bin/python -m coverage run --source=/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/analyze.py
+/data/jpc/covalent-enzyme-design/.venv/bin/python -m coverage run --append --source=/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support /data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/plot_support.py

@@ -1,0 +1,38 @@
+{
+  "figures": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_physical_coordinate_20261129.png": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/conditional_activation_free_energy.png",
+      "sha256": "bec7aa394841aceb94f1d1a514678d5d2fc76167ffe21e4bc3abfa9bbb2e29c2"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_physical_coordinate_20261129.pdf": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/conditional_activation_free_energy.pdf",
+      "sha256": "ded8d31ca89f779e53f15e30f5903e7dbe97c077a4ce1eadf2ff68d914de49bc"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_joint_support_20261129.png": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/physical_activation_joint_support.png",
+      "sha256": "88b4585fa70a5b056148be0661dd8c5cb0bb1b3ff26c93453876f876665c1636"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_joint_support_20261129.pdf": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/physical_activation_joint_support.pdf",
+      "sha256": "a253a56bb9dd39e2e5ead7d54d94fae523782dca5dc7c44ccf5ce4eb878c0fe3"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_projection_aliasing_20261129.png": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/conditional_HG1_ownership.png",
+      "sha256": "cd0c7d1601dcb16b5e45ca7748f1eab5e5e9a1db37dcd6b35620a6909f2e0a34"
+    },
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_activation_projection_aliasing_20261129.pdf": {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/physical_support/conditional_HG1_ownership.pdf",
+      "sha256": "81e3d47fdd56424d0467dbab226351cbee1a310db3dc76c9d0a21b3924300b77"
+    }
+  },
+  "source_freeze": "latest_refresh_20261129_1800",
+  "histories": 146,
+  "observations": 143200,
+  "fit_weights_changed": false,
+  "conditional_domain": "-1.75<=q_acyl<-1.25A;q_del<-1A;C-N<1.6A",
+  "basin_dG_kcal_mol": 11.61,
+  "full_reaction_barrier": false,
+  "confidence_intervals_eligible": false,
+  "new_MD": "eight failed BSD histories continued on Azalea with exact checkpoints",
+  "new_collector_session": "relay_joint_recovery52_20261129"
+}

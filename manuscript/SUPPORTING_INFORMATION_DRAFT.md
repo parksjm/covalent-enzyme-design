@@ -1651,3 +1651,27 @@ none changed HG1 ownership. The plotted jump therefore joins different
 conditional weighted populations rather than documenting an instantaneous
 proton transfer. It warrants resolving state overlap and initialization
 dependence; connecting or smoothing the means cannot supply missing support.
+
+### Physical-coordinate resolution of the apparent progress discontinuity
+
+The same 146-history/143,200-observation weights were evaluated without
+refitting in D: −1.75≤q_acyl<−1.25 Å, q_del<−1 Å and intact C–N<1.6 Å,
+covering the existing activation support grid. All 34,936 qualifying
+observations were retained. The shared-proton region |q_act|<0.1 Å with
+both H–donor distances<1.5 Å contained 1,596 observations/13 histories,
+weight ESS 238.36, history-weight ESS 4.84 and maximum history share 34.91%.
+
+Unsmoothed 0.05/0.1 Å bins gave continuous −kBT ln p(q_act | D) profiles,
+each referenced to its minimum. OH<1.3 Å/N-terminal-N–H>1.5 Å and reverse
+geometric basins gave ΔG=+11.61 kcal/mol; alternative assignments gave
++11.57–11.65 kcal/mol. This sensitivity range is not a confidence interval.
+These point estimates describe conditional proton-state populations, not a
+global barrier. The measure is dq_act; joint densities use dq_acyl dq_act
+within the declared q_del domain. No Jacobian conversion or arbitrary joining
+of marginal surfaces was applied. Stable binwise accumulation was verified
+over a 10³⁰ weight range. A narrower q_del interval [−2.5,−2.0) Å retained
+954 shared-proton observations with weight ESS 120.58; other strata were weaker.
+Thus physical support and an uphill proton-state penalty coexist with
+reporting-coordinate aliasing. Corrective opposite-start and time-block tests
+remain necessary; full basin transitions within every strongly restrained
+window are not a requirement for umbrella sampling [R49, R66].

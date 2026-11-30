@@ -1,0 +1,38 @@
+{
+  "host": "azalea",
+  "labels": [
+    "activation_09_Nalpha",
+    "activation_02_OG1",
+    "bridge_09_Nalpha",
+    "bridge_02_OG1",
+    "activation_10_Nalpha",
+    "activation_01_OG1",
+    "bridge_10_Nalpha",
+    "bridge_01_OG1"
+  ],
+  "remote_root": "/data/jpc/projects/covalent-enzyme-design",
+  "remote_prepared": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/prepared.json",
+  "remote_source": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot",
+  "destination_base": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129",
+  "logical_state_ids": {
+    "activation_09_Nalpha": "joint_controls/activation_09_Nalpha",
+    "activation_02_OG1": "joint_controls/activation_02_OG1",
+    "bridge_09_Nalpha": "joint_controls/bridge_09_Nalpha",
+    "bridge_02_OG1": "joint_controls/bridge_02_OG1",
+    "activation_10_Nalpha": "joint_controls/activation_10_Nalpha",
+    "activation_01_OG1": "joint_controls/activation_01_OG1",
+    "bridge_10_Nalpha": "joint_controls/bridge_10_Nalpha",
+    "bridge_01_OG1": "joint_controls/bridge_01_OG1"
+  },
+  "sha256": "c99e2f460fa385770d5cf4744bd1b55e077e7e234a7f037b33b1b7e076f7c0c2",
+  "cpu_by_label": {
+    "activation_09_Nalpha": 0,
+    "activation_02_OG1": 1,
+    "bridge_09_Nalpha": 2,
+    "bridge_02_OG1": 4,
+    "activation_10_Nalpha": 6,
+    "activation_01_OG1": 8,
+    "bridge_10_Nalpha": 9,
+    "bridge_01_OG1": 12
+  }
+}

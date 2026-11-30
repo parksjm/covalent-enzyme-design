@@ -1,0 +1,24 @@
+{
+  "qualified": true,
+  "process_accepted": true,
+  "scientific_accepted": true,
+  "pmf_included": false,
+  "sampling_converged": false,
+  "prepared_sha256": "c99e2f460fa385770d5cf4744bd1b55e077e7e234a7f037b33b1b7e076f7c0c2",
+  "native_engine": "/data/jpc/code/ambertools26/venv/bin/sander",
+  "native_canary_integration_ps": 0.05,
+  "native_canary_start_checkpoint_sha256": "38461fa1982d94bfd6f696fed4d6f71873b0c904463637ab3a9d4bdaa82c64df",
+  "native_canary_end_utc": "2026-11-30T00:48:30.710652Z",
+  "all_scc_converged": true,
+  "frozen_outer_max_displacement_A": 0.0,
+  "temperature_K": 296.72,
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/canary_status_snapshot.json": "9713554e030f171702b0fdae7d3e7eab5a8d9ccbed3213db5e11a975531dbd91",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/no_duplicate_execution_gate.json": "1941fcab348c0a4e824b29fd5c2ca218448347382218e8c0a11acda217258743",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/azalea_capacity_before_canary.json": "16a4be5e7d8a0265b4185a7e04f75d8c8677fb36ec483e3f17f504bb2118a3df",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/runtime_review.patch": "83a538d3b6e3abe38bca67628e6357a6e00f53c00908c30d1cc86ed4a7f113e5",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/production_launch_argv.json": "391819ee84ec2085fe672f8cd7e5d0c2ec149a86517a9cbba7a5550fc1c4c3b3"
+  },
+  "production_launch_authorized_by_root": false,
+  "launch_requires": "Root approval and fresh capacity/no-duplicate checks; all8 logicalIDs preserve originalsource acceptedprefix and fixedonce5psdiscard."
+}

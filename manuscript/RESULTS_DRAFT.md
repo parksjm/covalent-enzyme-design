@@ -1704,3 +1704,12 @@ OG1–C distance. Thus a progress-sorted movie does not establish a physical
 approach–retreat mechanism. Atom mapping and native restraint signs passed;
 joint physical-coordinate support, endpoint basins and opposite-start agreement
 remain requirements for interpreting the corrective sampling and barrier.
+
+Within a declared intact-amide activation domain, 1,596 shared-proton
+observations had weight ESS 238, and unsmoothed physical proton-coordinate
+profiles were continuous at two bin widths. The conditional proton-state
+basin difference was +11.61 kcal/mol. This is an uphill population penalty
+in a restricted domain, not the overall activation free energy. The sharp
+projected feature therefore combines coordinate aliasing with potentially
+real thermodynamic cost. Finite history support and unresolved starting-state
+consistency prevent a convergence claim; smoothing would not resolve them.

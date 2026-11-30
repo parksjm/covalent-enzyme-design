@@ -1,0 +1,339 @@
+{
+  "utc": "2026-11-30T00:50:12.461718+00:00",
+  "qualified": true,
+  "root_approved": true,
+  "all8_native_running": true,
+  "all8_exact_checkpoint_input": true,
+  "all8_stage04_excluded": true,
+  "existing_workers_signalled": false,
+  "histories": [
+    {
+      "label": "activation_09_Nalpha",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:05.970979+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_09_Nalpha/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_09_Nalpha/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522099,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_09_Nalpha/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "0"
+        ]
+      }
+    },
+    {
+      "label": "activation_02_OG1",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:05.970843+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_02_OG1/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_02_OG1/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522098,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_02_OG1/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "1"
+        ]
+      }
+    },
+    {
+      "label": "bridge_09_Nalpha",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:05.936681+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_09_Nalpha/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_09_Nalpha/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522097,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_09_Nalpha/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "2"
+        ]
+      }
+    },
+    {
+      "label": "bridge_02_OG1",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:05.666477+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_02_OG1/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_02_OG1/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522093,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_02_OG1/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "4"
+        ]
+      }
+    },
+    {
+      "label": "activation_10_Nalpha",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:05.809702+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_10_Nalpha/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_10_Nalpha/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522094,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_10_Nalpha/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "6"
+        ]
+      }
+    },
+    {
+      "label": "activation_01_OG1",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:06.079568+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_01_OG1/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_01_OG1/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522102,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/activation_01_OG1/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "8"
+        ]
+      }
+    },
+    {
+      "label": "bridge_10_Nalpha",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:06.076751+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_10_Nalpha/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_10_Nalpha/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522101,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_10_Nalpha/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "9"
+        ]
+      }
+    },
+    {
+      "label": "bridge_01_OG1",
+      "window_status": {
+        "status": "running",
+        "stage": "04_equilibration_1ps_excluded"
+      },
+      "process": {
+        "command": [
+          "/data/jpc/code/ambertools26/venv/bin/sander",
+          "-O",
+          "-i",
+          "run.mdin",
+          "-p",
+          "topology.prmtop",
+          "-c",
+          "input.ncrst",
+          "-o",
+          "run.mdout",
+          "-r",
+          "restart.ncrst",
+          "-x",
+          "trajectory.nc",
+          "-inf",
+          "mdinfo"
+        ],
+        "started_utc": "2026-11-30T00:50:06.065737+00:00",
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_01_OG1/04_equilibration_1ps_excluded",
+        "short_alias_sources": {
+          "topology.prmtop": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/system.prmtop",
+          "input.ncrst": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_01_OG1/03_equilibration_1ps_excluded/restart.ncrst"
+        }
+      },
+      "sander": {
+        "pid": 1522100,
+        "cwd": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/bridge_01_OG1/04_equilibration_1ps_excluded",
+        "command": "/data/jpc/code/ambertools26/venv/bin/sander -O -i run.mdin -p topology.prmtop -c input.ncrst -o run.mdout -r restart.ncrst -x trajectory.nc -inf mdinfo ",
+        "affinity": [
+          "12"
+        ]
+      }
+    }
+  ]
+}

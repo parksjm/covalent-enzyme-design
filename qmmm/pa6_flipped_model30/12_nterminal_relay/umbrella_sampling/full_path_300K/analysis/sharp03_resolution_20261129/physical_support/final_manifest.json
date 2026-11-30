@@ -1,0 +1,37 @@
+{
+  "observed_utc": "2026-11-30T00:52:13.029677+00:00",
+  "inputs": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/reactive_support/frames.npz": "eba885694972f41daa809bd4dbe750ae6692fc99ba065a098eea76e2fe428ec3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/sources.json": "fb5731f594689dae8d898230622f637c0c21b654a1b4e787a1f3fc6234ffb973"
+  },
+  "frozen_import": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/reactive_support/source/projection_fixed.py": "4c0e5644369a627d5cae3a1e932995689084c6f1cd70c1381e1598f204396c2a"
+  },
+  "source_sha256": {
+    "plot_activation.py": "800a7f0ed40da7fc925f0c3c5d801aed7eabf165da53178ced8ef22ce02f4304",
+    "support_math.py": "1375ee1c1c8532d73e4b645f8f8b5921f03e48bf083016e101ea5805d3212962",
+    "test_support_math.py": "af71952a8ccf82ed8458a771cf58d0e295dfbd3a0755e1f65c1e2169a92588c4",
+    "analyze.py": "72a1ecf12c9d09a0c64f0930b4f0af5757ff3c2d3b47bc38b68f4f8313bbcaab",
+    "physical_details.py": "fe329ba15d29496487dc9f19aa7e661ac02eb129fa1fe5b47cd80a56c9830cc1",
+    "plot_support.py": "b08107f5731f845414673b4d7aa724bbff9da3d78852899f8a821848b7465c52"
+  },
+  "source_snapshot": "final_source",
+  "analysis_manifest": "manifest.json records attempt02 calculation sources; plot_support label revision and standalone plot are separately frozen here.",
+  "outputs_sha256": {
+    "results.json": "5ffcc036662a268289109333e5ec9b828b6feb42693edbf4c19c20b933ec1a09",
+    "conditional_activation_free_energy.pdf": "ded8d31ca89f779e53f15e30f5903e7dbe97c077a4ce1eadf2ff68d914de49bc",
+    "transition_frame_pairs.npz": "376b1d967dfeda733b1df13efc484d62c5361c49d586a122877b666594e44727",
+    "README.md": "9ada3d1287154e349ee4dae73bbd7ae532048964b1f965ae7b74ff4d939a5196",
+    "conditional_activation_free_energy.png": "bec7aa394841aceb94f1d1a514678d5d2fc76167ffe21e4bc3abfa9bbb2e29c2",
+    "diagnostic_conditioning_sensitivity.pdf": "2d4ad3e7302afb1f60f5a87f8f4190d0db18a5c5f07278cdbb3d669cc02c4b1a",
+    "conditional_HG1_ownership.pdf": "81e3d47fdd56424d0467dbab226351cbee1a310db3dc76c9d0a21b3924300b77",
+    "joint_support.npz": "0b0165a5061189e91dd15b2e8610710601bf619064f848fae72081c2edfedb5d",
+    "conditional_HG1_ownership.png": "cd0c7d1601dcb16b5e45ca7748f1eab5e5e9a1db37dcd6b35620a6909f2e0a34",
+    "physical_activation_joint_support.pdf": "a253a56bb9dd39e2e5ead7d54d94fae523782dca5dc7c44ccf5ce4eb878c0fe3",
+    "physical_activation_joint_support.png": "88b4585fa70a5b056148be0661dd8c5cb0bb1b3ff26c93453876f876665c1636",
+    "diagnostic_conditioning_sensitivity.png": "5d2b5e5355eaa3100c4ad2fec0b4565a1d5be45cd933e5d186ac9486e18476b7",
+    "coverage.txt": "1be0ebb610e5affc561ac42f6a174638185fda19f216593a5f8c3bf65847e8f4",
+    "coverage.json": "24e95c88d7bf6d5d81a033a2a1da1c39116d22b9333628a8ae43343acf0be6c3",
+    "scientific_acceptance.json": "e6f31632b831341f1ccbd230d0955f59216227f11bd152692da01833d4700cbb"
+  }
+}

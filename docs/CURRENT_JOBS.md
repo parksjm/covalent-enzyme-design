@@ -1,5 +1,17 @@
 # Current jobs and tests
 
+**29 November evening — early activation recovery:** all eight DGX workers
+hit the 15 GiB disk reserve (exit 75), not an SCC failure. Eight native Sander
+continuations now run on Azalea from accepted third excluded-stage restarts;
+their fourth stage remains excluded from the PMF. Existing 16 Verbena/four
+Azalea joint workers were not interrupted. The replacement source-mapped
+collector runs in tmux relay_joint_recovery52_20261129 after a clean live
+52-history dry cycle and first automatic iteration (19:52:58 EST). Earlier
+24 controls have 15 ps accepted production; new 28 histories are not eligible
+yet. See the [resolution protocol](RELAY_ACTIVATION_RESOLUTION_20261129.md).
+The current representative movie has 120 native frames and bound geometry
+at actual DCD frame 0; the frame-29 description below is historical.
+
 **Authoritative native audit — 29 November, approximately 16:35 EST:**
 
 - Relay original 57: **100 ps production each**, complete; older 65 supplements:

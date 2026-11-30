@@ -2631,3 +2631,26 @@ sampling of all supplementary histories was not a prescribed convergence
 criterion; subsequent allocation depends on measured overlap, physical-state
 support, starting-history agreement and time-block stability. All reported
 comparisons retain exact source identities and common statistical conventions.
+
+### Diagnosing the early proton-activation coordinate
+
+The early relay feature was evaluated in joint distance-difference coordinates
+q_acyl=r(C,N_leave)−r(C,OG1), q_act=r(OG1,HG1)−r(N_Thr,HG1) and
+q_del=r(N_Thr,HG1)−r(N_leave,HG1), with absolute H–donor distances checked
+independently. The legacy path projection was retained as a diagnostic pending
+chemical-state and reference-basin qualification. We examined local weighted
+support, history contributions, chronological traces and opposite-start
+distributions; visual smoothness and global estimator connectivity were not
+used as convergence criteria. This addresses the reaction-coordinate failure
+illustrated by Rosta et al. [R49] and orthogonal-hysteresis diagnostics of Zhu
+and Hummer [R66]. No change of free-energy estimator was introduced.
+
+Targeted three-coordinate biases are evaluated explicitly in the same global
+MBAR fit as earlier umbrellas. Selected activation histories can enter a
+separately identified checkpoint after 10 accepted production ps, discarding
+the first 5 ps once, without waiting for unrelated later-stage histories.
+Source identities and all per-history horizons are recorded. Conditional
+chemical-domain surfaces are labelled accordingly and are not concatenated
+as unrestricted activation barriers. Full basin transitions within each
+strongly restrained window are not required; connected restrained-ensemble
+support and orthogonal starting-state consistency are assessed instead.

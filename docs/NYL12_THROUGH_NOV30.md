@@ -1,5 +1,13 @@
 # Nyl12: active plan through 30 November 2026
 
+**Active correction:** follow the [early relay resolution protocol](RELAY_ACTIVATION_RESOLUTION_20261129.md).
+Treat the sharp s≈0.3 change through joint physical-coordinate support and
+opposite-start consistency; do not force a smooth or low one-dimensional
+barrier. Eight DGX disk-blocked histories now continue on Azalea. The recovered
+collector passed its first automatic 52-history iteration without failures;
+a separate activation-first checkpoint precedes the full cohort checkpoint.
+Existing accepted samples and healthy workers are preserved.
+
 **29 November evening — movie and early-path correction:** the previous
 viewer merely opened at frame 29; its actual frame 0 remained nonproductive.
 The replacement selects native representatives and verifies bound E–S geometry

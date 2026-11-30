@@ -1,0 +1,32 @@
+--- qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/three_cv_pipeline_qualification_20261129/deployment/source_snapshot/src/nyl12_covalent/relay_joint_runtime.py
++++ qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sharp03_resolution_20261129/bsd_checkpoint_handoff_azalea_20261129/source/handoff_runtime.py
+@@ -14,6 +14,7 @@
+ from nyl12_covalent.neb_umbrella_runtime import _run_stage
+ from nyl12_covalent.neb_umbrella_segments import _checkpoint
+ from nyl12_covalent.relay_targeted import verify_target
++from handoff_prefix import validate_prefix
+ from nyl12_covalent.relay_umbrella_runtime import ensure_diagnostics, native_acceptance
+ 
+ 
+@@ -52,8 +53,20 @@
+     movable[active] = True
+     restart = base / row["seed"]
+     results: list[dict[str, Any]] = []
++    prefix = validate_prefix(base, row)
+     try:
+-        for spec in row["stages"]:
++        for stage_index, spec in enumerate(row["stages"]):
++            if stage_index < 3:
++                restart = prefix[stage_index]
++                results.append(
++                    dict(
++                        stage=spec["label"],
++                        native_accepted=True,
++                        pmf_included=False,
++                        diagnostics_completed=True,
++                    )
++                )
++                continue
+             verify_target(prepared, expected_sha256)
+             stage = (base / spec["input"]).parent
+             if any(

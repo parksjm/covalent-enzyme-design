@@ -1,5 +1,14 @@
 # Nyl12 execution plan from December 2026
 
+**Current activation correction:** [protocol and result](RELAY_ACTIVATION_RESOLUTION_20261129.md).
+Physical-coordinate analysis gives a continuous, uphill conditional
+proton-transfer profile where historical s switches populations. Its
++11.61 kcal/mol basin difference is not the overall barrier. Eight DGX
+disk-guard failures now continue on Azalea with identical scientific inputs.
+The recovered 52-history collector has passed a live dry cycle and runs in
+tmux relay_joint_recovery52_20261129; its first paired-activation checkpoint
+does not wait for late-delivery histories. Healthy scientific workers continue.
+
 **Latest correction, 29 November evening:** the early progress coordinate
 does not describe monotonic attack. The reference OG1–C distance retreats,
 and off-reference unactivated states project forward as other distances change.
