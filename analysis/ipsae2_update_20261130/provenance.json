@@ -1,0 +1,40 @@
+{
+  "official_repository": "https://github.com/DunbrackLab/IPSAE2",
+  "old_commit": "fe560f4c2461eeb91aebded61ac8c1e83b264f60",
+  "new_commit": "01b8a0e8d160e37de6b4d230a6b99c458ab26f59",
+  "loaded_source": "/data/jpc/covalent-enzyme-design/analysis/ipsae2_update_20261130/source/src/ipsae/__init__.py",
+  "python": "/data/jpc/covalent-enzyme-design/environments/ipsae2_20261128/.venv/bin/python",
+  "loaded_version": "0.1.13",
+  "installed_distribution_version": "0.1.11",
+  "distribution_note": "Latest source loaded using PYTHONPATH, installed pinned distribution unchanged",
+  "frozen_lock_sha256": "e24b7994164bba712c5cf7fedc8280cf6e6762dac62d3cc5addf606c5337d017",
+  "runtime_distributions": {
+    "cycler": "0.12.1",
+    "pandas": "3.1.1",
+    "Pygments": "2.21.0",
+    "pluggy": "1.7.0",
+    "pyparsing": "3.3.3",
+    "kiwisolver": "1.5.1",
+    "packaging": "26.4",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0",
+    "python-dateutil": "4.0.0",
+    "fonttools": "4.69.1",
+    "gemmi": "0.7.5",
+    "iniconfig": "2.3.1",
+    "ipsae2": "0.1.11",
+    "contourpy": "1.4.0",
+    "pytest": "9.2.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "dependencies_unchanged": true,
+  "calculate_scores_signature": "(pae, tokens, geometries, native_df=None, pae_cutoff=10.0, contact_cutoff=5.0, fixed_d0=2.0, protein_min_d0=2.0, all_pairs=False, groups=(), protein_fixed_d0=None, regions=())",
+  "score_direction_signature": "(pae, tokens, aligned_idx, scored_idx, scored_type, scored_contact_units, pae_cutoff=10.0, fixed_d0=2.0, protein_min_d0=2.0, include_chain=False, protein_fixed_d0=None)",
+  "upstream_history": [
+    "01b8a0e8d160e37de6b4d230a6b99c458ab26f59 Update README.md fixed min_d0",
+    "3e959ee39c132decc41d0fd6ca272fd2519d2542 Increase default minimum protein d0 from 1 to 2 Angstroms",
+    "3ed5a9749a5d5c81e501d17c54c48fa775cc0eda Add polymer region scoring, named and nested groups, and release v0.1.12"
+  ]
+}

@@ -1826,3 +1826,25 @@ history-weight ESS 4.23; neither is an autocorrelation-corrected independent
 sample count. New paired activation histories show repeated proton-owner
 switches at center 06, while residual paired histogram differences persist.
 No global sampling-convergence or viable-barrier claim is made from this fit.
+
+
+### Matched structural assessment of the expanded sequence pilot
+
+At the30November afternoon checkpoint,75 Amber endpoints were accepted,
+including39 previously accepted models and36 additional endpoints. The
+remaining15 native-QC-passing models had not yet completed relaxation.
+Two designs,tail11 andtail28, matched WT's positive-phi TierA/B geometry
+at all four sites in both matched prediction seeds. Tail28 also matched WT's
+seven of eight TierA instances; tail11 had five. Mean post-Amber backbone
+RMSDs to the maximum-bin parent were2.531Å(WT),2.360Å(tail11) and2.826Å(tail28),
+using the best proper-rotation/protomer permutation. Mean catalytic heavy-atom
+RMSDs after whole-backbone fitting were1.234,1.069 and1.387Å, respectively.
+These distinct fit definitions are retained rather than pooled into one score.
+
+Native alpha/beta ipSAE2 remained below WT for both designs, particularlytail11;
+interprotomer scores were higher descriptively. Interprotomer label permutations
+and native directional normalization limit a direct spatial-interface comparison.
+All individual interfaces, directions, raw native ipTM components and contact
+maps are retained. A minimized geometric tie and comparable protein structure
+do not establish enhanced activity or preserved precursor maturation. Full
+four-site/seed evidence is in analysis/design_review_20261130_afternoon/.

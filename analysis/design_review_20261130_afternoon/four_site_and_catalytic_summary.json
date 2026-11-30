@@ -1,0 +1,116 @@
+{
+  "site_tiers": [
+    {
+      "candidate": "WT",
+      "seed": 2026113003,
+      "sites": {
+        "AE": "A",
+        "BF": "A",
+        "CG": "A",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "WT",
+      "seed": 2026113004,
+      "sites": {
+        "AE": "B",
+        "BF": "A",
+        "CG": "A",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "tail_11",
+      "seed": 2026113003,
+      "sites": {
+        "AE": "A",
+        "BF": "A",
+        "CG": "B",
+        "DH": "B"
+      }
+    },
+    {
+      "candidate": "tail_11",
+      "seed": 2026113004,
+      "sites": {
+        "AE": "A",
+        "BF": "A",
+        "CG": "A",
+        "DH": "B"
+      }
+    },
+    {
+      "candidate": "tail_28",
+      "seed": 2026113003,
+      "sites": {
+        "AE": "A",
+        "BF": "A",
+        "CG": "B",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "tail_28",
+      "seed": 2026113004,
+      "sites": {
+        "AE": "A",
+        "BF": "A",
+        "CG": "A",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "tail_43",
+      "seed": 2026113003,
+      "sites": {
+        "AE": "B",
+        "BF": "A",
+        "CG": "C",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "tail_43",
+      "seed": 2026113004,
+      "sites": {
+        "AE": "B",
+        "BF": "A",
+        "CG": "B",
+        "DH": "A"
+      }
+    },
+    {
+      "candidate": "tail_44",
+      "seed": 2026113003,
+      "sites": {
+        "AE": "A",
+        "BF": "B",
+        "CG": "B",
+        "DH": "B"
+      }
+    },
+    {
+      "candidate": "tail_44",
+      "seed": 2026113004,
+      "sites": {
+        "AE": "reject",
+        "BF": "B",
+        "CG": "B",
+        "DH": "A"
+      }
+    }
+  ],
+  "catalytic_RMSD_mean_A": {
+    "WT": 1.2343272119302897,
+    "tail_11": 1.068901976816025,
+    "tail_28": 1.3867020886567643,
+    "tail_43": 1.2840965321742406,
+    "tail_44": 1.2110399499595532
+  },
+  "catalytic_RMSD_definition": "51 heavyatoms per site at113/156/186/233/272/274, after wholebackbone fit to maximum-bin parent, equivalent atom labels;8site instances per genotype.",
+  "sources_sha256": {
+    "analysis/design_review_20261130_afternoon/best10/metrics/final_full_metrics.json": "62e3ee36a2071db939a6fe4fb86b81f46d0f2b69ea2fe32c48503b25fae249c0",
+    "analysis/design_review_20261130_afternoon/best10/metrics/all_parent_RMSD/catalytic_sites.csv": "61235bada95f27f4e024f4d39ce31c6acff37594dbc776009872c1c9ef23f616"
+  }
+}

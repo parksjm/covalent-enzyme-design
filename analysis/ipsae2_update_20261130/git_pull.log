@@ -1,0 +1,18 @@
+From https://github.com/DunbrackLab/IPSAE2
+ * branch            main       -> FETCH_HEAD
+   fe560f4..01b8a0e  main       -> origin/main
+Updating fe560f4..01b8a0e
+Fast-forward
+ README.md             | 158 +++++++++++++++++++++++++++++++++++++++++-
+ pyproject.toml        |   2 +-
+ src/ipsae/__init__.py |   2 +-
+ src/ipsae/batch.py    |   4 +-
+ src/ipsae/cli.py      | 118 ++++++++++++++++++++++++++++++--
+ src/ipsae/objects.py  | 185 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/ipsae/scores.py   |  68 +++++++++++++++----
+ tests/test_groups.py  |  59 ++++++++++++++++
+ tests/test_ipsae2.py  |  31 ++++++---
+ tests/test_regions.py | 183 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 10 files changed, 775 insertions(+), 35 deletions(-)
+ create mode 100644 src/ipsae/objects.py
+ create mode 100644 tests/test_regions.py

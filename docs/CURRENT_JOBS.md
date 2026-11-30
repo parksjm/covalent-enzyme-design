@@ -1,5 +1,31 @@
 # Current jobs and tests
 
+**30 November afternoon native release:** all18 targeted relay Sander engines
+are running on Azalea in `relay_targeted18_native02_20261130`, with collector
+`relay_targeted18_checkpoints02_20261130`. Twelve logical histories extend15→30ps;
+six new late joint histories target15ps after excluded preparation. Local
+source/compact-return root is the relay campaign's
+`analysis/targeted_joint_continuation_20261130/`; use its HANDOFF and returned
+native records, rather than treating local source-directory presence as launch
+proof. These are unchanged300K physical-Hamiltonian calculations with exact
+mixed-bias pooling. Existing US/design jobs remain intact.
+
+Core314 replacement queue `core314_selected_canary02_20261130` is live and
+waiting for predecessor resource drain; no new prediction in that release yet.
+Its exact state is under `core314_comparison/downstream/continuation02/`.
+The malformed full01 native structure remains quarantined. Best completed
+geometric leads tail11/tail28 match WT8/8A/B, with all four-site/RMSD/native
+protein-interface comparisons in `analysis/design_review_20261130_afternoon/`.
+
+Canonical uncertainty is still199/200 in the original numerical job. The
+bounded missing-replicate warm-start/parity sidecar and isolated local plot
+follower are running; exact paths are in
+`analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/handoff.json`
+inside the relay campaign. They change no observations/weights definition and
+do not overwrite curated aliases. The isolated ipSAE2 update passed its actual
+WT/design qualification; production remains source-pinned to the old protocol.
+
+
 **30 November continuation:** the superseded idle canonical waiter was
 stopped with explicit PI authorization; active CI/US workers were untouched.
 The remaining 51 QC-passing predictions now have a finite Amber/scoring

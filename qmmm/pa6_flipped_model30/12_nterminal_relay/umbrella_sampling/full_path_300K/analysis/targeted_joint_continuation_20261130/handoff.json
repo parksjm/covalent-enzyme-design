@@ -1,0 +1,52 @@
+{
+  "observed_utc": "2026-11-30T19:38:33.610255+00:00",
+  "milestone": "Bounded targeted relay18history sampling and deterministic checkpoint publication",
+  "authorization": "PI30November relayed bylead:8activation+4late unchangedbias15to30ps;6newjoint15ps with5to8psexcludedapproach/equil;18CPU/noGPU/48hVioletAzaleaonly",
+  "remote_host": "azalea",
+  "remote_release": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130",
+  "local_return": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/returned",
+  "native_session": "relay_targeted18_native02_20261130",
+  "collector_session": "relay_targeted18_checkpoints02_20261130",
+  "return_session": "relay_targeted18_return_20261130",
+  "publication_session": "relay_targeted18_publication_20261130",
+  "native_start_utc": "2026-11-30T19:34:23.733952+00:00",
+  "native_startup_engines_verified": 18,
+  "source_frozen_manifest_sha256": "bb9a16b37ea7cd7691dc5f116253d49981f6ed2a63ea8fd7a0b98658ace78e0e",
+  "runtime_engine_sha256": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+  "seconds_per_ps_canary": [
+    1266.9215297698975,
+    1276.334376335144
+  ],
+  "point_estimate_eta_utc": {
+    "first_appended5ps": "2026-11-30T21:20:45.405834+00:00",
+    "all_continuations30ps": "2026-12-01T00:53:28.749597+00:00",
+    "all_new_histories15ps_including_longest8ps_excluded": "2026-12-01T03:43:39.424608+00:00"
+  },
+  "eta_limit": "Canary extrapolation only;18worker memory/CPU contention, diagnostics and MBAR fits add time.48hcap is a stopbudget, not convergence.",
+  "process_state": "18actualnativeengines verified atstartup; currentJSONfiles remain authoritative",
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "source_validation": "Paired100stepnativecanarypassed;200SCCsteps;DUMPAVE3CVparity; exactacceptedrestartsha; oldbiases unchanged; native inventories104922/4165/98; all6newseedHG1owner19929",
+  "checkpoints": "Nativeacceptance every1psexcluded and5psproduction; fullbiasedMBAR atcontinuation20/25/30ps andfinalallsixeligible; existinghistoryprefixreplacement and5psdiscardonlyonce; newhistories first5psdiscardedonce",
+  "movie": "No newacceptedMDsince151200pool atlaunch; existingbound120movie remainscurrent. Next movie requiresacceptednewpool and remoteNCsourcecoordinateaccess; no fictitiousmovieupdate.",
+  "tests": {
+    "focused_tests": 6,
+    "checkpoint_merge_coverage_percent": 94,
+    "other_new_runtime_collector_coverage": "unmeasured; realnativecanary/preparation/importsmokes passed",
+    "ruff": "passed beforelaunch"
+  },
+  "failures_preserved": [
+    "partialpreparation directorieshistories/",
+    "native_job/status.json firstguardedzeroenginefailure",
+    "collector_job/status.json missingprojectionprerequisite",
+    "failed_launch01_source/"
+  ],
+  "remote_json_states": [
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/native_job_attempt02/status.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/collector_job_attempt02/status.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/collector_state.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/manifest.json",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_joint_continuation_20261130/actions.jsonl"
+  ],
+  "rollback": "Do not delete or overwrite scientificoutputs; stoponlyverifiedreleasePIDs/processgroupsifrequested; preserveoriginalparents andfailedattempts"
+}

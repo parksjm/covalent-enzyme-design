@@ -1901,3 +1901,47 @@ biases and all 200 resampling-index digests; maximum logweight and PMF differenc
 from Violet were 1.14e-13 and 7.11e-14 kcal/mol, respectively. Twelve CPU workers
 execute the unchanged refits, with per-refit progress retained. This numerical
 agreement validates the execution transfer, not physical sampling convergence.
+
+
+## Targeted relay follow-up and numerical uncertainty audit (30 November)
+
+The accepted canonical174-history pool contains151,200 retained observations.
+All histories use the same300K physical QM/MM Hamiltonian; the actual umbrella
+bias for every observation is evaluated under every included window. BGP
+projection smooths reference-path corners but is not evidence of sampling
+convergence. The product-side bins at s=0.7625/0.7875/0.8125 have frame-weight
+ESS3.43/5.19/6.56. Existing global overlap does not establish support for these
+rare joint(q_acyl,q_act,q_del) configurations.
+
+The prospective continuation extends eight paired activation04–07 histories
+and four late-delivery histories15→30ps under their unchanged biases and
+restart velocities. Six new three-coordinate histories use two before/after
+sources at centers(0.75,1.25,0.35),(0.95,1.15,0.45),(0.90,1.10,0.60)Å.
+For new centers, W=25(q_acyl−a)²+50(q_act−b)²+25(q_del−c)² kcal/mol;
+Amber uses no extra1/2. Excluded approach/equilibration precedes production.
+The allowed starting proton owners explicitly include Thr OG1, Thr N and the
+substrate leaving N. This reflects intended chemistry and does not censor
+production proton configurations. Original topology/proton inventory, QM
+region, movable shell, physical Hamiltonian and300K temperature are retained.
+
+Continuations replace accepted prefixes; they do not duplicate them or discard
+equilibration anew. New histories discard5ps once, using the same protocol as
+other compared pathways. Process/SCC, chemical retention, exact native bias,
+source identity, opposite-start and temporal diagnostics precede interpretation.
+A finite15ps extension/new-history pilot cannot guarantee convergence. The
+operational register and exact launch/source records are in the dated
+checkpoint and campaign analysis/targeted_joint_continuation_20261130 directory.
+
+Canonical uncertainty requires all200 fixed seeded contiguous5ps-block MBAR
+refits on the exact canonical source pool. An unusually slow final fit is a
+numerical diagnostic; a199-fit result is not silently substituted or paired
+with confidence intervals from a different source pool. Any warm-start solver
+rescue must preserve identical observations, resampling indices, objective,
+tolerance and bins, with direct parity and residual checks. Such numerical
+work changes no physical model or sampling protocol.
+
+The new late before/after seeds are distinct conformational lineages, with HG1
+initially assigned to the substrate leaving N in both sets. These must not be
+reported as opposite-proton-owner starts. Chemical-state mixing is assessed
+from actual absolute H distances and explicit proton coordinates; opposite
+activation-start checks remain a separately identified experiment.

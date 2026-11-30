@@ -1,0 +1,60 @@
+{
+  "observed_utc": "2026-11-30T19:37:31.250172+00:00",
+  "milestone": "Exact canonical200 conditionalCI numerical rescue with unchanged chemistry and samples",
+  "authorization": "Lead authorized parallelCPU sidecar; no original processsignals; max2CPU sidecar budget, actualoneCPU",
+  "original_processes_preserved": [
+    2111229,
+    2112768
+  ],
+  "native_canonical_counts": {
+    "states": 174,
+    "frames": 151200,
+    "completed_refits": 199,
+    "missing_index": 26
+  },
+  "remote": {
+    "host": "azalea",
+    "root": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated/warm_start_missing26_attempt01",
+    "session": "relay_ci26_warm_diagnostic_20261130"
+  },
+  "local": {
+    "root": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01",
+    "session": "relay_ci26_publication_20261130",
+    "plot_png": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/relay_full_path_conditional_CI.png",
+    "plot_pdf": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/relay_full_path_conditional_CI.pdf",
+    "publication_manifest": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/publication.json"
+  },
+  "qualification": {
+    "focused_tests_passed": 13,
+    "rescue_coverage_percent": 91,
+    "follower_coverage_percent": 82,
+    "ruff_passed": true,
+    "fullpoint_pmf_delta_kcal_mol": 7.105427357601002e-15,
+    "fullpoint_gradient_inf": 3.375077994860476e-12,
+    "canary000_warm_gradient_inf": 1.0125233984581428e-10
+  },
+  "last_observed_gate": "canary000_zeros in progress, 600secondcap; secondcompletedcanary then missing026 max1800seconds",
+  "caps": {
+    "canary_fit_seconds": 600,
+    "missing_fit_seconds": 1800,
+    "robust_solver_iterations_per_stage": 1000,
+    "local_follower_seconds": 6000
+  },
+  "residual_gates": {
+    "raw_gradient_inf": 1e-06,
+    "gradient_per_count_inf": 1e-10,
+    "fixed_point_inf": 1e-08,
+    "parity_tolerance": 1e-07
+  },
+  "solver_counter_limitation": "PyMBAR adaptive result does not expose iteration/evaluation counts; recorded as -1, capped1000/stage. Final gradient and fixedpoint residual vectors retained.",
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "curated_aliases_modified": false,
+  "rollback": "Retain isolated attempts/logs/failures; originaljobs and scientificinputs untouched; no destructive cleanup",
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated/warm_start_missing26_attempt01/source/rescue.py": "8627a0140ebb540d297fd121972f9509f0680f34d297d21de4af3da371f1313a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/source/follow.py": "1cc8134927025fceb266151e9b9f7ed28d1b54de6ec86fe4565d508136a9d8fc",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/source/publish.py": "59b02952466901f23b719824723c75d8ebeedcffdf05d20e9c74d03474b4b3e3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/source/config.json": "13a5fcb83c02095cb30b00440221b41284bf6a4f302cca886295d2dd3945bce5"
+  }
+}

@@ -1,5 +1,16 @@
 # Nyl12 execution plan from December 2026
 
+**30 November afternoon release:** review the dated afternoon section of
+[the current checkpoint](NYL12_UPDATE_20261130.md). Queue12 existing relay
+histories15→30ps plus six late three-coordinate paired histories15ps, with
+unchanged physical Hamiltonian and exact mixed-bias pooling. The next decision
+is joint support/paired-start/temporal agreement, not visual smoothness or a
+promised convergence date. Keep all existing US and design jobs intact.
+Core314's malformed first native canary remains quarantined; a bounded new
+full02/full03 canary continuation is being qualified. Tail11/28 now match WT8/8
+minimized A/B site instances; complete RMSD/interface comparisons are pending.
+
+
 **30 November execution release:** finish 51 accepted-native Amber/scoring
 cases through the source-pinned release05 controller; original 39 endpoints
 remain adopted. Eight new combined91 control sequences use both Violet GPUs.

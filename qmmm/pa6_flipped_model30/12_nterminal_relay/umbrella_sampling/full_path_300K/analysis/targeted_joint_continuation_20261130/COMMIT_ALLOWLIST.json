@@ -1,0 +1,29 @@
+{
+  "scope": "Source/tests/handoff only; exclude topologies, restartcoordinates, trajectories, nativeframes, massive339modulesnapshot, returnedpayloads and journalcopies",
+  "files": [
+    "prepare_release.py",
+    "prepare_native.py",
+    "run_native.py",
+    "checkpoint_merge.py",
+    "collect_checkpoints.py",
+    "test_checkpoint_merge.py",
+    "return_compact.py",
+    "publication_source/publish.py",
+    "publication_source/recovery_plot.py",
+    "HANDOFF.md",
+    "handoff.json"
+  ],
+  "sha256": {
+    "prepare_release.py": "a43981fb1ce8ffdbf45a49f202efe37ff7d7a68884d8ab29644323dab79f173f",
+    "prepare_native.py": "c3d857c5c5442de18d311fab0a55e54a77abaaafcb8050bbaed92cac83076241",
+    "run_native.py": "cae1a1b49f6721032e3956f5c953b7d8127d022dbd2037ebf38beb058dae87b6",
+    "checkpoint_merge.py": "243f2ceaac68654cede8d9d6f4cacdddd7bd4a840e6f8dbfaa0c73fc3ab523ba",
+    "collect_checkpoints.py": "b74229eb7d9a319fff6e21543526d489354a6a076019ea899463a1b52f6f260b",
+    "test_checkpoint_merge.py": "bcb1f4841898a13b01042983d4fc72b1903dea6d4098109e055026401525ee9c",
+    "return_compact.py": "6ed14cc3a15bce161273870ac5548a028bc64f0f7953f849eebd71b2b45e4769",
+    "publication_source/publish.py": "6aeb9b4899e9666e5b71942123dd7b7e2c1c596a5fae88c464cd66e022aee3b2",
+    "publication_source/recovery_plot.py": "f6c01ba047327985e308c3bbf02deb66d802d979150d2757269cb3c853b70670",
+    "HANDOFF.md": "fc251a3ba2517f5767bb8594117ff393b7644569e5edbf3d73a545798bff6446",
+    "handoff.json": "98c2e411118ff3f9bd8b79fb0fb360b7b8106cd33ae064c7ad2a20951f3099bf"
+  }
+}
