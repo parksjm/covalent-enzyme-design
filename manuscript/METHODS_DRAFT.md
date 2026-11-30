@@ -2791,3 +2791,65 @@ retained. Process completion, force convergence, chemical validity, geometric
 Tier and predicted activity were distinguished. Mature-chain modeling does
 not validate precursor processing; tail variants require separate maturation
 measurements before experimental activity interpretation.
+
+
+### Independent MD validation of sequence-design candidates
+
+MD validation is a separately scripted procedure, rather than an implicit
+continuation of sequence generation, structure prediction or minimization.
+Accepted trajectories and protocol/source evidence are supplied explicitly.
+Topology atom descriptors and ligand source graphs establish all four physical
+sites and all internal amides; a fixed global Amber residue number or original
+substrate register is not assumed. Site-wise periodic imaging precedes the
+established signed-phi geometry calculation and one-to-one ligand assignment.
+Biological precursor numbering (for example Thr233) is distinguished from the
+internal chain-local beta index and actual topology residue index.
+
+The comparison requires matched declared protonation, temperature, force-field
+release, production protocol, horizons and seed sets, with at least two
+independent replicas. Replicas receive equal weight; the four sites remain
+nested observations within each trajectory. Per-site/replica Tier A and
+inclusive A/B occupancy, matched WT differences, between-replica spread,
+chronological halves and time blocks are reported. Native-Thr similarity is
+retained separately as a diagnostic. Geometric persistence does not establish
+catalytic activity or a barrier improvement. Raw-trajectory producer and
+comparison implementation were tested with source-pinned synthetic NetCDF
+fixtures; this qualification does not constitute scientific acceptance of an
+unexamined real trajectory cohort.
+
+
+### Assembly confidence in extensively redesigned sequences
+
+An explicitly prospective interface co-design arm releases the conservative
+interface locks while fixing canonical M1,113,156,186,230–234 and 272–276:
+14 fixed and 314 mutable positions. It is compared with the combined91 mask
+(91 fixed, 237 mutable), without changing historical protection defaults.
+Four precursor copies retain identical sequences. Sixteen core14 and eight
+combined91 genotypes are allocated equally across the same maximum-bin and
+later-shoulder backbones, followed by two matched prediction seeds per genotype
+and matched WT controls. These unequal finite arm sizes support exploratory
+comparison rather than a causal estimate of releasing interface residues.
+Native feature/mask/tie qualification precedes generation; native chemical/
+assembly QC precedes Amber, and a complete end-to-end canary precedes cohort
+release. This branch has not established preservation of autocatalytic cleavage.
+
+For the prospective interface co-design comparison, protein–protein confidence
+is reported separately from protein–PA6 confidence. Native directional ipTM and
+ipSAE2 scores retain their chain/token mappings and are compared with matched
+WT controls at the four alpha/beta pairs and all six interprotomer pairs. Confidence
+is attributed to the original predicted structure and PAE.
+Group-level ipSAE2 retains its native directional definition. For interprotomer
+ipTM summaries, constituent native chain-pair components and their explicitly
+labeled arithmetic means are reported; the latter are not new grouped ipTM
+calculations. Protein-chain C-alpha
+contact counts below 8 Å and minimum separations are measured independently
+before and after Amber relaxation. The confidence and contact tables accompany
+geometric ranking, rather than being combined into an uncalibrated activity
+score. Reproducibility across seeds supports the modeled assembly but does not
+establish preserved autocatalytic maturation or catalytic improvement.
+Alpha/beta pairing is physically verified, whereas the current confidence
+tables do not transfer the global protomer-permutation registration used in
+the separate structural RMSD analysis. Per-labeled interprotomer WT differences
+and direction labels are therefore descriptive and permutation-sensitive;
+they must be interpreted with actual contact maps rather than as causal losses
+at matched spatial interfaces.

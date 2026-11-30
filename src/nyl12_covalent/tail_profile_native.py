@@ -9,6 +9,7 @@ import sys
 from typing import Any
 
 from .tail_profile_gates import (
+    ProfileValidator,
     digest,
     native_flags,
     validate_baseline,
@@ -22,12 +23,18 @@ class _Qualified(Exception):
     """Stop native generation after the accepted trained score forward."""
 
 
-def qualify(request: dict[str, Any], output: Path) -> None:
+def qualify(
+    request: dict[str, Any],
+    output: Path,
+    *,
+    profile_validator: ProfileValidator = validate_profile,
+) -> None:
     """Intercept the unchanged native sample boundary and execute trained scoring.
 
     Args:
         request: Frozen baseline, explicit profile, parent and source hashes.
         output: New directory for exact command and scientific acceptance.
+        profile_validator: Strict explicit profile policy; legacy behavior by default.
 
     Raises:
         ValueError: Native features, masks, ties or trained outputs fail a gate.
@@ -40,7 +47,7 @@ def qualify(request: dict[str, Any], output: Path) -> None:
         request["template"],
     )
     validate_baseline(baseline)
-    validate_profile(profile, baseline)
+    profile_validator(profile, baseline)
     if template not in baseline["templates"]:
         raise ValueError("Qualification parent not in canonical native mapping")
     output.mkdir(parents=True, exist_ok=False)
@@ -149,7 +156,13 @@ def qualify(request: dict[str, Any], output: Path) -> None:
     ProteinMPNN.sample = intercept
     argv = [
         str(engine),
-        *native_flags(baseline, profile, template, output / "native"),
+        *native_flags(
+            baseline,
+            profile,
+            template,
+            output / "native",
+            profile_validator=profile_validator,
+        ),
         "--temperature",
         "0.1",
         "--seed",

@@ -163,6 +163,13 @@ the existing topologies for MD or the current coordinates as optimized.
   weaken legacy constants or retroactively reinterpret historical receipts.
   A mature-chain prediction does not validate precursor self-processing;
   tail-mutant nomination requires a maturation check alongside activity.
+  On 30 November the PI additionally approved a bounded experimental core14
+  interface-co-design arm: retain M1, 113, 156, 186, 230–234 and 272–276
+  (14 positions), with 314 positions variable. Compare against the existing
+  combined91 mask (237 variable positions), preserving four-copy sequence
+  ties and explicit native/post-Amber assembly checks. Use its separate
+  approved profile and receipts; legacy defaults and historical masks remain
+  unchanged. M1 is the initiating methionine and was explicitly retained.
   Earlier K156-variable pilot
   outputs are diagnostics, not eligible candidates. Historical
   config claims about275–276 are protection policy, not mechanistic proof.

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-11-30T15:33:26.715658+00:00",
+  "release_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cohort_release01.json",
+  "controller_job_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream_continuation_job02/status.json",
+  "controller_session": "nyl12_full_control_continue_20261130",
+  "controller_tmux_alive": true,
+  "controller_exit_status": null,
+  "controller_state": "running",
+  "controller_terminal": null,
+  "controller_process_unresolved": false,
+  "canary_comparison_complete": true,
+  "canary_gate_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/downstream/canary01/comparison_acceptance.json",
+  "new_native_cases": {
+    "expected": 16,
+    "started": 9,
+    "completed": 7,
+    "physically_accepted": 7,
+    "physically_rejected": 0,
+    "running_receipts": 2,
+    "dispatch_nonzero": 0,
+    "unstarted": 7
+  },
+  "adopted_WT_cases": 2,
+  "prediction_cutoff": "2026-12-01T08:43:45.680577+00:00",
+  "overall_cutoff": "2026-12-01T14:43:45.680577+00:00",
+  "scientific_interpretation": "Native physical acceptance is separate from catalytic utility or activity."
+}

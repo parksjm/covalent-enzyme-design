@@ -1,0 +1,30 @@
+{
+  "slides": 30,
+  "zip_integrity": true,
+  "all_notes_present": true,
+  "cover_date": "2026-11-30",
+  "off_slide_shapes": [],
+  "numeric_snapshot_hashes_valid": true,
+  "rendered_slides": 30,
+  "render_review": "All-slide contact sheet and full-slide23/24 inspected; detected title/subtitle overlap corrected before final export.",
+  "lint": "ruff check and format --check passed for both new presentation scripts",
+  "tests": "No scientific code changed; full pytest not run; coverage not measured.",
+  "uncertainty": "Matching 200-refit CI pending at frozen state57/200; no borrowed band.",
+  "warnings": [
+    "LibreOffice javaldx warning; successful 30-page PDF render",
+    "Premature contact-sheet image read failed while rendering; subsequent inspection succeeded."
+  ],
+  "final_reviewed_slides": [
+    2,
+    20,
+    26,
+    27
+  ],
+  "final_render_review": "Inspected regenerated full-slide PNGs2/20/26/27: QM/MM gutter fits, slide20 title/subtitle clear, current mask/design tables readable without clipping or overlap. Earlier23/24 corrections retained.",
+  "scientific_notes_review": "Notes26/27 verified against frozen Nov30 report; remaining51 clarified as missing Amber comparisons; original confidence distinguished from relaxed geometry.",
+  "final_pptx_sha256": "f038084a04394aafe0d73526890c66dee2a40211c82c8d59ecaf8af338897b6e",
+  "final_source_sha256": "e10c2ce80b8070f437d64ef8c13b04946d74e49f9e3a7b6c393fe66a7b181260",
+  "pi_approval_update": "Slide26 updated to approved M1-preserving14fixed/314mutable arm, distinct from historical pilot. Slide26 regenerated and visually inspected; no wrapping/overlap; slide27 unchanged.",
+  "download_payload": "PPTX, PDF, DOWNLOAD_README.md: three SHA256 entries",
+  "metadata_review": "Top-level as_of and cover current build/observation are30November; per-slide historical dates retained. Slide26 native preflight passed,32-model pilot queued16corebudget; actual regenerated slide26 visually clear. Previous revision preserved in review_metadata_revision_before."
+}

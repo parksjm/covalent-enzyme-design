@@ -160,7 +160,13 @@ def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
         stages["endpoint_qc"] = _receipt(
             scientific,
             pins,
-            {"native_accepted": True, "MD_launched": False},
+            {
+                "native_accepted": True,
+                "MD_launched": False,
+                "force_converged": True,
+                "chemical_after_accepted": True,
+                "endpoint_assembly_accepted": True,
+            },
             [work / "amber/relaxation/relaxed.pdb", scientific],
             status_field="native_accepted",
         )

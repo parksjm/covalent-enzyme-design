@@ -1,0 +1,62 @@
+{
+  "parent_deck": "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261129/slides.json",
+  "inputs": [
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/point.json",
+      "snapshot": "evidence/relay_20261130/point.json",
+      "sha256": "3968fe8374f9f3643f568ea241cc19a71b5f4f4dc045bf203f6d88a3c3138350"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/request.json",
+      "snapshot": "evidence/relay_20261130/request.json",
+      "sha256": "0b2782d706f8213a4255a4b1ba0c7a481312e7020868299fca722597ba605428"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point_summary.json",
+      "snapshot": "evidence/relay_20261130/point_summary.json",
+      "sha256": "0e156253a24640ee8d039baf3b3f924e86f4227705931515ff707b67c2bd1bc6"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/ordered_overlap.json",
+      "snapshot": "evidence/relay_20261130/ordered_overlap.json",
+      "sha256": "7b52225ed3f76307fe04a6371d9ba5127230edbccd9cd82b335470a08127febb"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.json",
+      "snapshot": "evidence/relay_20261130/temporal_halves.json",
+      "sha256": "e3cb020178c0a05800d532355c86a15658e3e0623ff743ab6473ccd98cb5c2a1"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/weighted_support.json",
+      "snapshot": "evidence/relay_20261130/weighted_support.json",
+      "sha256": "c0d1a6e47154b7214a01782d36c69ce3cbaff620c27847c65f1fe80e7dce771b"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/acceptance.json",
+      "snapshot": "evidence/relay_20261130/acceptance.json",
+      "sha256": "cab14d90c15ea194e7020bd2d971ffc7ea10b90927ac4a2b8ec721fe72eb34bc"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/canonical_sources.json",
+      "snapshot": "evidence/relay_20261130/canonical_sources.json",
+      "sha256": "b8af96e8cbf301fd098d1a43c8a0ceab8fe2c52e3ca54fd716975b788e2aaef3"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated/safe_reader/results/native_state.json",
+      "snapshot": "evidence/relay_20261130/native_state.json",
+      "sha256": "163ab6e0ed8ef177af8a2c37214a6b74435a664df16f11866fa66c740506a053"
+    }
+  ],
+  "design_update_inputs": [
+    {
+      "source": "/data/jpc/covalent-enzyme-design/analysis/nyl12_tail_morning_20261130/report.md",
+      "sha256_at_review": "79496285eb0ea16546d4d73898990c0fe23c00259cb550fb77276f80b8231149",
+      "snapshot": "evidence/design_morning_20261130/report.md"
+    },
+    {
+      "source": "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261130.md",
+      "sha256_at_review": "5480bd0f0b95980334c851946193e15d799153fa305ad3ed813b6d38f695e4fd",
+      "snapshot": "evidence/design_morning_20261130/NYL12_UPDATE_20261130.md"
+    }
+  ]
+}

@@ -1,0 +1,795 @@
+{
+  "title": "Mechanism-guided redesign of Nyl12 for PA6 hydrolysis",
+  "as_of": "2026-11-30",
+  "scientific_status": "November30 canonical174 point estimate; matching CI pending; sampling not converged; no activation-barrier claim",
+  "slides": [
+    {
+      "kind": "title",
+      "title": "Mechanism-guided redesign of the nylon hydrolase Nyl12",
+      "subtitle": "PA6 hydrolysis: mechanism, TS-like sequence design and experimental validation",
+      "notes": "Scientific progress presentation built on 30 November 2026 in America/New_York. The current relay point estimate and design comparison use the frozen 30 November observations identified in their slide notes and evidence manifests. Earlier method benchmarks, mechanism proposals and projection comparisons retain their original observation dates. Rebuilding the presentation does not update those scientific observations. Matching relay uncertainty remains pending and sampling is not converged. No kinetic activation-barrier or experimental activity-improvement claim is established.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md",
+        "/data/jpc/covalent-enzyme-design/manuscript/RESULTS_DRAFT.md",
+        "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261123/assets/mol_blender/attempt_20261125_1620_retry01/relay_candidate_white_greyH.png"
+      ],
+      "image": "assets/structures/ts_like.png",
+      "title_size": 34
+    },
+    {
+      "kind": "process",
+      "title": "We combine QM/MM mechanism models with sequence design",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261129.md"
+      ],
+      "lanes": [
+        {
+          "title": "QM/MM",
+          "steps": [
+            "WT MD and QM/MM",
+            "Reaction paths and PMFs",
+            "TS-like ensemble"
+          ]
+        },
+        {
+          "title": "Redesign",
+          "steps": [
+            "LigandMPNN",
+            "Boltz + Amber",
+            "Purified-enzyme tests"
+          ]
+        }
+      ],
+      "notes": "Goal: improve Nyl12 PA6 activity. LigandMPNN proposes sequence compatibility with selected reactive ensembles; Boltz tests assemblies and ligand poses; Amber relaxes physically valid structures. Independent MD and expression/maturation/activity tests assess eligible candidates. A verified PES saddle or converged PMF is not a prerequisite for experimental nomination based on supported structural evidence. Claims of computed barrier improvement require matched WT/design calculations. RFD3 is outside the current critical path. QM/MM denotes hybrid quantum mechanics/molecular mechanics."
+    },
+    {
+      "kind": "table",
+      "title": "Nyl12 engineering aims to improve slow PA6 hydrolysis",
+      "columns": [
+        "Evidence",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Products measured",
+          "L3 predominates over L2; L4 also assayed."
+        ],
+        [
+          "Crude lysate",
+          "75 \u00b0C, 6 h; K59E replicates disagree."
+        ],
+        [
+          "Purified WT + designs",
+          "Feasible next test with a small candidate set."
+        ],
+        [
+          "Assay development",
+          "Primary-amine readout requires buffer change."
+        ]
+      ],
+      "notes": "PA6 is nylon-6. The 20 November manuscript lists PA6 linear dimer/trimer/tetramer MRM transitions (P0089), and PA6 L2/L3/L4 (P0092). PA6 L1 is not a listed target; this does not prove its chemical absence. L3 predominance is PI interpretation pending raw-assay verification. Crude lysate endpoint conversion cannot determine kcat or \u0394G\u2021. The lysate uses 200 mM Tris pH8; temperature-adjusted pH and active concentration are uncertain. K59E duplicate disagreement must remain explicit.\nPI planning: purified WT and a few designs are feasible. A future primary-amine assay needs a compatible buffer; no buffer protocol is claimed validated here.\nKeep assay contexts separate: crude lysate75C6h versus purified commercial-polyamide paper65C24h in20mM phosphate pH7.4. No elementary Eyring rate or kcat is inferred from these endpoint assays.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/evidence/commercial_polyamides_20261127/source_1_paragraphs.txt",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md"
+      ],
+      "font_size": 24,
+      "table_height": 4.0,
+      "widths": [
+        3.1,
+        9.1
+      ],
+      "title_size": 34
+    },
+    {
+      "kind": "two_images",
+      "title": "Cleavage exposes the catalytic Thr233 N terminus",
+      "font_size": 24,
+      "notes": "The mature enzyme is an autocleaved N-terminal nucleophile hydrolase. The \u03b1 chain comprises residues 1\u2013232 and the \u03b2 chain starts at Thr233 (residues 233\u2013328). Autocleavage exposes Thr233 at the \u03b2-chain N terminus. The Thr233 side-chain hydroxyl initiates acylation; the newly exposed \u03b1-amino group is a candidate proton acceptor in a relay hypothesis. Phe113 and Asn186 form oxyanion-hole contacts in the modeled active site. Water-mediated deacylation regenerates the enzyme and releases the carboxyl product; the current pathway campaign focuses on acylation, and hydration/deacylation has not established complete hydrolysis. Exact intersubunit mapping: occupied A/E site ligandI borders chainD95\u2013103 (minimum heavy-atom distance3.623\u00c5) and chainF289\u2013300 (2.768\u00c5); same-unit loops are distant25/31\u00c5. DeepblueD95\u2013103 and orange-redF289\u2013300 identify design priorities, not already-run deletions. Existing oldCIF masks are not clean95\u2013103+tail masks;3_loops/x125 omits95\u2013104,115\u2013121,151\u2013164 and retains289\u2013300. Inputs contain PEG/PGE/water, not PA6. Map author chains explicitly and preserve full-length query.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261123/assets/nyl12_mature_assembly_mapping.json",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md",
+        "/data/jpc/covalent-enzyme-design/manuscript/RESULTS_DRAFT.md",
+        "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261127/assets/structures/provenance.json"
+      ],
+      "title_size": 34,
+      "images": [
+        "assets/structures/assembly_loops.png",
+        "assets/structures/loops_pocket.png"
+      ],
+      "labels": [
+        "Mature \u03b1/\u03b2 assembly",
+        "D95\u2013103 first; F289\u2013300 next"
+      ],
+      "caption": "Thr233 starts the \u03b2 chain; adjacent subunits border the occupied A/E pocket."
+    },
+    {
+      "kind": "table",
+      "title": "PA6 L4 is a finite model of a longer polymer",
+      "columns": [
+        "Model choice",
+        "Scientific scope"
+      ],
+      "rows": [
+        [
+          "Zwitterionic L4",
+          "Finite four-repeat model of long-chain nylon-6."
+        ],
+        [
+          "Relay PES / PMF",
+          "Middle amide \u2192 L2 + L2."
+        ],
+        [
+          "New WT pose controls",
+          "End-adjacent amide \u2192 L3 + L1."
+        ],
+        [
+          "Assay limits",
+          "L2/L3/L4 quantified; PA6 L1 not a target."
+        ]
+      ],
+      "notes": "The finite L4 proxy permits atomistic modeling but does not recreate bulk-polymer access or an experimentally established cleavage register. Central cleavage was selected from modeled catalytic contacts; it is not inferred from L3 product predominance. Manuscript passages P0054/P0061 identify chain D residues95\u2013103 and chain B residues289\u2013300; P0057 extends contact analysis to95\u2013106. Keep ligand graph mapping and terminal chemistry explicit; sample alternate amides rather than forcing central cleavage in new predictions. Graph audit27Nov: current selected C55/O50/N57 is residue3 P6I C/O to residue4 P6C N; cut3|4 givesL3+L1. Original relay C54/N59 is central2|2. These registers cannot be equated. PA6 L1 not targeted does not establish absence. General cleavage objective permits any amide, with register recorded. Loop priorities95\u2013103 then289\u2013300; reuse existing loop/tail-omitted crystal template coordinates with full-length query before considering true indels (not run). Exact bond-unit convention: middle bond links unit2 to unit3 (2|3); end-adjacent bond links unit3 to unit4 (3|4). Fragment lengths are2+2 and3+1 respectively; do not confuse fragment lengths with bond-unit indices.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/evidence/commercial_polyamides_20261127/source_1_paragraphs.txt",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/boltz_validation/configuration/whole_l4_source.mol2",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/boltz_validation/configuration/whole_l4_context_mapping.json"
+      ],
+      "font_size": 24,
+      "table_height": 4.0,
+      "widths": [
+        3.0,
+        9.2
+      ],
+      "title_size": 34
+    },
+    {
+      "kind": "image",
+      "title": "The positive-\u03c6 pose places the leaving group nearer the N terminus",
+      "image": "assets/substrate_orientation_comparison_cropped.png",
+      "caption": "Two examples: left, opposite (\u2212\u03c6), N\u03b1\u2013N = 4.59 \u00c5; right, positive (+\u03c6), 3.62 \u00c5.",
+      "notes": "The PI-approved substrate orientation is POSITIVE phi under the current ordered mathematical convention. The right panel is approved (+96.435 degrees), with Thr233 Nalpha\u2013leaving amide N=3.61882A; the left panel is opposite (\u2212105.481 degrees), distance4.58775A. These values and all underlying coordinates are unchanged. Prior negative-only advancement advice was incorrect and is withdrawn. projected_herschlag_phi(OG1,Ocarbonyl,Ccarbonyl,Namide,CadjacentC) projects carbonylC onto the plane through Ocarbonyl,Namide,CadjacentC, then takes the signed torsion OG1\u2192Ocarbonyl\u2192Cprojected\u2192CadjacentC. For current selected control amide: O50,C55,N57,C63. Thr Nalpha is NOT an input to phi; it belongs to a separate proton-delivery distance. Both substrate-amideN and proteinN appearing on the right is a recognition cue only in the prescribed protein-aligned camera, not a mathematical definition. Matched molecular views use proper protein-based rotations without reflection: Thr233 below,Phe113 upperleft,Asn186 upperright,proteinNterminusright. Never mirror a ligand to manufacture similarity. Geometry/phi orientation alone does not prove relay chemistry or activity. The approved_positive_pose_reference_20261127.json independently validates the Boltz positive-phi reference against all eight before/after sites, source coordinates, image hashes and PI confirmation. The active-site camera uses protein-based proper rotations only, with Thr233 below, Phe113 upper left, Asn186 upper right and protein N terminus right; ligand poses are never mirrored.\nThe pictured two example poses have Nalpha\u2013leaving-N distances4.59A and3.62A. This is a structure-specific comparison, not a known experimental substrate direction or a universal prediction from phi sign.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/analysis/wt_pose_orientation_examples_20261123/side_by_side.png",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/wt_protein_template_controls_20261127/amber_relaxation_20261127/approved_positive_pose_reference_20261127.json"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title": "RESP/GAFF2 bonded profiles pass eight targeted checks",
+      "image": "assets/pa6_l4_bonded_representatives.png",
+      "caption": "Two representative profiles; all eight declared bonded-profile gates passed.",
+      "notes": "The current PA6 L4 release passes all eight declared bonded-profile gates. The parameterization combines RESP charges, GAFF2 substrate terms, ff19SB protein and TIP3P water. The compact-conformer electrostatic holdout failed, so the release is scoped to the validated zwitterionic L4 model and bonded validation; it is not a blanket validation of all PA6 electrostatics or reactive states. The existing capped models use legacy charge-method-unverified and are not covered by this RESP-quality claim. Legacy GASTEIGER inputs do not certify the final charge method. No new capped parameter release or register campaign is planned before30 November.",
+      "sources": [
+        "/data/jpc/polyamide-amber-ff/manuscript/artifacts_20261119_attempt2/figures/figure3_eight_bonded_profiles.png",
+        "/data/jpc/polyamide-amber-ff/parameters/releases/pa6_l4_modular_resp_gaff2_v1_20261031/README.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title": "Three independent trajectories support the L4 model",
+      "image": "assets/pa6_l4_md_stability.png",
+      "caption": "Three 500 ps validation replicas; stability supports the stated L4 use only.",
+      "notes": "The parameter release passed three 500 ps validation replicas for zwitterionic L4. These are force-field validation simulations, separate from WT enzyme protonation-state MD. Stability does not validate a reactive TI1/acyl state, arbitrary chain length, or nylon material behavior. The compact electrostatic holdout failure remains a documented limitation.",
+      "sources": [
+        "/data/jpc/polyamide-amber-ff/manuscript/artifacts_20261119_attempt2/figures/figure4_md_stability.png",
+        "/data/jpc/polyamide-amber-ff/parameters/releases/pa6_l4_modular_resp_gaff2_v1_20261031/README.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "cards",
+      "title": "The NylC proposal motivates explicit protonation tests",
+      "cards": [
+        {
+          "title": "NylC proposal",
+          "text": "Asp306 was proposed protonated."
+        },
+        {
+          "title": "Residue mapping",
+          "text": "Asp306 \u2192 Nyl12 Asp272."
+        },
+        {
+          "title": "QM/MM relaxation",
+          "text": "ASH272 \u2192 ASH274."
+        },
+        {
+          "title": "Interpretation",
+          "text": "Motivates testing; assigns no pKa population."
+        }
+      ],
+      "font_size": 24,
+      "notes": "Negoro et al. (2023) motivates evaluating the Asp pair, but the reported NylC mechanistic proposal does not assign a protonation state to mature Nyl12. Mapping is Asp306\u2192Asp272, Asp308\u2192Asp274, Thr267\u2192Thr233. Precursor structures vary in mutations and cleavage state, confounding maturation comparisons. The mature Nyl12 active-site environment is not identical to the NylC precursor site. The early Nyl12 ASH272 hypothesis followed the NylC Asp306 proposal. Exploratory QM/MM optimizations transferred that proton to Asp274, motivating a matched ASH274 WT MD follow-up. This is an observed model relaxation, not a pKa population assignment or proof that Nyl12 Asp274 is protonated.",
+      "sources": [
+        "https://doi.org/10.1111/febs.16755",
+        "/data/jpc/covalent-enzyme-design/docs/negoro_2023_mechanism_audit.md"
+      ],
+      "title_size": 34
+    },
+    {
+      "kind": "table",
+      "title": "Static pKa estimates do not resolve protonation",
+      "columns": [
+        "Structure",
+        "Asp1 pKa",
+        "Asp2 pKa",
+        "Thr N\u03b1 pKa"
+      ],
+      "rows": [
+        [
+          "Nyl12, site E",
+          "0.88\u20132.37",
+          "3.44\u20136.95",
+          "8.93\u20139.70"
+        ],
+        [
+          "Mature NylC 5XYG",
+          "2.19\u20132.21",
+          "5.49\u20136.49",
+          "6.35\u20136.55"
+        ],
+        [
+          "Precursor NylC 7YU0",
+          "4.92\u20136.34",
+          "4.18\u20136.37",
+          "Not free"
+        ],
+        [
+          "Precursor NylC 7YU1",
+          "6.36\u20136.39",
+          "4.24\u20136.53",
+          "Not free"
+        ]
+      ],
+      "widths": [
+        4.3,
+        2.5,
+        2.5,
+        2.7
+      ],
+      "table_height": 4.3,
+      "font_size": 24,
+      "caption": "PROPKA structure/chain ranges; MCCE is quantitatively unqualified.",
+      "notes": "These are default PROPKA estimates across retained structure/chain preparations; ranges are observed across structures/chains, not confidence intervals. Nyl12 primary site E includes three static geometries: Asp272 0.88\u20132.37, Asp274 3.44\u20136.95, Thr233 N\u03b1 8.93\u20139.70. Mature NylC 5XYG default estimates are Asp306 2.19\u20132.21, Asp308 5.49\u20136.49, and Thr267 N 6.35\u20136.55. Uncleaved precursor structures 7YU0 and 7YU1 contain mutations; they were not back-mutated, so cleavage and mutation effects are confounded. The Thr N terminus is not free in these uncleaved structures. Coupled-state alternatives vary substantially and are not a unique assignment. MCCE quality checks are incomplete; its values are not interpreted. A ~3.91 \u00c5 nearest Asp O\u2013O separation is discussed in the NylC mechanism notes, not mixed into this pKa table. Latest20November complete-Nyl12 MCCE diagnostic finished but curves were mostly saturated overpH0\u201314; Asp272 sigmoid fit disagreed with midpoint, His257 label contradicted curve, and FTPL/legacy proline parameters differed. No quantitative catalytic MCCE pKa accepted. Matched HIS-normalized snapshot PROPKA acrosssites: ThrN7.06\u20139.70,Asp2721.02\u20131.99,Asp2742.95\u20134.37. These are different conformer/protonation preparations from the3snapshot primary-siteE ranges tabulated here; do not pool them as uncertainty intervals. No automatic protonation-state assignment follows.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/manuscript/RESULTS_DRAFT.md",
+        "/data/jpc/covalent-enzyme-design/docs/propka_asp_pair_pilot_20261116.md",
+        "/data/jpc/covalent-enzyme-design/docs/negoro_2023_mechanism_audit.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title": "Asp274 protonation did not improve WT geometry",
+      "image": "assets/wt_protonation_occupancy.png",
+      "caption": "Four independent trajectories per state; bars = mean, error bars = sample SD.",
+      "notes": "The plotted observable is the fraction of frames meeting either the stringent or broader defined attack/oxyanion-hole geometry set. Means \u00b1 between-replica SD: NH2/ASP272/ASP274 27.77 \u00b1 24.64%; NH2/ASP272/ASH274 5.18 \u00b1 6.80%; NH3+/ASP272/ASP274 28.99 \u00b1 12.99%. Native-Thr occupancy is 0.0175%, 0.245%, and 0%, respectively. These are correlated structural observations from four replicas, not activity, rate, or protonation population. The ASH274 state did not improve occupancy under this matched protocol. Matched four100ns replicas per state; neutral Thr N\u03b1 with ASP272/ASP274, neutral N\u03b1 with ASP272/ASH274, and protonated N\u03b1 with ASP272/ASP274. These fixed-charge occupancies do not establish equilibrium protonation populations. PROPKA is structure-dependent; MCCE validation incomplete. Negoro2023 AspCOOH inference is circumstantial and precursor mutagenesis confounds maturation with mature hydrolysis. Audit: scientific_acceptance.json specifies12 matched replicas,4 per state. occupancy_by_replica.csv independently lists12 cases (__replica_01..04 per state), each10000 analyzed frames; four enzyme copies are not treated as four independent trajectories.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/10_wt_protonation_md/analysis_after_md/tables/occupancy_by_state.csv",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/10_wt_protonation_md/analysis_after_md/plots/tier_occupancy.png",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/10_wt_protonation_md/analysis_after_md/scientific_acceptance.json",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/10_wt_protonation_md/analysis_after_md/tables/occupancy_by_replica.csv"
+      ],
+      "font_size": 24,
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "cards",
+      "title": "The QM region has 98 atoms and a 12 \u00c5 mobile shell",
+      "cards": [
+        {
+          "title": "QM region",
+          "text": "98 real atoms + 8 link H; charge \u22122."
+        },
+        {
+          "title": "QM coverage",
+          "text": "Reactive center, scissile amide, polar contacts."
+        },
+        {
+          "title": "Movable region",
+          "text": "4,165 atoms; exterior fixed."
+        },
+        {
+          "title": "QM/MM boundary",
+          "text": "Eight link H; selected substrate/protein cuts."
+        }
+      ],
+      "font_size": 24,
+      "notes": "The current branch uses 98 real QM atoms, eight Amber link hydrogens, charge \u22122, and 4,165 mobile MM atoms in the 12 \u00c5 environment; atoms outside that region are frozen. No molecular image is used here; the active-site context render is not the exact QM subsystem. Native QM membership from model/inputs/dimer.mdin and system.prmtop: Ile112 partial segment (17 atoms, no backbone N); Phe113 partial segment (18 atoms, N/H/CA plus side chain, no C/O); Asn186 side chain (8); full Thr233 (15); partial Thr234 segment (12, no C/O); Asp272 and Asp274 side chains (6 each); and two local PA6 amide fragments (8 atoms each). There are no QM waters. This concise list does not imply the whole Phe113 or PA6 backbone is QM.\nPreparation: equilibrated WT snapshots \u2192 atom/proton mapping audit \u2192 MM minimization \u2192 DFTB3/MM refinement. Force convergence, chemical retention and geometric acceptance are distinct. No QM waters; link H are virtual boundary atoms.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/model/inputs/dimer.mdin",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/model/inputs/system.prmtop",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis_request.json"
+      ],
+      "title_size": 34
+    },
+    {
+      "kind": "table",
+      "title": "Fixed-geometry benchmarks support cautious DFTB3 use",
+      "columns": [
+        "Transformation",
+        "RMSE vs DFT\u00b9",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "DFTB3: OH \u2192 N\u03b1",
+          "1.49",
+          "5 fixed geometries"
+        ],
+        [
+          "DFTB3: coupled addition",
+          "3.27",
+          "6 fixed geometries"
+        ],
+        [
+          "GFN2-xTB: OH \u2192 N\u03b1",
+          "3.91",
+          "5 fixed geometries"
+        ]
+      ],
+      "widths": [
+        4.8,
+        3.0,
+        4.4
+      ],
+      "table_height": 3.6,
+      "font_size": 24,
+      "caption": "\u00b9 kcal mol\u207b\u00b9; reference \u03c9B97X-D/def2-SVP. Fixed-geometry comparisons.",
+      "notes": "The coupled-path panel compares six fixed geometries with \u03c9B97X-D/def2-SVP; DFTB3 relative-profile RMSE is 3.27 kcal/mol and error reaches +7.42 kcal/mol for the TI1-like structure. Point-charge membership varied across windows (8104\u20137999), so this is a finite-embedding method diagnostic, not a validated reaction-energy profile; a fixed-membership check remains. A separate five-window matched electrostatic-embedding benchmark tests Thr233 OH\u2192N\u03b1 proton transfer (not direct transfer to substrate amide N): DFTB3 RMSE 1.49 kcal/mol, endpoint error \u22120.57; GFN2-xTB RMSE 3.91, endpoint +7.93. Neither fixed-geometry comparison establishes gradients, a stationary point, a barrier, or a PMF.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/benchmarks/04_coupled_path_method_panel/analysis/method_errors.png",
+        "/data/jpc/covalent-enzyme-design/docs/coupled_method_panel_results_20261110.md",
+        "/data/jpc/covalent-enzyme-design/docs/qmmm_direct_pt_embedded_method_benchmark_20261110.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title": "Two acylation proposals differ in proton transfer",
+      "image": "assets/mechanism_A_B_schematic.png",
+      "caption": "A: Thr233 OH \u2192 amide N; B: OH \u2192 N\u03b1 \u2192 amide N. TI1: tetrahedral intermediate.",
+      "notes": "Mechanism A transfers the Thr233 side-chain hydroxyl proton directly to the scissile substrate amide nitrogen as Thr233 OG1 attacks the substrate carbonyl. Mechanism B relays that proton first to the Thr233 N-terminal \u03b1-amino group (N\u03b1), then from N\u03b1 to the substrate amide nitrogen during acylation. These are distinct hypotheses. Similar E\u2013S endpoints or product composition do not establish a shared frozen reference, Hamiltonian, sampling coordinate, or comparable free-energy profile.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261123/assets/mechanism_A_B_schematic.png",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "annotated_image",
+      "title": "Mechanism A has a high potential-energy maximum",
+      "image": "assets/mechanism_A_direct_neb_large.png",
+      "callouts": [
+        "NEB maximum\n\u0394E \u2248 35.81 kcal/mol",
+        "Highest image\nTS unverified"
+      ],
+      "caption": "Mechanism A potential-energy path; the highest band image is not a verified transition state.",
+      "notes": "This canonical band contains the direct Thr233 OG1\u2013H to scissile substrate amide-N route (Mechanism A), with DFTB3/MM energies. The maximum is about 35.81 kcal/mol relative to the stated E\u2013S reference. The band is converged as a NEB path, but the highest image has not been verified as an index-1 transition state with a downhill connection. Treat the plotted value as a potential-energy profile (PES) maximum, not \u0394G\u2021. It is not directly comparable with the N-terminal-relay PES without common Hamiltonian/reference/coordinate analysis.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/neb_us_preliminary_20261121_pes.png",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/vmd_final_24img/final_24img/"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "annotated_image",
+      "title": "Direct-seeded sampling mixes proton-transfer channels",
+      "image": "assets/mechanism_A_direct_seeded_pmf.png",
+      "callouts": [
+        "Projected maximum\n47.05 kcal mol\u207b\u00b9",
+        "Mixed channels;\nnot converged"
+      ],
+      "caption": "q_acyl is the projected acylation coordinate; this mixed-channel marginal is unconverged.",
+      "notes": "The latest 22 November 2026 retained q_acyl marginal is about 47.05 kcal/mol for direct-seeded umbrella sampling. The 63-window dataset includes configurations with competing proton-transfer channels, including N-terminal-relay-like frames, so this is not a route-pure Mechanism A PMF. Target effective sample size was about 7.29, with drift flags in windows 028/030/032. It is preliminary and unconverged. Its q_acyl projection/reference differs from the three-coordinate arclength profile used for Mechanism B, so the maxima must not be directly subtracted.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/umbrella_sampling/analysis/pmf_refresh_20261122/compact_export/primary_q_acyl_pmf.png",
+        "/data/jpc/covalent-enzyme-design/docs/neb_us_preliminary_findings_20261121.md"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title": "An addition-like structure motivates relay acylation",
+      "image": "assets/relay_structures.png",
+      "caption": "Bias-free optimization; full minimum curvature and lifetime remain unverified.",
+      "notes": "The w033 internal candidate came from direct-seeded umbrella MD, which also sampled N-terminal-relay configurations; umbrella bias was then removed before QM/MM optimization. This lineage explains how an addition-like relay structure emerged from a direct-seeded campaign. It retained partial tetrahedral character with C\u2013OG1=1.740 \u00c5, C\u2013N=1.490 \u00c5, C\u2013O=1.309 \u00c5; gradient was 7.94\u00d710\u207b\u2076 Eh/bohr. Label it addition-like or TI1-like, not a proven stable TI1 minimum. Full Hessian/minimum curvature and an unbiased lifetime are not established. This active-site rendering contains 152 local atoms and provides context only; it is not a visualization of the exact 98-real-atom QM subsystem. E\u2013S/acyl endpoints may share chemical composition but not automatically a common frozen environment/reference.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/presentations/nyl12_progress_20261123/assets/relay_state_pymol/input.json",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/proton_relay_geometry_20261125.json",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/ts_workflow_checkpoint_20261125.json"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "annotated_image",
+      "title": "Mechanism B has a 16.31 kcal mol\u207b\u00b9 PES maximum",
+      "image": "assets/relay_pes_large.png",
+      "callouts": [
+        "PES maximum\nTS unverified"
+      ],
+      "caption": "Relative potential energy along the coordinate-driven path; \u0394Emax = 16.31 kcal/mol.",
+      "notes": "Joined DFTB3/MM coordinate-driven path, referenced to regenerated E\u2013S under the current pathway Hamiltonian and frozen exterior. The physical energy excludes driving bias. The connected maximum is \u0394E=16.312 kcal/mol; acyl endpoint is \u22124.15 kcal/mol. Endpoint optimization gradients were small, but the forward dimer candidate\u2019s first-order curvature and downhill connectivity remain unverified; the reverse candidate search had SCC failures and is not used for TS qualification. This is a PES, not a PMF or verified TS barrier. Matching the E\u2013S chemistry to Mechanism A does not prove the frozen coordinates, Hamiltonian, QM membership, or reference are identical. The B path was constructed in reverse toward E\u2013S and forward toward acylenzyme from the addition-like candidate. Its zero is the separately released E\u2013S endpoint, not automatically the zero of the original A ensemble.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/plots/connected_relay_pes.csv",
+        "/data/jpc/covalent-enzyme-design/manuscript/RESULTS_DRAFT.md"
+      ],
+      "takeaway": "",
+      "title_size": 34,
+      "caption_size": 20
+    },
+    {
+      "kind": "image",
+      "title_size": 36,
+      "caption_size": 22,
+      "takeaway": "174 histories \u2022 151,200 retained frames \u2022 300 K",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results",
+        "https://doi.org/10.1063/1.2432340"
+      ],
+      "title": "The relay PMF remains provisional",
+      "image": "assets/relay_pmf.png",
+      "caption": "Point estimates; matching 200-refit intervals pending. Sampling is not converged.",
+      "notes": "November 30 canonical snapshot: 174 histories, 151200 retained production frames. Fixed original production discard applied once per history; concatenate native history segments. Exact global MBAR point arrays; smooth BGP maximum 26.1881416 kcal/mol at s=0.6875. This is a coordinate-density maximum relative to first BGP bin, not a kinetic activation barrier. Physical endpoint basin definition remains unresolved. Hard nearest-segment maximum 25.079005; coordinate-density maxima are not interchangeable. No earlier uncertainty band borrowed. Matching canonical200 refits still running at evidence freeze; see native_state.json. The fixed BGP geometric projection and MBAR reweighting perform distinct roles."
+    },
+    {
+      "kind": "cards",
+      "title": "The early PMF rise includes proton transfer",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261129.md",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest122_review_20261129_1424/endpoint_jump_review",
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest122_review_20261129_1424/endpoint_jump_review/results.json"
+      ],
+      "cards": [
+        {
+          "title": "Early activation",
+          "text": "The sharp rise near s \u2248 0.30 accompanies OG1 \u2192 N\u03b1 proton transfer."
+        },
+        {
+          "title": "Path reversal",
+          "text": "Near s \u2248 0.54, the hard-coordinate feature disappears with smooth mapping."
+        },
+        {
+          "title": "Endpoint basins",
+          "text": "BGP compresses reactant and product basins; their minima need separate resolution."
+        }
+      ],
+      "notes": "Same-data smooth projection removes the small local feature without changing energies or MBAR weights. The early broad feature persists and includes nonreactive geometric rearrangement. This does not justify smoothing energy values or deleting the E\u2013S path. Morning full-coverage audit:5.64% of unbiased mass lies at hard s<0 and89.46% at s>1. Bounded BGP coordinate compresses those populations. The initial E\u2013S basin is not properly resolved by these 1D displays. Final reporting needs physical(q_acyl,q_act) and(q_acyl,q_del) maps, chemically defined E\u2013S/product basins, transverse-distance support and initialization tests. A kinetic activation free energy is not established.\nExact latest139200 native extraction passed coordinate hash and CV parity. BGP .2875\u2192.3125 rise8.07kcal/mol coincides with weighted-median q_act\u2212.881\u2192+1.077A while q_acyl remains negative/nonadduct; consistent with HG1 OG1\u2192Thr233 Nterm activation. Thus endpoint compression does not explain away the chemical-state change. Test physical free-energy surfaces, missing states and initialization; do not cosmetically flatten the feature. Initial missing basin is a reporting/reference/coverage problem, not proof that E\u2013S is chemically unstable. Final native-owner fractions and ESS are in endpoint_jump_review/results.json.\nFinal native-owner audit: E\u2013S90.97% compressed into first BGP bin;76.65% of E\u2013S lies at hard s<0. Product99.07% in last BGP bin. Across .2875\u2192.3125,+8.0686kcal/mol,HG1 OG1 ownership99.99956%\u2192Nterm100%;rOH1.004\u21922.115A,rNtermH1.881\u21921.040A,CN1.368\u21921.357A,COG3.752\u21923.177A. Effective weight ESS200\u2192143;70.8% of .3125 weight comes from one history. Proton activation precedes the adduct. This chemical-state change is real within sampled configurations; equilibrium free energy is unresolved.",
+      "takeaway": "Projection comparison \u2022 29 November evidence"
+    },
+    {
+      "kind": "image",
+      "title_size": 36,
+      "caption_size": 22,
+      "takeaway": "174 histories \u2022 151,200 retained frames \u2022 300 K",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results",
+        "https://doi.org/10.1063/1.2432340"
+      ],
+      "title": "MBAR connects all 174 histories",
+      "image": "assets/relay_overlap.png",
+      "caption": "Directed overlap; global connectivity does not establish chemical mixing.",
+      "notes": "Exact directed MBAR matrix from the same 174-history point estimate. Both axes use the identical permutation: measured median q_acyl, then q_act, then q_del. All history IDs and measured median coordinates are in ordered_overlap.json. Logarithmic display floor 1e-8; no histogram-overlap threshold is inferred. This physical lexicographic order differs from prior median-progress order and is stated explicitly. Connectivity is necessary but does not establish equilibrium, independent sampling, or opposite-start agreement."
+    },
+    {
+      "kind": "image",
+      "title_size": 36,
+      "caption_size": 22,
+      "takeaway": "174 histories \u2022 151,200 retained frames \u2022 300 K",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results",
+        "https://doi.org/10.1063/1.2432340"
+      ],
+      "title": "Histories span distinct physical positions",
+      "image": "assets/relay_positions.png",
+      "caption": "Measured window medians; color shows proton delivery q_del. Distances are in \u00c5.",
+      "notes": "Replotted exact measured medians from ordered_overlap.json. Each point is one retained history; points are neither restraint targets nor transition-state locations. q_acyl=d(C_scissile,N_leaving)\u2212d(C_scissile,OG1); q_act=d(OG1,HG1)\u2212d(Nalpha,HG1); q_del=d(Nalpha,HG1)\u2212d(N_leaving,HG1). See frozen analysis request/native CV definition for exact delivery hydrogen and mapping. Euclidean proximity alone does not prove overlap or chemical exchange. Separate full-slide panel avoids reducing labels."
+    },
+    {
+      "kind": "image",
+      "title_size": 36,
+      "caption_size": 22,
+      "takeaway": "174 histories \u2022 151,200 retained frames \u2022 300 K",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results",
+        "https://doi.org/10.1063/1.2432340"
+      ],
+      "title": "Temporal halves remain inconclusive",
+      "image": "assets/relay_halves.png",
+      "caption": "Separate MBAR fits of each history\u2019s chronological halves; uncertainty pending.",
+      "notes": "Each half contains 75600 frames, split in native time order after the single original discard. Separate global MBAR fits, identical bins and fixed reporter reference. BGP maxima 26.0331938 and 26.3065 kcal/mol; maximum absolute bin difference 1.574 kcal/mol. Inspect temporal_halves.json for exact values. Similar maxima do not exclude hidden states, initialization bias, long correlations or unresolved reference-basin compression."
+    },
+    {
+      "kind": "image",
+      "title_size": 36,
+      "caption_size": 22,
+      "takeaway": "174 histories \u2022 151,200 retained frames \u2022 300 K",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results",
+        "https://doi.org/10.1063/1.2432340"
+      ],
+      "title": "Low weight ESS limits interpretation",
+      "image": "assets/relay_support.png",
+      "caption": "Bin-local Kish weight ESS measures weight concentration, not independent samples.",
+      "notes": "Exact weighted_support.json arrays; ESS=(sum w)^2/sum(w^2) within each fixed BGP bin. Three late-progress bins have ESS around 3\u20137 despite many frames. Raw frame count, contributing histories and bin-local weight ESS are distinct. Next gates: matching uncertainty refits; resolved physical endpoint basins; branch/initialization agreement; orthogonal-coordinate and effective-sampling checks. No convergence or barrier claim."
+    },
+    {
+      "kind": "table",
+      "title": "Three reaction-state structures are ready for exploratory sequence design",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/support.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/old_parent_audit.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/later_shoulder_export.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/three_state_selection.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/three_state_generation_plan_review_ready.json"
+      ],
+      "columns": [
+        "Selection",
+        "Interpretation"
+      ],
+      "widths": [
+        4.2,
+        8.0
+      ],
+      "table_height": 4.1,
+      "rows": [
+        [
+          "Earlier shoulder, BGP s = 0.421",
+          "Addition-like parent; previously input-qualified."
+        ],
+        [
+          "Later shoulder, BGP s = 0.579",
+          "Native chemistry and trained-model input checks pass."
+        ],
+        [
+          "Actual peak, BGP s = 0.687",
+          "Current maximum-bin parent; previously input-qualified."
+        ],
+        [
+          "Design interpretation",
+          "Multistate compatibility; activity remains untested."
+        ]
+      ],
+      "notes": "Three-state recommendation: earlier addition-like shoulder activation025 BGP s=.4207008074; later plateau delivery_full003/22_production frame19 s=.5788199523; actual peak D008 primary s=.6874149123. Only the final state is in the current maximum bin[.675,.700). Additional previously qualified peak representatives delivery009(.6962431) and delivery008(.6873386) also remain in that bin. Peak support1801frames,weightESS602,largest frame2.15%; earlier[.4,.45)1702frames ESS197; later[.55,.6)4129frames ESS2794.\n\nNative distances(CN,COG1,OG1HG1,NtermHG1,NsubHG1),A:peak(1.848866,1.482674,2.417418,1.167575,1.490114);earlier(1.440029,2.049664,1.882759,1.102298,2.101896);later(1.512647,1.622134,2.184827,1.021369,1.849827). HG1 is Nterm-owned in all. Later-state restart verification passes exact source coordinates, all three CVs with zero error, and severe-heavy-contact QC.\n\nAll three states pass native LigandMPNN parser/featurization, trained feature-visibility controls and native-sequence encoder/decoder full forward on CPU. No sequences were generated by input qualification. The bounded generation plan is review ready. A cheap multistate pilot need not await a converged PMF or verified TS. Score multistate and E\u2013S compatibility to avoid selecting solely for intermediate overstabilization.\n\nThese are provisional reactive ensemble structures, not three verified transition states. A PES TS requires correct chemical/proton identity, one unstable mode and downhill connectivity. PMF convergence and kinetic-barrier interpretation remain unresolved. Existing original12designs remain the authorized eligible sequence pool until any new sequence output passes the same protections. Each US parent contains one L4; sequence ties across4copies do not imply4occupied sites. Separately approved forward Boltz controls contain4unguided L4 molecules."
+    },
+    {
+      "kind": "table",
+      "title": "Sequence constraints protect the mature catalytic scaffold",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/nyl12_sequence_protection.py",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_THROUGH_NOV30.md",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261130.md"
+      ],
+      "columns": [
+        "Constraint",
+        "Current policy"
+      ],
+      "widths": [
+        4.2,
+        8.0
+      ],
+      "table_height": 4.1,
+      "rows": [
+        [
+          "Pilot masks",
+          "101/92/100/91 fixed positions."
+        ],
+        [
+          "Approved new arm",
+          "14 fixed; 314 variable (pilot: 91/237)."
+        ],
+        [
+          "Protected core",
+          "M1; F113, K156, N186; 230\u2013234; 272\u2013276."
+        ],
+        [
+          "Assembly",
+          "Identical sequences across four copies."
+        ]
+      ],
+      "notes": "The PI explicitly approved a new interface co-design arm with 314 mutable positions and subsequently confirmed that M1 remains protected. The approved arm therefore has 14 fixed and 314 variable positions per precursor. It is separately versioned and must not reinterpret the historical four pilot masks, which protected 101, 92, 100 and 91 positions. The combined pilot mask had 91 fixed and 237 variable positions.\n\nThe 14-position policy core is M1, F113, K156, N186, residues 230\u2013234 and residues 272\u2013276. Identical protein sequences remain tied across all four copies; identical thermal conformations are not required. F101 and M104 are now variable in the new arm. Their effects on maturation, local packing and assembly are context dependent and require qualification. Protection of the 14-position core is a design policy, not proof of functional essentiality at every protected position.\n\nNative preflight for the approved interface co-design arm passed. Its bounded 32-model pilot is queued under a 16-core budget. No completed new-arm prediction, maturation, activity or catalytic-improvement result is claimed here. The following slide retains the distinct frozen morning pilot comparison of 39 accepted Amber models. Mature-state modeling cannot establish precursor autocatalytic processing; nomination requires maturation and activity checks.",
+      "caption": "Native preflight passed; 314-position pilot queued. Results pending."
+    },
+    {
+      "kind": "table",
+      "title": "Two designs preserve near-catalytic poses in both seeds",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/analysis/nyl12_tail_morning_20261130/report.md",
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261130.md"
+      ],
+      "columns": [
+        "Completed comparison",
+        "Outcome"
+      ],
+      "widths": [
+        4.5,
+        7.7
+      ],
+      "table_height": 4.1,
+      "rows": [
+        [
+          "Accepted Amber models",
+          "39 models: WT plus 19 designs."
+        ],
+        [
+          "WT geometry",
+          "8/8 site instances meet Tier A/B."
+        ],
+        [
+          "Design leads",
+          "tail_43 and tail_44: 7/8 each."
+        ],
+        [
+          "Native confidence",
+          "ipSAE2 below WT; activity unproven."
+        ]
+      ],
+      "notes": "Observed 30 November 2026 at 13:26:50 UTC: 91 of 98 native predictions completed; 90 passed native chemical and assembly QC. The 39 force-converged, chemically and structurally accepted Amber models represent WT plus 19 designs. Two seeds are available for WT and 18 designs. These counts describe the frozen morning report, not completion of the remaining cases.\n\nPhysical site order is AE, BF, CG, DH. After relaxation, WT seed 03 has tiers A,A,A,A and WT seed 04 has B,A,A,A. tail_43 seed 03 has B,A,U,A and seed 04 has B,A,B,A. tail_44 seed 03 has A,B,B,B and seed 04 has U,B,B,A. U means unassigned. Thus WT has 8/8 Tier A/B site instances; tail_43 and tail_44 each have 7/8. No completed design matches WT across both seeds.\n\nMean native protein-aligned, physically paired protomer\u2013ligand ipSAE2 scores are 0.03171 for WT, 0.01788 for tail_43 and 0.02126 for tail_44. These values come from native predictions; no confidence score is inferred from Amber-relaxed coordinates. Maximum-parent backbone RMSD ranges are 2.48\u20132.59 \u00c5 for WT, 1.86\u20132.04 \u00c5 for tail_43 and 2.08\u20132.32 \u00c5 for tail_44. Mean 51-heavy-atom catalytic RMSDs after the common global backbone fit are approximately 1.23, 1.28 and 1.21 \u00c5, respectively. Lower whole-protein backbone RMSD therefore does not establish improved catalytic placement.\n\nWT remains the stronger geometric control. The leads are structural prioritization signals; activity, affinity, maturation, dynamic persistence and barrier improvement are unproven. The unequal, incomplete relaxation subset and differently sampled genotypes do not establish a causal tail benefit. The remaining 51 QC-passing native models are outside this frozen Amber comparison and require the separate finite continuation. Historical standard-versus-Lightning results remain in their original report and are a different experiment.",
+      "caption": "Two prediction seeds; dynamic persistence and maturation remain untested."
+    },
+    {
+      "kind": "table",
+      "title": "Current designs are screened for positive-\u03c6 substrate poses",
+      "columns": [
+        "Gate after matched relaxation",
+        "Requirement"
+      ],
+      "rows": [
+        [
+          "Local orientation",
+          "Positive \u03c6 under the current ordered definition."
+        ],
+        [
+          "Tier A: strict geometry",
+          "d\u2081\u22643.2 \u00c5; d\u2082,d\u2083\u22643.8 \u00c5; \u03b1=90\u2013120\u00b0."
+        ],
+        [
+          "Tier B: broad geometry",
+          "d\u2081\u22643.5 \u00c5; d\u2082,d\u2083\u22644.0 \u00c5; \u03b1=85\u2013125\u00b0."
+        ],
+        [
+          "Additional checks",
+          "Valid amide graph; |\u03c6| range; proton delivery."
+        ]
+      ],
+      "notes": "Design target: explicit target_phi_sign = +1, the PI-approved positive-\u03c6 orientation, together with Tier A or B geometry after matched relaxation. Our previous negative-only target assumption was wrong and is withdrawn. Numerical signs and molecular coordinates are unchanged.\n\nThe current function is projected_herschlag_phi(OG1, Ocarbonyl, Ccarbonyl, Namide, CadjacentC). It projects carbonyl C onto the plane through Ocarbonyl, Namide and CadjacentC, then evaluates the signed torsion OG1 \u2192 Ocarbonyl \u2192 Cprojected \u2192 CadjacentC. Thr N\u03b1 is not an input. The selected control amide is O50/C55/N57/C63. Calibrate every new atom mapping against the explicit approved reference.\n\nd1 = Thr233 OG1\u2013scissile C; d2 = Phe113 N\u2013carbonyl O; d3 = Asn186 ND2\u2013carbonyl O. Strict |\u03c6| is 70\u2013110\u00b0; broad |\u03c6| is 60\u2013125\u00b0. N\u03b1\u2013leaving N is a separate proton-delivery metric. Positive-\u03c6 Boltz WT sites meet the desired static orientation and A geometry; negative-\u03c6 AF3 sites are opposite and reject on local geometry. These are structural criteria, not activity measurements.\n\nWT and variants use the same protein MSA and protein-only crystal-template policy, with unguided PA6; record every amide/register. No model was rejected or Amber withheld by the mistaken negative-only advice. The generalized gate uses explicit target sign +1. The approved_positive_pose_reference_20261127.json independently validates the Boltz positive-phi reference against all eight before/after sites, source coordinates, image hashes and PI confirmation. The active-site camera uses protein-based proper rotations only, with Thr233 below, Phe113 upper left, Asn186 upper right and protein N terminus right; ligand poses are never mirrored.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_MECHANISM_ROADMAP.md",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/wt_protein_template_controls_20261127/amber_relaxation_20261127/af3_template_seed20261126/postprocess/before_after_site_summary.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/wt_protein_template_controls_20261127/amber_relaxation_20261127/boltz_template_seed20261126/postprocess/before_after_site_summary.json",
+        "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/wt_protein_template_controls_20261127/amber_relaxation_20261127/approved_positive_pose_reference_20261127.json"
+      ],
+      "font_size": 24,
+      "table_height": 4.0,
+      "widths": [
+        4.6,
+        7.6
+      ],
+      "title_size": 34,
+      "caption": "Target pose: positive \u03c6 with the stated atom ordering.",
+      "caption_size": 20
+    },
+    {
+      "kind": "table",
+      "title": "Nomination can proceed from matched structural evidence",
+      "title_size": 34,
+      "font_size": 24,
+      "caption_size": 20,
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/docs/NYL12_UPDATE_20261129.md"
+      ],
+      "columns": [
+        "Near-term decision",
+        "Required evidence"
+      ],
+      "widths": [
+        4.1,
+        8.1
+      ],
+      "table_height": 4.1,
+      "rows": [
+        [
+          "Sampling and mechanism",
+          "Test branch mixing, basin coverage and parent sensitivity."
+        ],
+        [
+          "Predictor qualification",
+          "Match WT/design features, settings and physical QC."
+        ],
+        [
+          "Candidate shortlist",
+          "Assembly, positive \u03c6, catalytic contacts and independent MD."
+        ],
+        [
+          "Experimental test",
+          "Purified WT + a few designs: expression, maturation, PA6 activity."
+        ]
+      ],
+      "notes": "PI experimental nomination does not require a verified PES TS or converged QM/MM PMF when supported sequence,assembly,structural and dynamic evidence is available. No candidate is presently claimed improved. Chemistry can precede experiments if resources permit or explain later measured improvement; no post hoc tuning to reproduce assay results. Continue current sampling and use deterministic milestone reviews from1December rather than routine repeated LLM monitoring. Future matched300K/348.15K simulations can test assay-temperature relevance; no present temperature extrapolation. Full PMF/TS and pKa qualification remain scientific work, not administrative gates to every experimental test."
+    },
+    {
+      "kind": "table",
+      "title": "Appendix: Eyring rates illustrate \u0394G\u2021 sensitivity",
+      "columns": [
+        "\u0394G\u2021 (kcal mol\u207b\u00b9)",
+        "300 K",
+        "348.15 K"
+      ],
+      "rows": [
+        [
+          "20",
+          "0.017",
+          "2"
+        ],
+        [
+          "22",
+          "0.00059",
+          "0.11"
+        ],
+        [
+          "24",
+          "2.1e-05",
+          "0.0062"
+        ],
+        [
+          "26",
+          "7.2e-07",
+          "0.00035"
+        ],
+        [
+          "28",
+          "2.5e-08",
+          "1.9e-05"
+        ],
+        [
+          "30",
+          "8.7e-10",
+          "1.1e-06"
+        ]
+      ],
+      "widths": [
+        4.2,
+        4.0,
+        4.0
+      ],
+      "table_height": 4.25,
+      "font_size": 24,
+      "caption": "k = (kBT/h) exp[\u2212\u0394G\u2021/(RT)]; \u03ba = 1; rates in s\u207b\u00b9. Assumed \u0394G\u2021, not a conversion prediction.",
+      "notes": "Elementary Eyring rates assume transmission coefficient \u03ba=1 and a specified activation free energy at each temperature. The calculation does not predict the temperature dependence of the barrier. Lysate conversion depends on active-enzyme concentration, substrate accessibility, adsorption, binding and product release. A potential-energy maximum cannot be inserted as \u0394G\u2021. Constants: exact SI kB=1.380649e\u221223J K\u22121 and h=6.62607015e\u221234J s;R=0.00198720425864083kcal mol\u22121K\u22121. Computed consistently from kBT/h for both temperatures; 348.15K is75\u00b0C. \u03ba=1. \u0394G\u2021 is an assumed activation free energy at each temperature, never the16.31kcal/mol potential-energy maximum.",
+      "sources": [
+        "/data/jpc/covalent-enzyme-design/manuscript/RESULTS_DRAFT.md",
+        "https://physics.nist.gov/cgi-bin/cuu/Value?k",
+        "https://physics.nist.gov/cgi-bin/cuu/Value?h"
+      ],
+      "title_size": 34,
+      "caption_size": 20
+    }
+  ]
+}

@@ -12,6 +12,11 @@ from pathlib import Path
 from typing import Any
 
 from .jobs import launch_job
+from .design_pipeline_budget import (
+    REPORT_STAGES,
+    budget_report_status,
+    close_budget,
+)
 
 from .design_pipeline_manifest import (
     DEPENDENCIES,
@@ -99,6 +104,9 @@ def _advance_case(
 ) -> None:
     for name in STAGES:
         previous = states.get(name, {})
+        budget_report = state.get("budget_exhausted", False) and name in REPORT_STAGES
+        if state.get("budget_exhausted", False) and name not in REPORT_STAGES:
+            continue
         if previous.get("status") in {"failed", "blocked"}:
             continue
         dependencies = DEPENDENCIES[name]
@@ -111,7 +119,7 @@ def _advance_case(
         if failed and not report_stage:
             states[name] = {"status": "blocked", "dependencies": failed}
             continue
-        if any(
+        if not budget_report and any(
             (
                 states.get(dep, {}).get("status")
                 not in {"completed", "failed", "blocked"}
@@ -134,7 +142,7 @@ def _advance_case(
         if any(row.get("status") != "completed" for row in paired_states):
             states[name] = {"status": "pending_control", "paired_control": paired}
             continue
-        if any(
+        if not budget_report and any(
             state["cases"].get(other["case_id"], {}).get(required, {}).get("status")
             not in {"completed", "failed", "blocked"}
             for other in plan["cases"]
@@ -144,7 +152,9 @@ def _advance_case(
             continue
         action = f"case={case['case_id']} stage={name} inspect/adopt/advance"
         # Logging is outside failure isolation: a logging failure aborts mutations.
-        if "command" in stage:
+        journaled = "command" in stage and previous.get("status") != "completed"
+        unchanged = False
+        if journaled:
             _journal(plan, "intent", action)
         try:
             receipt = inspect_receipt(stage)
@@ -163,6 +173,7 @@ def _advance_case(
                     raise ValueError(
                         "Previously accepted receipt changed or disappeared"
                     )
+                unchanged = True
                 continue
             if receipt is not None:
                 states[name] = {"status": "completed", **receipt}
@@ -212,11 +223,16 @@ def _advance_case(
             TimeoutError,
             subprocess.TimeoutExpired,
         ) as exc:
+            if "command" in stage and not journaled:
+                unchanged = True  # A logger failure must not publish mutations.
+                _journal(plan, "intent", action)
+                unchanged = False
             states[name] = {"status": "failed", "error": f"{type(exc).__name__}: {exc}"}
             LOGGER.error("%s: %s", action, exc)
         finally:
-            _publish(state_path, state)
-            if "command" in stage:
+            if not unchanged:
+                _publish(state_path, state)
+            if "command" in stage and not unchanged:
                 _journal(
                     plan,
                     "outcome",
@@ -259,7 +275,17 @@ def run_once(plan_path: Path, output: Path) -> dict[str, Any]:
                 "Plan changed; create a new explicitly authorized continuation"
             )
         if time.time() - state["started_unix"] > plan["max_seconds"]:
-            state["status"] = "budget_exhausted"
+            close_budget(plan, state)
+            for case in plan["cases"]:
+                _advance_case(
+                    plan,
+                    case,
+                    state["cases"][case["case_id"]],
+                    output,
+                    state_path,
+                    state,
+                )
+            state["status"] = budget_report_status(state)
         else:
             for case in plan["cases"]:
                 states = state["cases"].setdefault(case["case_id"], {})
@@ -297,6 +323,6 @@ def watch(
         raise ValueError("Watch interval must be between 1 and 60 seconds")
     while True:
         state = run_once(plan_path, output)
-        if state["status"] != "waiting":
+        if state["status"] not in {"waiting", "finalizing_budget"}:
             return state
         time.sleep(interval_seconds)

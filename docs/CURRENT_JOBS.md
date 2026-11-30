@@ -1,5 +1,26 @@
 # Current jobs and tests
 
+**30 November continuation:** the superseded idle canonical waiter was
+stopped with explicit PI authorization; active CI/US workers were untouched.
+The remaining 51 QC-passing predictions now have a finite Amber/scoring
+continuation (`downstream/release05`), preserving the original 39 accepted
+endpoints. End-to-end comparison/ranking and cutoff reporting are scripted.
+Eight new combined-mask controls have been generated; their complete canary
+passed and released the remaining predictions. The PI-approved 314-position
+arm retains M1/113/156/186/230–234/272–276, against the matched 237-position
+control. Its native queue is `nyl12_core314_comparison_20261130`; downstream
+is `core314_downstream34_20261130`. These wait on actual predecessor/native
+resource drain, then fixed activation budgets of 20 hours for native predictions
+and 24 hours overall. Exact states and receipts are indexed in
+`analysis/design_continuation_20261130/summary.json`. Protein-only per-interface
+ipTM/ipSAE2 accompanies matched WT assembly comparisons.
+The existing maximum parent remains in the latest peak bin; no
+replacement is required for the exploratory pilot. Standalone MD validation is
+[`compare_design_md.py`](../scripts/compare_design_md.py), documented in
+[DESIGNS_MD_COMPARISON.md](DESIGNS_MD_COMPARISON.md); it does not launch MD.
+The [30 November presentation](presentations/nyl12_progress_20261130/Nyl12_PA6_progress_20261130.pptx)
+contains separate PMF, overlap and physical-window-position slides.
+
 **30 November morning, authoritative update:** all 52 finite relay corrective
 histories completed 15 ps; no Sander/PMEMD engines remain on Azalea, Verbena or
 DGX. Violet still has 40 direct-US and two hydration engines. Matching

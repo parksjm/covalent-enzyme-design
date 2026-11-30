@@ -182,3 +182,40 @@ def test_future_prepare_and_run_use_same_resolved_native_hash_contract(
     consumed = json.loads(Path(run[run.index("--config") + 1]).read_text())
     assert consumed["source_sha256"][config["native_qc"]] == digest(config["native_qc"])
     assert config["native_qc"] not in json.loads(template.read_text())["source_sha256"]
+
+
+@pytest.mark.parametrize(
+    "failed_field",
+    [
+        "force_converged",
+        "chemical_after_accepted",
+        "endpoint_assembly_accepted",
+    ],
+)
+def test_endpoint_gate_rejects_independent_scientific_failure(
+    tmp_path: Path,
+    failed_field: str,
+) -> None:
+    """Real receipt artifacts pass only while all independent checks pass."""
+    from nyl12_covalent.design_pipeline_manifest import inspect_receipt
+
+    plan = build_plan(spec_fixture(tmp_path), tmp_path / "automatic.json")
+    stage = plan["cases"][0]["stages"]["endpoint_qc"]
+    receipt = Path(stage["receipt"])
+    receipt.parent.mkdir(parents=True)
+    relaxed = Path(stage["artifact_paths"][0])
+    relaxed.parent.mkdir(parents=True)
+    relaxed.write_text("accepted canonical heavy atoms")
+    value = {
+        "native_accepted": True,
+        "MD_launched": False,
+        "force_converged": True,
+        "chemical_after_accepted": True,
+        "endpoint_assembly_accepted": True,
+    }
+    write(receipt, value)
+    assert inspect_receipt(stage) is not None
+    value[failed_field] = False
+    write(receipt, value)
+    with pytest.raises(ValueError, match=failed_field):
+        inspect_receipt(stage)

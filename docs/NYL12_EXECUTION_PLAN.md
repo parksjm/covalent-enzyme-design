@@ -1,5 +1,18 @@
 # Nyl12 execution plan from December 2026
 
+**30 November execution release:** finish 51 accepted-native Amber/scoring
+cases through the source-pinned release05 controller; original 39 endpoints
+remain adopted. Eight new combined91 control sequences use both Violet GPUs.
+The PI approved 16 new core14 sequences (314 mutable positions, M1 retained)
+for a bounded comparison with those 237-position controls. Each cohort has two
+matched prediction seeds and exact WT adoption. Core generation/prediction and
+subsequent Amber/filter/ranking are persistent queued jobs, with a full actual
+canary before cohort release. No MD is launched by this workflow; use the
+[separate validated MD procedure](DESIGNS_MD_COMPARISON.md). Existing reaction-
+state parents remain appropriate provisional design inputs under the latest
+peak audit. Active CI/US remain unchanged; only the explicitly superseded
+canonical waiter was stopped. See the current dated update and job register.
+
 **30 November checkpoint supersedes earlier execution estimates:** the latest
 canonical point fit contains 174 histories/151,200 observations; all 52
 corrective histories reached 15 ps. The fixed BGP maximum is 26.1881 kcal/mol

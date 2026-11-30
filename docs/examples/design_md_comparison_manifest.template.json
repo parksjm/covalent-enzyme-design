@@ -1,0 +1,367 @@
+{
+  "comparison": {
+    "schema_version": 1,
+    "target_phi_sign": 1,
+    "approved_reference": {
+      "path": "/ABSOLUTE/REPLACE/approved_positive_phi_reference.json",
+      "sha256": "REPLACE_SHA256"
+    },
+    "protocol": {
+      "protonation": "REPLACE_EXPLICIT_FOUR_SITE_STATE",
+      "temperature_K": 300,
+      "force_field": "REPLACE_QUALIFIED_FF",
+      "parameter_release": "REPLACE_RELEASE_DIGEST",
+      "integrator": "REPLACE_TIMESTEP_THERMOSTAT_BAROSTAT",
+      "solvent": "REPLACE_WATER_IONS",
+      "restraints": "REPLACE_EXACT_RESTRAINTS_OR_NONE",
+      "production_protocol": "REPLACE_PROTOCOL_DIGEST",
+      "geometry_method": "relay_any_amide_plus_site_minimum_image_plus_native_fit_v1",
+      "mapping_contract": "normalized_alpha_1_232_beta_1_96_to_precursor_beta_plus232_L4_source_graph_v1",
+      "equilibration_ps": 500
+    },
+    "native_thr_role": "diagnostic_only",
+    "dt_ps": 10,
+    "first_time_ps": 10,
+    "frames": 10000
+  },
+  "replicas": [
+    {
+      "name": "WT_seed101",
+      "cohort": "WT",
+      "producer": {
+        "inputs": {
+          "topology": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/system.prmtop",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "trajectory": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/production.nc",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "atom_mapping": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/canonical_mapping.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "source_graph": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/L4.mol2",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "reference_cif": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/native_reference.cif",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "md_acceptance": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed101/md_scientific_acceptance.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "producer_source": [
+            {
+              "path": "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/design_md_geometry_producer.py",
+              "sha256": "REPLACE_SHA256"
+            }
+          ]
+        },
+        "approved_reference": {
+          "path": "/ABSOLUTE/REPLACE/approved_positive_phi_reference.json",
+          "sha256": "REPLACE_SHA256"
+        },
+        "protocol": {
+          "protonation": "REPLACE_EXPLICIT_FOUR_SITE_STATE",
+          "temperature_K": 300,
+          "force_field": "REPLACE_QUALIFIED_FF",
+          "parameter_release": "REPLACE_RELEASE_DIGEST",
+          "integrator": "REPLACE_TIMESTEP_THERMOSTAT_BAROSTAT",
+          "solvent": "REPLACE_WATER_IONS",
+          "restraints": "REPLACE_EXACT_RESTRAINTS_OR_NONE",
+          "production_protocol": "REPLACE_PROTOCOL_DIGEST",
+          "geometry_method": "relay_any_amide_plus_site_minimum_image_plus_native_fit_v1",
+          "mapping_contract": "normalized_alpha_1_232_beta_1_96_to_precursor_beta_plus232_L4_source_graph_v1",
+          "equilibration_ps": 500
+        },
+        "seed": 101,
+        "time_offset_ps": 500,
+        "dt_ps": 10,
+        "first_time_ps": 10,
+        "frames": 10000,
+        "producer_argv": [
+          "uv",
+          "run",
+          "python",
+          "scripts/compare_design_md.py",
+          "run",
+          "--manifest",
+          "/ABSOLUTE/REPLACE/run_manifest.json",
+          "--output",
+          "/ABSOLUTE/REPLACE/analysis"
+        ]
+      }
+    },
+    {
+      "name": "WT_seed202",
+      "cohort": "WT",
+      "producer": {
+        "inputs": {
+          "topology": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/system.prmtop",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "trajectory": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/production.nc",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "atom_mapping": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/canonical_mapping.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "source_graph": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/L4.mol2",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "reference_cif": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/native_reference.cif",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "md_acceptance": [
+            {
+              "path": "/ABSOLUTE/REPLACE/WT_seed202/md_scientific_acceptance.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "producer_source": [
+            {
+              "path": "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/design_md_geometry_producer.py",
+              "sha256": "REPLACE_SHA256"
+            }
+          ]
+        },
+        "approved_reference": {
+          "path": "/ABSOLUTE/REPLACE/approved_positive_phi_reference.json",
+          "sha256": "REPLACE_SHA256"
+        },
+        "protocol": {
+          "protonation": "REPLACE_EXPLICIT_FOUR_SITE_STATE",
+          "temperature_K": 300,
+          "force_field": "REPLACE_QUALIFIED_FF",
+          "parameter_release": "REPLACE_RELEASE_DIGEST",
+          "integrator": "REPLACE_TIMESTEP_THERMOSTAT_BAROSTAT",
+          "solvent": "REPLACE_WATER_IONS",
+          "restraints": "REPLACE_EXACT_RESTRAINTS_OR_NONE",
+          "production_protocol": "REPLACE_PROTOCOL_DIGEST",
+          "geometry_method": "relay_any_amide_plus_site_minimum_image_plus_native_fit_v1",
+          "mapping_contract": "normalized_alpha_1_232_beta_1_96_to_precursor_beta_plus232_L4_source_graph_v1",
+          "equilibration_ps": 500
+        },
+        "seed": 202,
+        "time_offset_ps": 500,
+        "dt_ps": 10,
+        "first_time_ps": 10,
+        "frames": 10000,
+        "producer_argv": [
+          "uv",
+          "run",
+          "python",
+          "scripts/compare_design_md.py",
+          "run",
+          "--manifest",
+          "/ABSOLUTE/REPLACE/run_manifest.json",
+          "--output",
+          "/ABSOLUTE/REPLACE/analysis"
+        ]
+      }
+    },
+    {
+      "name": "design_seed101",
+      "cohort": "design",
+      "producer": {
+        "inputs": {
+          "topology": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/system.prmtop",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "trajectory": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/production.nc",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "atom_mapping": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/canonical_mapping.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "source_graph": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/L4.mol2",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "reference_cif": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/native_reference.cif",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "md_acceptance": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed101/md_scientific_acceptance.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "producer_source": [
+            {
+              "path": "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/design_md_geometry_producer.py",
+              "sha256": "REPLACE_SHA256"
+            }
+          ]
+        },
+        "approved_reference": {
+          "path": "/ABSOLUTE/REPLACE/approved_positive_phi_reference.json",
+          "sha256": "REPLACE_SHA256"
+        },
+        "protocol": {
+          "protonation": "REPLACE_EXPLICIT_FOUR_SITE_STATE",
+          "temperature_K": 300,
+          "force_field": "REPLACE_QUALIFIED_FF",
+          "parameter_release": "REPLACE_RELEASE_DIGEST",
+          "integrator": "REPLACE_TIMESTEP_THERMOSTAT_BAROSTAT",
+          "solvent": "REPLACE_WATER_IONS",
+          "restraints": "REPLACE_EXACT_RESTRAINTS_OR_NONE",
+          "production_protocol": "REPLACE_PROTOCOL_DIGEST",
+          "geometry_method": "relay_any_amide_plus_site_minimum_image_plus_native_fit_v1",
+          "mapping_contract": "normalized_alpha_1_232_beta_1_96_to_precursor_beta_plus232_L4_source_graph_v1",
+          "equilibration_ps": 500
+        },
+        "seed": 101,
+        "time_offset_ps": 500,
+        "dt_ps": 10,
+        "first_time_ps": 10,
+        "frames": 10000,
+        "producer_argv": [
+          "uv",
+          "run",
+          "python",
+          "scripts/compare_design_md.py",
+          "run",
+          "--manifest",
+          "/ABSOLUTE/REPLACE/run_manifest.json",
+          "--output",
+          "/ABSOLUTE/REPLACE/analysis"
+        ]
+      }
+    },
+    {
+      "name": "design_seed202",
+      "cohort": "design",
+      "producer": {
+        "inputs": {
+          "topology": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/system.prmtop",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "trajectory": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/production.nc",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "atom_mapping": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/canonical_mapping.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "source_graph": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/L4.mol2",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "reference_cif": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/native_reference.cif",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "md_acceptance": [
+            {
+              "path": "/ABSOLUTE/REPLACE/design_seed202/md_scientific_acceptance.json",
+              "sha256": "REPLACE_SHA256"
+            }
+          ],
+          "producer_source": [
+            {
+              "path": "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/design_md_geometry_producer.py",
+              "sha256": "REPLACE_SHA256"
+            }
+          ]
+        },
+        "approved_reference": {
+          "path": "/ABSOLUTE/REPLACE/approved_positive_phi_reference.json",
+          "sha256": "REPLACE_SHA256"
+        },
+        "protocol": {
+          "protonation": "REPLACE_EXPLICIT_FOUR_SITE_STATE",
+          "temperature_K": 300,
+          "force_field": "REPLACE_QUALIFIED_FF",
+          "parameter_release": "REPLACE_RELEASE_DIGEST",
+          "integrator": "REPLACE_TIMESTEP_THERMOSTAT_BAROSTAT",
+          "solvent": "REPLACE_WATER_IONS",
+          "restraints": "REPLACE_EXACT_RESTRAINTS_OR_NONE",
+          "production_protocol": "REPLACE_PROTOCOL_DIGEST",
+          "geometry_method": "relay_any_amide_plus_site_minimum_image_plus_native_fit_v1",
+          "mapping_contract": "normalized_alpha_1_232_beta_1_96_to_precursor_beta_plus232_L4_source_graph_v1",
+          "equilibration_ps": 500
+        },
+        "seed": 202,
+        "time_offset_ps": 500,
+        "dt_ps": 10,
+        "first_time_ps": 10,
+        "frames": 10000,
+        "producer_argv": [
+          "uv",
+          "run",
+          "python",
+          "scripts/compare_design_md.py",
+          "run",
+          "--manifest",
+          "/ABSOLUTE/REPLACE/run_manifest.json",
+          "--output",
+          "/ABSOLUTE/REPLACE/analysis"
+        ]
+      }
+    }
+  ],
+  "numbering_definitions": {
+    "biological_canonical": "Precursor residue numbering: catalytic Thr233; Asp272 and Asp274.",
+    "internal_atom_keys": "Evaluator alpha chains A-D use 1-232; beta chains E-H use normalized local 1-96, equal to precursor canonical residue minus 232. Local beta1=Thr233; beta40=Asp272; beta42=Asp274.",
+    "sites": "AE=A(alpha)+E(beta); BF=B+F; CG=C+G; DH=D+H. These are physical sites nested within one replica.",
+    "topology_indices": "Explicit topology residue_index1 descriptors are independent of biological and evaluator numbering; no residue929 assumption."
+  }
+}

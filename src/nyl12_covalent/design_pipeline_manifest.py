@@ -196,6 +196,12 @@ def write_terminal_case_manifest(
                 "status": "failed" if failures else "completed",
                 "failures": failures,
                 "error": json.dumps(failures) if failures else None,
+                "execution_states": {
+                    name: row["status"]
+                    for name, row in stages.items()
+                    if name not in {"metrics", "inspection"}
+                },
+                "cutoff_snapshot": state.get("budget_exhausted", False),
             }
         )
     path.parent.mkdir(parents=True, exist_ok=True)

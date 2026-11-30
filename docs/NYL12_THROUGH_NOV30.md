@@ -1,5 +1,23 @@
 # Nyl12: active plan through 30 November 2026
 
+**30 November continuation:** the superseded idle canonical waiter was
+stopped with explicit PI authorization; active CI/US workers were untouched.
+The remaining 51 QC-passing predictions now have a finite Amber/scoring
+continuation (`downstream/release05`), preserving the original 39 accepted
+endpoints. End-to-end comparison/ranking and cutoff reporting are scripted.
+Eight new combined-mask controls have been generated; their complete native/
+Amber/scoring/ranking canary passed and released the remaining predictions.
+The PI-approved 314-position arm is queued in tmux, retaining
+M1/113/156/186/230–234/272–276, against the matched 237-position control.
+It contains 16 new sequences versus eight controls, each with two prediction
+seeds. Native resource-drain and scientific gates precede release. Protein-only
+interface ipTM/ipSAE2 and contact maps accompany the WT comparison. The existing maximum parent remains in the latest peak bin; no
+replacement is required for the exploratory pilot. Standalone MD validation is
+[`compare_design_md.py`](../scripts/compare_design_md.py), documented in
+[DESIGNS_MD_COMPARISON.md](DESIGNS_MD_COMPARISON.md); it does not launch MD.
+The [30 November presentation](presentations/nyl12_progress_20261130/Nyl12_PA6_progress_20261130.pptx)
+contains separate PMF, overlap and physical-window-position slides.
+
 **30 November morning:** the overnight pilot ended at its finite cutoff with
 91 native predictions (90 QC passes) and 39 accepted Amber models. WT has
 4/4 positive-phi Tier A/B sites in both seeds; tail_43 and tail_44 each have

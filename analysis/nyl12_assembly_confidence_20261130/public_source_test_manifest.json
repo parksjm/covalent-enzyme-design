@@ -1,0 +1,51 @@
+{
+  "observed_utc": "2026-11-30T15:40:22.398197+00:00",
+  "public_source_test_paths": [
+    "src/nyl12_covalent/design_pipeline.py",
+    "src/nyl12_covalent/design_pipeline_builder.py",
+    "src/nyl12_covalent/design_pipeline_manifest.py",
+    "src/nyl12_covalent/design_pipeline_budget.py",
+    "src/nyl12_covalent/design_pipeline_ranking.py",
+    "src/nyl12_covalent/design_queue_drain.py",
+    "src/nyl12_covalent/design_assembly_reporting.py",
+    "src/nyl12_covalent/design_assembly_confidence.py",
+    "tests/test_design_pipeline.py",
+    "tests/test_design_pipeline_builder.py",
+    "tests/test_design_pipeline_budget.py",
+    "tests/test_design_pipeline_ranking.py",
+    "tests/test_design_queue_drain.py",
+    "tests/test_design_assembly_reporting.py",
+    "tests/test_design_assembly_confidence.py"
+  ],
+  "sha256": {
+    "src/nyl12_covalent/design_pipeline.py": "44c7038be052114e3536b7e2eac8ec46988d313516352764e083755597c02c7c",
+    "src/nyl12_covalent/design_pipeline_builder.py": "cc03dde55be8fb9a8bdf446b1e54593ca0b652c8bb1db168b3fdbdcc7b57d4a1",
+    "src/nyl12_covalent/design_pipeline_manifest.py": "dbbebdde14076de078e09a905a7223c79f5dbce80fdd743772f516875ceafc95",
+    "src/nyl12_covalent/design_pipeline_budget.py": "8413cb142f5768b546cfee2c749f6c0cbed6c1ca9124abba2d12eb031ba51fd6",
+    "src/nyl12_covalent/design_pipeline_ranking.py": "9a9126acd20e56aa8945bf9a487b6df599285038ef3b585faaacc400a32aec6c",
+    "src/nyl12_covalent/design_queue_drain.py": "4d94ce7a8011b35b13f5dbd4b38d692391ce28d525798bb3123944dc23032903",
+    "src/nyl12_covalent/design_assembly_reporting.py": "f15c1f8fd5b2cfad8c61b38696f93124b724db384abe528b919949a9bda9676c",
+    "src/nyl12_covalent/design_assembly_confidence.py": "b78cc3d9bf68a6f2ca08ced4886af698af07fe57d9b26012c868923d0c64e4ff",
+    "tests/test_design_pipeline.py": "3ef1390620e73015f2fd900e05cf90beaf687cf890afaeca23ab7512154455bf",
+    "tests/test_design_pipeline_builder.py": "f8de0e7509845ca008aabefe890395a0c7dae0980edbe1621d61bafdf40fc1e5",
+    "tests/test_design_pipeline_budget.py": "a0c412628b8e39aacfaaa187a7e0afbb49af0b709c93a9928ead82437b9d7b77",
+    "tests/test_design_pipeline_ranking.py": "4b6004ed18a1505ffcd74373f1ead6485da43fb3e41390b0f7af2ef0bde0442a",
+    "tests/test_design_queue_drain.py": "3a89399fcd875536beae8610bead8fae65537f14fe6b4ebd5b4cd832069514e7",
+    "tests/test_design_assembly_reporting.py": "b6fdf92f59e7cd9b17832f86aaafdfa687e39bfe9413e1d3b9b7f29440d5000c",
+    "tests/test_design_assembly_confidence.py": "07d5a7717de2754286d7e68d16c36c7136fb26a578cc6a68d4c3b7a879dd73f8"
+  },
+  "verification": {
+    "focused": "46passed",
+    "Ruff": "all15paths clean",
+    "earlier_full_suite": "3677passed17skipped",
+    "new_coverage": {
+      "budget": 100,
+      "ranking": 94,
+      "drain_guard": 91,
+      "assembly_contacts": 100,
+      "protein_interface_confidence": 100
+    }
+  },
+  "no_novel_sequences_or_models": true,
+  "active_runtimes_use_frozen_copies": true
+}

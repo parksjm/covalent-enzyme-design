@@ -1,5 +1,36 @@
 # Automatic finite design pipeline
 
+**30 November qualified continuation:** the remaining 51 native-QC-passing
+models and the new 314-versus 237-variable-position comparison use persistent,
+source-pinned queues through native QC, Amber, native ipSAE2, all 48 geometry,
+all-parent RMSD and geometric ranking. Both actual canaries completed these
+stages; valid zero-Tier results were reported as geometric negatives and still
+qualified execution. Paired force/chemistry/assembly-accepted models rank before
+singletons; ordering then uses minimum and total positive-phi A/B sites across
+seeds, with deterministic ties. Confidence and RMSD are descriptive independent
+columns, not an uncalibrated weighted activity score. Cutoff finalization emits
+an explicit partial snapshot, preserving the original records. MD validation is
+a [separate procedure](DESIGNS_MD_COMPARISON.md) and is never submitted here.
+
+Protein assembly confidence is evaluated separately from PA6 binding geometry.
+Native protein–protein ipTM and ipSAE2 are compared with matched WT for each
+of the four alpha/beta protomers and all six interprotomer pairs, retaining raw
+directional scores and their chain mappings. A global score that mixes protein
+and ligand interfaces cannot substitute for this comparison. Interprotomer
+ipSAE2 uses the native grouped-protomer calculation; its ipTM table retains the
+constituent native chain-pair components and labels their arithmetic mean
+explicitly. That mean is not a newly calculated grouped ipTM score. Before/after Amber
+protein contact matrices provide complementary structural evidence; the native
+PAE is not reassigned to relaxed coordinates. Agreement across prediction seeds
+supports the modeled assembly, while expression, oligomerization and precursor
+maturation remain experimental checks. These descriptive signals do not create
+an uncalibrated composite activity score or a new arbitrary acceptance cutoff.
+Current alpha/beta pairing is verified, but interprotomer confidence labels have
+not been registered to WT by a global identical-protomer permutation. Per-label
+WT differences can therefore compare different spatial contact classes. Inspect
+actual contact maps and contacting-interface score distributions; retain both
+native directions. See the [mapping interpretation](../analysis/nyl12_assembly_confidence_20261130/INTERPRETATION.md).
+
 Observation: 29 November 2026. JSON plans, worker receipts and watcher state supersede this operational description.
 
 ## Stable commands

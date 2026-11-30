@@ -1,0 +1,44 @@
+{
+  "observed_date_New_York": "2026-11-30",
+  "current_histories": 174,
+  "current_frames": 151200,
+  "peak_s_center": 0.6875,
+  "peak_bin": [
+    0.675,
+    0.7
+  ],
+  "peak_profile_maximum_kcal_mol": 26.188141599339147,
+  "existing_parent": "maximum_bin_primary_01",
+  "existing_parent_source_state": "geranium_mixing6/D008_from_D010",
+  "existing_parent_source_frame1based": 72,
+  "existing_parent_s": 0.6874614768645806,
+  "existing_parent_q_A": [
+    0.36619222891855596,
+    1.2498423103274576,
+    -0.322539005627708
+  ],
+  "current_peak_weighted_q_mean_A": [
+    0.3329913097330278,
+    1.1870716650925077,
+    -0.33781329919181685
+  ],
+  "CV_delta_A": [
+    0.033200919185528144,
+    0.0627706452349499,
+    0.015274293564108865
+  ],
+  "Euclidean_three_CV_distance_A": 0.07263442009032968,
+  "inside_current_peak_bin": true,
+  "inside_current_peak_CV_ranges": true,
+  "native_feature_qualification_retained": true,
+  "PES_saddle_verified": false,
+  "committor_verified": false,
+  "use": "Retain existing maximum and shoulder parents for exploratory fixed-backbone design; evaluate fresh representative lineages after interval/physical-state analysis, not automatic replacement per checkpoint.",
+  "interpretation": "CV consistency only, not CartesianRMSD or proof of a dynamical transition state.",
+  "sources": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/retry_native_hosts/selection.json": "f130d89facf800ceb24ae124f1e71a40f1cf4384a7f340e543d3a3ccc2a29b9e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/weighted_support.json": "c0d1a6e47154b7214a01782d36c69ce3cbaff620c27847c65f1fe80e7dce771b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_primary_01/ligandmpnn_input.pdb": "51f2cf11713e650804e54f764d0baf06e1108ab280026fb8c68f149448fa7722",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_primary_01/acceptance.json": "ddda532f674f36b41739d70270a54ecc34b8283e87ea672b2740ab807a00fcc5"
+  }
+}

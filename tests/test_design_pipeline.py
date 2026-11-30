@@ -394,3 +394,45 @@ def test_failed_shared_collector_terminates_receipt_aliases(tmp_path: Path) -> N
         stage = result["cases"]["WT_seed_1"][name]
         assert stage["status"] == "failed"
         assert "Stage process exited 1" in stage["error"]
+
+
+def test_expired_budget_publishes_report_despite_pending_external(
+    tmp_path: Path,
+) -> None:
+    """A pending native receipt cannot suppress a finite cutoff report."""
+    path, plan = fixture(tmp_path)
+    Path(plan["cases"][0]["stages"]["prediction"]["receipt"]).unlink()
+    output = tmp_path / "run"
+    assert pipeline.run_once(path, output)["status"] == "waiting"
+    state_path = output / "state.json"
+    state = json.loads(state_path.read_text())
+    state["started_unix"] = 0
+    write(state_path, state)
+    result = pipeline.run_once(path, output)
+    assert result["status"] == "budget_exhausted"
+    stages = result["cases"]["WT_seed_1"]
+    assert stages["prediction"]["reason"] == "cutoff_skipped"
+    assert stages["metrics"]["status"] == "completed"
+    assert stages["inspection"]["status"] == "completed"
+
+
+def test_accepted_stage_revalidation_does_not_rewrite_unchanged_state(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Completed receipts remain checked without eleven full-state serializations."""
+    path, _ = fixture(tmp_path)
+    output = tmp_path / "run"
+    pipeline.run_once(path, output)
+    publications = []
+    original = pipeline._publish
+
+    def record(path: Path, state: dict[str, Any]) -> None:
+        publications.append(path)
+        original(path, state)
+
+    monkeypatch.setattr(pipeline, "_publish", record)
+    assert pipeline.run_once(path, output)["status"] == "completed"
+    assert len(publications) == 1
+    (tmp_path / "artifact.txt").write_text("changed")
+    assert pipeline.run_once(path, output)["status"] == "completed_with_failures"

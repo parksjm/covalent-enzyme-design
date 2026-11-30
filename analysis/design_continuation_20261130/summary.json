@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-11-30T15:32:59.961371+00:00",
+  "publication_scope": "Numerical workflow audit only; no novel full sequences, structures or raw prediction payloads.",
+  "remaining51": {
+    "status": "waiting",
+    "state": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release05/state/state.json",
+    "amber_stage_counts": {
+      "completed": 42,
+      "blocked": 8,
+      "pending_dependencies": 48
+    },
+    "tmux": "tail_remaining51_release05_20261130",
+    "actual_canary": {
+      "receipt": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release05/first_end_to_end_qualification.json",
+        "sha256": "174adba7228eab9db0a679e2aee50652621fd4e89463a69676edac6496074da6"
+      },
+      "checks": {
+        "old_first_valid_negative_AB": 0
+      }
+    }
+  },
+  "control237": {
+    "new_genotypes": 8,
+    "new_predictions": 16,
+    "matched_WT_adopted": 2,
+    "native_summary_source": {
+      "path": "/data/jpc/covalent-enzyme-design/analysis/design_continuation_20261130/native_control_summary.json",
+      "sha256": "7cd83dfed21d3bddf9e1105bd9103d0511a59f9bb09b1449e51379575338657c"
+    },
+    "native_summary": {
+      "schema_version": 1,
+      "observed_utc": "2026-11-30T15:33:26.715658+00:00",
+      "release_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cohort_release01.json",
+      "controller_job_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream_continuation_job02/status.json",
+      "controller_session": "nyl12_full_control_continue_20261130",
+      "controller_tmux_alive": true,
+      "controller_exit_status": null,
+      "controller_state": "running",
+      "controller_terminal": null,
+      "controller_process_unresolved": false,
+      "canary_comparison_complete": true,
+      "canary_gate_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/downstream/canary01/comparison_acceptance.json",
+      "new_native_cases": {
+        "expected": 16,
+        "started": 9,
+        "completed": 7,
+        "physically_accepted": 7,
+        "physically_rejected": 0,
+        "running_receipts": 2,
+        "dispatch_nonzero": 0,
+        "unstarted": 7
+      },
+      "adopted_WT_cases": 2,
+      "prediction_cutoff": "2026-12-01T08:43:45.680577+00:00",
+      "overall_cutoff": "2026-12-01T14:43:45.680577+00:00",
+      "scientific_interpretation": "Native physical acceptance is separate from catalytic utility or activity."
+    },
+    "canary": {
+      "receipt": {
+        "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/downstream/canary01/comparison_acceptance.json",
+        "sha256": "69044c54d439d06677f6d68656e897cdfba6bda854927d7edc7fb5252f394cc8"
+      },
+      "checks": {
+        "process_completed": true,
+        "Amber_force_converged": true,
+        "chemical_after_accepted": true,
+        "endpoint_assembly_accepted": true,
+        "native_ipsae2_completed": true,
+        "positive_phi_comparison_completed": true,
+        "ranking_completed": true,
+        "all_parent_RMSD_completed": true,
+        "assigned_positive_phi_AB_sites": 0,
+        "MD_launched": false,
+        "claim_of_improved_activity": false,
+        "native_seed_count": 1,
+        "WT_adopted_seed_count": 2
+      }
+    }
+  },
+  "core314": {
+    "new_genotypes": 16,
+    "new_predictions": 32,
+    "matched_WT_adopted": 2,
+    "protected_precursor_positions": [
+      1,
+      113,
+      156,
+      186,
+      230,
+      231,
+      232,
+      233,
+      234,
+      272,
+      273,
+      274,
+      275,
+      276
+    ],
+    "M1_retained": true,
+    "four_copy_identical_sequences": true,
+    "coordinate_symmetry_required": false,
+    "RFD3_used": false,
+    "native_tmux": "nyl12_core314_comparison_20261130",
+    "downstream_tmux": "core314_downstream34_20261130",
+    "native_state": {
+      "status": "waiting_control_native_completion",
+      "observed_utc": "2026-11-30T15:28:41.488391+00:00",
+      "dependency": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/controller_run01/terminal.json",
+      "wait_deadline": "2026-12-01T21:26:22.755088+00:00",
+      "core14_generated_sequences": 0
+    },
+    "downstream_state": {
+      "status": "waiting_predecessor_queues",
+      "wait_deadline_unix": 1796160382.755088,
+      "MD_launched": false,
+      "core_scientific_execution_started": false
+    },
+    "native_budget_hours_from_immutable_activation": 20,
+    "overall_budget_hours_from_immutable_activation": 24,
+    "wait_deadline_UTC": "2026-12-01T21:26:22.755088+00:00",
+    "new_core_genotypes_sampled": 0,
+    "activity_claim": false,
+    "release": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/queue_release02.json",
+      "sha256": "c56f3649b5592151b4f76ae146b2e5147e5b2104b163b80b67f5fb90f13c355f"
+    },
+    "native_launcher": {
+      "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/queue_job01/status.json",
+      "sha256": "121f3f068a7e629d411c721fa4947f9c92b54c333a66d84a0d22c458fa80c205"
+    }
+  },
+  "seeds": [
+    2026113003,
+    2026113004
+  ],
+  "actual_parent_labels": "Maximum-bin and later-shoulder parents; exact IDs in source-hashed native manifest.",
+  "MD_launched": false,
+  "separate_MD_entrypoint": "scripts/compare_design_md.py",
+  "preserved_jobs": [
+    "active canonical/controlled uncertainty",
+    "native direct-route US",
+    "acylenzyme hydration"
+  ],
+  "assembly_evidence": "Native protein-only per-interface ipTM/ipSAE2 against WT, separate native/relaxed protein contacts and ligand geometry; no uncalibrated composite score.",
+  "parent_ids": [
+    "maximum_bin_primary_01",
+    "later_shoulder_provisional"
+  ],
+  "generation_manifest_source": {
+    "path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/generation_preparation/manifest.json",
+    "sha256": "a4ce4eb1b40812bf914583197a739dad7dc0670031790d9c4745ebdfa2884cc2"
+  }
+}
