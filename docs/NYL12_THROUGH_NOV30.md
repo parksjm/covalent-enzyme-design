@@ -14,7 +14,8 @@ L235 remained Leu in all 24 L235-enabled designs; interpret this as sequence
 recovery, not as an actual L235-mutant experiment.
 Both fresh WT Amber endpoints converged and passed chemistry/assembly QC;
 positive-phi Tier A/B is 4/4 after relaxation for each seed. The independent
-ipSAE2 receipt handoff is being corrected without repeating valid Amber work.
+ipSAE2 receipt handoff was corrected and a real native WT score completed;
+valid Amber work was preserved.
 
 **Latest PI scope:** publish the numerical design audit and manuscript/roadmap
 updates. ColabFold-server MSAs are allowed for a few tens to a few hundred

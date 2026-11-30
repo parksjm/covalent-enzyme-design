@@ -1,0 +1,184 @@
+{
+  "Amber_artifact_release": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release02",
+  "WT_proofs": {
+    "WT_seed_2026113003": {
+      "Amber": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release02/amber/WT_seed_2026113003/scientific_acceptance.json",
+      "native_qc": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113003/assessment.json"
+    },
+    "WT_seed_2026113004": {
+      "Amber": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release02/amber/WT_seed_2026113004/scientific_acceptance.json",
+      "native_qc": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113004/assessment.json"
+    }
+  },
+  "arm_counts_note": "Multi-profile genotypes contribute to each recorded arm.",
+  "by_arm": {
+    "L235_only": {
+      "Amber_chemical_accepted": 1,
+      "Amber_completed": 1,
+      "Amber_force_converged": 1,
+      "Amber_pending": 23,
+      "cases": 24,
+      "native_completed": 2,
+      "native_failed": 0,
+      "native_pending": 22,
+      "native_qc_pass": 2,
+      "native_qc_pending": 22,
+      "native_qc_reject": 0,
+      "positive_AB_sites": 0
+    },
+    "WT": {
+      "Amber_chemical_accepted": 2,
+      "Amber_completed": 2,
+      "Amber_force_converged": 2,
+      "Amber_pending": 0,
+      "cases": 2,
+      "native_completed": 2,
+      "native_failed": 0,
+      "native_pending": 0,
+      "native_qc_pass": 2,
+      "native_qc_pending": 0,
+      "native_qc_reject": 0,
+      "positive_AB_sites": 3
+    },
+    "combined": {
+      "Amber_chemical_accepted": 0,
+      "Amber_completed": 0,
+      "Amber_force_converged": 0,
+      "Amber_pending": 24,
+      "cases": 24,
+      "native_completed": 0,
+      "native_failed": 0,
+      "native_pending": 24,
+      "native_qc_pass": 0,
+      "native_qc_pending": 24,
+      "native_qc_reject": 0,
+      "positive_AB_sites": 0
+    },
+    "control101": {
+      "Amber_chemical_accepted": 0,
+      "Amber_completed": 0,
+      "Amber_force_converged": 0,
+      "Amber_pending": 24,
+      "cases": 24,
+      "native_completed": 0,
+      "native_failed": 0,
+      "native_pending": 24,
+      "native_qc_pass": 0,
+      "native_qc_pending": 24,
+      "native_qc_reject": 0,
+      "positive_AB_sites": 0
+    },
+    "tail_only": {
+      "Amber_chemical_accepted": 0,
+      "Amber_completed": 0,
+      "Amber_force_converged": 0,
+      "Amber_pending": 24,
+      "cases": 24,
+      "native_completed": 0,
+      "native_failed": 0,
+      "native_pending": 24,
+      "native_qc_pass": 0,
+      "native_qc_pending": 24,
+      "native_qc_reject": 0,
+      "positive_AB_sites": 0
+    }
+  },
+  "campaign": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129",
+  "downstream_release": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release03",
+  "downstream_state": "waiting",
+  "drain_cutoff": "2026-11-30T12:20:00+00:00",
+  "final_metrics": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release02/metrics/final_full_metrics.json",
+  "generation_observations": {
+    "L235_recovery": {
+      "L235_only": {
+        "L235_mutated": 0,
+        "L235_retained": 12,
+        "distinct_genotypes": 12
+      },
+      "combined": {
+        "L235_mutated": 0,
+        "L235_retained": 12,
+        "distinct_genotypes": 12
+      }
+    },
+    "interpretation": "Observed generative recovery only; a release permitting L235 variation does not test an L235 intervention when the sampled residue remains wild type."
+  },
+  "observed_utc": "2026-11-30T04:35:44.014378+00:00",
+  "prediction_cutoff": "2026-11-30T11:20:00+00:00",
+  "stage_counts": {
+    "amber": {
+      "completed": 2,
+      "pending_dependencies": 95,
+      "pending_unobserved": 0,
+      "submitted": 1
+    },
+    "boltz_input": {
+      "completed": 98,
+      "pending_unobserved": 0
+    },
+    "canonicalization": {
+      "completed": 3,
+      "pending_dependencies": 95,
+      "pending_unobserved": 0
+    },
+    "endpoint_qc": {
+      "completed": 2,
+      "pending_dependencies": 96,
+      "pending_unobserved": 0
+    },
+    "generation": {
+      "completed": 98,
+      "pending_unobserved": 0
+    },
+    "inspection": {
+      "pending_dependencies": 98,
+      "pending_unobserved": 0
+    },
+    "ipsae2": {
+      "pending_dependencies": 95,
+      "pending_resource": 1,
+      "pending_unobserved": 0,
+      "submitted": 2
+    },
+    "metrics": {
+      "pending_cohort": 2,
+      "pending_dependencies": 96,
+      "pending_unobserved": 0
+    },
+    "native_qc": {
+      "completed": 3,
+      "pending_dependencies": 95,
+      "pending_unobserved": 0
+    },
+    "prediction": {
+      "completed": 3,
+      "pending_external": 95,
+      "pending_unobserved": 0
+    },
+    "selection": {
+      "completed": 98,
+      "pending_unobserved": 0
+    }
+  },
+  "totals": {
+    "Amber_chemical_accepted": 3,
+    "Amber_completed": 3,
+    "Amber_force_converged": 3,
+    "Amber_pending": 95,
+    "cases": 98,
+    "native_completed": 4,
+    "native_failed": 0,
+    "native_pending": 94,
+    "native_qc_pass": 4,
+    "native_qc_pending": 94,
+    "native_qc_reject": 0,
+    "positive_AB_sites": 3
+  },
+  "upstream_job": {
+    "ended_utc": null,
+    "exit_status": null,
+    "started_utc": "2026-11-30T04:16:29.728618Z"
+  },
+  "upstream_state": "running",
+  "upstream_terminal": "pending"
+}

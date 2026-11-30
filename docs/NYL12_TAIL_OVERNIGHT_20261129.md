@@ -142,5 +142,10 @@ The authoritative receipts are under
 
 The first native ipSAE2 attempt used an Amber-adapter receipt in place of the
 original prediction receipt and failed explicitly on the missing `actual_seed`
-field. Its logs are retained. A scoring-only correction uses original native
-prediction evidence; accepted minimizations are preserved and not rerun.
+field. Its logs are retained. The scoring-only correction uses original native
+prediction evidence; accepted minimizations were preserved and not rerun.
+The corrected native WT seed 2026113004 score completed at 04:34 UTC.
+Its original confidence evidence and score hash are recorded in
+`downstream/release03/first_corrected_native_score_checkpoint.json`.
+The public [launch checkpoint](../analysis/nyl12_tail_pilot_launch_20261129.json)
+contains numerical stage/arm counts without candidate sequences.
