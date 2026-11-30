@@ -1,0 +1,4 @@
+# Explicit complete-ensemble view, including all rare lower-index snapshots.
+namespace eval ::neb_us_movie {variable all_samples 1}
+source [file join [file dirname [file normalize [info script]]] view_path.vmd]
+set ::neb_us_movie::all_samples 0

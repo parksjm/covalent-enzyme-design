@@ -51,6 +51,27 @@ Six-model prediction preparation completed; three raw predictions had finished
 at the notification audit. Their native-QC/relaxation status is separate;
 no Amber was launched by that dispatcher.
 
+### 29 November opening-view correction
+
+The formerly published movie used hard extrapolated progress while described
+as BGP, and opened on a real rare nonproductive substrate pose. The corrected
+current/latest_verified bundle is verified_relay_trueBGP_bound_initial_20261129:
+all 2,752 frames retained, true-BGP ordered, default bound-example frame 29.
+view_all_samples.vmd starts the same ensemble at frame 0; this is an explicit
+display choice, not a data filter or a single continuous reaction trajectory.
+
+All 9,326 first-BGP-cell native configurations were measured with unchanged
+MBAR weights. Both oxyanion contacts are within 3.5 Å for 81.9% of weight;
+both exceed 4 Å for 0.1625%. Positive phi accounts for 99.9735%.
+The bad opening frame contributes 0.0001646%. This supports predominantly
+engaged local reactant geometry while leaving convergence/basin definition
+unresolved. No PMF refit, window deletion, MD restraint or job signal resulted.
+
+The stable movie entrypoint now calls only the hash-approved corrected replay,
+with a fresh independent evidence directory and source-pin verification;
+it no longer invokes the hard-order exporter. New-data publication requires a
+qualified release configuration. See the native audit and active plan.
+
 ## Historical dated entries
 
 Entries below preserve prior observations and do not override the native audit above.

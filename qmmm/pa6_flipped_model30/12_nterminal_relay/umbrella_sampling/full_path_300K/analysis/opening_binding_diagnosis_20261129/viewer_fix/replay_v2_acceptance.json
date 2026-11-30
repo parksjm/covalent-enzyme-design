@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "qualified_v1_and_helpers_match_publication_source_provenance": true,
+  "qualified_source_sha256": {
+    "correct_viewer.py": "ec5629b5f322ef58a3db0bdb37d9748db48a37678be127143d5ce61bfd6a4990",
+    "movie_checks.py": "c21c91394d720c0a1d3ed962cf5f5146de8ee4c4c3c7eb6a62b067d5b4cee240",
+    "ordering.py": "d0b3166bad2511c1e03461b9a4f79d8e4dbd129800828798d75f071b41cddd49",
+    "test_neb_us_movie_loading.py": "ae1e171cf59c90aae9079b7dbbde49958dd5b2a9edb1f344c1ef1ee33089464f",
+    "reference_manifest.json": "79c13d40ca4e07832b1d86fa416d3570547ebee14d21d449c2ae7d227f0e8bc7"
+  },
+  "v2_source_sha256": {
+    "correct_viewer_replay.py": "d0aa398e3303846cae64d11dade08220433045c63cce082b4519480fe3abcb41",
+    "test_correct_viewer_replay.py": "78099228124f0173605f18123086efe0d3da6439eb682331cf104773746b73c0"
+  },
+  "tests": "10 passed (7 v2 + 3 qualified transformation regressions)",
+  "ruff": "passed",
+  "cli_help": "passed",
+  "full_660MB_replay_repeated": false,
+  "reason": "Only run-context path routing added; exact qualified transformation source unchanged",
+  "coverage_measured": true,
+  "published_payload_changed": false,
+  "required_new_arguments": [
+    "--evidence-directory NEW_ABSOLUTE_PATH",
+    "--output-directory NEW_ABSOLUTE_PATH"
+  ],
+  "wrapper_statement_coverage_percent": 98,
+  "wrapper_statements": 66,
+  "wrapper_missed_statements": 1
+}

@@ -1582,3 +1582,27 @@ respectively. Both Asp side chains lacked a covalently bound carboxyl proton
 in this frame. These results motivate access/preorganization tests and do not
 establish which group acts as a general base. The screen neither excludes
 unobserved configurations nor establishes a deacylation reaction barrier.
+
+
+### Native-coordinate check of the reactant-region visualization
+
+A nonproductive pose at the start of the unweighted pooled US movie prompted
+an independent native-coordinate audit. The first three exported snapshots
+matched all 19,967 native solute atom coordinates exactly. The former movie
+had been sorted by the hard extrapolated projection; a corrected visualization
+uses the fixed BGP coordinate and retains all 2,752 samples. Its illustrative
+initial view is a sampled bound E–S example; an alternate viewer starts the
+complete ensemble at frame 0. Movie frame counts are not population estimates.
+
+For the first fixed BGP cell, selected-atom native geometries were measured
+for all 9,326 retained observations and combined with the unchanged MBAR
+weights (100% conditional-weight coverage). Positive phi represented 99.9735%
+of weight. Both carbonyl-O/oxyanion-hole-N distances were below 3.5 Å for 81.8556%
+and below 4 Å for 95.9616%; both exceeded 4 Å for 0.1625%. Weighted means were
+OG1–C 3.111 Å, carbonyl-O–Phe113 N 3.135 Å, carbonyl-O–Asn186 ND2 3.193 Å,
+attack angle 117.86° and phi +91.69°. These thresholds are descriptive geometry
+probes, not additional MD restraints or revised acceptance criteria. The
+displaced opening snapshot contributed 0.0001646% of first-cell weight.
+No observation or weight was removed from the PMF because of this movie check.
+This audit supports predominantly engaged local reactant geometry while
+leaving equilibration and the physical reference-basin definition unresolved.

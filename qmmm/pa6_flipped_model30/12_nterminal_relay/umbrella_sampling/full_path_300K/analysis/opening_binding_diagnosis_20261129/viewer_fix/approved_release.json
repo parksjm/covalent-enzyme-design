@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "approval": "PI-approved via lead 2026-11-29; replay only; future release requires explicit new config digest",
+  "source_bundle": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/vmd_progress/verified_relay_main100_supplement30_controls10_20261129_evening",
+  "source_manifest_sha256": "c60be1154650f4e6e4be89e48d4d9c9b8ddac90a18e4c4049e588f2728e5ab48",
+  "true_frame_cache": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/reactive_support/frames.npz",
+  "true_frame_cache_sha256": "eba885694972f41daa809bd4dbe750ae6692fc99ba065a098eea76e2fe428ec3",
+  "candidate_metrics": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/opening_binding_diagnosis_20261129/movie_audit/bound_ES_reference_candidates.json",
+  "candidate_metrics_sha256": "0b43589c36b17aa7207816fbc12fcac72f32ac7fd205d15c3235fc38080bb642",
+  "candidate_row": 130299,
+  "expected_initial_frame": 29,
+  "expected_frames": 2752,
+  "expected_atoms": 19967,
+  "expected_histories": 146,
+  "first_BGP_bin_upper": 0.025,
+  "readme": "# Pooled umbrella-sampling viewer\n\nThis is a pooled biased US ensemble, not a continuous reaction. All 2752 physical\nframes and 19967 atoms are retained unchanged, sorted stably by TRUE frozen BGP s\nfrom reactive_support/frames.npz (s), not the hard-polyline extrapolated coordinate.\nThe prior viewer incorrectly described the hard coordinate as BGP. Both values\nare explicit per-frame metadata: true_BGP_s and hard_projected_s.\n\nOpen view_path.vmd for an ILLUSTRATIVE VIEWER INITIALIZATION at verified bound ES\nframe 29 (zero-based), frozen pool row 130299, within the first BGP bin. This\nchoice is an illustration, not a filter, population claim, or representative\nweighted draw. Every rare/nonproductive lower-index frame remains accessible.\nOpen view_all_samples.vmd to start at frame 0 and inspect the entire same ensemble.\n\nBound example native geometry: OG1-C 3.16639 A; oxyanion contacts Phe 3.08315 A,\nAsn 2.88862 A; BD 110.3173 degrees; phi +88.8296 degrees; HG1-OG1 0.94153 A.\nNative source: reactant_boundary6/activation_boundary_01_original_es,\n08_production_5ps, raw frame 100, production 30 ps (prior movie frame 44).\n\nPhysical mapping, colors, 0.2-A radii, static C-C edges, dynamic cutoff 1.4 A,\nprotein camera, and depthcue off are preserved. All-frame byte identities,\nfrozen-native CV parity, complete Tcl fixtures, and actual uncapped pull filters\nare checked. Native VMD is unavailable here; no graphical image was rendered.\nPMFs, simulation jobs, and scientific inputs were not changed. Exact sampling\nhorizons and source receipts remain in manifest.json.\n"
+}

@@ -276,3 +276,37 @@ Label the subset as mechanistic constraints, not six independently proven
 Nyl12 catalytic residues. Use a white background and lighting that retains
 the light-gray/magenta contrast. PA6 carbon stays orange. This explicit
 protection-status view overrides chain coloring for this figure only.
+
+
+## US movie semantics and opening pose — correction, 29 November 2026
+
+A pooled US visualization must be labelled as samples from independent biased
+histories, not as a continuous reaction trajectory or an equilibrium-population
+movie. Sorting by a progress coordinate alone does not make its first snapshot
+a valid bound E–S example. Resolve the exact coordinate implementation and
+source hashes: the hard extrapolated projection can be negative, while the
+current BGP cache supplies the separately validated smooth coordinate.
+
+Before publication, verify frame identity and actual native coordinates, atom
+roles, projection-row mapping and monotonicity under the declared coordinate.
+Also inspect opening-stage physical geometry: nucleophile/carbonyl distance,
+attack angle, signed Herschlag phi and oxyanion-hole contacts. These pose
+diagnostics are distinct from process completion and coordinate-file integrity.
+Do not silently apply reactant gates to intermediates or products.
+
+The current corrected viewer retains every sampled snapshot and defaults to
+an explicitly labelled sampled bound E–S example (frame 29, zero-based).
+view_all_samples.vmd starts the identical full ensemble at frame 0. The
+selection is a viewer initialization only; lower-index rare/nonproductive
+poses remain accessible and no PMF observation/weight is removed. Record the
+chosen source identity, metrics and default index in the manifest and console.
+A missing valid illustrative start must fail explicitly rather than selecting
+an unverified default.
+
+Do not infer pose populations from downsampled movie counts. Report weighted
+fractions only using the actual MBAR weights and an explicit denominator;
+include missing native-coordinate coverage. The first-cell audit here measured
+all 9,326 native frames, not just the displayed examples. Its distance/angle
+thresholds are descriptive diagnostics, not new sampling restraints or changed
+Tier A/B criteria. Preserve original exports and erroneous validation claims
+as historical evidence with an explicit superseding correction.

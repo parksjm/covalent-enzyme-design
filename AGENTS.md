@@ -91,6 +91,11 @@ the existing topologies for MD or the current coordinates as optimized.
 - Distinguish job completion, force convergence, chemical retention, geometric
   acceptance and sampling convergence. MD preparation need not meet the force
   tolerance required for a stationary-point calculation.
+- For reaction movies, verify the actual projection implementation/cache field,
+  not its name: hard extrapolated progress is not BGP. Validate the opening
+  catalytic pose separately from file/CV/checksum checks. A pooled biased US
+  movie is not one kinetic trajectory; all-frame and illustrative-start modes
+  must be explicit and preserve all samples. See the figure-style guide.
 - Distinguish PES profiles from PMFs; an unconverged NEB maximum is not a
   validated barrier. Record all restraints, frozen atoms and proton inventories.
   Separate substrate hydrolysis from enzyme maturation/autocleavage.

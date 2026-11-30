@@ -96,6 +96,7 @@ def test_current_publication_filters(tmp_path: Path, kind: str) -> None:
             "path.parm7",
             "qm_indices.json",
             "view_path.vmd",
+            "view_all_samples.vmd",
             "write_topology.in",
             "write_topology.log",
             "write_trajectory.in",

@@ -1,0 +1,23 @@
+{
+  "all9326_frame_mappings_validated_against_independent_cached_distances": true,
+  "checks": {
+    "og1_c_A": {
+      "max_absolute_error_A": 1.7763568394002505e-15,
+      "rms_error_A": 4.4273000538617906e-16
+    },
+    "hg1_og1_A": {
+      "max_absolute_error_A": 4.440892098500626e-16,
+      "rms_error_A": 1.4599092221330208e-16
+    },
+    "hg1_thr_n_A": {
+      "max_absolute_error_A": 8.881784197001252e-16,
+      "rms_error_A": 2.3094926313651857e-16
+    }
+  },
+  "source_sha256": {
+    "audit_movie.py": "33b32659d0b9511b8134fd9112632082d5c9e5308a7fa1c921eb04b38d198bcd",
+    "audit_firstcell.py": "ddf2eb77079cc5a5a0fc80e92670a3216fbb456de0bd64c3df0cc6c9d1708257",
+    "audit_firstcell_attempt02.py": "5939228d06530793a4eb8e264aa21852a778414482ad03826fb446febd60906b"
+  },
+  "coverage": "No pytest coverage measurement; executable evidence validation uses9326exact native-vs-cache comparisons and3allatom DCD/raw exact comparisons."
+}

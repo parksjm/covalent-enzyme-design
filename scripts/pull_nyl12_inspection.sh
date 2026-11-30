@@ -1168,6 +1168,7 @@ for movie_relative in vmd_progress/current additional_sampling_20261126/vmd_prog
             --include='/coordinate_probe_*.log' --include='/coordinate_probe_*.pdb' \
             --include='/manifest.json' --include='/path.dcd' --include='/path.parm7' \
             --include='/qm_indices.json' --include='/view_path.vmd' \
+            --include='/view_all_samples.vmd' \
             --include='/write_topology.in' --include='/write_topology.log' \
             --include='/write_trajectory.in' --include='/write_trajectory.log' \
             --include='/SHA256SUMS.txt' --exclude='*' \

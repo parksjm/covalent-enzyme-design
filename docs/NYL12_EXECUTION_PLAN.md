@@ -408,3 +408,57 @@ retains its existing checksum and resolved-pointer protections.
 Evidence: [fit/replay scope](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/README.md),
 [readable publication acceptance](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/publication_native146_readable/acceptance.json),
 [notification provenance](../analysis/notification_trace_20261129_1800/README.md).
+
+
+## Opening-movie correction and weighted binding audit — 29 November
+
+The PI correctly identified a nonproductive opening pose. Native frame 0
+matches every one of 19,967 exported atoms exactly: no atom-map or coordinate
+corruption. Its OG1–C distance is 3.880 Å, oxyanion-hole N–O distances 6.259/7.744 Å,
+attack angle 155.57° and phi −64.35°. It retains substantial protein contact,
+so the direct observation is a flipped/displaced reactive amide, not a
+demonstration of complete substrate dissociation.
+
+Two presentation/validation errors are acknowledged. The former movie sorted
+the hard extrapolated projection although it was described as BGP ordering;
+it has 930 backward steps under true BGP. Its unweighted extreme opening also
+was not checked as a representative bound E–S pose. Earlier statements above
+that this movie had zero BGP backward steps are superseded by this correction.
+The native MBAR data, weights and published BGP PMF did use the correct source
+mapping and are unchanged by the visualization repair.
+
+A complete selected-atom native audit measured all 9,326 first-BGP-cell frames,
+covering 100% of its conditional MBAR weight. Positive phi accounts for 99.9735%;
+both oxyanion distances are below 3.5 Å for 81.8556%, below 4 Å for 95.9616%,
+and both exceed 4 Å for 0.1625%. Weighted means are OG1–C 3.111 Å,
+Phe113 N–O 3.135 Å, Asn186 ND2–O 3.193 Å, attack angle 117.86° and phi +91.69°.
+The original opening frame contributes 0.0001646% of the first-cell weight.
+These descriptive, weighted results support a predominantly locally engaged
+reactant region; they do not establish equilibration, a complete physical
+binding basin, or a converged activation barrier.
+
+The corrected immutable bundle is
+vmd_progress/verified_relay_trueBGP_bound_initial_20261129/ under this campaign.
+All 2,752 frames/19,967 atoms are retained with unchanged coordinate records
+and true-BGP ordering (zero backward steps). The normal viewer opens at
+sampled bound E–S example frame 29, pool row 130299; its OG1–C is 3.166 Å,
+oxy distances 3.083/2.889 Å, attack angle 110.32° and phi +88.83°.
+The all-samples viewer opens the same ensemble at frame 0. Both choices are
+explicit in the viewer/README. This is a display choice, not a pose filter,
+new restraint or modification of the PMF. Current/latest_verified point to
+the correction; the previous bundle remains unchanged.
+
+Evidence: [native/movie audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/opening_binding_diagnosis_20261129/movie_audit/diagnosis.json),
+[complete weighted first-cell audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/opening_binding_diagnosis_20261129/pmf_audit/firstcell_geometry_weighted_complete.json),
+[corrected publication](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/opening_binding_diagnosis_20261129/viewer_fix/publication_acceptance.json).
+
+
+The stable movie CLI has been redirected away from the historical hard-order
+exporter. It now reproduces only the hash-approved corrected release, requiring
+a new absolute output directory and creating a separate fresh evidence
+directory. Qualified source hashes are checked before execution, including the
+unchanged v1 transformation and the isolated-I/O v2 wrapper. The repeatable
+candidate replay never promotes itself. Its wrapper has 98% measured coverage;
+11 focused regressions and the existing actual rsync checks pass. This does
+not qualify automatic 15 ps/174-history movie publication or claim a native
+VMD GUI render.

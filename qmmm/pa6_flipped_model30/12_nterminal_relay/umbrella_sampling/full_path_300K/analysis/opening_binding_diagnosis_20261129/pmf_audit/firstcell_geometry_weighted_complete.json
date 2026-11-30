@@ -1,0 +1,124 @@
+{
+  "observed_utc": "2026-11-29T23:43:53.318674+00:00",
+  "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/opening_binding_diagnosis_20261129/movie_audit/firstcell_native_metrics_attempt02.csv",
+  "source_sha256": "54504da495122ff8f5c529d880061a703f61f73c0778ff4fbc592fc2c05ec090",
+  "measured_rows": 9326,
+  "full_firstcell_rows": 9326,
+  "measured_conditional_mass": 1.0,
+  "unresolved_conditional_mass": 0.0,
+  "weighted_summaries_conditioned_on_measured_subset": {
+    "og1_c_A": {
+      "weighted_mean": 3.111279262868222,
+      "raw_min": 2.6595903798297815,
+      "raw_max": 4.223153383081793,
+      "weighted_p10_median_p90": [
+        2.8489264768976246,
+        3.094730589234624,
+        3.3660264461834486
+      ]
+    },
+    "oxygen_phe_n_A": {
+      "weighted_mean": 3.134583503524996,
+      "raw_min": 2.600593952513376,
+      "raw_max": 6.864662122313338,
+      "weighted_p10_median_p90": [
+        2.914008545173407,
+        3.0786715596072627,
+        3.3772918345558463
+      ]
+    },
+    "oxygen_asn_nd2_A": {
+      "weighted_mean": 3.1931553764363967,
+      "raw_min": 2.521356217939246,
+      "raw_max": 8.310135352342144,
+      "weighted_p10_median_p90": [
+        2.8617374016250228,
+        3.105486207319492,
+        3.589525601601052
+      ]
+    },
+    "bd_deg": {
+      "weighted_mean": 117.86002927246494,
+      "raw_min": 86.56981862832754,
+      "raw_max": 177.74462940873985,
+      "weighted_p10_median_p90": [
+        107.9069956789715,
+        117.17577966052892,
+        127.57549918799681
+      ]
+    },
+    "phi_deg": {
+      "weighted_mean": 91.68790290478027,
+      "raw_min": -176.64528044623324,
+      "raw_max": 178.9397574622296,
+      "weighted_p10_median_p90": [
+        81.71778388092082,
+        92.14261892755408,
+        102.7271705807795
+      ]
+    },
+    "hg1_og1_A": {
+      "weighted_mean": 0.9842742509637868,
+      "raw_min": 0.8992114295802485,
+      "raw_max": 1.099521498030891,
+      "weighted_p10_median_p90": [
+        0.9472832749526596,
+        0.9838634756616852,
+        1.0137580409599363
+      ]
+    },
+    "hg1_thr_n_A": {
+      "weighted_mean": 2.2095498856346034,
+      "raw_min": 1.705301542355013,
+      "raw_max": 2.4459484848850446,
+      "weighted_p10_median_p90": [
+        2.00708420506436,
+        2.2118504899610745,
+        2.389201473965915
+      ]
+    }
+  },
+  "diagnostic_probes_not_acceptance_gates": {
+    "positive_phi": {
+      "measured_mass_on_full_firstcell_denominator": 0.9997353076508417,
+      "possible_full_fraction_min": 0.9997353076508417,
+      "possible_full_fraction_max": 0.9997353076508417
+    },
+    "both_oxyanion_distances_below_3_A": {
+      "measured_mass_on_full_firstcell_denominator": 0.07612494969043826,
+      "possible_full_fraction_min": 0.07612494969043826,
+      "possible_full_fraction_max": 0.07612494969043837
+    },
+    "both_oxyanion_distances_below_3.5_A": {
+      "measured_mass_on_full_firstcell_denominator": 0.8185557023541865,
+      "possible_full_fraction_min": 0.8185557023541865,
+      "possible_full_fraction_max": 0.8185557023541865
+    },
+    "both_oxyanion_distances_below_4_A": {
+      "measured_mass_on_full_firstcell_denominator": 0.9596156337563636,
+      "possible_full_fraction_min": 0.9596156337563636,
+      "possible_full_fraction_max": 0.9596156337563637
+    },
+    "both_oxyanion_distances_below_5_A": {
+      "measured_mass_on_full_firstcell_denominator": 0.9980240771984759,
+      "possible_full_fraction_min": 0.9980240771984759,
+      "possible_full_fraction_max": 0.9980240771984759
+    },
+    "both_oxyanion_distances_above_4_A": {
+      "measured_mass_on_full_firstcell_denominator": 0.0016246029029412302,
+      "possible_full_fraction_min": 0.0016246029029412302,
+      "possible_full_fraction_max": 0.0016246029029411968
+    },
+    "negative_phi": {
+      "measured_mass_on_full_firstcell_denominator": 0.0002646923491583394,
+      "possible_full_fraction_min": 0.0002646923491583394,
+      "possible_full_fraction_max": 0.00026469234915826867
+    },
+    "BD_90_to_130_degrees": {
+      "measured_mass_on_full_firstcell_denominator": 0.9450090094325384,
+      "possible_full_fraction_min": 0.9450090094325384,
+      "possible_full_fraction_max": 0.9450090094325385
+    }
+  },
+  "interpretation": "Fractions preserve all source weights; geometric probes are descriptive, not state filters or new scientific acceptance gates. No extrapolation over missing mass."
+}
