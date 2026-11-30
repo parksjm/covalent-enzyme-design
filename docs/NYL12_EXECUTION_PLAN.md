@@ -1,5 +1,11 @@
 # Nyl12 execution plan from December 2026
 
+**Final uncertainty is queued:** Azalea tmux `relay_final180_ci200_20261130`
+waits for native drain and the exact180-history/156,000-observation final
+checkpoint, then runs the original200 seeded5ps-block refits on four CPUs.
+It uses a separate frozen analysis release and has48hqueue/36hcompute caps.
+New pool point/logweight parity is required; no old error bars are reused.
+
 **30 November afternoon release:** review the dated afternoon section of
 [the current checkpoint](NYL12_UPDATE_20261130.md). Queue12 existing relay
 histories15→30ps plus six late three-coordinate paired histories15ps, with

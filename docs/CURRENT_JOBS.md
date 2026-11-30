@@ -17,6 +17,10 @@ The malformed full01 native structure remains quarantined. Best completed
 geometric leads tail11/tail28 match WT8/8A/B, with all four-site/RMSD/native
 protein-interface comparisons in `analysis/design_review_20261130_afternoon/`.
 
+Final180-history uncertainty is durably queued on Azalea in
+`relay_final180_ci200_20261130`, behind native drain and the final eligible pool.
+It runs200 exact seeded5ps-block refits;48hqueue/36hcompute caps.
+
 Canonical uncertainty is still199/200 in the original numerical job. The
 bounded missing-replicate warm-start/parity sidecar and isolated local plot
 follower are running; exact paths are in
