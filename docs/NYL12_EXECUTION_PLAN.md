@@ -80,7 +80,7 @@ extension or changed-method retry is authorized by this document.
 | Priority | Workstream | Current execution | Next release gate |
 | --- | --- | --- | --- |
 | 1 | Relay PMF | Existing sampling and 52-history collector continue; common 10/15 ps analyses automatic | Native parity, critical-region support, opposite-start agreement, endpoint basin definition and time-block stability |
-| 1 | Nyl12 redesign | 24 new unique protected sequences and finite cross-scores accepted | Six-model input/execution/QC package qualified and exact MSA/prediction scope explicitly PI-approved; tmux prediction queue launched; new-label Amber follow-through still gated |
+| 1 | Nyl12 redesign | 24 unique protected/tied sequences; all six Boltz predictions completed and passed native physical QC | Qualify matched Amber preparation; run relaxation and ipSAE2; compare all four sites before MD promotion |
 | 2 | Direct comparator | 40 actual direct-US engines continue on Violet; fixed-protocol watcher active | Same statistics and physical reference basins; audit actual proton channels before calling the marginal a direct-only mechanism |
 | 3 | Deacylation | Main hydration run completed; two finite 25 ps branches continue | A chemically defensible reactive-water/base model and validated expanded-QM setup before chemical path or US |
 

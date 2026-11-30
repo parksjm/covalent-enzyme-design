@@ -1,5 +1,17 @@
 # Current jobs and tests
 
+**29 November evening — TS-ensemble redesign status:** LigandMPNN generation
+and cross-scoring completed for 24 unique protected, four-copy-tied sequences
+from three provisional relay reaction-state parents. The six upstream/server
+Boltz predictions (WT, relay20261129_04, relay20261129_22 × two seeds) completed
+at 18:32 EST; all six passed native chemical/assembly checks. No design GPU
+prediction is active. Amber relaxation and ipSAE2 have not launched for this
+set. Raw four-site positive-phi assessment gives WT seed1 two Tier B sites,
+WT seed2 none, and neither design any Tier A/B site. These are unrelaxed
+diagnostics, not activity predictions. Next: qualify matched Amber preparation,
+run relaxation/ipSAE2, then reassess all four sites before MD promotion.
+See the [source-hashed six-case status](../analysis/design_pipeline_status_20261129_evening.json).
+
 **Canonical full-PMF publication is running:** tmux
 relay_canonical_activation_20261129, PID 1222275, passed its first 52-history
 waiting cycle with no native failures. It uses the accepted latest 146-history
