@@ -1,11 +1,24 @@
 # Current jobs and tests
 
+**29 November overnight redesign:** generation and all 8 native qualifications
+are accepted (48 unique genotypes). Upstream tmux
+`nyl12_tail_upstream98_v2_20261130` is running deadline-safe release02; both
+fresh WT controls passed QC; both Amber endpoints converged and have
+positive-phi Tier A/B at all four sites. The first design passed native QC. The
+old controller was intentionally retired only after its native children
+finished; locks and completed caches were preserved. Downstream 98-case tmux `nyl12_tail_downstream98_20261130`
+uses the release02 plan and
+freezes the actual native Blackwell proof and automatic Amber/ipSAE2/RMSD/
+positive-phi four-site reporting. Read its current launch/acceptance records,
+not preparation attempts. [Overnight handoff](NYL12_TAIL_OVERNIGHT_20261129.md).
+
 **Tail-designability review:** primary maturation/alignment review and four
 prospective protection profiles are complete. Static contacts identify
 F226/W227 as direct PA6 neighbors and L235 as second-shell context. A
 one-thread, low-priority analysis of one completed 100 ns WT trajectory finished:
 F226/W227 have 50.90/51.55% 4 Å contacts, with no sampled severe tail clashes.
-Current engines are unchanged. No new sequences were sampled.
+Current engines are unchanged. No new sequences were sampled during that contact review; the separate
+overnight pilot above has since generated 48 unique designs.
 Keep 230–234 fixed for this exploratory arm and retain experimental maturation
 checks. ColabFold/local-MSA scope now follows the PI's explicit batch-size rule.
 

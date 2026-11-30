@@ -215,3 +215,25 @@ def test_main_prepare(
     monkeypatch.setattr(stage, "prepare_case", lambda config: calls.append(config))
     stage.main()
     assert calls == [config]
+
+
+def test_explicit_host_engine_and_remote_probe_contract(
+    config: dict, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Qualified native CUDA probes and namespaced transport options coexist."""
+    from nyl12_covalent import design_gpu_guard
+    import socket
+
+    config["engine_qualification"] = dict(
+        accepted=True,
+        hostname=socket.gethostname(),
+        engine=str(Path(config["work"]) / "engine"),
+        engine_sha256=hashlib.sha256(b"qualified engine").hexdigest(),
+    )
+    config["gpu_runtime"] = {"explicit_remote_probe": True}
+    config["minimizer_options"] = {"remote_spec": {"host": "azalea"}}
+    monkeypatch.setattr(
+        design_gpu_guard, "require_idle", lambda *args: {"accepted": True}
+    )
+    test_run_case(config, monkeypatch, occupied=False, clash=False)
+    assert (Path(config["work"]) / "gpu_resource_gate.json").exists()

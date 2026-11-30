@@ -51,6 +51,13 @@ def _command(
             "environment": spec["environment"],
         },
     )
+    if "finish_deadline_unix" in spec and name != "metrics":
+        stage["finish_deadline_unix"] = (
+            spec["amber_finish_deadline_unix"]
+            if name == "amber" and "amber_finish_deadline_unix" in spec
+            else spec["finish_deadline_unix"]
+        )
+        stage["launch_deadline_unix"] = spec["finish_deadline_unix"]
 
 
 def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
@@ -118,6 +125,10 @@ def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
             "prepare",
             spec["budgets"]["prepare_seconds"],
         )
+        if "prepare_resource" in spec["case_configs"][name]:
+            stages["canonicalization"]["resource_key"] = spec["case_configs"][name][
+                "prepare_resource"
+            ]
         process = work / "amber/relaxation/process_acceptance.json"
         stages["amber"] = _receipt(
             process,
@@ -167,7 +178,7 @@ def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
                 spec["python"],
                 str(score),
                 "--native-receipt",
-                cfg["case"]["native_receipt"],
+                cfg.get("native_scoring_receipt", cfg["case"]["native_receipt"]),
                 "--assessment",
                 cfg["native_qc"],
                 "--output",
@@ -178,6 +189,10 @@ def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
             "ipsae2",
             spec["budgets"]["scoring_seconds"],
         )
+        if "prepare_resource" in spec["case_configs"][name]:
+            stages["ipsae2"]["resource_key"] = spec["case_configs"][name][
+                "prepare_resource"
+            ]
         for stage_name in ["metrics", "inspection"]:
             stages[stage_name] = _receipt(
                 final,
@@ -207,6 +222,7 @@ def build_plan(spec: dict[str, Any], output: Path) -> dict[str, Any]:
                     str(len(plan["cases"])),
                     "--terminal-case-manifest",
                     str(terminal_manifest),
+                    *spec.get("metrics_arguments", []),
                 ],
                 spec,
                 name,
@@ -233,6 +249,10 @@ def resolve_native_config(template: Path, output: Path) -> dict[str, Any]:
     """
     config = read_json(template)
     verify_hashes(config["source_sha256"])
+    if "native_adapter" in config:
+        from .design_native_adoption import materialize_native_adapter
+
+        materialize_native_adapter(config)
     for raw in [
         config["native_qc"],
         config["case"]["native_receipt"],

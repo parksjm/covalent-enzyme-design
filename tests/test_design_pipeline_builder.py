@@ -125,6 +125,23 @@ def test_builder_rejects_unpinned_callback_and_wrong_case(tmp_path: Path) -> Non
         build_plan(spec, tmp_path / "invalid.json")
 
 
+def test_remote_engine_finish_and_local_output_drain_have_separate_budgets(
+    tmp_path: Path,
+) -> None:
+    """The remote hard engine limit can precede local transfer/report completion."""
+    spec = spec_fixture(tmp_path)
+    spec.update(finish_deadline_unix=1000, amber_finish_deadline_unix=1300)
+    spec["case_configs"]["WT_seed_1"]["prepare_resource"] = "violet:cpu_slot:0"
+    plan = build_plan(spec, tmp_path / "deadline_plan.json")
+    stages = plan["cases"][0]["stages"]
+    assert stages["amber"]["finish_deadline_unix"] == 1300
+    assert stages["amber"]["launch_deadline_unix"] == 1000
+    assert stages["ipsae2"]["finish_deadline_unix"] == 1000
+    assert (
+        stages["canonicalization"]["resource_key"] == stages["ipsae2"]["resource_key"]
+    )
+
+
 def test_resolves_native_hashes_only_after_inputs_exist(tmp_path: Path) -> None:
     spec = spec_fixture(tmp_path)
     template = Path(spec["case_configs"]["WT_seed_1"]["config"])

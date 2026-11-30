@@ -1,5 +1,21 @@
 # Nyl12: active plan through 30 November 2026
 
+**Overnight pilot launched:** all eight native mask/parent qualifications passed,
+and 48 unique designs passed profile-specific protections and four-copy ties.
+The finite release contains WT + 48 designs × two fresh seeds (98-model ceiling),
+with balanced arm/parent rounds. The two fresh WT native controls passed
+physical/chemical QC (positive-phi A/B sites 3 and 0). Violet GPUs predict with
+official upstream Boltz; Azalea GPUs provide qualified Blackwell Amber.
+New prediction/preparation work stops by 30 November 06:20 EST; remote GPU
+work is bounded through 07:20, CPU output drain/report through 07:30. The full
+98 is a ceiling, not a completion promise. Relay US is untouched. See the
+[overnight protocol and exact source/status paths](NYL12_TAIL_OVERNIGHT_20261129.md).
+L235 remained Leu in all 24 L235-enabled designs; interpret this as sequence
+recovery, not as an actual L235-mutant experiment.
+Both fresh WT Amber endpoints converged and passed chemistry/assembly QC;
+positive-phi Tier A/B is 4/4 after relaxation for each seed. The independent
+ipSAE2 receipt handoff is being corrected without repeating valid Amber work.
+
 **Latest PI scope:** publish the numerical design audit and manuscript/roadmap
 updates. ColabFold-server MSAs are allowed for a few tens to a few hundred
 sequences; larger campaigns must use qualified LightningBoltz/local searches.

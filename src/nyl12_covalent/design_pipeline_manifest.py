@@ -94,6 +94,13 @@ def validate_plan(plan: dict[str, Any]) -> None:
         if set(case["stages"]) != set(STAGES):
             raise ValueError(f"Every case requires all stages: {name}")
         for stage_name, stage in case["stages"].items():
+            for gate in stage.get("requires_case_stages", []):
+                if gate["case_id"] not in names or gate["stage"] not in STAGES:
+                    raise ValueError("Unknown explicit paired-control gate")
+                if gate["case_id"] == name:
+                    raise ValueError("Paired-control gate must reference another case")
+            if "launch_deadline_unix" in stage and stage["launch_deadline_unix"] <= 0:
+                raise ValueError("Explicit positive stage-launch deadline required")
             if not Path(stage["receipt"]).is_absolute() or not (
                 stage["checks"] or stage.get("allowed_checks")
             ):
@@ -109,8 +116,11 @@ def validate_plan(plan: dict[str, Any]) -> None:
             if (
                 stage_name == "native_qc"
                 and stage["checks"].get("accepted") is not True
+                and stage["checks"].get("physically_accepted") is not True
             ):
-                raise ValueError("Native QC requires explicit accepted=true")
+                raise ValueError(
+                    "Native QC requires accepted=true or physically_accepted=true"
+                )
             if not stage["input_sha256"]:
                 raise ValueError("Every stage requires pinned source/input provenance")
             verify_hashes(stage["input_sha256"])

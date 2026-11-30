@@ -8,6 +8,7 @@ import importlib.util
 import json
 from pathlib import Path
 import subprocess
+import socket
 from typing import Any
 
 
@@ -90,6 +91,13 @@ def validate_config(config: dict[str, Any]) -> None:
         raise ValueError("Native receipt/QC identity differs from configured case")
     if not Path(config["work"]).is_absolute():
         raise ValueError("Absolute isolated work directory required")
+    if "gpu_runtime" in config:
+        required_pins = config["gpu_runtime"]["input_sha256"]
+        if not required_pins or any(
+            config["source_sha256"].get(path) != sha
+            for path, sha in required_pins.items()
+        ):
+            raise ValueError("GPU runtime probe closure lacks qualified source pins")
 
 
 def prepare_case(config: dict[str, Any]) -> dict[str, Any]:
@@ -150,19 +158,43 @@ def run_case(config: dict[str, Any], gpu: str) -> dict[str, Any]:
 
     if not gpu.startswith("GPU-"):
         raise ValueError("Explicit physical GPU UUID required")
-    if (
-        Path(config["protocol"]["relaxation_config"]["engine"]) != ENGINE
+    engine = Path(config["protocol"]["relaxation_config"]["engine"])
+    if "engine_qualification" in config:
+        qualification = config["engine_qualification"]
+        if (
+            qualification["accepted"] is not True
+            or qualification["hostname"] != socket.gethostname()
+        ):
+            raise ValueError("Explicit accepted host engine qualification required")
+        if (
+            str(engine) != qualification["engine"]
+            or hashlib.sha256(engine.read_bytes()).hexdigest()
+            != qualification["engine_sha256"]
+        ):
+            raise ValueError("Qualified host engine changed")
+    elif (
+        engine != ENGINE
         or hashlib.sha256(ENGINE.read_bytes()).hexdigest() != ENGINE_SHA256
     ):
         raise ValueError("Qualified Violet Ada engine changed")
-    clients = subprocess.run(
-        ["nvidia-smi", "--query-compute-apps=gpu_uuid,pid", "--format=csv,noheader"],
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    if any(row.split(",")[0].strip() == gpu for row in clients.stdout.splitlines()):
-        raise RuntimeError("Assigned GPU has another compute client")
+    if "gpu_runtime" in config:
+        from nyl12_covalent.design_gpu_guard import require_idle
+
+        resource = require_idle(config["gpu_runtime"], gpu)
+        _write(Path(config["work"]) / "gpu_resource_gate.json", resource)
+    else:
+        clients = subprocess.run(
+            [
+                "nvidia-smi",
+                "--query-compute-apps=gpu_uuid,pid",
+                "--format=csv,noheader",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        if any(row.split(",")[0].strip() == gpu for row in clients.stdout.splitlines()):
+            raise RuntimeError("Assigned GPU has another compute client")
     work = Path(config["work"])
     ready = json.loads((work / "case_ready.json").read_text())
     if ready["case"] != config["case"]["case"] or ready["native_accepted"] is not True:
@@ -174,6 +206,12 @@ def run_case(config: dict[str, Any], gpu: str) -> dict[str, Any]:
     spec.loader.exec_module(module)
     protocol = config["protocol"]
     relaxation = {**protocol["relaxation_config"], "gpu": gpu}
+    minimizer_options = config.get("minimizer_options", {})
+    if set(minimizer_options) & relaxation.keys():
+        raise ValueError(
+            "Minimizer transport options cannot replace scientific configuration"
+        )
+    relaxation.update(minimizer_options)
     base = work / "amber/relaxation"
     native = module.minimize_prepared(base, relaxation)
     report = process_design_case(

@@ -54,8 +54,15 @@ def _publish(path: Path, state: dict[str, Any]) -> None:
 
 
 def _launch(stage: dict[str, Any], work: Path) -> dict[str, Any]:
+    command = list(stage["command"])
+    if "finish_deadline_unix" in stage:
+        remaining = int(stage["finish_deadline_unix"] - time.time())
+        if remaining <= 0:
+            raise TimeoutError("Stage finish deadline exhausted before launch")
+        if command[:2] != ["/usr/bin/timeout", "--kill-after=30s"]:
+            raise ValueError("A finish deadline requires the explicit timeout wrapper")
+        command[2] = f"{min(remaining, int(command[2].removesuffix('s')))}s"
     work.mkdir(parents=True, exist_ok=False)
-    command = stage["command"]
     (work / "command.json").write_text(json.dumps(command, indent=2) + "\n")
     if "tmux" in stage:
         spec = stage["tmux"]
@@ -116,6 +123,17 @@ def _advance_case(
             states[name] = {"status": "pending_dependencies"}
             continue
         stage = case["stages"][name]
+        paired = stage.get("requires_case_stages", [])
+        paired_states = [
+            state["cases"].get(gate["case_id"], {}).get(gate["stage"], {})
+            for gate in paired
+        ]
+        if any(row.get("status") in {"failed", "blocked"} for row in paired_states):
+            states[name] = {"status": "blocked", "paired_control": paired}
+            continue
+        if any(row.get("status") != "completed" for row in paired_states):
+            states[name] = {"status": "pending_control", "paired_control": paired}
+            continue
         if any(
             state["cases"].get(other["case_id"], {}).get(required, {}).get("status")
             not in {"completed", "failed", "blocked"}
@@ -154,16 +172,21 @@ def _advance_case(
                     "receipt": stage["receipt"],
                 }
             else:
+                if time.time() >= stage.get("launch_deadline_unix", float("inf")):
+                    raise TimeoutError(
+                        "New stage launches stopped at declared deadline"
+                    )
                 resource = stage.get("resource_key")
                 busy = resource is not None and any(
-                    other["case_id"] != case["case_id"]
-                    and other["stages"][name].get("resource_key") == resource
+                    (other["case_id"], other_name) != (case["case_id"], name)
+                    and other_stage.get("resource_key") == resource
                     and state["cases"]
                     .get(other["case_id"], {})
-                    .get(name, {})
+                    .get(other_name, {})
                     .get("status")
                     == "submitted"
                     for other in plan["cases"]
+                    for other_name, other_stage in other["stages"].items()
                 )
                 if busy:
                     states[name] = {"status": "pending_resource", "resource": resource}
@@ -186,6 +209,7 @@ def _advance_case(
             ValueError,
             KeyError,
             RuntimeError,
+            TimeoutError,
             subprocess.TimeoutExpired,
         ) as exc:
             states[name] = {"status": "failed", "error": f"{type(exc).__name__}: {exc}"}

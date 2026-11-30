@@ -80,7 +80,7 @@ extension or changed-method retry is authorized by this document.
 | Priority | Workstream | Current execution | Next release gate |
 | --- | --- | --- | --- |
 | 1 | Relay PMF | Existing sampling and 52-history collector continue; common 10/15 ps analyses automatic | Native parity, critical-region support, opposite-start agreement, endpoint basin definition and time-block stability |
-| 1 | Nyl12 redesign | Sequence recovery, MSA/context/confidence and all-parent RMSD audits complete; designs retain protein core about as well as WT, but substrate poses fail | Review tail/Leu235 protections and screen selected existing sequences; WT-pose transfer is an optional bounded diagnostic; apply PI server/local MSA-scale rule |
+| 1 | Nyl12 redesign | Four masks qualified on two parents; 48 unique designs accepted; finite 98-model overnight pilot with WT controls running | Automatic native QC, Amber, ipSAE2, RMSD and all-four-site positive-phi comparison; stop new work 06:20 EST, GPU drain 07:20, final CPU report 07:30; preserve relay US |
 | 2 | Direct comparator | 40 actual direct-US engines continue on Violet; fixed-protocol watcher active | Same statistics and physical reference basins; audit actual proton channels before calling the marginal a direct-only mechanism |
 | 3 | Deacylation | Main hydration run completed; two finite 25 ps branches continue | A chemically defensible reactive-water/base model and validated expanded-QM setup before chemical path or US |
 
