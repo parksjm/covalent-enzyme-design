@@ -1892,3 +1892,12 @@ All observations, including nonproductive configurations, remain in the
 scientific dataset. The montage has three five-distance jumps >0.5 Å and is
 explicitly not a continuous MD or IRC trajectory. Exact source manifests,
 frame mappings, Tcl/geometry checks and portable hashes accompany the export.
+
+
+For the canonical 200-refit calculation, execution was transferred to Azalea's
+existing environment (matching dependency-lock identity; PyMBAR 4.0.3) without
+changing the resampling protocol. A full-point canary verified exact native
+biases and all 200 resampling-index digests; maximum logweight and PMF differences
+from Violet were 1.14e-13 and 7.11e-14 kcal/mol, respectively. Twelve CPU workers
+execute the unchanged refits, with per-refit progress retained. This numerical
+agreement validates the execution transfer, not physical sampling convergence.

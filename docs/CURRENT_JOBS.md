@@ -2,9 +2,9 @@
 
 **30 November morning, authoritative update:** all 52 finite relay corrective
 histories completed 15 ps; no Sander/PMEMD engines remain on Azalea, Verbena or
-DGX. Violet still has 40 direct-US and two hydration engines. Relay MBAR,
-conditional uncertainty and chronological-half analyses continue. Azalea tmux
-`relay_canonical174_ci_20261130` runs a full-point parity canary before releasing
+DGX. Violet still has 40 direct-US and two hydration engines. Matching
+conditional uncertainty continues; chronological-half fits are complete. Azalea tmux
+`relay_canonical174_ci_20261130` passed full-point parity and is running
 12 workers for the same 200 canonical refits; no new MD or dependency install. The overnight
 design allocation ended with 91 native and 39 accepted Amber models; its
 cutoff/dependency states prevented the automatic final report, now recovered

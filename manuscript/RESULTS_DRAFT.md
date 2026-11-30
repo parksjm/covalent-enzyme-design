@@ -1812,7 +1812,10 @@ Its fixed BGP projected maximum is 26.1881 kcal/mol at s=0.6875 relative to
 the first reporter bin, compared with the preceding 26.714 value. This remains
 a diagnostic maximum, rather than a validated activation free energy, because
 physical endpoint basins and chemical-coordinate interpretation are unresolved.
-Matching conditional intervals and chronological-half checks are pending.
+Matching conditional intervals remain pending. Chronological-half maxima are
+26.0332 and 26.3065 kcal/mol (difference 0.2733), while the greatest BGP bin
+difference is 1.5744 kcal/mol at the endpoint. Peak stability therefore does
+not establish endpoint or full-path convergence.
 
 The global overlap network is connected, yet late bins near s=0.7625–0.8125
 have frame-weight ESS only 3.43–6.56. Single observations can supply 37.9–52.5%

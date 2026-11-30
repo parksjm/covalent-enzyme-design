@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-11-30T13:43:57.989440+00:00",
+  "observed_utc": "2026-11-30T14:06:33.334590+00:00",
   "states": 174,
   "retained_frames": 151200,
   "accepted_point": true,
@@ -28,20 +28,56 @@
     "physical_barrier_claim": false
   },
   "uncertainty": {
-    "status": "pending matching canonical200refit",
-    "method": "200full global MBAR refits; separately resample contiguous5ps blocks within eachhistory; paired projections; conditional95percent,not convergenceproof",
-    "existing_collector": "relay_joint_recovery52_attempt02_20261129",
-    "existing_canonical_follower": "relay_canonical_activation_20261129",
-    "publication_follower": "relay_latest_canonical_CI_publication_20261130",
-    "future_output": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/uncertainty_publication/results",
-    "refit_progress_counter": "Not retained by existing implementation",
-    "ETA": "Approximately11to15h after13:42UTC on30November if current8to10min/refit and4workers persist; throughput scenario only"
+    "status": "Exactcanonical200refitsrunningonAzalea12workers",
+    "native_state": {
+      "observed_utc": "2026-11-30T14:01:53.895817+00:00",
+      "phase": "conditional_200refit",
+      "workers": 12,
+      "completed_refits": 12,
+      "total_refits": 200,
+      "elapsed_seconds": 371.36951995489653,
+      "estimated_remaining_seconds": 5818.122479293379,
+      "disconnected_refits": 0,
+      "scientific_acceptance": false
+    },
+    "local_progress_path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated/safe_reader/results/native_state.json",
+    "remote_source_root": "/data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated",
+    "safe_local_reader_session": "relay_canonical174_ci_safe_reader_20261130",
+    "future_output": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/azalea_ci_accelerated/publication",
+    "method": "200unchangedglobalMBARdraws; fixedSeedSequence20261127; separatelyresampled5psblocks; pairedprojections; conditional95percent",
+    "point_canary": {
+      "exact_native_bias": true,
+      "exact_all200_resampling_indices": true,
+      "max_logweight_delta": 1.1368683772161603e-13,
+      "max_pmf_delta_kcal_mol": 7.105427357601002e-14
+    },
+    "older_controllers": "Preserved; potentiallaterduplicatecanonicalbatch",
+    "automatic_review_block": "Coordinator-signaling/outbound-notificationcollectorlaunchwasrejected; saferread/pull/localrenderjoblaunchedinstead; no rejectedsideeffects retried"
   },
   "temporal_halves": {
-    "status": "firsthalf fit running serially afterpublishedpoint",
-    "session": "relay_latest_canonical_morning_20261130",
-    "future_json": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.json",
-    "future_png": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.png"
+    "status": "Complete",
+    "json": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.json",
+    "png": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.png",
+    "summary": {
+      "BGP": {
+        "first_maximum": 26.033193801334875,
+        "second_maximum": 26.306492347654828,
+        "maximum_absolute_bin_difference": 1.5744362675631653,
+        "rms_bin_difference": 0.6160689383544575
+      },
+      "hard": {
+        "first_maximum": 24.911419207083874,
+        "second_maximum": 25.212997708484885,
+        "maximum_absolute_bin_difference": 1.7598990857235846,
+        "rms_bin_difference": 0.7036624939970334
+      },
+      "initial_q_act": {
+        "first_maximum": 18.349613747791125,
+        "second_maximum": 19.51960323169335,
+        "maximum_absolute_bin_difference": 11.405474493659948,
+        "rms_bin_difference": 2.139584108367919
+      }
+    }
   },
   "qualification": {
     "ruff": "passed",
@@ -49,5 +85,7 @@
     "publisher_coverage_percent": 85.36585365853658,
     "other_new_exploratory_script_coverage": "Not instrumented; actualnative integration andindependent count/hash checks passed"
   },
-  "warning": "MST reciprocal transform overflowed for negligible nonconnecting tinyedges; completedtree has finite min edge.034763248673; finiteplots accepted; originalsource preserved"
+  "warning": "MST reciprocal transform overflowed for negligible nonconnecting tinyedges; completedtree has finite min edge.034763248673; finiteplots accepted; originalsource preserved",
+  "curated_plots_source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/plots/relay_canonical_latest_source.json",
+  "previous_handoff_sha256": "0c3328cdec24fbae3c7903aa17c86cb4a4a73e7d2331628ddc8ad66628d3ace8"
 }

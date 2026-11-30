@@ -813,8 +813,8 @@ if ssh "$remote" test -f "$nterminal_relay_source/config.json"; then
         if [[ -f "$nterminal_relay_destination/vmd_progress/SHA256SUMS.txt" ]]; then
             (cd "$nterminal_relay_destination/vmd_progress" && "${checksum[@]}" SHA256SUMS.txt)
         fi
-        echo "Updated 146-history relay PMF (point estimate): $nterminal_relay_destination/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/publication_native146_readable/relay_bgp_latest146_143200_point_only_readable.png"
-        echo "Combined relay movie: $nterminal_relay_destination/vmd_progress/view_path.vmd"
+        echo "Current canonical relay PMF: $nterminal_relay_destination/umbrella_sampling/full_path_300K/plots/relay_canonical_latest.png"
+        echo "Current relay US movie: $nterminal_relay_destination/umbrella_sampling/full_path_300K/vmd_progress/current/view_path.vmd"
         echo "N-terminal relay movies: $nterminal_relay_destination/BRANCH/vmd_progress/view_path.vmd"
         echo "N-terminal relay plots: $nterminal_relay_destination/BRANCH/plots/"
         echo "Cumulative PMF progression (when available): $nterminal_relay_destination/umbrella_sampling/full_path_300K/analysis/cumulative_progression_20261125/latest_progression.png"
