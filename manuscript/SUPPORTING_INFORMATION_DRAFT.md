@@ -1675,3 +1675,51 @@ Thus physical support and an uphill proton-state penalty coexist with
 reporting-coordinate aliasing. Corrective opposite-start and time-block tests
 remain necessary; full basin transitions within every strongly restrained
 window are not a requirement for umbrella sampling [R49, R66].
+## Supplementary six-model automatic design followthrough — 29 November 2026
+
+The finite cohort comprises WT, relay20261129_04 and relay20261129_22 with
+matched seeds 2026113001 and 2026113002. All six native predictions and relaxed
+endpoints passed covalent/stereochemical and assembly checks, and every
+minimization met the 0.05 kcal mol⁻¹ Å⁻¹ RMS-gradient threshold. Catalytic
+geometry is a separate acceptance question. Counts below refer to distinct
+physical alpha/beta sites, from all 48 site–ligand–amide comparisons per model
+before and after relaxation. A/B denotes the approved positive-phi criteria.
+
+| Model / seed suffix | A/B sites before → after | Final RMS gradient | Native ipTM | Native protein-aligned ipSAE2, four sites |
+| --- | --- | ---: | ---: | --- |
+| WT / 3001 | 2B → 2A | 0.048072 | 0.674781 | 0.025132–0.052540 |
+| WT / 3002 | 0 → 0 | 0.048498 | 0.673137 | 0.022959–0.038382 |
+| 04 / 3001 | 0 → 0 | 0.047029 | 0.645969 | 0.020386–0.035681 |
+| 04 / 3002 | 0 → 0 | 0.049663 | 0.659773 | 0.026838–0.044197 |
+| 22 / 3001 | 0 → 0 | 0.047598 | 0.641492 | 0.016100–0.024219 |
+| 22 / 3002 | 0 → 0 | 0.044014 | 0.651406 | 0.017115–0.025461 |
+
+The ipSAE2 range retains the explicitly protein-aligned score for each
+physical mature protomer and its mapped ligand. Both score directions, group
+definitions, native token/PAE correspondence and upstream raw fields are
+retained in the full JSON. These are native-confidence annotations; no
+postrelaxation confidence, PA6 activity threshold or affinity estimate is
+inferred. MM total energies across different sequences/ion inventories are
+not used to rank activity.
+
+WT3001 sites BF/DH fail attack-angle/phi criteria. WT3002 has negative phi at
+all selected nearest-amide diagnostics, with an additional BD-angle failure
+at CG. Selected registers differ between some models; a claim of a literal
+pose flip requires comparing the same mapped amide. Design04/3001 fails only
+the Asn186 contact at all four sites (4.20–4.83 Å). Design04/3002 fails attack
+and both oxyanion-contact distances plus phi. Both design22 seeds fail all
+five geometric criteria at the selected diagnostics. All candidate amides
+remain in the full tables; no fixed L4 cleavage register was required.
+
+Local full evidence is under
+`design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt02/scoring_and_metrics_20261129/`:
+`final_full_metrics.json`, `combined_sites48.csv`, `native_all_amides288.csv`
+and `Amber_all_amides.json` (also exported as `inspection/Amber_all_amides.csv`).
+Per-case signed-gate records remain in the sibling
+`amber_followthrough_20261129_attempt01/` release. The inspection subset contains reversible
+biological-numbered PDB exports, unmodified native CIFs and portable PyMOL
+loaders. Its 99-file manifest passed an actual production-filter rsync test.
+The automatic pipeline retains independent process, force, chemical,
+assembly, geometric and confidence records, including zero-pass cohorts;
+it does not automatically submit MD. See [Methods](METHODS_DRAFT.md#supplementary-interface-confidence-analysis)
+and the [pipeline protocol](../docs/DESIGN_PIPELINE.md).

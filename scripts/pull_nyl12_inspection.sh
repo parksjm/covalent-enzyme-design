@@ -1241,6 +1241,28 @@ else
     echo "Current eligible-data PMF publication is pending: $relay_pmf_pointer"
 fi
 
+# TS-ensemble six-model pilot: curated native/relaxed biological-numbered models.
+six_model_relative=design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/execution_attempt02/scoring_and_metrics_20261129/inspection
+six_model_source="/data/jpc/covalent-enzyme-design/$six_model_relative"
+six_model_destination="$destination/$six_model_relative"
+if ssh "$remote" test -f "$six_model_source/MANIFEST.sha256"; then
+    if [[ $dry_run -eq 0 ]]; then mkdir -p "$six_model_destination"; fi
+    rsync "${vmd_rsync_args[@]}" \
+        --exclude='**/columns/***' --exclude='**/private/***' \
+        --exclude='**/__pycache__/***' --exclude='**/.*/***' \
+        --include='*/' --include='*.pdb' --include='*.cif' \
+        --include='*.pml' --include='*.py' --include='*.json' \
+        --include='*.csv' --include='*.md' --include='*.png' --include='*.pdf' \
+        --include='MANIFEST.sha256' --exclude='*' \
+        "$remote:$six_model_source/" "$six_model_destination/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$six_model_destination" && "${checksum[@]}" MANIFEST.sha256)
+        echo "TS-design native/relaxed models and metrics: $six_model_destination"
+    fi
+else
+    echo "Six-model canonical inspection package is pending."
+fi
+
 # Additional calibration controls: optional immutable canonical inspection only.
 calibration_base=/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot
 for calibration_campaign in wt_msa_controls_20261127 wt_protein_template_controls_20261127; do

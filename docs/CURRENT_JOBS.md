@@ -1,15 +1,30 @@
 # Current jobs and tests
 
-**29 November evening — TS-ensemble redesign status:** LigandMPNN generation
+**29 November, completed automatic redesign followthrough:** Amber relaxation
+and native ipSAE2 are required scripted stages after accepted Boltz predictions;
+they do not require repeated PI requests. All six minimizations converged and
+passed endpoint chemical/assembly checks; RMS gradients are 0.0440–0.0497.
+All native ipSAE2 evaluations are complete. WT seed 2026113001 has two
+positive-phi Tier A sites, while WT seed 2026113002 and all four design models
+have none. Design04 seed3001 fails only the Asn186 contact (4.20–4.83 Å);
+its other geometric criteria pass. The other three design models have more
+substantial distance/orientation failures. No improved design is established.
+The final collector completed with exit 0 and published 48 native/relaxed site
+rows, all 576 amide comparisons, confidence and failed-criterion diagnostics.
+The curated PyMOL bundle contains 12 biological-numbered before/after PDBs and
+six native CIFs; all 99 manifest hashes passed an actual production-filter
+rsync test. No MD was launched. See [pipeline](DESIGN_PIPELINE.md)
+and `design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/amber_followthrough_20261129_attempt01/current_state.json`.
+
+**Prediction checkpoint, superseded downstream by the followthrough above:** LigandMPNN generation
 and cross-scoring completed for 24 unique protected, four-copy-tied sequences
 from three provisional relay reaction-state parents. The six upstream/server
 Boltz predictions (WT, relay20261129_04, relay20261129_22 × two seeds) completed
 at 18:32 EST; all six passed native chemical/assembly checks. No design GPU
-prediction is active. Amber relaxation and ipSAE2 have not launched for this
-set. Raw four-site positive-phi assessment gives WT seed1 two Tier B sites,
+prediction is active. Raw four-site positive-phi assessment gives WT seed1 two Tier B sites,
 WT seed2 none, and neither design any Tier A/B site. These are unrelaxed
-diagnostics, not activity predictions. Next: qualify matched Amber preparation,
-run relaxation/ipSAE2, then reassess all four sites before MD promotion.
+diagnostics, not activity predictions. Reassess all four sites after relaxation
+before any separately approved MD promotion.
 See the [source-hashed six-case status](../analysis/design_pipeline_status_20261129_evening.json).
 
 **Canonical full-PMF publication is running:** tmux

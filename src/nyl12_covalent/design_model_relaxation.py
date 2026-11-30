@@ -15,6 +15,7 @@ from typing import Any
 
 import parmed
 
+from .amber_relative_paths import relative_amber_argv
 from .design_charge import ion_counts
 from .design_pa6_mapping import convert_four_ligands, export_canonical_heavy
 from .design_relaxation_topology import leap_input, validate_four_ligand_topology
@@ -53,6 +54,7 @@ def _run(
     inputs: list[Path],
     events: list[dict[str, Any]],
 ) -> subprocess.CompletedProcess[bytes]:
+    argv = relative_amber_argv(argv, cwd)
     with command_log.open("a") as handle:
         handle.write(
             json.dumps(

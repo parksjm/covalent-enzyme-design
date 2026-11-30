@@ -80,7 +80,7 @@ extension or changed-method retry is authorized by this document.
 | Priority | Workstream | Current execution | Next release gate |
 | --- | --- | --- | --- |
 | 1 | Relay PMF | Existing sampling and 52-history collector continue; common 10/15 ps analyses automatic | Native parity, critical-region support, opposite-start agreement, endpoint basin definition and time-block stability |
-| 1 | Nyl12 redesign | 24 unique protected/tied sequences; all six Boltz predictions completed and passed native physical QC | Qualify matched Amber preparation; run relaxation and ipSAE2; compare all four sites before MD promotion |
+| 1 | Nyl12 redesign | Six native scores and force/chemical/assembly-accepted Amber endpoints complete; WT seed1 has two Tier A sites, all four design models zero A/B | Inspect full four-site diagnostics; design04 seed1 lacks the Asn186 contact, others have larger pose defects; no automatic MD or activity claim |
 | 2 | Direct comparator | 40 actual direct-US engines continue on Violet; fixed-protocol watcher active | Same statistics and physical reference basins; audit actual proton channels before calling the marginal a direct-only mechanism |
 | 3 | Deacylation | Main hydration run completed; two finite 25 ps branches continue | A chemically defensible reactive-water/base model and validated expanded-QM setup before chemical path or US |
 
@@ -144,7 +144,7 @@ actual maximum-bin parent, 104 substitutions). They differ at 68 of 328
 canonical positions. This is a deliberately diverse structural qualification
 pair, not a prediction of improved activity or an experimental nomination.
 
-Next budget: **two designs plus WT × two matched seeds = six models** using
+Current budget: **two designs plus WT × two matched seeds = six models** using
 the qualified upstream Boltz/ColabFold-server workflow. The exact six-model
 input/execution/native-QC package passed its tests and a real WT QC replay.
 Automatic approval review initially held the external submission pending
@@ -155,8 +155,13 @@ nyl12_controls6_upstream_attempt02_20261129 started on Violet after a retained C
 WT MSA preparation completed and the first design is pending at the server. A running queue does not certify model QC.
 The earlier hold is preserved as historical evidence. Complete sequences,
 substitution tables and query payloads remain local rather than being included
-in this public-Git checkpoint. The new-label Amber follow-through remains a
-separate qualification gate; no downstream Amber/MD launch is claimed. Keep four unguided L4,
+in this public-Git checkpoint. The PI subsequently authorized automatic
+Amber/ipSAE2 followthrough; all six minimizations and native scores are now
+complete. Both WT and all designs pass chemical/assembly/force checks. Only
+WT seed3001 has assigned positive-phi geometry (two Tier A sites); all four
+design models have zero. Full diagnostics and inspection models are published.
+No MD is authorized by this stage. The [scripted pipeline](DESIGN_PIPELINE.md)
+preserves original receipts and publishes zero-pass diagnostics. Keep four unguided L4,
 potentials, no_kernels, three recycles, 200 sampling steps and the currently
 qualified step_scale=1.5, with exact native provenance. Lightning/local is not
 yet a qualified replacement; its diagnostic does not block this default.

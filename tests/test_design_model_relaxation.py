@@ -93,8 +93,8 @@ def _mock_subprocess(
                 "Errors = 1\n" if leap_error and "count.in" in argv else "Errors = 0\n"
             )
         else:
-            output = Path(argv[argv.index("-o") + 1])
-            restart = Path(argv[argv.index("-r") + 1])
+            output = Path(kwargs["cwd"]) / argv[argv.index("-o") + 1]
+            restart = Path(kwargs["cwd"]) / argv[argv.index("-r") + 1]
             output.write_text(f"FINAL RESULTS\n 100 -123.0 {rms} 0.4 N 1\n")
             restart.write_text("restart\n")
             kwargs["stdout"].write("pmemd complete\n")

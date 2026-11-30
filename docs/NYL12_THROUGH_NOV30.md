@@ -1,5 +1,16 @@
 # Nyl12: active plan through 30 November 2026
 
+**Automatic redesign pipeline:** accepted Boltz predictions proceed to matched
+Amber relaxation, native ipSAE2 and complete four-site positive-phi analysis
+through scripted, source-pinned stages. All six endpoints are force-converged
+and chemically valid. WT seed3001 has two positive-phi Tier A sites; WT seed3002
+and all four design models have none. Design04 seed3001 is the closest: all
+four sites fail only the Asn186 contact. Full site/amide/confidence tables and
+a checksum-verified, biological-numbered PyMOL bundle are complete. Native
+confidence and relaxed geometry remain distinct; no MD promotion is justified
+automatically. See the
+[pipeline protocol](DESIGN_PIPELINE.md) and [live register](CURRENT_JOBS.md).
+
 **Active correction:** follow the [early relay resolution protocol](RELAY_ACTIVATION_RESOLUTION_20261129.md).
 Treat the sharp s≈0.3 change through joint physical-coordinate support and
 opposite-start consistency; do not force a smooth or low one-dimensional

@@ -287,6 +287,30 @@ entry points are recorded in the [protocol](../docs/NYL12_TS_ENSEMBLE_REDESIGN_P
 
 ## Supplementary interface-confidence analysis
 
+For the finite TS-ensemble redesign cohort, Amber relaxation and native ipSAE2
+scoring are automatic downstream stages of the scripted LigandMPNN/Boltz
+workflow. Source-pinned receipts bind each sequence, prediction seed, native
+structure, confidence array, atom map and parameter release. Native covalent
+geometry, stereochemistry and assembly checks precede canonicalization and
+Amber preparation; rejected predictions are retained and cannot proceed to
+relaxation. Native ipSAE2 scoring uses the matching unmodified prediction and
+PAE, independently of relaxation. An interrupted controller adopts verified
+receipts rather than resubmitting completed predictions or minimizations.
+
+The matched six-model cohort uses ff19SB protein parameters and the released
+modular PA6 RESP/GAFF2 parameters, with neutral Thr233 N-termini and anionic
+Asp272/Asp274 in all four protomers. Systems are solvated in a 12 Å TIP3P
+octahedron with mutation-dependent neutralization and 150 mM salt. Unrestrained
+periodic minimization uses a 10 Å cutoff, at most 10,000 cycles, 1,000 initial
+steepest-descent cycles and a 0.05 kcal mol⁻¹ Å⁻¹ RMS-gradient threshold.
+Process completion, force convergence, endpoint chemical/assembly validity
+and positive-phi Tier A/B geometry are reported separately. All 48
+site–ligand–amide combinations are retained before and after relaxation;
+geometry-based assignment does not impose a binding register. A zero-pass
+cohort still produces a complete diagnostic report and inspection package.
+No classical-MD launch follows automatically from a Tier assignment. See the
+[pipeline protocol](../docs/DESIGN_PIPELINE.md).
+
 Directional ipSAE scoring with ipSAE2 [R64] was technically qualified on matched
 WT and design-06 Boltz predictions. Version 0.1.11 at commit
 `fe560f4c2461eeb91aebded61ac8c1e83b264f60` was installed in a separate,

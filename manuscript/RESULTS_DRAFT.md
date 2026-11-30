@@ -1,3 +1,25 @@
+## The first three-state design pair did not improve relaxed catalytic geometry
+
+The two selected LigandMPNN designs, relay20261129_04 and relay20261129_22,
+were compared with WT using two matched Boltz seeds per sequence. All six
+predictions passed native covalent, stereochemical and assembly checks, and
+all six unrestrained Amber minimizations converged, with final RMS gradients
+of 0.0440–0.0497 kcal mol⁻¹ Å⁻¹ and retained endpoint chemical/assembly
+validity. WT seed2026113001 improved from two Tier B sites to two Tier A
+sites (AE and CG). WT seed2026113002 and all four design models had no
+assigned positive-phi Tier A/B site after relaxation.
+
+Design04 seed2026113001 retained suitable attack distances, angles and signed
+phi at all four sites, but the Asn186 ND2–substrate carbonyl O distance remained
+4.20–4.83 Å, exceeding the 4.0 Å Tier B limit. Its second seed had displaced
+substrates (OG1–C 6.88–6.94 Å) and unsuitable phi. Both design22 seeds lacked
+the attack and oxyanion-contact geometry; OG1–C distances were 4.60–5.45 Å
+and Asn186 contacts were 6.75–7.92 Å. These are pose-compatibility failures
+despite valid chemistry and force convergence; they do not establish an
+experimental loss of activity. No design is supported as superior to WT by
+this small structural comparison. Confidence values and all four sites are
+reported in the [Supporting Information](SUPPORTING_INFORMATION_DRAFT.md#supplementary-six-model-automatic-design-followthrough--29-november-2026).
+
 ## Early proton activation and endpoint compression require separate treatment
 
 In the 139,200-observation pool, the BGP profile rises by 8.07 kcal/mol between
