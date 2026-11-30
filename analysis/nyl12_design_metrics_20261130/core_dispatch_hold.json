@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-11-30T22:24:55.303103+00:00",
+  "status": "dispatcher_stopped_score_first",
+  "pid": 1741416,
+  "proc_start_ticks": "164476512",
+  "argv": [
+    "/data/jpc/covalent-enzyme-design/.venv/bin/python",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/downstream/continuation02/bootstrap_core34.py"
+  ],
+  "children_before_stop": [],
+  "previous_queue_state": {
+    "status": "waiting_predecessor_queues",
+    "wait_deadline_unix": 1796160382.755088,
+    "MD_launched": false,
+    "core_scientific_execution_started": false
+  },
+  "queue_state_sha256": "3ed164ba98afe10e01346621d8cdc1fa612be41b7109e62b554bdc42e67655be",
+  "native_or_Amber_engines_signaled": false,
+  "resume": "Revalidate PID argv and proc_start_ticks, then kill -CONT 1741416 only after PI score-first gate release. Existing queue deadline remains unchanged.",
+  "budget_expiry_unix": 1796160382.755088,
+  "auto_resume": false,
+  "reason": "PI fix/score before further native prediction; explicit lead authorization for verified idle dispatcher only"
+}

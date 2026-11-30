@@ -2873,3 +2873,25 @@ permission to vary221–229(T9) and L235. These encode permissions, not recovere
 mutations. Canonical230–234 stay protected. Original IDs, actual substitutions,
 mask definitions, source-parent lineage and raw file paths remain bound by
 an authoritative alias manifest; historical artifacts are not renamed.
+
+
+### Protein-context ligand confidence and alpha/alpha interfaces
+
+For every native PA6 molecule, surrounding protein chains were defined by at
+least one protein–ligand heavy-atom contact≤5Å. The full selected chains were
+combined into a single protein object and scored against the full ligand;
+individual-chain scores were not averaged to approximate that union. An8Å
+membership sensitivity and fixed all-eight-chain protein object were scored
+separately. Membership/contact counts and both directional scores, effective
+n0/d0 and winning reference frames were retained. Per-chain and all four
+alpha/beta pair contexts remained available even if native nearest-site
+assignment was ambiguous; ambiguous site labels were not forced or censored.
+
+The native CIF, tokenization and matching PAE were hash-bound and unchanged.
+The qualified updated ipSAE2 source used explicit1Å minimum protein d0 for
+parity with historical results. All six alpha/alpha ipTM/ipSAE2 pairs were
+retained explicitly. Contact selection defines the protein object, not a
+post hoc restriction of ligand scoring atoms. All33 PA6 heavy-atom units
+remain scored in the protein-aligned direction. Scores remain prediction
+confidence; they do not measure interaction free energies. Relaxed-coordinate
+geometry/RMSD is stored separately from native confidence.

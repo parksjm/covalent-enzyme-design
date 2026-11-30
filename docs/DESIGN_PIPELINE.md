@@ -1,5 +1,27 @@
 # Automatic finite design pipeline
 
+**30 November protein–substrate scoring correction:** each native PA6 is now
+scored against the union of all full protein chains having any heavy-atom
+contact≤5Å. Separate8Å membership and fixed all-eight-chain controls are
+retained, along with individual-chain and alpha/beta pair scores. Actual
+union ipSAE2 is computed, not an average of pair scores. Both directions,
+selected-chain membership, n0/d0 and winning frame are retained. All six
+alpha/alpha native ipTM and ipSAE2 pairs are explicit. These are native PAE
+confidence measures, not scores recomputed on Amber coordinates or affinities.
+The latest source explicitly uses protein-min-d0=1Å for historical parity.
+
+The primary joined CSV is
+`analysis/nyl12_design_metrics_20261130/all_metrics_by_site.csv` (original
+48-design+WT pilot,98 planned predictions,90 accepted Amber endpoints).
+It joins case-level data and per-site/per-stage geometry; interface-grain
+companion tables retain all native groups and pairs. Missing scores remain
+pending rather than zero. A bounded zero-LLM refresh fills the remaining
+native scores. New dispatch is held until full90 qualification and master
+refresh complete; only the exact verified idle core dispatcher may resume.
+No new sequence generation was run for this correction. See
+[the exact user generation command](NYL12_DESIGN_COMMANDS.md).
+
+
 **30 November qualified continuation:** the remaining 51 native-QC-passing
 models and the new 314-versus 237-variable-position comparison use persistent,
 source-pinned queues through native QC, Amber, native ipSAE2, all 48 geometry,

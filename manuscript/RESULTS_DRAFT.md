@@ -1848,3 +1848,17 @@ All individual interfaces, directions, raw native ipTM components and contact
 maps are retained. A minimized geometric tie and comparable protein structure
 do not establish enhanced activity or preserved precursor maturation. Full
 four-site/seed evidence is in analysis/design_review_20261130_afternoon/.
+
+
+### Including surrounding protein chains does not remove ligand-confidence differences
+
+In the ten-model WT/four-lead comparison, all40 ligands had identical
+protein-aligned scores for the5Å contacting-chain union and the all-eight-chain
+control. Independent original-PAE/token recomputation agreed within1e-12;
+each winning all-chain reference frame was already in the contacting set.
+Mean scores over four molecules and two seeds were0.03171(WT),0.02083(design11),
+0.01618(design28),0.01790(design43) and0.02126(design44). These descriptive
+means do not treat the eight nested site observations as independent biological
+replicates. Thus similar relaxed catalytic geometry does not yet imply equal
+native ligand confidence, affinity or catalytic activity. The flexible,
+out-of-distribution PA6 ligand and low WT scores limit absolute interpretation.
