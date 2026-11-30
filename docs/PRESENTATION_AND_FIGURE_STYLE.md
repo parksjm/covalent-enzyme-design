@@ -315,3 +315,12 @@ all 9,326 native frames, not just the displayed examples. Its distance/angle
 thresholds are descriptive diagnostics, not new sampling restraints or changed
 Tier A/B criteria. Preserve original exports and erroneous validation claims
 as historical evidence with an explicit superseding correction.
+# Model-stage labels
+
+Use **Boltz, unrelaxed** and **Amber, relaxed** in presentation and inspection
+labels. Describe biological residue numbering separately (for example,
+canonical Thr233). Historical immutable filenames containing
+`before_biological_Thr233` and `after_biological_Thr233` are preserved for
+reproducibility; they denote those two calculation stages, not biological
+validation. Both use biological numbering. Keep raw predictor, Amber
+sequential and biological inspection identities explicitly mapped.

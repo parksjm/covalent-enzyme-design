@@ -151,12 +151,19 @@ the existing topologies for MD or the current coordinates as optimized.
   in `docs/PRESENTATION_AND_FIGURE_STYLE.md` for figures and movies.
 - Use independent MD seeds and matched comparison protocols. Update topology
   charges and counterions for protonation changes; never change states silently.
-- Preserve the hard Nyl12 sequence minimum at canonical 113, 156, 186, 221–235
+- The historical v101 cohort preserves canonical 113, 156, 186, 221–235
   and 272–276 in all four copies, plus structural/interface protections. See
   `nyl12_sequence_protection.py` and the latest audited 101-position receipt.
   K156 is protected by the PI's latest review of NylC Lys189 mutagenesis.
-  L235 remains a conservative N-terminal-context protection without a
-  demonstrated residue-specific catalytic role. Earlier K156-variable pilot
+  The PI's later 29 November proposal permits a separately versioned exploratory
+  release of 221–229 and/or L235; retain 230–234, 113/156/186 and 272–276,
+  plus all other structural/interface protections. L235 has no demonstrated
+  residue-specific catalytic role. Use explicit prospective-tail profiles and
+  qualify profile-aware generation/validation before new sampling; do not
+  weaken legacy constants or retroactively reinterpret historical receipts.
+  A mature-chain prediction does not validate precursor self-processing;
+  tail-mutant nomination requires a maturation check alongside activity.
+  Earlier K156-variable pilot
   outputs are diagnostics, not eligible candidates. Historical
   config claims about275–276 are protection policy, not mechanistic proof.
   Sequence identity and RFD3 coordinate mobility are separate. Current designs
@@ -165,6 +172,18 @@ the existing topologies for MD or the current coordinates as optimized.
   working Pixi ColabFold is under enzyme-substrate-modeling and databases are
   in `/data/boltz_db`; do not infer failure from a broken global wrapper or an
   empty unrelated database directory. Native output uses the query header.
+- PI MSA-scale rule (29 November 2026): for a few tens to a few hundred
+  distinct Boltz protein sequences, the ColabFold MSA server is authorized.
+  Larger design campaigns must use LightningBoltz with local MSA searches.
+  Report distinct precursor designs and distinct mature-chain queries; reuse
+  exact sequence/settings caches across seeds and identical copies. Routine
+  native MSA submissions within an approved bounded cohort do not need a new
+  permission question for every sequence. Qualification of the exact
+  Lightning/local workflow still applies; do not silently substitute runtimes.
+- WT E–S pose transfer into a design is permitted only as a bounded diagnostic
+  of local accommodation. It is not the general design/modeling protocol or
+  evidence of independent substrate-pose recovery. Retain unguided predictions
+  and matched WT controls; a retained seeded pose does not establish affinity.
 - Use scripted monitors and meaningful checkpoints, not frequent manual polls.
   Check CPU/GPU contention before stopping work; signal only verified processes.
 - Default science hosts are violet and azalea. On 2026-11-22 the PI explicitly

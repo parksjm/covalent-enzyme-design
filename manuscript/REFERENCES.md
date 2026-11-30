@@ -487,3 +487,10 @@ a joint multistate optimization objective.
   Bibliographic record verified; publisher full-text access was unavailable
   during the 29 November audit. The exact formula, parameters and original
   implementation used here are retained with the projection diagnostics.
+- **R68.** Dauparas et al. *Robust deep learning–based protein sequence design
+  using ProteinMPNN*. Science (2022), 378, 49–56.
+  https://doi.org/10.1126/science.add2187
+  Primary study of backbone-conditioned sequence design and experimental fold/
+  assembly validation; not evidence that catalytic geometry or activity survives
+  complete Nyl12 redesign. Related official inference/model documentation:
+  https://github.com/dauparas/LigandMPNN

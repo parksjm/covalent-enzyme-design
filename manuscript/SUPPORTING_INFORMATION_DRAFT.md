@@ -1723,3 +1723,128 @@ The automatic pipeline retains independent process, force, chemical,
 assembly, geometric and confidence records, including zero-pass cohorts;
 it does not automatically submit MD. See [Methods](METHODS_DRAFT.md#supplementary-interface-confidence-analysis)
 and the [pipeline protocol](../docs/DESIGN_PIPELINE.md).
+## Sequence and structural diagnosis of the first design screen
+
+All 24 unique LigandMPNN designs passed the 101-position protection and
+four-copy tie checks. The 328-residue precursor contains 227 mutable positions
+(172 alpha, 55 beta) and 101 protected positions (60 alpha, 41 beta).
+
+| Group | Mutations | Full WT recovery | Mutable-position WT recovery |
+| --- | ---: | ---: | ---: |
+| 24-design pool | 98–111 | 66.16–70.12% | 51.10–56.83% |
+| design04 | 104 | 68.29% | 54.19% |
+| design22 | 101 | 69.21% | 55.51% |
+
+The local contact shell is more restricted than the global mask. The three
+parents have 10/12, 11/13 and 10/13 protected PA6-contact residues within 4 Å,
+and 17/24, 17/23 and 18/25 within 6 Å. Only positions 111/112 (and 188 in the
+later parent) are mutable at 4 Å. The 6 Å variable set contains six or seven
+of positions 76/111/112/114/116/187/188. Counts use any residue heavy atom
+and true PA6 heavy atoms in the reactive A/E protomer. Existing trained-forward
+checks that translate only the 33 PA6 atoms by 0.5 Å, holding 37 fixed-sidechain
+context atoms unchanged, produce maximum logit changes of 1.56/0.96/1.43.
+PA6 conditioning is therefore present, while local redesign freedom is limited.
+Full cutoff and positional data are in `settings_msa/pocket_designability.csv`.
+
+Native MSA row counts and protein confidence do not support shallow alignments
+or a general loss of protein confidence as the immediate explanation for these
+failed catalytic poses. Raw server alpha/beta row counts were 11,577/12,970
+(WT), 10,864/13,170 (design04) and 10,402/11,454 (design22). Every native
+processed chain-family MSA was capped at 8,192 rows. Counts do not establish
+alignment information content or correct biological pairing.
+
+| Relaxed sequence, two seeds | Backbone RMSD, Å | A/E catalytic RMSD after common backbone fit, Å | Native protein pLDDT |
+| --- | ---: | ---: | ---: |
+| WT | 2.44–2.63 | 0.88–1.08 | 74.69–74.80 |
+| design04 | 1.99–2.18 | 0.89–0.96 | 75.89–76.05 |
+| design22 | 2.52–2.61 | 0.67–0.78 | 74.96–75.92 |
+
+The common reference is the maximum-bin parent. Separate exact source-parent
+comparisons are also reported: design04 derives from
+`maximum_bin_primary_01`, and design22 from `later_shoulder_provisional`, as
+verified against native generation records. The first structural audit's
+design22 source label was corrected in `results_attempt02`; all all-parent
+RMSD values are numerically unchanged. The atom-level audit includes all four
+sites, 51 heavy catalytic atoms per site, proper-fit and chemically equivalent
+atom-name checks, and 24 paired-chain permutations. No required atoms were
+omitted. Native prediction, unrestrained relaxation and statistical confidence
+do not independently establish binding affinity or catalytic activity.
+
+Authoritative sequence results are under
+`analysis/nyl12_design_failure_audit_20261129/sequence/results/`; corrected
+structural results under `structure/results_attempt02/`; model-setting,
+MSA and confidence evidence under `settings_msa/` in the same audit root.
+The [integrated diagnosis](../docs/NYL12_DESIGN_FAILURE_DIAGNOSIS_20261129.md)
+defines the reusable scripts and bounded next tests.
+## Prospective alpha-tail and Leu235 design arm
+
+### Chronological WT contact audit
+
+One complete 100 ns WT replica provided 1,000 samples at 100 ps spacing and
+4,000 correlated site-frames from four PA6 L4 molecules. The system used the
+neutral-NH2/ASP272/ASP274 microstate at 300 K. Distances used minimum-image
+PBC. The bound-geometry subset contains 3,130 site-frames with OG1 within 4 Å
+of any internal amide carbonyl C of the assigned ligand; it is not a full
+Tier A/B classification.
+
+| Residue | Contact at ≤4 Å, all site-frames | Contact at ≤4 Å, bound subset | Interpretation |
+| --- | ---: | ---: | --- |
+| 221–225 | 0% | 0% | No immediate contact at this cutoff |
+| F226 | 50.90% | 42.56% | Mostly aromatic sidechain; sidechain/all-frame occupancy 48.05% |
+| W227 | 51.55% | 48.21% | Mostly aromatic sidechain; sidechain/all-frame occupancy 50.80% |
+| P228 | 0.775% | 0% | Rare contact outside the bound-distance subset |
+| 229–232 | 0% | 0% | Mature contact absence does not establish processing dispensability |
+| T234/L235 | 0% | 0% | L235 has 0.125% occupancy at ≤5 Å |
+
+F226 and W227 minimum distances were 2.993 and 2.680 Å; L235's was 4.56 Å.
+No heavy-atom contact below 2 Å involving residues 221–232 or L235 was observed in the samples.
+W227 met the declared hydrogen-bond criteria in 1.575% of all site-frames and
+1.725% of the bound subset; F226 did not. Site-specific 4 Å contact occupancies
+varied: F226 15.2/77.8/56.1/54.5%, W227 61.9/64.9/9.3/70.1% for AE/BF/CG/DH.
+The bound-distance counts were 982/176/994/978, respectively. These differences
+are descriptive observations from a single replica, not independent
+four-replicate estimates or evidence that a tail contact causes binding loss.
+Full tables, source hashes, failed-attempt recovery and atom-resolved/H-bond
+definitions are under `analysis/nyl12_tail_designability_20261129/final_tables/`
+and the retained contact-analysis source snapshots.
+
+Minimum heavy-atom contacts at the reactive A/E site in the three reaction-state
+parents were as follows. These are static distances, not trajectory occupancies.
+
+| Canonical residue/group | Minimum PA6 distance across parents, Å | Closest contact/context |
+| --- | ---: | --- |
+| 221–224 | At least 6.39 | Outside the immediate contact shell |
+| P225 | 5.15–5.56 | Near the pocket |
+| F226 | 3.19–3.76 | Aromatic sidechain in two parents; backbone O in the earlier shoulder |
+| W227 | 3.36–3.93 | Aromatic sidechain in all three parents |
+| P228 | 5.85–6.59 | Near the pocket |
+| E229 | At least 10.16 | No immediate contact in these parents |
+| 230–232 | At least 11.22 | Mature-state position does not determine precursor-processing importance |
+| L235 | 6.68–7.09 | Second-shell N-terminal context |
+
+The matched productive E–S control also places F226 and W227 at 3.56 and
+3.84 Å, respectively; L235 is 6.31 Å away. Thus tail contacts coexist with
+productive catalytic geometry. Contact alone does not establish occlusion,
+clashing or lethality. Releasing F226/W227 directly changes pocket-sidechain
+choices, while a Leu235 effect would be indirect in these structures.
+
+Historical designs retain the 101-position protection mask. A later PI-directed
+exploratory mask may release canonical 221–229 and/or L235 while retaining
+230–234, the catalytic core and all other protections. The four prepared masks
+have 101/92/100/91 protected positions and 227/236/228/237 mutable positions
+(control/tail-release/L235-release/combined). No new sequences were generated
+with these masks. They change allowed design positions; they are not isogenic
+variants with all other residues held constant.
+
+The Nyl12 221–235 segment is QPKKPFWPEPKNTTL, with N232–T233 as the cleavage
+bond. Homolog evidence and historical protection rationale were reviewed
+separately from mature-state contacts. No Nyl12-specific processing-essential
+assignment was identified for 221–229 or L235; this does not guarantee that
+arbitrary substitutions will retain processing. Retain 230–234 for this first
+arm. L235 aligns to NylC S270 after an insertion, rather than by a constant
+offset through the entire region. Mature predictions cannot validate precursor
+self-processing. Advanced variants require soluble expression, alpha/beta
+maturation fraction, assembly and activity checks against WT. Static PA6
+contacts of F226/W227 motivate local design freedom but do not establish
+occlusion or a deleterious role. Full mapping and primary-source evidence are
+retained in `analysis/nyl12_tail_designability_20261129/literature_review/`.

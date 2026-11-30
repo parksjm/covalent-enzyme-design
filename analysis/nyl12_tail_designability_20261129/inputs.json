@@ -1,0 +1,14 @@
+{
+  "expected_sequence": "MAASSTDNILHFDFPEVQIGTAINPEGPTGITLFYFPKGVQASVDIQGGSVGTFFTQEKMQQGEAYLDGVAFTGGGILGLEAVAGAVSSLFADQTKNEVQFRRMPLISGAVIFDYTPRQNMIYPDKALGQKAFAALSAGQFVQGRHGAGVSASVGKLLRDGFQLAGQGGAFAQIGKTKIAVFTVVNAVGVILDEKGEVIYGLPKGATKQTLNQQVTELLQQPKKPFWPEPKNTTLTIVITNEKLAPRHLKQLGRQVHHALSQVIHPYATILDGDVLYTVSTRSIESDLYAPGADIESDLNAKFIYLGMVAGELAKQAVWSAVGYSHRP",
+  "static": {
+    "maximum_bin_primary_01": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/maximum_bin_primary_01/ligandmpnn_input.pdb",
+    "earlier_shoulder_primary_04": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/peak_bin_review_20261128/native_ligandmpnn_qualification/earlier_shoulder_primary_04/ligandmpnn_input.pdb",
+    "later_shoulder_provisional": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/parent_review_20261129/native_ligandmpnn_qualification/later_shoulder_provisional/ligandmpnn_input.pdb",
+    "productive_ES": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/preparation/matched_es_input/ligandmpnn_input.pdb"
+  },
+  "topology": "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/ensemble_mask_comparison/md_followup/md/WT/replica_01/dynamics/system.prmtop",
+  "trajectories": [
+    "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/ensemble_mask_comparison/md_followup/md/WT/replica_01/dynamics/05_production_10ns.nc",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_ligandmpnn_pilot/ensemble_mask_comparison/md_followup/md/WT/replica_01/dynamics/06_production_90ns.nc"
+  ]
+}

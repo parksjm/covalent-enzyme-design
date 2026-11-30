@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "exploratory_preparation_only",
+  "legacy_validation_updated": false,
+  "generation_launched": false,
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/manifest.json": "ce982aca3e75cfcd5111b7495f5e241ef418429c894b4d055aef6bc4ee881234",
+    "/data/jpc/covalent-enzyme-design/analysis/nyl12_tail_designability_20261129/literature_review/review.md": "ecc2e9dced9794323a6cef84db421fe6d7a3ae2c31678391f30dd6deb41ab096",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/prospective_tail_masks.py": "842850cd10cb4586e76b1815fd019c316298df4b5a505baad00275b5e6dc362c",
+    "/data/jpc/covalent-enzyme-design/src/nyl12_covalent/design_sequence_recovery.py": "c83b166de05bec5831b4e8732b680f5f08dc59a8ca84cd3240f91084f9039cb2"
+  },
+  "profiles": {
+    "control101": {
+      "fixed": 101,
+      "mutable": 227,
+      "mutable_alpha": 172,
+      "mutable_beta": 55,
+      "mutable_across_four_copies": 908
+    },
+    "tail_only": {
+      "fixed": 92,
+      "mutable": 236,
+      "mutable_alpha": 181,
+      "mutable_beta": 55,
+      "mutable_across_four_copies": 944
+    },
+    "L235_only": {
+      "fixed": 100,
+      "mutable": 228,
+      "mutable_alpha": 172,
+      "mutable_beta": 56,
+      "mutable_across_four_copies": 912
+    },
+    "combined": {
+      "fixed": 91,
+      "mutable": 237,
+      "mutable_alpha": 181,
+      "mutable_beta": 56,
+      "mutable_across_four_copies": 948
+    }
+  }
+}

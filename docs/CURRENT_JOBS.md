@@ -1,5 +1,24 @@
 # Current jobs and tests
 
+**Tail-designability review:** primary maturation/alignment review and four
+prospective protection profiles are complete. Static contacts identify
+F226/W227 as direct PA6 neighbors and L235 as second-shell context. A
+one-thread, low-priority analysis of one completed 100 ns WT trajectory finished:
+F226/W227 have 50.90/51.55% 4 Å contacts, with no sampled severe tail clashes.
+Current engines are unchanged. No new sequences were sampled.
+Keep 230–234 fixed for this exploratory arm and retain experimental maturation
+checks. ColabFold/local-MSA scope now follows the PI's explicit batch-size rule.
+
+**Design diagnosis completed:** sequence recovery (24 designs), native
+checkpoint/context/MSA/confidence extraction and structural RMSD analyses are
+complete. All 227 mutable positions were allowed; 101 are protected. Neither
+shallow MSAs nor gross protein-core deformation explains the observed poor
+poses. Two reusable audit CLIs and all four-site data are available in the
+[diagnosis](NYL12_DESIGN_FAILURE_DIAGNOSIS_20261129.md). The structural
+`results_attempt02` corrects design22's source-parent label; all numerical
+geometry comparisons are unchanged. No new predictions/MD were launched;
+QM/MM/US continued unchanged. The PI reaffirmed the corrected protected core.
+
 **29 November, completed automatic redesign followthrough:** Amber relaxation
 and native ipSAE2 are required scripted stages after accepted Boltz predictions;
 they do not require repeated PI requests. All six minimizations converged and

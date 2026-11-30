@@ -1,5 +1,27 @@
 # Nyl12: active plan through 30 November 2026
 
+**Latest PI scope:** publish the numerical design audit and manuscript/roadmap
+updates. ColabFold-server MSAs are allowed for a few tens to a few hundred
+sequences; larger campaigns must use qualified LightningBoltz/local searches.
+WT-pose transfer is a quick optional diagnostic. Separate prospective masks
+can release 221–229 and/or L235 while keeping 230–234 and the catalytic core;
+historical 101-position designs stay unchanged. F226/W227 contact PA6 in all
+three reaction-state parents and a productive E–S control; contact itself does
+not establish harmful occlusion. The chronological contact audit and precursor
+processing evidence qualify how that exploratory arm will be interpreted.
+
+**Design-failure audit:** the correct ligand-aware checkpoint/context and
+temperature 0.1 were used. All 24 designs retain the 101 protected positions;
+227 positions were mutable, with 98–111 substitutions per design. Actual MSAs
+remain deep, and protein confidence/scaffold agreement is comparable to WT.
+The principal observed defect is substrate placement, rather than gross loss
+of the catalytic protein geometry. Only two designed sequences have been
+modeled; this does not establish experimental binding failure. Next prioritize
+a small pose-controlled WT/design comparison and selective screening of the
+existing pool over unbounded sequence expansion. The corrected protections
+remain 113/156/186/221–235/272–276 plus interface/structural protections.
+See the [quantitative diagnosis and scripted audits](NYL12_DESIGN_FAILURE_DIAGNOSIS_20261129.md).
+
 **Automatic redesign pipeline:** accepted Boltz predictions proceed to matched
 Amber relaxation, native ipSAE2 and complete four-site positive-phi analysis
 through scripted, source-pinned stages. All six endpoints are force-converged

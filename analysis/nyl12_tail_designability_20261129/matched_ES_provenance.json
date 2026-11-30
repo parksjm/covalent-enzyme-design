@@ -1,0 +1,29 @@
+{
+  "manifest_path": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/templates/matched_es_control/control_manifest.json",
+  "sha256": "fefb1eea16f80fbb8fd03403e15e55b3cab9ef31fe56561507ee965b820896e9",
+  "role": "Accepted reactant-like E-S cross-score control, not a sampled TS template",
+  "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/inputs/seeds/01_activation_reverse_endpoint.ncrst",
+  "geometry": {
+    "bond_distances_A": {
+      "C_N": 1.3796728529242483,
+      "C_OG1": 2.9632500642454187,
+      "C_O": 1.247230530607545,
+      "OG1_HG1": 0.9830896241604168,
+      "Nalpha_HG1": 2.0154913811976862,
+      "Nleave_HG1": 2.5377881920679526,
+      "Nalpha_H1": 1.0220820569156628,
+      "Nalpha_H2": 1.0325575686640946,
+      "Nleave_H1": 3.964194249618222,
+      "Nleave_H2": 4.122385364754241,
+      "OG1_H1": 3.389279042912836,
+      "OG1_H2": 3.3738417665761813
+    },
+    "severe_nonbonded_heavy_cutoff_A": 1.8,
+    "excluded_contacts": "Native1-2/1-3 pairs and formingOG1-carbonylC bond",
+    "severe_nonbonded_heavy_contacts": [],
+    "finite_coordinates": true
+  },
+  "accepted": true,
+  "native_converged": true,
+  "tail_mapping": "canonical221-232 alpha-chain C-terminal tail; cleavage232|233; canonical233 beta Thr1;234 beta Thr2;235 beta Leu3"
+}

@@ -104,3 +104,15 @@ Persistent recovery sessions are `nyl12_paired_WT_collect_precision01` and
 `nyl12_paired_WT_amber_precision01`. The unrelaxed seed 20261126 has one Tier A
 and three Tier B positive-phi sites; seed 20261127 has no passing sites. These
 are preliminary geometry observations, not relaxation or activity acceptance.
+# PI rule for MSA provider selection
+
+On 29 November 2026 the PI authorized ColabFold-server MSAs for a few tens to
+a few hundred distinct protein sequences. Larger redesign campaigns must use
+LightningBoltz and local MSA searches. Count distinct precursor designs and
+actual distinct alpha/beta queries separately; extra seeds and identical
+tetramer copies reuse matching sequence/settings caches. Ordinary native
+Boltz submissions within an approved bounded cohort are covered by this rule.
+The exact local runtime, database and feature/prediction qualification remain
+scientific requirements. Violet currently has the local database; additional
+host installations are not assumed complete. This is a scale policy, not a
+claim that server and local workflows are already interchangeable.

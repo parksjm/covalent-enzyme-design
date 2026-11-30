@@ -285,7 +285,72 @@ reference. All stages retain input/source hashes, maps, environments, process
 receipts and separate scientific acceptance. Detailed stage gates and reused
 entry points are recorded in the [protocol](../docs/NYL12_TS_ENSEMBLE_REDESIGN_PROTOCOL.md).
 
+## Sequence recovery and structural agreement of redesigned proteins
+
+WT sequence recovery was calculated as exact residue identity for each unique
+328-residue precursor, separately over all positions, the 227 mutable positions
+and the 101 protected positions. Alpha/beta subunits and per-position recovery
+were also reported. Agreement among all four tied copies and among the native
+reference sequences from all three generation inputs was required. Protected
+positions were not included in the mutable-position denominator. Sequence
+recovery was treated as a descriptive statistic rather than an activity score;
+the original ProteinMPNN study [R68] provides precedent for backbone-conditioned
+sequence design, without establishing catalytic preservation in Nyl12.
+
+For each native and Amber-relaxed WT/design model, all 5,248 protein backbone
+N/CA/C/O atoms were mapped by canonical residue identity and compared with all
+three input reaction-state parents. Fits used proper rigid rotations without
+reflection. Whole-tetramer and independently fitted physical alpha/beta
+protomers were reported separately. Catalytic heavy-atom RMSDs included all 51
+atoms of Phe113, Lys156, Asn186, Thr233, Asp272 and Asp274 per site, first under
+the common protein-backbone fit and separately after catalytic-only fitting.
+Residue- and atom-specific displacements were retained. Connectivity-preserving
+Phe ring and Asp oxygen relabelings were evaluated, while Asn O/N exchange was
+forbidden. Primary canonical chain pairing was preserved; all 24 simultaneous
+protomer permutations served only as a sensitivity analysis. Missing required
+atoms or inconsistent numbering caused explicit failure. No ligand RMSD was
+interpreted across the chemically different TS-like and noncovalent E–S states.
+
+Source-parent identity was bound to native generation records and exact
+sequence identity rather than inferred from a candidate label. Corrected
+source-parent metadata and all numerical results are retained in
+`analysis/nyl12_design_failure_audit_20261129/structure/results_attempt02/`.
+The reusable entry points are `scripts/analyze_design_sequence_recovery.py`
+and `scripts/analyze_design_structure_comparison.py`. Input/source hashes,
+frozen implementation snapshots, explicit atom maps and separate process and
+scientific acceptance records accompany each tmux analysis.
+
 ## Supplementary interface-confidence analysis
+
+For alpha-tail designability, a completed 100 ns WT production trajectory at
+300 K with neutral Thr233 N-termini and anionic Asp272/Asp274 was sampled
+chronologically at 100 ps intervals. All four occupied L4 sites were analyzed
+using the verified biological-to-Amber residue map and minimum-image periodic
+distances. Per-residue minimum heavy-atom distances were separated into
+backbone and sidechain contacts. Contact occupancies at declared cutoffs and
+severe overlaps below 2 Å were reported separately. Donor–H bonds were
+identified from the topology; hydrogen bonds required donor–acceptor
+distance ≤3.5 Å, H–acceptor distance ≤2.5 Å and donor–H–acceptor angle ≥150°.
+Conditional contact statistics
+used a permissive bound-geometry diagnostic: Thr233 OG1 within 4 Å of any of
+the three internal amide carbonyl carbons of the assigned L4. This condition
+is not a Tier A assignment. The 1,000 temporal samples and 4,000 site-frames
+are correlated observations; occupancies are descriptive, without treating
+site-frames as independent experiments. No progress-sorted US movie was used
+to infer temporal contact occupancy.
+
+Custom sequence-recovery and structural-comparison implementations were checked
+with known rigid transformations, chemically equivalent atom relabelings,
+missing-atom/mapping failures, protected-position and tied-copy violations,
+and generic source-parent/model-count validation. The two audit suites passed
+24 focused tests; measured component coverage was 91–100%. ipSAE2 integration
+checks separately verified native CIF/token/PAE correspondence, physical
+protomer assignment, direction/group identity and hashed inputs. Native
+confidence was not reassigned to Amber-relaxed coordinates. The real six-model
+pipeline completed all 66 stage receipts; its 99-file inspection bundle passed
+the production rsync filters and every listed checksum. These implementation
+checks establish execution and mapping consistency, not catalytic activity or
+the accuracy of an unobserved PA6-bound experimental structure.
 
 For the finite TS-ensemble redesign cohort, Amber relaxation and native ipSAE2
 scoring are automatic downstream stages of the scripted LigandMPNN/Boltz

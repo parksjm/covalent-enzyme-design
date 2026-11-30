@@ -1,3 +1,48 @@
+## Design-pose failures were not accompanied by gross scaffold deformation
+
+The completed WT trajectory confirmed that alpha-tail residues F226/W227
+contact PA6 during dynamics. Their heavy-atom contact occupancies within 4 Å
+were 50.90% and 51.55% across four occupied sites. In the 3,130 site-frames
+meeting the any-amide OG1–C distance diagnostic, occupancies remained 42.56%
+and 48.21%. Most contacts involved the aromatic sidechains; no sampled
+distance between PA6 and residues 221–232 or L235 was below 2 Å. L235 had no
+4 Å contact and only 0.125% occupancy within 5 Å. Thus the proposed tail
+release opens direct pocket-sidechain choices, whereas an L235 effect would
+be indirect in this trajectory. These contacts coexist with close substrate
+approach and do not establish lethal occlusion. Their net contribution to
+binding or turnover requires a matched mutation test and processing assay.
+
+The complete 24-sequence pool retained all 101 protected positions and four-copy
+sequence ties, with 98–111 substitutions per precursor. Full-length WT identity
+was 66.16–70.12%; identity over the 227 mutable positions was 51.10–56.83%.
+The native LigandMPNN run used the ligand-aware checkpoint with ligand and fixed
+sidechain context enabled, at temperature 0.1. The tied sampling weights selected
+the actual substrate-containing protomer. Native processed WT and design MSAs
+each contained 8,192 rows; the failed designs did not show a depth collapse.
+
+The broad global mask nevertheless allowed few first-shell changes. Depending
+on the parent, 77–85% of reactive-protomer residues within 4 Å of PA6 heavy atoms
+were protected, leaving only two or three mutable contacts. At 6 Å, 71–74% were
+protected, leaving six or seven mutable positions. This identifies a possible
+design-scope mismatch, without demonstrating that specific protections should
+be removed. A retained PA6-only coordinate-perturbation control established
+that the trained model's predictions were sensitive to the actual substrate.
+
+Protein confidence was comparable across sequences: atom-weighted native protein
+pLDDT was 74.69–74.80 for WT and 74.96–76.05 for the designs. Ligand-interface
+confidence was lower for design22, but the overlap between WT and design04 did
+not supply an activity-calibrated classifier. After matched Amber relaxation,
+backbone RMSD to the same maximum-bin parent was 2.44–2.63 Å for WT,
+1.99–2.18 Å for design04 and 2.52–2.61 Å for design22. At the reactive A/E site,
+the corresponding catalytic heavy-atom RMSDs under the common backbone fit were
+0.88–1.08, 0.89–0.96 and 0.67–0.78 Å. Thus the large ligand-contact failures did
+not require gross destruction of the protein scaffold or catalytic core.
+These static comparisons do not determine whether the sequences have inferior
+binding energetics or the independent predictions missed productive ligand
+poses. Only two designed sequences were modeled; no experimental binding or
+activity failure is inferred. Full four-site and all-parent data are in the
+[diagnostic Supporting Information](SUPPORTING_INFORMATION_DRAFT.md#sequence-and-structural-diagnosis-of-the-first-design-screen).
+
 ## The first three-state design pair did not improve relaxed catalytic geometry
 
 The two selected LigandMPNN designs, relay20261129_04 and relay20261129_22,
