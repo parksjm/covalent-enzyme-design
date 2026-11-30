@@ -1,5 +1,19 @@
 # Nyl12: active plan through 30 November 2026
 
+**30 November morning:** the overnight pilot ended at its finite cutoff with
+91 native predictions (90 QC passes) and 39 accepted Amber models. WT has
+4/4 positive-phi Tier A/B sites in both seeds; tail_43 and tail_44 each have
+7/8 across two seeds, with lower native ipSAE2 and overlapping catalytic RMSDs.
+These are dynamic follow-up candidates, not demonstrated activity improvements.
+All 52 corrective relay histories reached 15 ps. The latest canonical fit uses
+174 histories/151,200 retained observations, without duplicate prefixes; its
+BGP diagnostic maximum is 26.1881 kcal/mol at s=0.6875. Physical reference
+basins, late joint-coordinate support and matching uncertainty remain open.
+The new movie has verified bound geometry at actual DCD frame 0. Read the
+[30 November checkpoint](NYL12_UPDATE_20261130.md) first; dated material below
+records earlier states. Native relay allocations completed normally, not by
+interruption. Additional sampling needs a named, evidence-based continuation.
+
 **Overnight pilot launched:** all eight native mask/parent qualifications passed,
 and 48 unique designs passed profile-specific protections and four-copy ties.
 The finite release contains WT + 48 designs × two fresh seeds (98-model ceiling),

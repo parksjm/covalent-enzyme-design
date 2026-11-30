@@ -1,5 +1,16 @@
 # Nyl12 execution plan from December 2026
 
+**30 November checkpoint supersedes earlier execution estimates:** the latest
+canonical point fit contains 174 histories/151,200 observations; all 52
+corrective histories reached 15 ps. The fixed BGP maximum is 26.1881 kcal/mol
+at s=0.6875, still not an accepted activation free energy. Prioritize matching
+uncertainty, chronological stability, physical endpoint basins and rare late
+joint configurations. The completed overnight design pilot identifies tail_43
+and tail_44 for possible matched MD, with no computational WT-improvement claim.
+See [current evidence and next decisions](NYL12_UPDATE_20261130.md). All dated
+execution tables below remain historical; no blanket sampling continuation
+is implied by them.
+
 **Paired activation ETA, 29 November 20:07 EST audit:** common 10 ps production
 is estimated near **30 November 02:10 EST**, with a **01:30–03:25 EST**
 throughput-scenario range plus fitting/validation. Automatic paired-start and

@@ -1848,3 +1848,47 @@ maturation fraction, assembly and activity checks against WT. Static PA6
 contacts of F226/W227 motivate local design freedom but do not establish
 occlusion or a deleterious role. Full mapping and primary-source evidence are
 retained in `analysis/nyl12_tail_designability_20261129/literature_review/`.
+
+
+## Overnight mask pilot and canonical relay audit — 30 November 2026
+
+Complete per-model, per-site and per-amide numerical comparisons are retained
+in `analysis/nyl12_tail_morning_20261130/`. Physical site order is AE/BF/CG/DH;
+seed suffixes 03/04 denote 2026113003/2026113004. A dash is unassigned under the
+positive-phi A/B gate, not a missing coordinate.
+
+| Model | Amber tiers,03 | Amber tiers,04 | Backbone RMSD range, Å | Mean catalytic RMSD, Å | Mean native protomer ipSAE2 |
+| --- | --- | --- | ---: | ---: | ---: |
+| WT | A,A,A,A | B,A,A,A | 2.48–2.59 | 1.23 | 0.03171 |
+| tail_43 | B,A,–,A | B,A,B,A | 1.86–2.04 | 1.28 | 0.01788 |
+| tail_44 | A,B,B,B | –,B,B,A | 2.08–2.32 | 1.21 | 0.02126 |
+
+RMSDs in this table use the common maximum-bin parent, with catalytic atoms
+measured after whole-backbone fitting. Native ipSAE2 is averaged over four
+sites and two seeds; no activity threshold is asserted. The failed tail_43/03
+site has Asn186 oxyanion contact 4.097 Å versus the Tier B maximum 4.0 Å.
+The failed tail_44/04 site has attack angle 68.35° versus 85–125°. Their phi
+values remain positive. Neither the differing arm sizes nor these broad
+redesigns support an isogenic effect of releasing the tail or Leu235.
+
+Canonical relay data include 57×100 ps,65×30 ps and 52×15 ps production.
+The once-only 5 ps discard gives 140,800+10,400=151,200 retained observations.
+Twenty-four shorter history prefixes were replaced exactly, not appended.
+Actual old/new native biases enter the same MBAR normalization. Point-solve
+convergence (gradient norm 2.26e-11) is distinct from sampling convergence.
+At BGP s=0.6875, the fixed-reference maximum is 26.1881 kcal/mol, frame-weight
+ESS 601.98 and history-weight ESS 4.23. At s=0.7625,0.7875,0.8125, frame ESS is
+3.43,5.19,6.56 and history ESS 2.44,2.00,4.73. Strong neighboring-window overlap
+therefore coexists with sparse joint support. Exact donor/bond coordinates,
+window targets, dominant frames/histories and overlap records are in
+`analysis/morning_latest_canonical_20261130/results/weighted_support.json`
+within the relay campaign. Matching 200-refit intervals remain pending and
+must not be borrowed from the controlled 149,600-observation dataset.
+
+The representative VMD montage uses 120 actual frames from the same canonical
+pool. Frame 0 was independently decoded and checked for bound E–S geometry;
+no coordinate interpolation, dummy frame or altered PMF weights were used.
+All observations, including nonproductive configurations, remain in the
+scientific dataset. The montage has three five-distance jumps >0.5 Å and is
+explicitly not a continuous MD or IRC trajectory. Exact source manifests,
+frame mappings, Tcl/geometry checks and portable hashes accompany the export.

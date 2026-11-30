@@ -1780,3 +1780,46 @@ in a restricted domain, not the overall activation free energy. The sharp
 projected feature therefore combines coordinate aliasing with potentially
 real thermodynamic cost. Finite history support and unresolved starting-state
 consistency prevent a convergence claim; smoothing would not resolve them.
+
+
+## Expanded sequence-mask pilot and relay checkpoint — 30 November 2026
+
+A finite exploratory pilot generated 48 unique four-copy-tied sequences using
+four protection masks and two reaction-state parents. Of 98 planned matched
+WT/design predictions, 91 completed and 90 passed native chemical/assembly QC.
+The rejected model had backbone-bond violations. Thirty-nine models (WT and
+19 designs) completed force-converged Amber relaxation and passed endpoint
+chemistry and assembly checks. Remaining incompleteness arose predominantly
+from the predefined launch cutoff, not observed minimizer failures. Eighteen
+designs and WT had both relaxed prediction seeds available.
+
+WT passed positive-phi Tier A/B geometry at all four sites in both relaxed
+models. The strongest two-seed design leads, tail_43 and tail_44, each passed
+seven of eight sites. Their backbone RMSDs to the common maximum-bin parent
+were 1.86–2.04 and 2.08–2.32 Å, versus 2.48–2.59 Å for WT. Catalytic heavy-atom
+RMSDs after whole-backbone fitting overlapped WT (eight-site means 1.28,1.21
+and 1.23 Å, respectively). Native protein-aligned protomer–ligand ipSAE2
+means were 0.01788 and 0.02126, below WT 0.03171. These observations motivate
+matched dynamic follow-up but do not demonstrate improved binding, processing
+or catalytic activity. Both leads arose from the combined-release arm, but
+unequal completed subsets and broad sequence differences preclude a causal
+tail-effect conclusion. All L235-enabled sequences retained Leu235.
+
+All 52 finite corrective relay histories subsequently reached 15 ps production.
+The most extensive canonical MBAR fit contains 174 histories and 151,200
+observations after the fixed once-only 5 ps discard and exact prefix replacement.
+Its fixed BGP projected maximum is 26.1881 kcal/mol at s=0.6875 relative to
+the first reporter bin, compared with the preceding 26.714 value. This remains
+a diagnostic maximum, rather than a validated activation free energy, because
+physical endpoint basins and chemical-coordinate interpretation are unresolved.
+Matching conditional intervals and chronological-half checks are pending.
+
+The global overlap network is connected, yet late bins near s=0.7625–0.8125
+have frame-weight ESS only 3.43–6.56. Single observations can supply 37.9–52.5%
+of their mass despite appreciable neighboring biased-ensemble overlap. Thus
+local rare joint configurations, not simply absent one-dimensional umbrella
+targets, remain important. The maximum bin has frame-weight ESS 602 but
+history-weight ESS 4.23; neither is an autocorrelation-corrected independent
+sample count. New paired activation histories show repeated proton-owner
+switches at center 06, while residual paired histogram differences persist.
+No global sampling-convergence or viable-barrier claim is made from this fit.

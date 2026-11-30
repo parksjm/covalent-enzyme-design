@@ -1,0 +1,53 @@
+{
+  "observed_utc": "2026-11-30T13:43:57.989440+00:00",
+  "states": 174,
+  "retained_frames": 151200,
+  "accepted_point": true,
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "source_manifest": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/canonical_sources.json",
+  "figures_and_evidence": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/relay_full_path.png": "b844dc538c9bbd4d5a773da3f9925f0df219d6df6ce80b249b822618092ce5d2",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/relay_full_path.pdf": "002b7435151e4353bfd7f290c082f40bc6f40e071f03e0a3c02e3d44357723d6",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/ordered_overlap.png": "64870cb4929690473d567e88a247f330061b3dd5c842278928ed2fe3cbc8932e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/ordered_overlap.pdf": "39d6c2d6c596604fe37378e1d6a47ed2e9dd35d53d5f15acf91dc5f9f23d4a4b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/weighted_support.json": "c0d1a6e47154b7214a01782d36c69ce3cbaff620c27847c65f1fe80e7dce771b",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/opposite_start_comparison.png": "b107847a44b5d57e6cb25c3f97021ff82bf78293331ffb687193be51114ebe48",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/opposite_start_comparison.pdf": "df26cf29ef1a394a771f620bbde081412dc4378791980eba2d86e31f4dd59953",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/point/physical_joint.png": "06531a0bcd3414eff2c37605bf0aec8dc36333fd564cf9353cc4076a23bd2852",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/canonical_sources.json": "b8af96e8cbf301fd098d1a43c8a0ceab8fe2c52e3ca54fd716975b788e2aaef3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/source_acceptance.json": "b053486de0dd70ddbc3c5aa34db6456878d4838031fdd5b7c73551778b76c770"
+  },
+  "BGP_profile_maximum": {
+    "value_kcal_mol": 26.188141599339147,
+    "s_bin_center": 0.6875,
+    "reference": "First BGP bin0<=s<.025; physical endpoint basin unresolved",
+    "weight_ESS": 601.9845878265405,
+    "history_weight_ESS": 4.228116331848796,
+    "maximum_history_fraction": 0.359046727423632,
+    "physical_barrier_claim": false
+  },
+  "uncertainty": {
+    "status": "pending matching canonical200refit",
+    "method": "200full global MBAR refits; separately resample contiguous5ps blocks within eachhistory; paired projections; conditional95percent,not convergenceproof",
+    "existing_collector": "relay_joint_recovery52_attempt02_20261129",
+    "existing_canonical_follower": "relay_canonical_activation_20261129",
+    "publication_follower": "relay_latest_canonical_CI_publication_20261130",
+    "future_output": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/uncertainty_publication/results",
+    "refit_progress_counter": "Not retained by existing implementation",
+    "ETA": "Approximately11to15h after13:42UTC on30November if current8to10min/refit and4workers persist; throughput scenario only"
+  },
+  "temporal_halves": {
+    "status": "firsthalf fit running serially afterpublishedpoint",
+    "session": "relay_latest_canonical_morning_20261130",
+    "future_json": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.json",
+    "future_png": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/results/temporal_halves.png"
+  },
+  "qualification": {
+    "ruff": "passed",
+    "publisher_tests": "6passed",
+    "publisher_coverage_percent": 85.36585365853658,
+    "other_new_exploratory_script_coverage": "Not instrumented; actualnative integration andindependent count/hash checks passed"
+  },
+  "warning": "MST reciprocal transform overflowed for negligible nonconnecting tinyedges; completedtree has finite min edge.034763248673; finiteplots accepted; originalsource preserved"
+}

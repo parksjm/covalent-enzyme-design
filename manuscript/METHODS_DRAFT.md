@@ -2754,3 +2754,40 @@ Opposite-start comparisons use identical bias targets and report proton
 populations and absolute reactive-distance distributions. Common-prefix
 diagnostics and canonical most-extensive pooling are identified separately;
 longer prefixes replace their shorter counterparts without duplicate samples.
+
+
+### Prospective tail/L235 sequence-mask comparison
+
+A separately versioned exploratory branch compared the historical 101-position
+protection mask with release of residues 221–229, Leu235, or both. The four
+masks retained 101/92/100/91 fixed positions and allowed 227/236/228/237 variable
+positions per protomer. Positions 113,156,186,230–234 and 272–276 and the other
+structural/interface protections remained fixed. Legacy protections and
+historical receipts were not changed. Each mask was qualified through the
+actual trained LigandMPNN parser and model on both supplied reaction-state
+parents, including four-copy sequence ties and fixed-sidechain visibility.
+Six samples per mask/parent were drawn at temperature 0.1 using the qualified
+ligand-aware checkpoint and context. The common 237-position union mask was
+used for cross-scoring WT and designs to avoid comparing different likelihood
+conditioning or denominators as though they were equivalent.
+
+Each selected genotype and WT used two fresh matched Boltz seeds, eight mature
+protein chains and four unguided L4 ligands. Qualified native predictor settings
+and chemical/stereochemical/assembly QC preceded matched Amber relaxation.
+Native confidence and ipSAE2 were retained separately from relaxed geometry.
+Every physical site was tested against every internal amide and ligand before
+assigning positive-phi Tier A/B geometry; no fixed ligand letter or cleavage
+register was presumed. ipSAE2 used the native protein-aligned direction for
+the physical alpha/beta protomer versus its assigned native ligand, with both
+raw directions retained. No post-relaxation confidence was invented.
+
+Backbone RMSDs used all 5,248 N/CA/C/O atoms over the fixed physical pairing of
+1,312 mature residues. Catalytic RMSDs used 51 heavy atoms at residues
+113,156,186,233,272,274 per site, either after the whole-backbone fit or after
+an explicitly separate catalytic fit. Proper rotations and equivalent Phe/Asp
+atom-label assignments were considered; Asn O/N labels were not exchanged.
+All three supplied reaction-state references and source-parent lineage were
+retained. Process completion, force convergence, chemical validity, geometric
+Tier and predicted activity were distinguished. Mature-chain modeling does
+not validate precursor processing; tail variants require separate maturation
+measurements before experimental activity interpretation.

@@ -1,5 +1,17 @@
 # Current jobs and tests
 
+**30 November morning, authoritative update:** all 52 finite relay corrective
+histories completed 15 ps; no Sander/PMEMD engines remain on Azalea, Verbena or
+DGX. Violet still has 40 direct-US and two hydration engines. Relay MBAR,
+conditional uncertainty and chronological-half analyses continue. Azalea tmux
+`relay_canonical174_ci_20261130` runs a full-point parity canary before releasing
+12 workers for the same 200 canonical refits; no new MD or dependency install. The overnight
+design allocation ended with 91 native and 39 accepted Amber models; its
+cutoff/dependency states prevented the automatic final report, now recovered
+by a finite CPU extractor. The stable status command uses corrected recovered52
+and canonical evidence; obsolete DGX failures remain historical artifacts.
+See [full current checkpoint](NYL12_UPDATE_20261130.md) for metrics and paths.
+
 **29 November overnight redesign:** generation and all 8 native qualifications
 are accepted (48 unique genotypes). Upstream tmux
 `nyl12_tail_upstream98_v2_20261130` is running deadline-safe release02; both
