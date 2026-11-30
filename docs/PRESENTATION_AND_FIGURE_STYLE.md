@@ -294,14 +294,19 @@ attack angle, signed Herschlag phi and oxyanion-hole contacts. These pose
 diagnostics are distinct from process completion and coordinate-file integrity.
 Do not silently apply reactant gates to intermediates or products.
 
-The current corrected viewer retains every sampled snapshot and defaults to
-an explicitly labelled sampled bound E–S example (frame 29, zero-based).
-view_all_samples.vmd starts the identical full ensemble at frame 0. The
-selection is a viewer initialization only; lower-index rare/nonproductive
-poses remain accessible and no PMF observation/weight is removed. Record the
-chosen source identity, metrics and default index in the manifest and console.
-A missing valid illustrative start must fail explicitly rather than selecting
-an unverified default.
+The startup-only frame-29 correction was insufficient: rewinding and label
+plots still exposed the poor actual DCD frame 0. Verify actual frame 0 and
+load–rewind behavior. Publish one default representative viewer; preserve the
+complete ensemble in a separately named immutable archive. The present rule
+selects three available native snapshots nearest the full weighted conditional
+medians of five reactive distances per fixed progress bin, with equal 1 Å
+scales and deterministic ties. It naturally selects a bound E–S opening without
+an endpoint exception. Record targets, candidates, source identities and scores.
+Never change PMF observations/weights or force one distance to be monotonic.
+Fail explicitly if native identity or the specified opening cannot be verified.
+After new-bundle checksum verification, obsolete viewers may be moved outside
+current only when their bytes match an explicitly known published file;
+preserve unfamiliar user files and never use bulk deletion.
 
 Do not infer pose populations from downsampled movie counts. Report weighted
 fractions only using the actual MBAR weights and an explicit denominator;

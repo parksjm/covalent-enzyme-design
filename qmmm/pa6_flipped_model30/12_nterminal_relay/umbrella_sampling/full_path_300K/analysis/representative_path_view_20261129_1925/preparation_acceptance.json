@@ -1,0 +1,28 @@
+{
+  "frames": 120,
+  "atoms": 19967,
+  "frame_plan": "see manifest",
+  "coordinate_verification": {
+    "frames": 120,
+    "atoms": 19967,
+    "all_native_frame_records_byte_identical": true,
+    "all_coordinates_finite_nonzero": true,
+    "all_periodic_boxes_verified": true,
+    "trajectory_semantics": "independent biased histories ordered by frozen pool; no continuous physical timeline"
+  },
+  "trajectory_semantics": "ILLUSTRATIVE representative downsampling, not weighted population or continuous dynamics; no interpolation or geometric filtering",
+  "full_sampling_bundle": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/vmd_progress/verified_relay_trueBGP_bound_initial_20261129",
+  "selection_proposal_sha256": "9e8b927443c762c066363e70e852d8752d13a75167b18bc05b3184d2212c7781",
+  "actual_initial_frame0based": 0,
+  "true_BGP_backsteps": 0,
+  "native_VMD_rendered": false,
+  "complete_Tcl_fixture_passed": true,
+  "file_sha256": {
+    "path.parm7": "144c6d9e4633ea51ace672f7e3c0b93e934617c0d81de7de0169e48cec120f91",
+    "view_path.vmd": "fea46233f94b358b24a09b5691ae3b64cc7f8f8c5a46fc014fb11adac3498b8e",
+    "path.dcd": "4f21e1056af38715211357404118660e1a0f460c8c2592a98e9f7a315be3640b",
+    "README.md": "a9d9e86968d724ab2b34ac06a30ff1182c70f4f42294aff999faef2d2482fc1c",
+    "selection_manifest.json": "9e8b927443c762c066363e70e852d8752d13a75167b18bc05b3184d2212c7781",
+    "qm_indices.json": "143328cc6be55fc277396fa5a58756a30b15ceef9f3ca89b9a1160dbcce97fbc"
+  }
+}

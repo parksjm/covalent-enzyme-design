@@ -57,6 +57,41 @@ verify_nested_manifests() {
     fi
 }
 
+# Verify before migrating the one known obsolete laptop-only wrapper.
+verify_current_relay_movie() {
+    local root=$1
+    local wrapper="$root/view_all_samples.vmd"
+    local obsolete_sha=ccfc789ac6002e3db33fec1362dbd61e13ab4827093fafc82cb4fbac4d18cfb9
+    local retired="$(dirname "$root")/retired_viewers"
+    local archive="$retired/view_all_samples_obsolete_complete_ensemble.vmd.retired"
+    (cd "$root" && "${checksum[@]}" SHA256SUMS.txt) || return 1
+    if awk '$2 == "view_all_samples.vmd" || $2 == "./view_all_samples.vmd" ||
+            $2 == "*view_all_samples.vmd" || $2 == "*./view_all_samples.vmd" {
+                found=1
+            } END {exit !found}' "$root/SHA256SUMS.txt"; then
+        return 0
+    fi
+    if [[ ! -e $wrapper && ! -L $wrapper ]]; then return 0; fi
+    if [[ -L $wrapper || ! -f $wrapper ]] || ! (
+        cd "$root" && printf '%s  view_all_samples.vmd\n' "$obsolete_sha" |
+            "${checksum[@]}" >/dev/null 2>&1
+    ); then
+        echo "Warning: preserving unknown/custom viewer: $wrapper" >&2
+        return 0
+    fi
+    if [[ -L $retired || -e $archive || -L $archive ]]; then
+        echo "Warning: preserving obsolete viewer; retirement path occupied: $archive" >&2
+        return 0
+    fi
+    mkdir -p "$retired"
+    mv -n "$wrapper" "$archive"
+    if [[ -e $wrapper ]]; then
+        echo "Warning: preserving obsolete viewer; retirement collision: $archive" >&2
+    else
+        echo "Retired obsolete complete-ensemble viewer: $archive"
+    fi
+}
+
 source_dir=/data/jpc/covalent-enzyme-design/output_laptop_inspection_20261021
 if [[ $dry_run -eq 0 ]]; then
     mkdir -p "$destination"
@@ -1168,13 +1203,13 @@ for movie_relative in vmd_progress/current additional_sampling_20261126/vmd_prog
             --include='/coordinate_probe_*.log' --include='/coordinate_probe_*.pdb' \
             --include='/manifest.json' --include='/path.dcd' --include='/path.parm7' \
             --include='/qm_indices.json' --include='/view_path.vmd' \
-            --include='/view_all_samples.vmd' \
+            --include='/view_all_samples.vmd' --include='/selection_manifest.json' \
             --include='/write_topology.in' --include='/write_topology.log' \
             --include='/write_trajectory.in' --include='/write_trajectory.log' \
             --include='/SHA256SUMS.txt' --exclude='*' \
             "$remote:$movie_source/" "$movie_destination/"
         if [[ $dry_run -eq 0 ]]; then
-            (cd "$movie_destination" && "${checksum[@]}" SHA256SUMS.txt)
+            verify_current_relay_movie "$movie_destination"
             echo "Current relay VMD: $movie_destination/view_path.vmd"
         fi
     fi

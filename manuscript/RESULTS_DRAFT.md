@@ -1694,3 +1694,13 @@ near s=0.3875 and 0.7625–0.8125 remained dominated by few weighted observation
 (ESS approximately 1.7–6.3). A connected MBAR graph and improved peak support
 therefore did not establish global sampling convergence. The 28 new
 three-coordinate histories had no eligible contribution to this fit.
+
+An independent five-distance audit identified a limitation in early projected
+progress. Reference OG1–carbonyl-C initially shortened and then lengthened
+before addition. The weighted umbrella ensemble showed a larger retreat
+(2.781 to 3.842 Å across early bins) while HG1 remained on OG1. Within one
+history, widely separated progress values occurred with nearly unchanged
+OG1–C distance. Thus a progress-sorted movie does not establish a physical
+approach–retreat mechanism. Atom mapping and native restraint signs passed;
+joint physical-coordinate support, endpoint basins and opposite-start agreement
+remain requirements for interpreting the corrective sampling and barrier.

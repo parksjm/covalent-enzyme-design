@@ -1590,9 +1590,13 @@ A nonproductive pose at the start of the unweighted pooled US movie prompted
 an independent native-coordinate audit. The first three exported snapshots
 matched all 19,967 native solute atom coordinates exactly. The former movie
 had been sorted by the hard extrapolated projection; a corrected visualization
-uses the fixed BGP coordinate and retains all 2,752 samples. Its illustrative
-initial view is a sampled bound E–S example; an alternate viewer starts the
-complete ensemble at frame 0. Movie frame counts are not population estimates.
+uses the fixed BGP coordinate and retains all 2,752 samples as a diagnostic
+archive. Its startup-only bound-pose selection did not change actual DCD
+frame 0. A separate representative movie selects three available native
+snapshots nearest the full weighted conditional medians of five reactive
+distances per progress bin (equal 1 Å scales, deterministic source-row ties).
+Its actual frame 0 is checked independently. Movie counts are not population
+estimates and visualization selection does not alter MBAR inputs.
 
 For the first fixed BGP cell, selected-atom native geometries were measured
 for all 9,326 retained observations and combined with the unchanged MBAR
@@ -1606,3 +1610,44 @@ displaced opening snapshot contributed 0.0001646% of first-cell weight.
 No observation or weight was removed from the PMF because of this movie check.
 This audit supports predominantly engaged local reactant geometry while
 leaving equilibration and the physical reference-basin definition unresolved.
+
+### Reactive distances and early reference-path retreat
+
+The unchanged 146-history, 143,200-observation fit was used to calculate
+weighted means and 10th–90th percentiles of OG1–HG1, HG1–leaving N,
+N-terminal N–HG1, OG1–acyl C and acyl C–leaving N in fixed progress bins.
+Percentile bands describe structural spread, not confidence intervals. Exact
+39-image reference distances and chronological within-history traces were
+evaluated separately. Atom roles and native restraint signs agreed.
+
+Reference OG1–C decreased from 2.963 to 2.295 Å, then increased to 2.767 Å
+before subsequent addition. The weighted ensemble increased from 2.781 Å at
+s=0.025–0.050 to 3.842 Å at s=0.275–0.300 while HG1 remained on OG1.
+In one attack-tail history, frames at s<0.025 and s=0.175–0.300 had almost
+unchanged mean OG1–C (3.627/3.641 Å). Different physical-coordinate combinations
+therefore span early projected progress without corresponding attack motion.
+The pooled curve does not establish a temporal approach–retreat sequence.
+Corrective analysis retains all observations/weights and evaluates joint
+physical-coordinate support, reference distance and opposite-start agreement.
+The ongoing three-coordinate histories test these limitations; improvement
+remains to be demonstrated. Smoothness alone does not establish a physical
+reference basin, minimum-free-energy path or converged activation barrier.
+
+The displaced opening example originated from attack_tail_05_original_es,
+production time 10 ps. Its actual restraints targeted q_acyl=r(C,N)−r(C,OG1)
+at −2.6 Å and q_act=r(OG1,HG1)−r(Nα,HG1) at −0.8 Å, each with
+Amber rk2=rk3=25 kcal mol⁻¹ Å⁻². Its measured values (−2.509721 and
+−1.080789 Å) give a calculated total harmonic penalty of 2.174818 kcal/mol.
+Thus the correct tail window deliberately permits distant nucleophile
+configurations; these restraints do not constrain oxyanion-hole contacts or
+substrate orientation. The terminal trajectory frame lacks a simultaneous
+native restraint-energy record; the quoted penalty is recomputed, not a claim
+of direct native energy parity at that exact frame.
+
+Across adjacent bins s=0.275–0.300 and 0.300–0.325, conditional weight changed
+from 99.9991% HG1-on-OG1 to 100% HG1-on-Nα, with different histories dominating.
+Of 2,279 consecutive same-history 0.05 ps pairs directly crossing those bins,
+none changed HG1 ownership. The plotted jump therefore joins different
+conditional weighted populations rather than documenting an instantaneous
+proton transfer. It warrants resolving state overlap and initialization
+dependence; connecting or smoothing the means cannot supply missing support.

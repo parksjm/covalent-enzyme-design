@@ -92,6 +92,7 @@ def test_current_publication_filters(tmp_path: Path, kind: str) -> None:
             "coordinate_probe_last.log",
             "coordinate_probe_last.pdb",
             "manifest.json",
+            "selection_manifest.json",
             "path.dcd",
             "path.parm7",
             "qm_indices.json",
@@ -227,3 +228,83 @@ def test_supplemental_bundle_includes_large_trajectory(
     for name in names:
         with (target / name).open("rb") as stream:
             assert hashlib.file_digest(stream, "sha256").hexdigest() == hashes[name]
+
+
+_OBSOLETE_VIEWER = (
+    "# Explicit complete-ensemble view, including all rare lower-index snapshots.\n"
+    "namespace eval ::neb_us_movie {variable all_samples 1}\n"
+    "source [file join [file dirname [file normalize [info script]]] view_path.vmd]\n"
+    "set ::neb_us_movie::all_samples 0\n"
+)
+
+
+@pytest.mark.parametrize(
+    "case", ["matching", "unknown", "listed", "collision", "bad_checksum"]
+)
+def test_current_movie_verification_and_viewer_retirement(
+    tmp_path: Path, case: str
+) -> None:
+    """Run the actual Bash helper, preserving custom, listed and colliding files."""
+    script = Path("scripts/pull_nyl12_inspection.sh").read_text()
+    helper = script.split("verify_current_relay_movie() {", 1)[1].split(
+        "\nsource_dir=", 1
+    )[0]
+    root = tmp_path / "vmd_progress" / "current"
+    root.mkdir(parents=True)
+    wrapper = root / "view_all_samples.vmd"
+    wrapper.write_text("custom viewer\n" if case == "unknown" else _OBSOLETE_VIEWER)
+    assert hashlib.sha256(_OBSOLETE_VIEWER.encode()).hexdigest() == (
+        "ccfc789ac6002e3db33fec1362dbd61e13ab4827093fafc82cb4fbac4d18cfb9"
+    )
+    payload = root / "view_path.vmd"
+    payload.write_text("verified current viewer\n")
+    names = [payload.name, wrapper.name] if case == "listed" else [payload.name]
+    (root / "SHA256SUMS.txt").write_text(
+        "".join(
+            f"{hashlib.sha256((root / name).read_bytes()).hexdigest()}  {name}\n"
+            for name in names
+        )
+    )
+    if case == "bad_checksum":
+        payload.write_text("corrupt\n")
+    archive = (
+        root.parent
+        / "retired_viewers"
+        / "view_all_samples_obsolete_complete_ensemble.vmd.retired"
+    )
+    if case == "collision":
+        archive.parent.mkdir()
+        archive.write_text("prior archive\n")
+    checksum = (
+        "checksum=(shasum -a 256 -c)"
+        if shutil.which("shasum")
+        else "checksum=(sha256sum -c)"
+    )
+    result = subprocess.run(
+        [
+            "bash",
+            "-c",
+            f"{checksum}\nverify_current_relay_movie() {{{helper}"
+            '\nverify_current_relay_movie "$1"',
+            "test",
+            str(root),
+        ],
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == (1 if case == "bad_checksum" else 0)
+    if case == "matching":
+        assert not wrapper.exists()
+        assert archive.read_text() == _OBSOLETE_VIEWER
+        assert not archive.name.endswith(".vmd")
+    else:
+        assert wrapper.read_text() == (
+            "custom viewer\n" if case == "unknown" else _OBSOLETE_VIEWER
+        )
+        if case == "collision":
+            assert archive.read_text() == "prior archive\n"
+        else:
+            assert not archive.exists()
+    if case in {"unknown", "collision"}:
+        assert "Warning: preserving" in result.stderr
+    assert 'verify_current_relay_movie "$movie_destination"' in script

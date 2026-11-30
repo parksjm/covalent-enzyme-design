@@ -1,0 +1,169 @@
+{
+  "histories": 146,
+  "observations": 143200,
+  "coordinate_identity_verified": true,
+  "reference_exact_q_parity": true,
+  "weights_refitted": false,
+  "discard": "Once-only initial 5 ps, inherited accepted cache",
+  "reference_q_acyl_negative_steps": [
+    5,
+    6,
+    7,
+    20
+  ],
+  "reference_co_increasing_steps": [
+    5,
+    6,
+    7,
+    20
+  ],
+  "selected_chronological_controls": [
+    {
+      "index": 0,
+      "state_id": "main57/activation_full_001",
+      "early_weight_fraction": 0.2486578735564688,
+      "r_c_og1_range": [
+        2.61867826538497,
+        3.248076048152698
+      ],
+      "s_range": [
+        0.0011700228734159376,
+        0.21171627251452457
+      ],
+      "early_late_r_c_og1_means": [
+        2.9567051884316813,
+        2.9690530291048134
+      ]
+    },
+    {
+      "index": 2,
+      "state_id": "main57/activation_full_003",
+      "early_weight_fraction": 0.02846484598674971,
+      "r_c_og1_range": [
+        2.5173301690071734,
+        3.118152706170436
+      ],
+      "s_range": [
+        0.004562236244388337,
+        0.21962221876574023
+      ],
+      "early_late_r_c_og1_means": [
+        2.8022923163424025,
+        2.8026265726192525
+      ]
+    },
+    {
+      "index": 101,
+      "state_id": "reactant_boundary6/activation_boundary_01_dominant_es",
+      "early_weight_fraction": 0.19437322180948594,
+      "r_c_og1_range": [
+        3.0826064755424687,
+        3.634854954163723
+      ],
+      "s_range": [
+        0.0003483868581617843,
+        0.26857533925162447
+      ],
+      "early_late_r_c_og1_means": [
+        3.332945961801328,
+        3.316039385719357
+      ]
+    },
+    {
+      "index": 107,
+      "state_id": "attack_tail/attack_tail_01_dominant_es",
+      "early_weight_fraction": 0.024356075889127467,
+      "r_c_og1_range": [
+        3.3428555488940646,
+        3.909482732071012
+      ],
+      "s_range": [
+        5.0974262465047794e-05,
+        0.286496889728727
+      ],
+      "early_late_r_c_og1_means": [
+        3.638318810705491,
+        3.628439590866534
+      ]
+    },
+    {
+      "index": 115,
+      "state_id": "attack_tail/attack_tail_05_dominant_es",
+      "early_weight_fraction": 0.000681722882890428,
+      "r_c_og1_range": [
+        3.479891623246466,
+        4.236703869552917
+      ],
+      "s_range": [
+        2.280096392862724e-05,
+        0.28932263395979085
+      ],
+      "early_late_r_c_og1_means": [
+        3.8238962509697285,
+        3.8675998856203013
+      ]
+    },
+    {
+      "index": 93,
+      "state_id": "activation_grid33/activation_support_3_11",
+      "early_weight_fraction": 2.293068401621949e-09,
+      "r_c_og1_range": [
+        2.8258602391976813,
+        3.4143821089162256
+      ],
+      "s_range": [
+        0.2977360790754948,
+        0.3091030545294289
+      ],
+      "early_late_r_c_og1_means": [
+        3.1644677273095847,
+        3.165667925565971
+      ]
+    }
+  ],
+  "scope": "Conditional distributions, not a kinetic trajectory or convergence certification",
+  "input_sha256": {
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/reactive_support/frames.npz": "eba885694972f41daa809bd4dbe750ae6692fc99ba065a098eea76e2fe428ec3",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/latest_refresh_20261129_1800/sources.json": "fb5731f594689dae8d898230622f637c0c21b654a1b4e787a1f3fc6234ffb973",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/five_distance_diagnosis_20261129_1925/diagnose.py": "f5e2518aad8a486cd0023cb7e3b52e8dfafe7839b2eed92cf98b14cf1cd61fa5",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/02_unrestrained_endpoint/acceptance.json": "d71485ba825a5279b2c4ff11e11f3e8890d241f9f074ff8e684c810238f4dd12",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_019/acceptance.json": "23a99832583fdd10246399827781cad7e7c03f6a26d2d4dfe568d21f9f4837e5",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_018/acceptance.json": "f7fe1ec32ad15d188173c21e1603a50e52e750340165f72dba1c7c2857e72e7a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_017/acceptance.json": "bfcba234b8995369b823ef7eaf888aae09d74d885facdde5ed09180c345ce3bf",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_016/acceptance.json": "119f78d405fd5c48310f3bca786936ed087eb0018180eda05743007aa2c50ded",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_015/acceptance.json": "52f345fcdbbee88825c519a8da8a0beac0127e1acf98a7d6c958786df2b6b64f",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_014/acceptance.json": "5a8ea3273fbcfa7bbe3cc88b0bd4a1309269865717c527d79c9d931141d40686",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_013/acceptance.json": "74118d15313ccf5085e11e3ab69257836bad4192a759e966e02140bbc4544763",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_012/acceptance.json": "d4b8fb0cd9c3e026b259ff5bf12fdd9f5cbcfc18ea8c4d7b3a2ecc37ff37357e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_011/acceptance.json": "7c1f9be46fe058787de3bbb5d137707ec343e8b027b282b7b9f3a30517b74380",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_010/acceptance.json": "6de555cf5313f4e3e02d3739a1e8bc89a52bd0d0ccf76d3415f610f03e2dd449",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_009/acceptance.json": "55e6bf82f7cfcfeb08c5fc9f5e4b93afb6b1723d028f9aa9218edcd8eed7c1ba",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_008/acceptance.json": "8f9032a6376ccc709eface3ef9fb5a5f63a78aedba3564f3f04ef47ba6c168c0",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_007/acceptance.json": "0c8209f23066d427b68d560d3c824120048261edf79f5bbd7f0c9737b53d2b67",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_006/acceptance.json": "ef96e885f80b293569d7609d157fd27e9606f9630e5ac3196b82468572a31241",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_005/acceptance.json": "048a7e23e44f6c923aec403b41fa927620fd7675bb17400a0c7886bb556a739a",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_004/acceptance.json": "d7d08f02b89d667df8d84ffe9bc92cc17d47b84fadd220db6e973e44acee0430",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_003/acceptance.json": "614a064794a04fb576039c95007505022a751561f7fee90a94449f95fc575e19",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_002/acceptance.json": "1bf8f3d3857c2a599147fd5dba903d706c0914c3ed300c38bb4a745c2c73a519",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/01_activation_reverse/01_coordinate_drive/window_001/acceptance.json": "28800ac67673ac06c0a3577158ffdff68b2a71ae25042803f5a8d2ba00800dcd",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/model/source_identity.json": "d68911f401559ad383dfd776e25638a0fce2b51aee738d2c478802549508eb82",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_001/acceptance.json": "15fa8314cf0a5ac73207ae65d108c13209f4589b75d2f7d6331fb7337bbdbd34",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_002/acceptance.json": "5bea754fab3439d8b0319039df2d1a44a5b6b958590a444c08dce5cead46ba2c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_003/acceptance.json": "a22e48934f99e3e20e3933a4da33015f2fa5772d3e9e7d997faf7e4ba86ed35e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_004/acceptance.json": "cdab2281eda18ee9e1aec7ea2d7328926276dea1edc34a60dd47fd25bcc6a914",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_005/acceptance.json": "b5b601333794536f3ac2ec554fd30c2ebd0548dc856869d3443f9366d6f51fbc",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_006/acceptance.json": "f62292a20b5eb51ee87394dc2c72e89dffbb45b2166add2eaabc4c5446754828",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_007/acceptance.json": "6ff3ed255f9d6cbd7413b4c472e5ea60f81302e3f10f5f0b28a5079e0c854ed0",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_008/acceptance.json": "21e7ee1210417b0880bd415a54e65f95a5e2df89f8069522c06f71b936f11f55",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_009/acceptance.json": "86c0088309d945140f5e69ab3d9ced529d753664820e4297f572feeaf532a971",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_010/acceptance.json": "e2cc664eaa25dc7928e720b057c2cbdd2d533a4a240a6bd8a7b3a25cb0abce09",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_011/acceptance.json": "993395d12c25af3118e0995d2d4148e0b8b0d85afb9034ad893a3f1aee8bc2b7",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_012/acceptance.json": "f822cae6d0fcdd508b01f7e88058124c8d546a5c55f5645c1b965915ed7d8e8e",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_013/acceptance.json": "b1dd73d05d4eb91fa4d4b4cd2c6e8f76e068b481b898c212a7a2b53440649118",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_014/acceptance.json": "8e0773c2efd231d449495aec4fd2b00f02195bb0e6d9f24afa5b3cd3334ed576",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_015/acceptance.json": "79ffc11e6b07273016266124a044e3fe72706242121065087dd243e131e5180c",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_016/acceptance.json": "e4b9bee952651f798ee2d92ad9dc5f2f127be160ffed7946a9d56dc053143295",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/01_coordinate_drive/window_017/acceptance.json": "e74e98323eec6ee0a017e1cadda6361b0f6ecbf5af8f6857b98459c464c22cfe",
+    "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/02_acylation_forward/02_unrestrained_endpoint/acceptance.json": "d7bf4a9a761e95481c14b312cd92e51ce782b717f86f3d2c0dd2e98b61b234ed"
+  }
+}

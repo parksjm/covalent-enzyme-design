@@ -1,5 +1,23 @@
 # Nyl12 execution plan from December 2026
 
+**Latest correction, 29 November evening:** the early progress coordinate
+does not describe monotonic attack. The reference OG1–C distance retreats,
+and off-reference unactivated states project forward as other distances change.
+The weighted pool reproduces this effect. Before accepting a barrier, inspect
+joint physical-coordinate support, reference distance and opposite-start mixing
+in the already running three-coordinate controls; establish physical endpoint
+basins. Do not force monotonicity or omit observations. Existing jobs continue.
+The new representative movie must have verified bound geometry at actual
+DCD frame 0; the prior startup-only frame-29 change was insufficient.
+
+The bad opening frame satisfies the intended distant-tail bias: q_acyl target
+−2.6 Å, q_act target −0.8 Å, both Amber rk2/rk3=25, with calculated total
+penalty 2.175 kcal/mol. It is not a failed binding restraint. The abrupt
+weighted proton-distance change near s=0.3 joins distinct conditional
+populations; none of 2,279 consecutive native pairs crossing those bins
+changed HG1 owner. Test proton-state overlap explicitly with the running
+three-coordinate controls before treating this feature as a resolved mechanism.
+
 Updated 29 November 2026. This is the compact operational plan; prior dated
 roadmap entries remain historical evidence. Scientific conclusions and actual
 job acceptance are separate.

@@ -1,5 +1,17 @@
 # Nyl12: active plan through 30 November 2026
 
+**29 November evening — movie and early-path correction:** the previous
+viewer merely opened at frame 29; its actual frame 0 remained nonproductive.
+The replacement selects native representatives and verifies bound E–S geometry
+at actual frame 0, preserving the complete 2,752-snapshot archive. Separately,
+weighted OG1–C increases from 2.78 to 3.84 Å across early progress bins while
+HG1 remains on OG1. The reference itself retreats, and off-reference unreacted
+structures project forward through changes in the other coordinates. This is
+neither an atom-map error nor evidence for a required approach–retreat mechanism.
+Keep sampling; evaluate the existing three-coordinate histories in physical
+coordinates before accepting reaction ordering or a barrier. See the
+[five-distance diagnosis](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/five_distance_diagnosis_20261129_1925/summary.json).
+
 **Current plan and December continuation:** use
 [NYL12_EXECUTION_PLAN.md](NYL12_EXECUTION_PLAN.md) and the deterministic
 `./scripts/nyl12_status.sh` snapshot first. Original 57 relay windows are
