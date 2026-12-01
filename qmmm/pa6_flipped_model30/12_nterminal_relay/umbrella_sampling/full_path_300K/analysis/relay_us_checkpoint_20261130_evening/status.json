@@ -1,0 +1,68 @@
+{
+  "observed_utc": "2026-12-01T03:11:28.319590+00:00",
+  "original12": {
+    "host": "azalea",
+    "status": "completed_valid_native",
+    "histories": 12,
+    "appended_accepted_5ps_blocks_each": 3,
+    "total_production_ps_each": 30,
+    "all_process_exit_status": 0,
+    "watcher_exit_status": 0
+  },
+  "live_workers": {
+    "azalea_repaired_late": 6,
+    "verbena_expanded": 12
+  },
+  "collector": {
+    "host": "azalea",
+    "release": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/release03",
+    "session": "relay_expanded192_collect03_20261130",
+    "status": "running_global_MBAR_continuation_20ps",
+    "latest_action_utc": "2026-12-01T03:09:47.712546+00:00",
+    "new_plot_complete": false,
+    "ci_session": "relay_expanded192_ci200_03_20261130",
+    "ci_state": "queued_exact192_pool_and_native_drain",
+    "return_session": "relay_expanded192_return03_20261130",
+    "returned_dir": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/returned03"
+  },
+  "repair": {
+    "parent_release": "release02",
+    "failure": "Accepted proof has coordinates_Nalpha and coordinates_leave; release02 expected singular coordinates",
+    "descriptor_unchanged": true,
+    "accepted_descriptor_sha256": "57fe5e704218bf3dd9603b78d392dc40cc760af965d462af49cf2729f981c130",
+    "actual_all_evidence_verified": true
+  },
+  "latest_accepted_pmf": {
+    "source": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/results/mirror/full15",
+    "histories": 174,
+    "observations": 151200,
+    "BGP_maximum_kcal_mol": 26.188141599339133,
+    "conditional_95_interval": [
+      25.87188160095667,
+      26.548284543601614
+    ],
+    "replicates": 200,
+    "new_pool_plot_pending": true,
+    "plot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/relay_full_path_conditional_CI.png",
+    "plot_sha256": "fa1dd09738cb8f45d48ba6167e10baeba56062fcd94b90dbdb5ceaee9c41c83f"
+  },
+  "checks": {
+    "actual_proof_pytest": "3 passed on Azalea via existing uv",
+    "gate_regression": "17 passed in separate validation03",
+    "ruff": "passed",
+    "coverage": "unmeasured",
+    "earlier_failures": [
+      "sandbox bwrap RTM_NEWADDR",
+      "local release02 pins absent",
+      "uv missing from remote nonlogin PATH; exact existing binary succeeds",
+      "validation test old-key delete fixed;16passed1failed before17passed"
+    ]
+  },
+  "scientific_acceptance": false,
+  "sampling_converged": false,
+  "limitations": [
+    "BGP maximum is not an accepted physical activation barrier",
+    "New pool matching conditional CI remains queued",
+    "No MD engine or unrelated job signalled"
+  ]
+}

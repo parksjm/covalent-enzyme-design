@@ -8,3 +8,6 @@ cat "$nyl12_repo/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/f
 
 printf '\nAccepted matching canonical confidence intervals (174 histories / 151200 observations):\n'
 cat "$nyl12_repo/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/morning_latest_canonical_20261130/warm_start_missing26_publication_attempt01/publication/publication.json"
+
+printf '\nLatest dated relay worker and analysis audit (check its observation time):\n'
+cat "$nyl12_repo/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/relay_us_checkpoint_20261130_evening/status.json"

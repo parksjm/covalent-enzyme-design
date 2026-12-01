@@ -1,5 +1,23 @@
 # Nyl12 execution plan from December 2026
 
+**30 November evening audit:** the twelve
+Azalea activation/late continuations completed their adopted jobs normally;
+their absence is not evidence of failed dynamics. Six repaired late controls
+on Azalea and twelve complementary/bridge histories on Verbena remain active.
+Violet's forty direct-route US workers and two hydration workers are unchanged.
+The expanded collector failed because it expected one coordinate hash while
+cross-build validation recorded two explicit proton-state coordinate hashes.
+Repair the collector in a new frozen release, retaining the accepted proof and
+all numerical/evidence checks; do not rerun completed dynamics or weaken the
+cross-build gate. The new point fit must include every eligible accepted prefix,
+without duplication; new histories retain the same once-only 5 ps exclusion.
+Matching uncertainty is computed for that exact pool, not borrowed from174.
+Use [the native checkpoint](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/relay_us_checkpoint_20261130_evening/status.json)
+and [handoff](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/relay_us_checkpoint_20261130_evening/HANDOFF.md)
+for actual observation time, counts, fit state and current output paths. A
+smooth plot alone does not establish convergence or an activation barrier.
+
+
 **Late-ESS repair and expanded follow-up, 30 November:** six late histories
 had normal excluded1ps dynamics but a wrong metadata-directory lookup stopped
 the analysis/collector. Six repaired native workers resumed from that accepted
