@@ -1453,3 +1453,18 @@ if ssh "$remote" test -f "$relay_ci_source/DOWNLOAD.sha256"; then
         echo "Matching canonical relay PMF with conditional intervals: $relay_ci_destination/relay_full_path_conditional_CI.png"
     fi
 fi
+
+
+# Completed expanded relay point fit; matching new-pool confidence intervals pending.
+relay_expanded_relative=qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/returned03/checkpoints/first_new_eligible_point_only
+relay_expanded_source="/data/jpc/covalent-enzyme-design/$relay_expanded_relative"
+relay_expanded_destination="$destination/$relay_expanded_relative"
+relay_expanded_files=$(ssh "$remote" cat "$relay_expanded_source/TRANSFER_FILES.txt")
+if [[ $dry_run -eq 0 ]]; then mkdir -p "$relay_expanded_destination"; fi
+rsync "${relay_current_rsync_args[@]}" \
+    --files-from=<(printf '%s\n' "$relay_expanded_files") \
+    "$remote:$relay_expanded_source/" "$relay_expanded_destination/"
+if [[ $dry_run -eq 0 ]]; then
+    (cd "$relay_expanded_destination" && "${checksum[@]}" DOWNLOAD.sha256)
+    echo "Expanded relay PMF (178 histories; new-pool intervals pending): $relay_expanded_destination/relay_full_path.png"
+fi
