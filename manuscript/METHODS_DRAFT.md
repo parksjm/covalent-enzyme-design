@@ -2895,3 +2895,44 @@ post hoc restriction of ligand scoring atoms. All33 PA6 heavy-atom units
 remain scored in the protein-aligned direction. Scores remain prediction
 confidence; they do not measure interaction free energies. Relaxed-coordinate
 geometry/RMSD is stored separately from native confidence.
+
+### Sequence-level structural screening and experimental prioritization
+
+We prespecified a sequence-level screening protocol to avoid interpreting the
+large, repeated site-by-stage metrics table as independent evidence. The exact
+input metric snapshot, individual acceptance receipts, common TS-reference RMSD
+table, native confidence provenance and analysis configuration are hashed for
+each run. Candidate sequences must satisfy their approved protected-position
+mask and identical four-copy sequence constraints. Native chemical geometry,
+post-relaxation chemistry, assembly integrity and the declared Amber convergence
+checks are evaluated separately; unavailable evidence is never encoded as zero
+or inferred from process completion alone. The original two prediction seeds
+are matched to WT, with four active sites treated as nested within each model.
+
+For every physical site we inspect all chemically valid ligand amides and
+binding registers, assigning the best positive-phi Tier A/B geometry using the
+existing registered criteria. Native and relaxed counts remain separate. A
+provisional pose-recovery screen requires at least one A/B site in each seed;
+at least three per seed is reported as an operational category of distributed
+site recovery, not an established catalytic requirement. Comparisons with WT
+are descriptive because two prediction seeds cannot establish the population
+uncertainty of model quality or experimental activity.
+
+Among complete pose-recovering designs we compute successive Pareto fronts,
+maximizing worst-seed A/B and A site counts, native protein ipTM and mean native
+protein-aligned PA6/contact-chain-union ipSAE2, while minimizing worst-seed median
+catalytic heavy-atom RMSD after a whole-protein backbone fit to the same
+maximum-bin parent. Chemically equivalent atom assignments are handled
+consistently. The exact native ligand identity and directional score are kept;
+relaxed coordinates are not assigned a new PAE. Whole-backbone RMSD and both
+alpha/alpha interface directions are additional diagnostics. No uncalibrated
+composite activity score or universal low-PA6-confidence exclusion is used.
+
+Provisional experimental panels are selected from eligible fronts with explicit
+sequence-diversity accounting and deterministic ordering, retaining shortfalls
+rather than admitting failed designs to fill a quota. WT and assay controls are
+listed separately. Final nomination requires PI review, including maturation
+risk for variants of the alpha-subunit tail. Matched MD is reserved for a few
+leads and WT; QM/MM PMFs are not prerequisites for experimental testing.
+The executable protocol and qualifications are documented in
+`docs/NYL12_DESIGN_SELECTION_PROTOCOL.md`.

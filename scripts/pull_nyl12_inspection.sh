@@ -1468,3 +1468,18 @@ if [[ $dry_run -eq 0 ]]; then
     (cd "$relay_expanded_destination" && "${checksum[@]}" DOWNLOAD.sha256)
     echo "Expanded relay PMF (178 histories; new-pool intervals pending): $relay_expanded_destination/relay_full_path.png"
 fi
+
+
+# Sequence-level structural shortlist, matched WT and diversity-aware draft panels.
+design_ranking_relative=analysis/nyl12_design_ranking_20261130/run04
+design_ranking_source="/data/jpc/covalent-enzyme-design/$design_ranking_relative"
+design_ranking_destination="$destination/$design_ranking_relative"
+design_ranking_files=$(ssh "$remote" cat "$design_ranking_source/TRANSFER_FILES.txt")
+if [[ $dry_run -eq 0 ]]; then mkdir -p "$design_ranking_destination"; fi
+rsync "${relay_current_rsync_args[@]}" \
+    --files-from=<(printf '%s\n' "$design_ranking_files") \
+    "$remote:$design_ranking_source/" "$design_ranking_destination/"
+if [[ $dry_run -eq 0 ]]; then
+    (cd "$design_ranking_destination" && "${checksum[@]}" DOWNLOAD.sha256)
+    echo "Nyl12 sequence-level structural shortlist: $design_ranking_destination/shortlist.csv"
+fi

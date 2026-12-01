@@ -1,0 +1,45 @@
+{
+  "observed_utc": "2026-12-01T04:58:36.393638+00:00",
+  "process_state": "core_canary_activated_full02_native_MSA_running",
+  "dispatcher_pid": 1741416,
+  "proc_stat": "S",
+  "tmux_session": "core314_selected_canary02_20261130",
+  "gate_job": "/data/jpc/covalent-enzyme-design/analysis/nyl12_design_metrics_20261130/refresh_job03",
+  "gate_exit_status": 0,
+  "original_wait_deadline_unix": 1796160382.755088,
+  "native_accepted_cases": 90,
+  "master_native_scored_cases": 90,
+  "master_Amber_completed": 90,
+  "alpha_pairs": 540,
+  "tests": "5 passed; Ruff format/check passed",
+  "coverage": "unmeasured",
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/analysis/nyl12_design_metrics_20261130/refresh_source03/compile_nyl12_design_metrics.py": "cfe975e2acac868eed617220de342bca75e6d6481415d44ca52585c174c76f4b",
+    "/data/jpc/covalent-enzyme-design/analysis/nyl12_design_metrics_20261130/refresh_source03/test_score_gate.py": "0a9fd9719e9e3daea810b9fe9792407a82f0bff622ef44e0965796410047658c",
+    "/data/jpc/covalent-enzyme-design/analysis/nyl12_design_metrics_20261130/refresh_source03/watch_nyl12_metric_refresh.py": "8e62b4b8ad5087f94c182eb32344a8101cd2d9464c9d81684255c29bc18e3beb",
+    "/data/jpc/covalent-enzyme-design/analysis/nyl12_design_metrics_20261130/refresh_source03/release_nyl12_score_first_hold.py": "70e9258fd304a39bf33e1ad91b683093c2012cbe223efc6da721f36b6d3213b3"
+  },
+  "GPU_guard": "Both pinned Azalea CUDA guards accepted; Violet full02 exactruntime GPUminor1 guard accepted allocation and50.32GBfree despite NVML warning",
+  "US_changed": false,
+  "MD_launched_by_gate": false,
+  "next_gate": "Complete source-pinned full02 MSA/prediction, native covalent geometry/stereochemistry acceptance; full03 only if full02 rejected; unchanged Amber/scoring/assembly canary before bounded core34 release",
+  "activation": {
+    "activated_unix": 1796101066.126414,
+    "activated_utc": "2026-12-01T04:57:46.126422+00:00",
+    "native_deadline_unix": 1796173066.126414,
+    "overall_deadline_unix": 1796187466.126414,
+    "downstream_compute_deadline_unix": 1796187466.126414,
+    "renewable": false,
+    "predecessor_states": [
+      "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release05/state/state.json",
+      "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/downstream/release02/state/state.json"
+    ],
+    "profile_id": "core14",
+    "mutable_positions": 314,
+    "M1_retained": true
+  },
+  "predecessor_ready": true,
+  "native_canary": "full_02_seed_2026113003",
+  "native_preparation_pid": 1982896,
+  "native_preparation_request": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/msa_cache/full_02/request.json"
+}

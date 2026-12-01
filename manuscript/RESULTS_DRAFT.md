@@ -1862,3 +1862,23 @@ means do not treat the eight nested site observations as independent biological
 replicates. Thus similar relaxed catalytic geometry does not yet imply equal
 native ligand confidence, affinity or catalytic activity. The flexible,
 out-of-distribution PA6 ligand and low WT scores limit absolute interpretation.
+
+### Audit of the design-ranking evidence
+
+The sequence-level ranking audit identified missing QC fields in the compiled
+master table for endpoints completed after the first report. Missing cells were
+not interpreted as failed chemistry or accepted models. A versioned adapter
+instead reads and hashes the explicit per-case native/Amber acceptance receipts,
+checks case identity and rejects contradictory populated values. This correction
+changes reporting completeness rather than the structures, relaxation protocol
+or original scientific acceptance records. Nearest-amide diagnostic rows are
+also kept separate from the best positive-phi amide/site screen. Candidate ranks
+remain structural hypotheses, not evidence of improved turnover or affinity.
+
+Under the prespecified paired-seed pose-recovery screen, six of the 48 original
+redesigns retained at least one positive-phi A/B site in both predictions.
+Two leads (registered aliases ending11 and28) recovered A/B geometry at all four
+sites in both relaxed models, matching WT site recovery. Native ligand
+confidence remained below WT, and no improved catalytic efficiency is inferred.
+The remaining cases and the separate 314-variable-position cohort are retained
+in the audit rather than silently excluded or combined across unequal protocols.

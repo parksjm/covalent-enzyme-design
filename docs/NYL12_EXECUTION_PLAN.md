@@ -1,5 +1,28 @@
 # Nyl12 execution plan from December 2026
 
+**Sequence selection and resumed core314 campaign:** use the prespecified
+[sequence-level selection protocol](NYL12_DESIGN_SELECTION_PROTOCOL.md), not
+manual sorting of repeated site/stage rows. The repaired score-first gate
+verified90 native models,90 Amber endpoints and540 alpha-pair records before
+resuming the exact held dispatcher in tmux `core314_selected_canary02_20261130`.
+Its refreshed predecessor and CUDA guards passed; the core canary activated at
+2026-12-01 04:57:46 UTC, with the original nonrenewable20h native/24h overall
+compute allocation. Native full02 MSA preparation began; native physicality and
+end-to-end canary gates remain required before cohort release. No US changed.
+See [the dated native checkpoint](../analysis/nyl12_design_metrics_20261130/redesign_resume_checkpoint_20261201.json).
+
+For selection, freeze coherent inputs and explicit endpoint receipts; the
+compiled master omitted some later-completed QC flags. Do not infer missing
+flags from completion alone. Require paired seeds and evaluate all4 sites/all
+valid amide registers with positive phi. Report successive Pareto fronts,
+matched WT and missing/rejection reasons. Prefer a small diverse experimental
+round; do not fill12–48 places with failed or unsupported models. The first
+ranked cohort is the original48 designs; core314 is a separate pending cohort.
+Maturation, expression and activity remain experimental gates. New native/Amber
+campaigns retain automatic geometric ranking; only identically normalized,
+qualified confidence evidence can join the cross-cohort Pareto comparison.
+
+
 **30 November evening movie publication:** `vmd_progress/current/view_path.vmd`
 now resolves to `verified_expanded178_representative120_20261130_evening`.
 The 120 unchanged native snapshots represent the accepted 178-history,
