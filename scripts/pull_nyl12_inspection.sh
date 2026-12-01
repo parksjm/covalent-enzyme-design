@@ -3,9 +3,15 @@
 set -euo pipefail
 
 usage() {
-    echo "Usage: $0 [--dry-run] [USER@HOST [DESTINATION]]"
+    echo "Usage: $0 [--designs-only] [--dry-run] [USER@HOST [DESTINATION]]"
     echo "By default, pull from $(id -un)@violet into ./nyl12-inspection-20261021"
 }
+
+designs_only=0
+if [[ ${1:-} == --designs-only ]]; then
+    designs_only=1
+    shift
+fi
 
 dry_run=0
 if [[ ${1:-} == --dry-run ]]; then
@@ -91,6 +97,31 @@ verify_current_relay_movie() {
         echo "Retired obsolete complete-ensemble viewer: $archive"
     fi
 }
+
+pull_current_designs() {
+    local stable=/data/jpc/covalent-enzyme-design/analysis/nyl12_design_inspection/current
+    local pinned
+    pinned=$(ssh "$remote" readlink -f "$stable")
+    if [[ $pinned != /data/jpc/covalent-enzyme-design/analysis/nyl12_design_inspection/snapshots/* ]]; then
+        echo "Unexpected inspection snapshot path: $pinned" >&2
+        return 1
+    fi
+    local target="$destination/analysis/nyl12_design_inspection/current"
+    local files
+    files=$(ssh "$remote" cat "$pinned/TRANSFER_FILES.txt")
+    local args=(-rtpvz --safe-links)
+    if [[ $dry_run -eq 1 ]]; then args+=(--dry-run); else mkdir -p "$target"; fi
+    # Manifest-only, deliberately uncapped: no scientific output size cutoff.
+    rsync "${args[@]}" --files-from=<(printf '%s\n' "$files") "$remote:$pinned/" "$target/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$target" && "${checksum[@]}" MANIFEST.sha256)
+        echo "Canonical design inspection: $target/model_metrics.csv"
+    fi
+}
+if [[ $designs_only -eq 1 ]]; then
+    pull_current_designs
+    exit 0
+fi
 
 source_dir=/data/jpc/covalent-enzyme-design/output_laptop_inspection_20261021
 if [[ $dry_run -eq 0 ]]; then
@@ -1482,4 +1513,22 @@ rsync "${relay_current_rsync_args[@]}" \
 if [[ $dry_run -eq 0 ]]; then
     (cd "$design_ranking_destination" && "${checksum[@]}" DOWNLOAD.sha256)
     echo "Nyl12 sequence-level structural shortlist: $design_ranking_destination/shortlist.csv"
+fi
+
+# All current qualified design models, private curated immutable snapshot.
+pull_current_designs
+
+
+# Source-validated direct-seeded common55ps point, overlap and matched halves.
+direct55_relative=qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/umbrella_sampling/analysis/current55ps_20261201
+direct55_source="/data/jpc/covalent-enzyme-design/$direct55_relative"
+direct55_destination="$destination/$direct55_relative"
+direct55_files=$(ssh "$remote" cat "$direct55_source/TRANSFER_FILES.txt")
+if [[ $dry_run -eq 0 ]]; then mkdir -p "$direct55_destination"; fi
+rsync "${relay_current_rsync_args[@]}" \
+    --files-from=<(printf '%s\n' "$direct55_files") \
+    "$remote:$direct55_source/" "$direct55_destination/"
+if [[ $dry_run -eq 0 ]]; then
+    (cd "$direct55_destination" && "${checksum[@]}" DOWNLOAD.sha256)
+    echo "Direct-seeded55ps conditional PMF (fresh uncertainty pending): $direct55_destination/direct55_pmf_review.png"
 fi

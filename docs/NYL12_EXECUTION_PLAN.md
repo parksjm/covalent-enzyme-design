@@ -1,5 +1,59 @@
 # Nyl12 execution plan from December 2026
 
+**Automatic inspection publication is live:**
+`analysis/nyl12_design_inspection/current/models` contains biological-canonical
+PDBs; `model_metrics.csv` is the compact17-column entry point. Full/site tables,
+TierA/AAAA views, sequence summaries, WT controls and checksum manifests are
+separate. The first expanded snapshot contains30 design models from23 sequences,
+including27 single-model TierA cases and5 single-model AAAA cases, plus2WT.
+These are not5 paired-seed AAAA designs. Publisher/backfills and incremental
+completed-case metric collection run in tmux `design_inspection_publish01`
+every5minutes under the original finite budget. Use the updated pull script's
+`--designs-only` mode. Quantitative confidence remains review-required rather
+than an invented pass threshold. Models and novel sequences remain private;
+source code and aggregate numeric checkpoints may be committed.
+
+
+**Direct55ps analysis, 1 December:** common63-window production is55ps, with
+63,000 retained observations after the once-only5ps exclusion. The conditional
+hard-progress PMF maximum is51.309kcal/mol; this is not a validated mechanism-
+specific activation barrier. Global weight ESS is9.73, peak-bin ESS10.40, and
+several populated bins have ESS1.6–2.4. The overlap graph remains connected even
+at min-bidirectional overlap0.01, but its spectral gap is0.000731. Tiny edges
+between progress-sorted neighbors do not prove missing windows: other edges
+bypass them. HG1 samples OG1, Nalpha and leaving-N populations; only5/63windows
+show owner transitions. Prioritize explicit joint proton-coordinate/opposite-
+start diagnostics near windows026/027 before choosing supplemental centers.
+The isolated100ps continuation remains queued; more duration alone does not
+establish adequate mixing. Matching fresh200-refit uncertainty and halves are
+running after point/overlap publication. Current plots are in
+`analysis/current55ps_20261201` under the direct campaign.
+
+
+**1 December — exact process audit and common design inspection:** Azalea
+PID2719553 is a single active final bootstrap refit, not Sander; the other
+configured workers are idle. Earlier four-worker wording described configuration,
+not active work. A bounded three-CPU warm-start sidecar preserves the exact192
+pool,200 seeded5ps-block draws and numerical acceptance criteria, with original
+cold job untouched. Every new refit is checkpointed independently.
+
+The balanced144 canary has passed and the bulk prediction release is active;
+actual independent official Boltz processes have distinct GPU UUIDs. Score and
+relaxation acceptance remain separate from geometry success. Final biological-
+canonical models are published under `analysis/nyl12_design_inspection/current`
+with compact `model_metrics.csv`, full/site details, TierA andAAAA views, WT
+controls and per-sequence support. A single AAAA model is not a paired-seed
+result. Confidence remains explicitly uncalibrated/review-required where no
+validated quantitative threshold exists; presence of scores is not a pass.
+
+The direct-path native audit found63 windows:34 at60ps and29 at55ps. A new
+common55ps fit uses the same once-only5ps exclusion; matching uncertainty and
+progress-ordered overlap are derived from the actual accepted prefixes. An
+isolated100ps continuation queues blocks13–20 after all old60ps blocks and
+old workers drain. Native Hamiltonian/options are preserved and old directories
+remain read-only. Do not call60ps the completed common horizon prematurely.
+
+
 **1 December 21:10 UTC recovery audit:** the first targeted sampling gate had
 stopped after successful native canaries because diagnostics looked for a
 campaign-root receipt in the wrong directory. A versioned path adapter adopted

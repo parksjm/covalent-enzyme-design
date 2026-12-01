@@ -1,0 +1,17 @@
+{
+  "session": "relay192_publication02_20261201",
+  "host": "violet",
+  "wait_hours": 7,
+  "native_state": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01/publication_state.json",
+  "latest_publication_index": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01/publication_latest.json",
+  "returned_manifest": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01/returned_publication01/manifest.json",
+  "returned_plot": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01/returned_publication01/pooled_conditional_CI.png",
+  "returned_directory": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01/returned_publication01",
+  "automatic": true,
+  "gate": "same192point+sourcepool;exact200fixed5psindices;point+2cold/warmcanariesaccepted;zero disconnectedrefs;all200individualhashesverified;frozenrenderer;manifest-only transfers withsha256",
+  "supersedes": "handoff01 manualpublicationnextgate",
+  "original_CI_untouched": true,
+  "failures": [
+    "publication_job01 timeout7h20m invalid; Pythonneverexecuted; corrected job02 uses26400s"
+  ]
+}

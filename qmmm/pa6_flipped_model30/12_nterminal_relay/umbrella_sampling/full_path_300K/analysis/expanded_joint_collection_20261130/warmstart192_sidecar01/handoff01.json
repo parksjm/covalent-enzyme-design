@@ -1,0 +1,60 @@
+{
+  "observed_utc": "2026-12-01T21:39:00.234728+00:00",
+  "host": "azalea",
+  "remote_path": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/expanded_joint_collection_20261130/warmstart192_sidecar01",
+  "session": "relay192_warmstart01_20261201",
+  "original_CI_PID": 2719553,
+  "original_active_workers_observed": 1,
+  "original_configured_workers": 4,
+  "original_worker_untouched": true,
+  "new_worker_max": 3,
+  "wallclock_cap_hours": 6,
+  "protocol": {
+    "states": 192,
+    "frames": 158400,
+    "replicates": 200,
+    "fixed_seed": 20261127,
+    "block_frames": 100,
+    "block_ps": 5,
+    "warmstart_only": true,
+    "point_and_two_cold_warm_canaries_required": true,
+    "max_parity_difference": 1e-07,
+    "gradient_inf_max": 1e-06,
+    "gradient_per_count_inf_max": 1e-10,
+    "fixedpoint_inf_max": 1e-08
+  },
+  "next_gate": "Actual point+2cold/warm parity acceptance before200durable refits; aggregate only accepted exact200; inspect results/failure.json onfailure",
+  "design": {
+    "root": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201",
+    "generated": 144,
+    "native_designed_precursors": 5,
+    "native_design_models": 10,
+    "canary_new_Amber_models": 6,
+    "canary_matched_WT": 2,
+    "pending_release_models": 282,
+    "release_started": true,
+    "accepted_new_TierA_site_rows": 1,
+    "paired_worst_seed_TierA": 0,
+    "AAAA_new": 0,
+    "source": "downstream/canary03/metrics/metrics_authoritative.json",
+    "live_state": "downstream/release01/state/state.json",
+    "deadline_UTC": "2026-12-04T13:23:07.129419+00:00"
+  },
+  "checks": {
+    "ruff": "passed",
+    "compile": "passed",
+    "five_kernel_function_AST_identity": "passed",
+    "coverage": "unmeasured",
+    "numerical_parity": "actual_running"
+  },
+  "failures": [
+    "Initial sandbox bwrap RTM_NEWADDR; escalated reads used",
+    "Local nvidia-smi NVML580.196 mismatch; actual Boltz processGPU_UUID environments inspected",
+    "First remote launcher assumedprojects/scripts path absent; nojobstarted; corrected verifiedroot/scripts launchersucceeded"
+  ],
+  "limitations": [
+    "Original pool.map exposes no persisted partialdraws; sidecar cannotadopt199frommemory",
+    "Matchingconditional CI isnot samplingconvergence oractivationbarrier",
+    "Acceptedsidecar requires subsequent frozenrenderer/publication transfer; existingoriginalCIwatcher still watchesoriginalresults"
+  ]
+}
