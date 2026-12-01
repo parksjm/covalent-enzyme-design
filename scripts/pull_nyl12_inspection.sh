@@ -111,7 +111,8 @@ pull_current_designs() {
     files=$(ssh "$remote" cat "$pinned/TRANSFER_FILES.txt")
     local args=(-rtpvz --safe-links)
     if [[ $dry_run -eq 1 ]]; then args+=(--dry-run); else mkdir -p "$target"; fi
-    # Manifest-only, deliberately uncapped: no scientific output size cutoff.
+    # Manifest-only, deliberately uncapped: includes all_amide_registers.csv,
+    # full/site tables and complete model PDBs without a size cutoff.
     rsync "${args[@]}" --files-from=<(printf '%s\n' "$files") "$remote:$pinned/" "$target/"
     if [[ $dry_run -eq 0 ]]; then
         (cd "$target" && "${checksum[@]}" MANIFEST.sha256)

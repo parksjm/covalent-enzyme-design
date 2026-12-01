@@ -1,17 +1,61 @@
 # Nyl12 execution plan from December 2026
 
-**Automatic inspection publication is live:**
+**Register/direction audit and direct opposite-start checks:** reuse the pinned
+`redesigner-agent` carboxylate-rooted graph helpers, not atom-name heuristics.
+The whole-L4 source graph identifies C55/C54/C52 as carboxyl-end amides 1/2/3,
+with ordered acyl/leaving products 3+1, 2+2 and 1+3. Native predictor names can
+differ (e.g. native C53 becomes inspection C55), so table namespaces remain explicit.
+Store both nearest-carbonyl and positive-phi geometry-selected registers at all
+four physical sites. Both 2+2 and 3+1 cleavage configurations are eligible;
+there is no central-amide preference in filtering or ranking. Ordered fragments
+distinguish acyl-side from leaving-side monomer production. Favorable binding
+geometry does not demonstrate product formation. Positive signed projected phi
+remains the approved flipped local pose; this sign alone does not specify a substrate terminus or register.
+The inspection publication adds signed phi and oriented product/register fields,
+plus all 48 amide/site rows; coordinate and preexisting metric values are unchanged.
+
+The sharp direct 55 ps maximum at s = 0.4125 is plotted point 27, not native window 020.
+Its ESS of 10.40 represents 15 frames but only 2.19 effective histories; the late half
+has zero observations in that bin and only 191/200 bootstrap draws support it.
+No valid pointwise interval is displayed there. Do not smooth away the peak or
+assume that moderate frame ESS justifies waiting. The broad high region persists
+under BGP reprojection, so it is not solely an exact corner-pileup artifact.
+
+Six direct same-two-coordinate diagnostic histories (three native proton-start
+configurations at each original window 026/027 center) passed all six native
+100-step canaries and actual export/cache integration. They are running on
+Azalea in tmux `direct_opposite03_20261201`. Coordinates of every
+movable atom/proton are retained from native frames; only the frozen exterior
+is restored to its original 64-bit reference. Output-only verbosity provides
+per-step SCC evidence. The finite 48 h controller is now running 5 ps of
+excluded equilibration, followed by 15 ps production with a once-only 5 ps
+production discard. Initial native bias energies agree with exact seed
+coordinates within 0.0000461 kcal/mol. A separate attempted MDOUT/NetCDF
+all-frame energy comparison failed because its time/stage correspondence was
+not established; that diagnostic is preserved and does not establish parity. Original two-CV
+centers and quadratic coefficients of 100/100 are retained. Shared-proton states are labelled explicitly,
+not counted as deep owner-basin transitions. These are independent diagnostics;
+build/boundary identity proof is required before any pooling with the older
+DIRECT PMF. Existing relay US, direct 100 ps queue and redesign work are unchanged.
+
+
+**Automatic inspection publication, verified 1 December:**
 `analysis/nyl12_design_inspection/current/models` contains biological-canonical
-PDBs; `model_metrics.csv` is the compact17-column entry point. Full/site tables,
-TierA/AAAA views, sequence summaries, WT controls and checksum manifests are
-separate. The first expanded snapshot contains30 design models from23 sequences,
-including27 single-model TierA cases and5 single-model AAAA cases, plus2WT.
-These are not5 paired-seed AAAA designs. Publisher/backfills and incremental
-completed-case metric collection run in tmux `design_inspection_publish01`
-every5minutes under the original finite budget. Use the updated pull script's
-`--designs-only` mode. Quantitative confidence remains review-required rather
-than an invented pass threshold. Models and novel sequences remain private;
-source code and aggregate numeric checkpoints may be committed.
+PDBs; the compact 22-column `model_metrics.csv` includes register, ordered
+products and signed phi. Full/site tables, Tier A/AAAA views, sequence summaries,
+WT controls and checksum manifests are separate. Snapshot
+`20261201T225818987205Z` includes 43 design models and 2,064 all-amide/site rows.
+The original 30 PDB hashes and preexisting d1/phi values are unchanged.
+A single-model AAAA result is not a paired-seed result. Corrected immutable
+`publisher_release05` runs in tmux `design_inspection_publish06_20261201`;
+a real incremental cycle with one new design and two matched WT controls passed.
+Earlier failed publisher attempts are preserved. Both 2+2 and 3+1 registers
+are eligible; none is preferred by the new annotation. The production rsync
+filter and every manifest checksum passed a local transfer; the remote SSH leg
+could not be exercised from Violet. Use the pull script's `--designs-only` mode.
+Quantitative confidence remains explicitly review-required where no calibrated
+threshold exists. Models and novel sequences remain private; source code and
+aggregate numeric checkpoints may be committed.
 
 
 **Direct55ps analysis, 1 December:** common63-window production is55ps, with

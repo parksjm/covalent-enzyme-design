@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from nyl12_covalent.design_inspection_tables import compact, site_rows
+from nyl12_covalent.design_inspection_registers import enrich
 
 SITES = ("AE", "BF", "CG", "DH")
 
@@ -112,6 +113,7 @@ def qualify(
         tier_A_only_view=result["A_sites"] >= 1,
         AAAA_view=result["A_sites"] == 4,
     )
+    enrich(result, amber)
     return result
 
 
@@ -239,7 +241,18 @@ def publish(config_path: Path, root: Path) -> Path:
         shutil.copyfile(row["source_pdb"], destination)
         row["inspection_pdb"] = str(relative)
     models = [r for r in rows if r["candidate"] != "WT"]
-    write_csv(output / "model_metrics_full.csv", models)
+    write_csv(
+        output / "model_metrics_full.csv",
+        [{k: v for k, v in r.items() if k != "register_all_amides"} for r in models],
+    )
+    write_csv(
+        output / "all_amide_registers.csv",
+        [
+            {"case": r["case"], **amide}
+            for r in models
+            for amide in r["register_all_amides"]
+        ],
+    )
     write_csv(output / "model_metrics.csv", [compact(r) for r in models])
     write_csv(output / "site_metrics.csv", site_rows(models))
     write_csv(

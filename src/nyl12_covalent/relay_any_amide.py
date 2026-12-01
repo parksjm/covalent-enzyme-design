@@ -7,7 +7,7 @@ explicitly alpha1-232/beta1-96; ligand maps come from actual predictor parsers.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import hashlib
 import itertools
 import math
@@ -17,6 +17,7 @@ from typing import Any, Mapping, Sequence
 from rdkit import Chem
 
 from .active_site_geometry import angle_degrees, distance, projected_herschlag_phi
+from .pa6_register_topology import annotate_register_rows, ordered_registers
 
 AtomKey = tuple[str, int, str]
 Atoms = Mapping[AtomKey, tuple[str, Sequence[float]]]
@@ -44,6 +45,7 @@ class AmideGraph:
     elements: dict[str, str]
     amides: tuple[Amide, ...]
     source_sha256: str
+    registers: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 def load_graph(path: Path) -> AmideGraph:
@@ -97,7 +99,10 @@ def load_graph(path: Path) -> AmideGraph:
     if not amides:
         raise ValueError("No internal amides in source graph")
     return AmideGraph(
-        elements, tuple(amides), hashlib.sha256(path.read_bytes()).hexdigest()
+        elements,
+        tuple(amides),
+        hashlib.sha256(path.read_bytes()).hexdigest(),
+        ordered_registers(mol),
     )
 
 
@@ -216,6 +221,7 @@ def evaluate_model(
                 rows.append(
                     {"ligand": chain, "site": name, **_measure(site, ligand, amide)}
                 )
+    rows = annotate_register_rows(rows, graph.registers, ligand_maps)
     ranks = {"A": 0, "B": 1, "C": 2, "reject": 3}
     best = {
         (lig, site): min(

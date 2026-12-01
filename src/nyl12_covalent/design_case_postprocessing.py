@@ -71,6 +71,7 @@ def annotate_amide_registers(
         if units[o] != unit or units[n] != unit + 1:
             raise ValueError("Carbonyl O must share C unit and leaving N follow C")
         registers[c, o, n] = {
+            **graph.registers[c],
             "monomer_boundary": [unit, unit + 1],
             "hypothetical_fragment_lengths": [unit, 4 - unit],
             "register_is_product_hypothesis": True,

@@ -1900,3 +1900,30 @@ A/B recovery. A new balanced144-sequence campaign samples the established227-,
 Two matched prediction seeds and the qualified official-Boltz/server workflow
 are retained. The expansion is a prospective structural screen and does not
 assume that increased sample count ensures catalytic improvement.
+
+### Register audit of two broad-mask models
+
+For full_06 seed2026113003, the nearest and positive-phi A/B selections coincide
+at the central amide in all four sites: inspection/source C54, carboxyl-end
+register2, yielding model acyl/leaving products2+2. Signed phi values are
++75.041,+75.836,+74.028,+72.965 degrees at AE/BF/CG/DH. For full_10 in the same
+seed, all four select inspection/source C55 (native predictor C53), carboxyl-end
+register1, yielding acyl/leaving3+1. Its phi values are
++78.080,+78.261,+82.947,+75.659 degrees. Thus both local poses have the desired
+positive sign while occupying different binding registers. In particular,
+terminal cleavage predicts L3+L1; it does not demonstrate exclusive L1 release.
+
+The direct-seeded55ps PMF's sharp maximum at s=0.4125 is plotted point27, not
+native window020. It has15 frames and weight ESS10.40 but effective history
+ESS2.19; windows030/028 contribute94.35% of its target-state weight. The late
+retained half has no observations in that bin, and only191/200 bootstrap draws
+support it, so the qualified pointwise interval is omitted. Its broad high-free-
+energy region persists under diagnostic BGP reprojection; no exact projection-
+corner pileup occurs in the maximum itself. These findings motivate targeted
+proton-coordinate/opposite-start diagnostics, rather than smoothing the curve
+or treating moderately sized frame ESS as evidence of convergence.
+
+Both 2+2 and 3+1 configurations are retained as prospective design targets.
+Neither register is disqualified by the structural screen. This allows
+assessment of dimer- and monomer-producing cleavage hypotheses without
+inferring turnover or product selectivity from binding geometry alone.

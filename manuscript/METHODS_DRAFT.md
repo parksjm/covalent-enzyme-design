@@ -2959,3 +2959,34 @@ pass the exporter/collector checks before entering MBAR. New histories retain
 the same once-only5ps exclusion; completed older prefixes remain unchanged.
 The launch records distinguish canary qualification, production execution and
 sampling convergence. Matching uncertainty is recomputed for each accepted pool.
+
+### Substrate register and local directionality
+
+We reused the carboxylate-rooted graph-ordering implementation from
+`redesigner-agent/scripts/lib/pa6_register_selection.py` (source SHA256
+8a2401d6760d69c2a399eb418188318327c56304da4546111b5a336a1aab597c).
+The five graph helpers are preserved verbatim and applied to the audited MOL2
+connectivity, rather than inferring bonds from relaxed interatomic distances.
+The three L4 amides are indexed from both the carboxyl and amino termini.
+Cleavage-product counts are independently checked by graph disconnection and
+reported as ordered acyl-fragment/leaving-fragment monomer counts. These are
+model product hypotheses, not observed substrate specificity.
+
+Native predictor, source-graph, Amber and biological-inspection atom names are
+kept distinct through the saved bijective mappings. Atom names alone cannot
+identify a register across these namespaces. Every physical site records both
+the nearest-carbonyl diagnostic and the amide chosen by the positive-phi A/B
+geometry screen; no central amide or L4-to-two-L2 configuration is imposed.
+Signed projected Herschlag phi retains its original implementation: the carbonyl
+carbon is projected onto the O/N/acyl-adjacent-carbon plane, and the signed angle
+is evaluated using OG1, O, projected C and the acyl-adjacent C. Positive phi is
+the approved flipped local pose. This local pose label is separate from
+carboxyl-to-amino substrate order and cleavage-product directionality.
+
+Both central (2+2) and terminal (3+1) L4 cleavage configurations are eligible
+for structural screening, with no register-specific rank preference. Ordered
+fragment counts distinguish monomer release on the acyl and leaving sides.
+These assignments describe the modeled oligomer; experimental activity and
+product distributions require separate measurements.
+The acyl-side fragment remains enzyme-bound after acylation and is released
+only upon deacylation; the leaving-side fragment is the amine product.

@@ -14,6 +14,21 @@ def compact(row: dict[str, Any]) -> dict[str, Any]:
         "seed": row["seed"],
         "PDB": row["inspection_pdb"],
         "AE_BF_CG_DH": "/".join(row[f"{s}_tier"] for s in SITES),
+        "selected_carbonyls_AE_BF_CG_DH": "/".join(
+            row[f"{s}_inspection_carbonyl_c"] for s in SITES
+        ),
+        "acyl_plus_leaving_AE_BF_CG_DH": "/".join(
+            row[f"{s}_products_acyl_leaving"] for s in SITES
+        ),
+        "signed_phi_deg_AE_BF_CG_DH": "/".join(
+            f"{float(row[f'{s}_herschlag_phi']):+.2f}" for s in SITES
+        ),
+        "nearest_carbonyls_AE_BF_CG_DH": "/".join(
+            row[f"{s}_nearest_carbonyl_c"] for s in SITES
+        ),
+        "nearest_products_AE_BF_CG_DH": "/".join(
+            row[f"{s}_nearest_products_acyl_leaving"] for s in SITES
+        ),
         "A": row["A_sites"],
         "AB": row["AB_sites"],
         "AAAA": row["AAAA_view"],
@@ -55,6 +70,23 @@ def site_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
                     "monomer_boundary",
                     "hypothetical_fragment_lengths",
                     "amide_geometry_valid",
+                    "register_index_from_carboxylate_end",
+                    "register_index_from_amino_end",
+                    "acyl_fragment_monomers",
+                    "leaving_fragment_monomers",
+                    "register_label",
+                    "register_label_convention",
+                    "phi_sign",
+                    "target_phi_sign",
+                    "inspection_carbonyl_c",
+                    "native_carbonyl_c",
+                    "source_carbonyl_c",
+                    "carboxyl_terminus_c",
+                    "amino_terminus_n",
+                    "nearest_carbonyl_c",
+                    "nearest_herschlag_phi",
+                    "nearest_register_label",
+                    "nearest_products_acyl_leaving",
                 )
             },
         }

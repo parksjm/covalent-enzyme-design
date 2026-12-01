@@ -41,7 +41,7 @@ def collect_ready(
         receipt = load(path)
         entries.append(receipt["entry"])
         completed.update(receipt["cases"])
-    ready = []
+    ready, controls = [], []
     for item in metadata["cases"]:
         name = item["case_id"]
         prerequisites = [
@@ -49,7 +49,7 @@ def collect_ready(
             Path(spec["native_root"]) / name / "assessment.json",
             Path(spec["metrics_root"]) / "native_ipsae2" / name / "scores.json",
         ]
-        if name not in completed and all(p.exists() for p in prerequisites):
+        if all(p.exists() for p in prerequisites):
             receipt = load(prerequisites[0])
             if all(
                 receipt.get(k) is True
@@ -60,9 +60,15 @@ def collect_ready(
                     "endpoint_assembly_accepted",
                 )
             ):
-                ready.append(item)
+                if name not in completed:
+                    ready.append(item)
+                elif item["candidate"] == "WT":
+                    controls.append(item)
     if not ready:
         return entries
+    ready += controls
+    if not any(item["candidate"] == "WT" for item in ready):
+        raise ValueError("Qualified WT benchmark is required in incremental batches")
     batch = batches / datetime.now(UTC).strftime("%Y%m%dT%H%M%S%fZ")
     batch.mkdir()
     native, metrics = batch / "native", batch / "metrics"
