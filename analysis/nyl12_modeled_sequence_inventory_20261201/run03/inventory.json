@@ -1,0 +1,1382 @@
+{
+  "scope": "Seven explicitly indexed recent TS redesign cohorts; not all historical modeling projects",
+  "unique_modeled_design_sequences": 78,
+  "unique_WT_sequences": 1,
+  "model_file_observations": 166,
+  "unique_native_files": 162,
+  "cohorts": {
+    "balanced144": {
+      "native_case_observations": 6,
+      "unique_designs": 3
+    },
+    "combined8": {
+      "native_case_observations": 18,
+      "unique_designs": 8
+    },
+    "core314_16": {
+      "native_case_observations": 33,
+      "unique_designs": 16
+    },
+    "original_backbone_followup_0507_20261128": {
+      "native_case_observations": 6,
+      "unique_designs": 2
+    },
+    "original_backbone_matched_20261127": {
+      "native_case_observations": 6,
+      "unique_designs": 2
+    },
+    "tail48": {
+      "native_case_observations": 91,
+      "unique_designs": 45
+    },
+    "three_state_selected2": {
+      "native_case_observations": 6,
+      "unique_designs": 2
+    }
+  },
+  "source_sha256": {
+    "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release02/cohort_metadata.json": "40b9ddbc82c920cdae3afd829062e99fa31ad3d56e43465ad915846566bb6568",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/downstream/release04/metrics/final_full_metrics.json": "612a446812f6a20ca97b783dc350872be22a2d207cba05baf4c59f9565d61b91",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cohort_release01.json": "b5d07e3d7e4386a5c80be24427c6d317286ae5f645af637f323b9632db677d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_01.json": "72697dca3b849a90d67a477af055c1b2033746e568f040f8f21dd9064a6467da",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_02.json": "cb4052cf724db6865067d28c65ec2f96c7f8ad7bdcd0cc7776bef029fa4df128",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_03.json": "42baeaad79a6f0e3aa754069cd9c1ec44fd66f9d42c8fc4a8cfeaf005f7f36e5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_04.json": "c519d25ae5a90051dd355901d4c7a47604b49d191a4623646d5fc028bbd7b374",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_05.json": "eb22427efb3929ec2941425ff75a405154e3a1504452306da5e04d0f7d7c9232",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_06.json": "075e03e5e28ce9414c01a9bff020ccada8b311809666938cd64ab21f061091d8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_07.json": "f22cac637fcbc9293d4eaa3dcb624cac31f9166ca31d814de096a78b2d829df7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/candidate_records/fullctl_08.json": "d02c333af6c73d617d0666573bb68dde9753299b45f0172e1863a0f01f2b7068",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/downstream/release01/metrics/final_full_metrics.json": "c0a572b6fc9942ae36145c0359a170e233992219a190fb67d7a79aa23805cd81",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cohort_release02.json": "db2e179dab4c2c48a8c6cfacc5320aa269790049bb6fed46f1397a0a2780c232",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_01.json": "55f7c1711f65938a11d7c5d2b41c0db46bc44e9f7659c50a8daa2eaf2a6be3b9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_02.json": "de3d0de62ef47ea9f66a5a3ce84c5c818697c6fe0f6e814c55dd30d7c6d63677",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_03.json": "0feb21248a3bb6dfacb1bcbeb2e67b96ab0b4d1ca31079e4ce33ee094b4c23a2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_04.json": "5382002fb8612368e9e1eff04d0b19dbd77e425524908cd136eb6fb98836c893",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_05.json": "d47e3aa657f02dca8e90079004f2ef48f3a3f04697f84405a30ad1cdaebc6c76",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_06.json": "e4a0f02a601970257edcceda105a60941303d49158d7958817130d48fc60ad3e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_07.json": "59b63ba3917d77dfe5b3729be418730bcd9ed21098eab6f87f9e3b2bb8a85a1a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_08.json": "e180624a818792aa2b989387908896bebe2065f98ec52b6737bf2ff9b035a890",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_09.json": "1ff7f4edab9acce6f56ab151c1c841b5c394f697cc5e9b214b957e254e722ec1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_10.json": "c252a81bb12d8e93f147a43893d868e54d243c80f82012ab80a39f2dc50650f7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_11.json": "7a77fa1853ef8f5cf9c18fb45411d574eca6cf8884154b19ad47e539f49f8037",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_12.json": "15bb02e67c9633c9f5cae1516f84e110526c5fd6708a14dc18a4b84708f58c39",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_13.json": "7f6bfe850035cd0361189c3e06b58afe88835ba647735949e995128fd6558538",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_14.json": "c7f4758bb6bd229b4d1650f626d0db6910dd03ef6d56749cd0a3527fb3a441c0",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_15.json": "22463176ceb8420d53283e8947c6f55cf6b8e09d6ffcbbb3c3ea316facae9d54",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/candidate_records/full_16.json": "3efebd84c0381789e009deb23262d7c3394461a95a0a9ef6aae4ab1b242528a1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/downstream/continuation02/release02/metrics/final_full_metrics.json": "81d380951cdac433ae732c4a33732d48353645eaf8f432aa6cae5506e1fb2648",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction_plan.json": "589096568a4f4667f0de8a2afbf2660e6a2dc15ce1f19a6c7e834d2413a42877",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction_plan.json": "b72273cede21783cd2bb2a5677a18d6e2075be7449a63a171c20e4ceab88ece4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/config.json": "305caa0801e4a4d1d5d439b3713fda425385101c0adf6e29fbd1809d5775de28",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cohort_all.json": "2d56a9391cf1cdcb77ac38b9ed58732e39e3dd040fba9eeea48a401efa4cd46b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_001.json": "000b3fdf5b0f7151b9244693354446c33802a48db15538f8d804cb67f124d1db",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_002.json": "bdbce122be4fae942447ad7b19792915dece94a3bbd726e506c6a521b2ba366b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_003.json": "74a88306d71c694ed0782a35038ba04f3d924c13bf7de86eedb9913b50793b21",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_004.json": "c8268cf9f35670bc03e3085e5113ca935e1aed6357ff59d18432c46110aeddfc",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_005.json": "b96bf09c59fcbd9c5a56586b82d9abe1899366c3dea57a43b10b7bb1523c9bd2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_006.json": "de9ebf656d20462a29b464f8ed3faa0ee5799134fe540ebd6b11898691bb85cb",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_007.json": "f636e6316f42628ae1129acbe1c8535c86f29a706dff90bac43517851b40317a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_008.json": "cee8b2806a42dfcb21be8de87c39049989a663958f7d44d10f06a725d3c29b35",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_009.json": "5b2f2d07c56bcb0a900b660a95b7d7050ceb0c445765e256fd5fb368476d2ba4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_010.json": "40554956435a86e445777f8508154b01392aca21cfee8d648212ae916a2ea5c7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_011.json": "f034f93f58c1f7a81bab4ab112db09965409585ffd2119cbaf51245583dea5d5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_012.json": "eb69235ea5f42f33f89a7446613afb699342dd0c4ee77af7b3eb1f53ce2b1aef",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_013.json": "b4529dff057a4ad94122d97c6e9394ea9f165bdeb285a55bfa5f250ebc8ca937",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_014.json": "5da32495eb78c0458fbb154f3b5ce52372916bfc2619f2a5eb635fce4b0ef934",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_015.json": "0aa5990fc6fe5df830366d86a51825d5adf81ff6631ee5b1213cbfa9a67da738",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_016.json": "ba513e7bb1eb02534341ae42712f23a030d531f78442b6456f48101addaad4ce",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_017.json": "c57942ef5a506fb762d8fa18611da8815c12d11b3b9c13e0cea02e6f7c5d8184",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_018.json": "a6bd2491e593edeb42386d6fc7b8369fa119241d88ffbe934f1f7ed8106ebb2a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_019.json": "ee7bf13ff8470db645763536aad82c1689bd387a390b41433d970a88822c69a4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_020.json": "4cbf1ef4fcd45d15a546329684855b0281a0a06874da648e6138d3ca2ec2cd80",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_021.json": "f69abd31c25e090013e84174502a6bfd9c819d904de788b93e248daa433a5d89",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_022.json": "ede2bddad9074dbaa886a0ff8b4f8243f5eebc0f98a44fa694aa5c491a87c6fd",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_023.json": "91a5c98226bcf87f8fc784a5787918bcc89560f7f4df729e1e8b7e7c4c367ff2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_024.json": "48a414547dd31ee548776a37f6bf442c885b6a8d11c49b4b629084e681b90aeb",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_025.json": "9519dc57b360ae34667e0e0c9283ba78e34f36be18aeb9f4f47f4a9a073d4bf1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_026.json": "a13e339849ca844041ac8b01d31ce6ae6cc8cb33af96777cfa5e37536c7aca65",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_027.json": "a49ad1971da2d68796891bb8453981268e637d6ef5ea87107af9c2fc86ab8ea4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_028.json": "4698c47a56e449986c3da264205dc40221756c7fb924f334cf723008c17c419c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_029.json": "adba9d533cb1e26933cd8ed10506c5cbd87d209325922ead2453ba844c57cbc0",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_030.json": "4f05a27d75dbc1870597b9c8cb062e601aa80ba8535d06f0344951e50a0f216f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_031.json": "22e75843db492bea4ceb2a617c5982c304947e2bc5485b968d7f80b4a548f30c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_032.json": "6832204575c65f8ec28afe57f4e260ce1bf502e7c3bc1cebfa8737c5fcec64bf",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_033.json": "b0920b69f28285fffec10c2ce21980b192ad345fa94dbdb821f8916756c68908",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_034.json": "bd0ef99da8980929c8b12b22ad14b87cb34f1b39ed24104d908754bff5990ed9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_035.json": "ecad7611b04b41dfc282129ae1713c210c7fac95623c32f9061fb6304321ceb2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_036.json": "e57212a9f053c524f258e3d925fd730e1baa708c8be7d6c648136214c32a69be",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_037.json": "ca382060240d1e4eb6587a1b2f1f7cab9a27909f8d6af8c442c72f26224dbe93",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_038.json": "3849f75a604b33e79ccb8cb57c7ebe9378c7a9493440b00e7ad0f2a3168e6c65",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_039.json": "9849be016a5bd5f5f8b5eae8cfbd7fb922144a75e0f2e90ca2b9b31964930d73",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_040.json": "cccf428ae2d56583ad8fe858d9412c6c7bb3301fdd4c22617852ab8b3312db74",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_041.json": "2dc3e7254b21c04b542a2f2b0f5067d8d8047d93705cc8847a0771a56b3bdbbe",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_042.json": "c21d46c4ecf3687fe742063625eb1a27cb444c7b52f62c6d9c6f4a897c0331a7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_043.json": "c434af8f2d1f1d3a1d79f8285084e2f4aa7248ad32c2b7d790a9598ec8a3c815",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_044.json": "e63a053fe23efc73e2edae5a21729698adccde63fe27baa43c93afb8906976f9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_045.json": "145ce58163daa91eb2ab976c6b0d03c5931e5daf642fb70911bf0857c35f13f2",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_046.json": "b6a82b5e3081a2d7f51664585860581d425d53a731752a974d4b2951559e919c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_047.json": "adf2bdd34d2a43f13dc0440ee8400e9e1f284fbe19cb028bd9d259319956b162",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_048.json": "c8419649fe271e6c260e13921b31a27bcd917549e25193a42e05f0a42c500f1b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_049.json": "47db203b23d087690bd3ee217ad932b2a8e0ce84e1420c4cdb33b4f7525ea875",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_050.json": "138261cc24ce79949eba24b2cca83960d256134576fe6dcf073060e1a7382781",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_051.json": "7d5324a7a9c846d68ca000bcdbe4d569b8d0d55e6af7825cbfdecd3ef6f3c1d3",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_052.json": "03e46d87d59080d2222524bbf81f00601d3924be5024759884535a0185a87943",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_053.json": "3884f8b06581e82b53e71c7469b9d3cb165eb30895adb39f0e2edd1d439dd807",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_054.json": "91f595d3a9025336ed6f5d0e409a53d17e13730c13ec69efd3c3d095efffb5f1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_055.json": "19783f2a99725fcf79879d32cf4a04ecf24c9c8f951d9f52dc67f43353f11bea",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_056.json": "f6b99e62eb6376b9ef5ae010b8a50b8f415ec2deb5fb5bf634f2111e91df3b3c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_057.json": "ef9318ef81545e9096b33049cabcb27e81e5363fbc5089aba185bd5815330fb9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_058.json": "1b4f023650e6e9c1ade85825573ef09f9d5d74aa816f252d0320bf260cf68358",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_059.json": "b4f653e6e9a915524148a2296e4e29b5b05a3999abd655b7998331208d357d3a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_060.json": "702395e480fb0245482a93f960669ddcd654699e87f8dae8c7e28797decca632",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_061.json": "e6b90958e69b5efd17513bf7e533b77286af8d9e6d2a8bacbe6b2048bd483aa4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_062.json": "95b31c3544b47bdbcc86f9b42bbbb13d9d3e11184b78d98b7a81f01043d1ec95",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_063.json": "190e936b3b26e7fc5c89ff68fafd87c4a1df799e9e2ff4a2f5e0c3888801e3f9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_064.json": "cf0707cbb832b27f6d09a41abc8897ccf719aa157f5d81085dc6688d3cd821c8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_065.json": "56ba94c6a1d00ca9ca1e97ead27524cab795a596385d9ca61634b4111c40aaf1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_066.json": "183f32651d41816e89ffc67c67df2f7e17aa2a43b56c8b0805910d61cd77e781",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_067.json": "ee913fd9130c70f895db4cddb714f2edfe90dfe81880fb27bbd7e3b2d833c2b7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_068.json": "794fb8d67331f87a529778ae389ecc4fc07c04cb21c0be0641160634df02c398",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_069.json": "c39f7d075d1d1d03d23856d9e7b40edcc36fbc02fa28b7132027393030a307d1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_070.json": "eea2e73f5607cf7c596fc17442b5b2657b852b3c79c5b3564254428f08329049",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_071.json": "e89d863342f11634c00678e9b1664570517f531d5a131d5046567d8d87783067",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_072.json": "2a013954fff15a255561bbf360750b02d83160deab345c72568c338cd033d2c8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_073.json": "463c0719110165cb333344a9adb02e4543454e80be976db438b059345bcfbbbd",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_074.json": "af95180da673d6fe21d70ef2796f79c27695940352afee774b9d8fc778630312",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_075.json": "c2ed45b289f53edceaf40961cbd70d603c2d82b632fdc481ccc8a1f40698694f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_076.json": "6fe0cfa73caab87710fb67a58e6cb0cbb791ca943fb809a3f950cd439aa50ef7",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_077.json": "8f0e2d60ebf578bf0379e2c3029d55669448ca2ad9b82f787fc246da14a14223",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_078.json": "451086ce1280763b5dc7df8d6624d01f57254bca3721b819c33a07009581def8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_079.json": "a3a4d2b64b9fe11503143daf7c1b02e8587a1a76d9c9b7fa947e7197a3e25fa4",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_080.json": "2b26e2b4a4f697a1155e6fb42b01d3f4cddb72cf589baa4b107196d3c025f5ef",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_081.json": "aabdda49cffdbcaf3112ea317b2939b6823418b227c20822b9df4a743137ee9d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_082.json": "dc7580a53592ca4230ae339d6190ed35c421e90834cbf0cbcf79bf27d8e1523c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_083.json": "b8edf3899be8045120d4494080123af96cc8acacd34a378c873e5046c1b38441",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_084.json": "80e45a4d6c78dbbc65caafbd86e08f8b619c0ac2cd2d8eeec83e5881acc25336",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_085.json": "033db49636f252cc7e0d4fdb0b61667b0fac035f108a7ac4e08b60bf0e6c820d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_086.json": "30e03e2e8161fff8174111d84ff8ddab7f02f27e22eefd58d4da3da6c8ac531f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_087.json": "e10a7e567ebd4c52c0929c530046c5a78b117aa6253bfe71b497e0c9a65adc1e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_088.json": "ca573049faaa0e63168a14f022a092a69ad7a77ebca5a8bfacb02544c82a388e",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_089.json": "71b795ff78ae5bcf1df329b6032c244a05b4eced83ece6b93ed9f932b629c97c",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_090.json": "8d74b071c3017e2f50059c45e2ac4afab820511380a0b90af30de1a2a79c4e20",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_091.json": "1c4e50aedac6a7fedee468e0adfb71198cac56c1cbe39de22afe47b542715d1a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_092.json": "4a4eed1799b7d0a739fe07b41c72759fafefc53de3e5bfab66fb5de2836b7825",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_093.json": "3cee3cff02860d67ffcd7744f25872394a6f4f1ecd43519f4b5247817d0cae50",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_094.json": "dc61dfdd92531e0f196c962bfad36a4ae641f0ca1461ae9724e0c84933212c0a",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_095.json": "c09cd46e0986d4cc7d5fcc0589621044b9b55edbb375b5b4f225b87d80694651",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_096.json": "bc5575973bc30cb5dd66a5bfc84b70b61ab2cc4b3df083d0eaf2f897c4e8c717",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_097.json": "2449b5d765055b13e2a8292aafb634324ff8e002493a318a6beb5c2b1e0eb365",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_098.json": "4049d611333cae307825506d86d04fff266cfd64a40ed391ab22d8175259e8ad",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_099.json": "c063d00cc77bcc6ce944896c5a100f6423744b55a6788640dbf70ac4f559cffc",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_100.json": "fc5568a0c80b9f87adea51b6744b85c7473d210ecd8e724d39b61b2c7d90c3ba",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_101.json": "c17b8c00dea21af248ed4e1fac45cd12ee1a9a2d67359884008728b82894c7f0",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_102.json": "ee18c33d9b5830086ffef31494051f34c8700017196b39f3ff86eb3149ca965b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_103.json": "0aae42619a16fed75005fe74b6c0ba636c426b905b896e1c1c055f93e1ab5903",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_104.json": "7598db945aa73cbed9e9b102a2f2673351584410abb4e456874bb6151233babd",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_105.json": "43bd65620d6ce01914d1407ee9ca363a63f22f5bab58f41952baa6b4172e4cba",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_106.json": "394df7cacd209543d8aadefff565a2cb40b981b5089a38a41b43bbf79013170f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_107.json": "c8bb99751697d6056352fe76e6a11f392ef0c3afd311755802cc37a74b4449a5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_108.json": "3c410376dfcc1e6315fc617844e0ba3f3126767e58e8563ec20bca9b6ba3a32f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_109.json": "b92d2ae4204e52b7892de3aaeb56ec57d15c4ec293c273a358b43214c5454321",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_110.json": "98cdfc66365932252ba068b58849dd3f2e7d38cccd516d6cca709ffdf07cdfd9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_111.json": "513a582e42abf17fd62556bea38d229b6ff814b2e329b783d74482fcb32ce77f",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_112.json": "8b49821b3a8c95e1200f3660e7e0126a2137bfd309be3a15b64e32637f872811",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_113.json": "5a1f017d6dc02b6dbae1d4e01b7ca26f04ae4c909486d952b47e91d3c65973eb",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_114.json": "9dadc35162a393b767367fa93c4d653f86b3eee4a4949daad288dff167c0a9b5",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_115.json": "752c38d4c0f57479c9955e793bec8f7722869c2b2f184867875e039b05c5f26b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_116.json": "db4ab03d095cc1ee4ab6c565d08ce54ff9101464bd965a779696c16ddfc06861",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_117.json": "6fc7c61e9b034cd6144c8be63cee57c0d6ac70bc53ccbcf91638e4c43a1a65a1",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_118.json": "ad901250ae7e97004238ff0ffcfdf0c323de5b04a40c471922114e1ba9b87310",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_119.json": "56857093e538e5fd8e2860613a9d63935b616b111d7e561f91e3714892c53640",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_120.json": "0a4d05b872d3ca4610b47bc9ee592871e7fee0bec36addd83d1e56c432fdbe81",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_121.json": "44f4316cf6905a6b01fcbf754a344a02bef53b1d97b0aef8def5c768fbd41d83",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_122.json": "17a098738c7e2cb8560a614f7a5b7175388ecf7c291b1f5a8a011450e68348e9",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_123.json": "fe22399e1418878b6a800df42abfbde572addf0ad74c674175c99978e9d22a16",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_124.json": "7479dc2b5dbb6ec668378fab4a58d70f281d46e6225205ff4746a042e52b7a47",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_125.json": "8735f9531aac4ff243f3292e3240c78506c1ccec5f1f5ae1ab3e700310666f68",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_126.json": "207de5bee76cb06219415ec22368e57e232b00830425a454903935c5d8c0a10d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_127.json": "5fd10d93f857e79942aba0bc05cf9b020b160492554ef203c5c67377128b9466",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_128.json": "f9285cdd231e65c8bae5487280922aeb9d6bf48ec28a7f0fabcde82cdb595428",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_129.json": "52c80174c672d7fce9edcd6487f7730372cb7ba76c62a520f7ee389fca379664",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_130.json": "9c0596f43cea28d50791b60dd0f2905a5c133fa87106d6ee32568239778cc094",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_131.json": "c9535a72a6b1d29ffbc8794ee9d0b397ef790eb8474bcb384a76df6c32683570",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_132.json": "02883ef90665c7f751cc171c5c210412a57290eaf0bf3270ddff4dee31ea2d5b",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_133.json": "a788efe9f5e66c1b06b043d9608a120855ea66e0bd9e01c7b1a1627d6f47236d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_134.json": "ee0b3fa3467e3d12ad25701ab8553d6291811e9384b23d1be789ebaa40744110",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_135.json": "6b5841a806e93bd72d2242a796b21ca60d0065e89c06ad6ef32dc77f11acf0d8",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_136.json": "867fd05b0093003ea39fde20ab7e0d02e5be86cc868cbe250f0ae08642ba8be6",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_137.json": "316b2f4feb276ffa199af4a71b856bcefff9efa869948df7f534ea2a1ac9a135",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_138.json": "922c67e7eb8cbe57f025223412115702c88c6899501dfbfb8ef7b1a6e0c4e713",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_139.json": "10762696d21dea318939e1d80b2cf1ca7405c2f67cea22e22b9e7c1518aadcf3",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_140.json": "75210b1b078ed1d5d4e76c77ca2ce97178b24cfa6a7937c697764d43a8703216",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_141.json": "465738c29616eea2415e61036115e70a443e4154c81f0aaea94732372c93661d",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_142.json": "d0555b9fbc5a39f813e7817033aa5c244903f6d2ab920a7a76fdb3e92ccce6bc",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_143.json": "aca93327ac1cd9cfd8c172b8673804d90445cda4f6cf058455416c9911bb38ca",
+    "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/candidate_records/balanced_144.json": "5b60e5a9ca968cee03b3efe49553ea38b38a1456385cab55c940feda4ba0c6db"
+  },
+  "observations": [
+    {
+      "cohort": "tail48",
+      "case": "WT_seed_2026113003",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113003/runs/boltz_results_WT_seed_2026113003/predictions/WT_seed_2026113003/WT_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "WT_seed_2026113004",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113004/runs/boltz_results_WT_seed_2026113004/predictions/WT_seed_2026113004/WT_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_01_seed_2026113003",
+      "precursor_sha256": "3ed1d4fc4232aeea582198af70a8eb2f1777eeb90601fa16e3e769d362914adc",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_01_seed_2026113003/runs/boltz_results_tail_01_seed_2026113003/predictions/tail_01_seed_2026113003/tail_01_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_01_seed_2026113004",
+      "precursor_sha256": "3ed1d4fc4232aeea582198af70a8eb2f1777eeb90601fa16e3e769d362914adc",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_01_seed_2026113004/runs/boltz_results_tail_01_seed_2026113004/predictions/tail_01_seed_2026113004/tail_01_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_02_seed_2026113003",
+      "precursor_sha256": "45c080b6e7ad5705c685c4352f8c4b42ab37b55e1c5b21b70db6f9a8e8127321",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_02_seed_2026113003/runs/boltz_results_tail_02_seed_2026113003/predictions/tail_02_seed_2026113003/tail_02_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_02_seed_2026113004",
+      "precursor_sha256": "45c080b6e7ad5705c685c4352f8c4b42ab37b55e1c5b21b70db6f9a8e8127321",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_02_seed_2026113004/runs/boltz_results_tail_02_seed_2026113004/predictions/tail_02_seed_2026113004/tail_02_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_03_seed_2026113003",
+      "precursor_sha256": "db5820484b47ed11cbaee07ef9fe53b8e26423191f543ae8e32b9b2757976ed2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_03_seed_2026113003/runs/boltz_results_tail_03_seed_2026113003/predictions/tail_03_seed_2026113003/tail_03_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_03_seed_2026113004",
+      "precursor_sha256": "db5820484b47ed11cbaee07ef9fe53b8e26423191f543ae8e32b9b2757976ed2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_03_seed_2026113004/runs/boltz_results_tail_03_seed_2026113004/predictions/tail_03_seed_2026113004/tail_03_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_04_seed_2026113003",
+      "precursor_sha256": "8f0055160316f1aa8ee62b3c0ca167db3335034e7b0e2b5f5a79f076cd993cad",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_04_seed_2026113003/runs/boltz_results_tail_04_seed_2026113003/predictions/tail_04_seed_2026113003/tail_04_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_04_seed_2026113004",
+      "precursor_sha256": "8f0055160316f1aa8ee62b3c0ca167db3335034e7b0e2b5f5a79f076cd993cad",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_04_seed_2026113004/runs/boltz_results_tail_04_seed_2026113004/predictions/tail_04_seed_2026113004/tail_04_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_05_seed_2026113003",
+      "precursor_sha256": "2dbd3ed8c678b25af6b3210e95a96923626e8c5c33404636a852f1acb91da200",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_05_seed_2026113003/runs/boltz_results_tail_05_seed_2026113003/predictions/tail_05_seed_2026113003/tail_05_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_05_seed_2026113004",
+      "precursor_sha256": "2dbd3ed8c678b25af6b3210e95a96923626e8c5c33404636a852f1acb91da200",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_05_seed_2026113004/runs/boltz_results_tail_05_seed_2026113004/predictions/tail_05_seed_2026113004/tail_05_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_07_seed_2026113003",
+      "precursor_sha256": "2adac5bb381d02b0ff99a9b334542c3d6a14be3e78c9757a1d5d4be8fe4c763f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_07_seed_2026113003/runs/boltz_results_tail_07_seed_2026113003/predictions/tail_07_seed_2026113003/tail_07_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_07_seed_2026113004",
+      "precursor_sha256": "2adac5bb381d02b0ff99a9b334542c3d6a14be3e78c9757a1d5d4be8fe4c763f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_07_seed_2026113004/runs/boltz_results_tail_07_seed_2026113004/predictions/tail_07_seed_2026113004/tail_07_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_08_seed_2026113003",
+      "precursor_sha256": "592f677b35091aff8444361f7c7a4c1ee25d9a02f18a65f49b594083d4ffba5e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_08_seed_2026113003/runs/boltz_results_tail_08_seed_2026113003/predictions/tail_08_seed_2026113003/tail_08_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_08_seed_2026113004",
+      "precursor_sha256": "592f677b35091aff8444361f7c7a4c1ee25d9a02f18a65f49b594083d4ffba5e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_08_seed_2026113004/runs/boltz_results_tail_08_seed_2026113004/predictions/tail_08_seed_2026113004/tail_08_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_09_seed_2026113003",
+      "precursor_sha256": "3e94bf5d16a7120ede7e991ac4b90f7543fa32f5ab95b977dd1383621bf66340",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_09_seed_2026113003/runs/boltz_results_tail_09_seed_2026113003/predictions/tail_09_seed_2026113003/tail_09_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_09_seed_2026113004",
+      "precursor_sha256": "3e94bf5d16a7120ede7e991ac4b90f7543fa32f5ab95b977dd1383621bf66340",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_09_seed_2026113004/runs/boltz_results_tail_09_seed_2026113004/predictions/tail_09_seed_2026113004/tail_09_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_10_seed_2026113003",
+      "precursor_sha256": "799c3ca3ad2c7209396a1ea8d52badeefc24d8ba2f259f5f9e1dd1752b6294bc",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_10_seed_2026113003/runs/boltz_results_tail_10_seed_2026113003/predictions/tail_10_seed_2026113003/tail_10_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_10_seed_2026113004",
+      "precursor_sha256": "799c3ca3ad2c7209396a1ea8d52badeefc24d8ba2f259f5f9e1dd1752b6294bc",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_10_seed_2026113004/runs/boltz_results_tail_10_seed_2026113004/predictions/tail_10_seed_2026113004/tail_10_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_11_seed_2026113003",
+      "precursor_sha256": "422fcbda731ce681b5bc392b690ae1b99247a67e7a10f888b81b1469857f63c2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_11_seed_2026113003/runs/boltz_results_tail_11_seed_2026113003/predictions/tail_11_seed_2026113003/tail_11_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_11_seed_2026113004",
+      "precursor_sha256": "422fcbda731ce681b5bc392b690ae1b99247a67e7a10f888b81b1469857f63c2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_11_seed_2026113004/runs/boltz_results_tail_11_seed_2026113004/predictions/tail_11_seed_2026113004/tail_11_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_12_seed_2026113003",
+      "precursor_sha256": "ff1570de0e676f45b020c1ac68b68c950062779016feb63a5f54f097ad7454bb",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_12_seed_2026113003/runs/boltz_results_tail_12_seed_2026113003/predictions/tail_12_seed_2026113003/tail_12_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_13_seed_2026113003",
+      "precursor_sha256": "3ffac8bf9bfdbbade2c1807df7eb6f9eff8c11d1f3206df9b84ac6a8ad63a102",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_13_seed_2026113003/runs/boltz_results_tail_13_seed_2026113003/predictions/tail_13_seed_2026113003/tail_13_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_13_seed_2026113004",
+      "precursor_sha256": "3ffac8bf9bfdbbade2c1807df7eb6f9eff8c11d1f3206df9b84ac6a8ad63a102",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_13_seed_2026113004/runs/boltz_results_tail_13_seed_2026113004/predictions/tail_13_seed_2026113004/tail_13_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_14_seed_2026113003",
+      "precursor_sha256": "ed4856999398753418d562bf7e1ca588bcd91a73dd20c41112ce5d19be915fd8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_14_seed_2026113003/runs/boltz_results_tail_14_seed_2026113003/predictions/tail_14_seed_2026113003/tail_14_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_14_seed_2026113004",
+      "precursor_sha256": "ed4856999398753418d562bf7e1ca588bcd91a73dd20c41112ce5d19be915fd8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_14_seed_2026113004/runs/boltz_results_tail_14_seed_2026113004/predictions/tail_14_seed_2026113004/tail_14_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_15_seed_2026113003",
+      "precursor_sha256": "58d0f3403604706cc8fbad08e8e144b4ba929a60b6ab379af7aa08c33467438b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_15_seed_2026113003/runs/boltz_results_tail_15_seed_2026113003/predictions/tail_15_seed_2026113003/tail_15_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_15_seed_2026113004",
+      "precursor_sha256": "58d0f3403604706cc8fbad08e8e144b4ba929a60b6ab379af7aa08c33467438b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_15_seed_2026113004/runs/boltz_results_tail_15_seed_2026113004/predictions/tail_15_seed_2026113004/tail_15_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_16_seed_2026113003",
+      "precursor_sha256": "80b588be589c8ce1fc8c5a99eed8a26ae9ccd695f68f2ee4059482d2db094b95",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_16_seed_2026113003/runs/boltz_results_tail_16_seed_2026113003/predictions/tail_16_seed_2026113003/tail_16_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_16_seed_2026113004",
+      "precursor_sha256": "80b588be589c8ce1fc8c5a99eed8a26ae9ccd695f68f2ee4059482d2db094b95",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_16_seed_2026113004/runs/boltz_results_tail_16_seed_2026113004/predictions/tail_16_seed_2026113004/tail_16_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_17_seed_2026113003",
+      "precursor_sha256": "fe6cb15ab95ebe67e226b68baafb396c02cec6882a1394dbdf3d334037c482b6",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_17_seed_2026113003/runs/boltz_results_tail_17_seed_2026113003/predictions/tail_17_seed_2026113003/tail_17_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_17_seed_2026113004",
+      "precursor_sha256": "fe6cb15ab95ebe67e226b68baafb396c02cec6882a1394dbdf3d334037c482b6",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_17_seed_2026113004/runs/boltz_results_tail_17_seed_2026113004/predictions/tail_17_seed_2026113004/tail_17_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_19_seed_2026113003",
+      "precursor_sha256": "09df19fac58806bd4d77bdf7cc8dc81d40ad393553ed03c0239eefa871cf3daa",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_19_seed_2026113003/runs/boltz_results_tail_19_seed_2026113003/predictions/tail_19_seed_2026113003/tail_19_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_19_seed_2026113004",
+      "precursor_sha256": "09df19fac58806bd4d77bdf7cc8dc81d40ad393553ed03c0239eefa871cf3daa",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_19_seed_2026113004/runs/boltz_results_tail_19_seed_2026113004/predictions/tail_19_seed_2026113004/tail_19_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_20_seed_2026113003",
+      "precursor_sha256": "232925647b09f78fc3a3078eed9eeb0456bd7660ffb08de70362bfff25b8d6c1",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_20_seed_2026113003/runs/boltz_results_tail_20_seed_2026113003/predictions/tail_20_seed_2026113003/tail_20_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_20_seed_2026113004",
+      "precursor_sha256": "232925647b09f78fc3a3078eed9eeb0456bd7660ffb08de70362bfff25b8d6c1",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_20_seed_2026113004/runs/boltz_results_tail_20_seed_2026113004/predictions/tail_20_seed_2026113004/tail_20_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_21_seed_2026113003",
+      "precursor_sha256": "547b726a915081352d0d50865f3617560ea7cffb4458b2ede4a03e7c3da8fa80",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_21_seed_2026113003/runs/boltz_results_tail_21_seed_2026113003/predictions/tail_21_seed_2026113003/tail_21_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_21_seed_2026113004",
+      "precursor_sha256": "547b726a915081352d0d50865f3617560ea7cffb4458b2ede4a03e7c3da8fa80",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_21_seed_2026113004/runs/boltz_results_tail_21_seed_2026113004/predictions/tail_21_seed_2026113004/tail_21_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_22_seed_2026113003",
+      "precursor_sha256": "f9e81cfabf11bfb63d19a9bdaa5e5d85b0aa77f0b66f8ede119163c7cccfc592",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_22_seed_2026113003/runs/boltz_results_tail_22_seed_2026113003/predictions/tail_22_seed_2026113003/tail_22_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_22_seed_2026113004",
+      "precursor_sha256": "f9e81cfabf11bfb63d19a9bdaa5e5d85b0aa77f0b66f8ede119163c7cccfc592",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_22_seed_2026113004/runs/boltz_results_tail_22_seed_2026113004/predictions/tail_22_seed_2026113004/tail_22_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_23_seed_2026113003",
+      "precursor_sha256": "48b51fc9f79e92e5df8155b2a01329afb8d610db2a16c85589e18bb6545319d2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_23_seed_2026113003/runs/boltz_results_tail_23_seed_2026113003/predictions/tail_23_seed_2026113003/tail_23_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_23_seed_2026113004",
+      "precursor_sha256": "48b51fc9f79e92e5df8155b2a01329afb8d610db2a16c85589e18bb6545319d2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_23_seed_2026113004/runs/boltz_results_tail_23_seed_2026113004/predictions/tail_23_seed_2026113004/tail_23_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_25_seed_2026113003",
+      "precursor_sha256": "0184a20eb9c72f423204bfcbf58323664e13351ac480ddf87dd1aa9ef43e494b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_25_seed_2026113003/runs/boltz_results_tail_25_seed_2026113003/predictions/tail_25_seed_2026113003/tail_25_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_25_seed_2026113004",
+      "precursor_sha256": "0184a20eb9c72f423204bfcbf58323664e13351ac480ddf87dd1aa9ef43e494b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_25_seed_2026113004/runs/boltz_results_tail_25_seed_2026113004/predictions/tail_25_seed_2026113004/tail_25_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_26_seed_2026113003",
+      "precursor_sha256": "fd6f418e303f0855a639ae7c85d3120d1eca60c2a5e374ec42496b3d915c4ba0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_26_seed_2026113003/runs/boltz_results_tail_26_seed_2026113003/predictions/tail_26_seed_2026113003/tail_26_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_26_seed_2026113004",
+      "precursor_sha256": "fd6f418e303f0855a639ae7c85d3120d1eca60c2a5e374ec42496b3d915c4ba0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_26_seed_2026113004/runs/boltz_results_tail_26_seed_2026113004/predictions/tail_26_seed_2026113004/tail_26_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_27_seed_2026113003",
+      "precursor_sha256": "4baa0e2ff7828a0aaeb819287d722fd9a4d40af37d7ac4588ee114df590ebf34",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_27_seed_2026113003/runs/boltz_results_tail_27_seed_2026113003/predictions/tail_27_seed_2026113003/tail_27_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_27_seed_2026113004",
+      "precursor_sha256": "4baa0e2ff7828a0aaeb819287d722fd9a4d40af37d7ac4588ee114df590ebf34",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_27_seed_2026113004/runs/boltz_results_tail_27_seed_2026113004/predictions/tail_27_seed_2026113004/tail_27_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_28_seed_2026113003",
+      "precursor_sha256": "b7b00a31dafdbf3fc0ea4e37b8126f577feb750f0420be7cdd0b5d08200a5ed4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_28_seed_2026113003/runs/boltz_results_tail_28_seed_2026113003/predictions/tail_28_seed_2026113003/tail_28_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_28_seed_2026113004",
+      "precursor_sha256": "b7b00a31dafdbf3fc0ea4e37b8126f577feb750f0420be7cdd0b5d08200a5ed4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_28_seed_2026113004/runs/boltz_results_tail_28_seed_2026113004/predictions/tail_28_seed_2026113004/tail_28_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_29_seed_2026113003",
+      "precursor_sha256": "a02fbeb40a26b8152acdb81ceeb7b6411e4620de8b0af2a0436c97770ad6a035",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_29_seed_2026113003/runs/boltz_results_tail_29_seed_2026113003/predictions/tail_29_seed_2026113003/tail_29_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_29_seed_2026113004",
+      "precursor_sha256": "a02fbeb40a26b8152acdb81ceeb7b6411e4620de8b0af2a0436c97770ad6a035",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_29_seed_2026113004/runs/boltz_results_tail_29_seed_2026113004/predictions/tail_29_seed_2026113004/tail_29_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_30_seed_2026113003",
+      "precursor_sha256": "42e8a5fe5e46db37bdf44341a996d3127805cb2003578841f1411855d75340ff",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_30_seed_2026113003/runs/boltz_results_tail_30_seed_2026113003/predictions/tail_30_seed_2026113003/tail_30_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_30_seed_2026113004",
+      "precursor_sha256": "42e8a5fe5e46db37bdf44341a996d3127805cb2003578841f1411855d75340ff",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_30_seed_2026113004/runs/boltz_results_tail_30_seed_2026113004/predictions/tail_30_seed_2026113004/tail_30_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_31_seed_2026113003",
+      "precursor_sha256": "be0c0b5d4f400b7c2cd414c3fe04c519ea5e342b5a27266cf11411b640b61886",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_31_seed_2026113003/runs/boltz_results_tail_31_seed_2026113003/predictions/tail_31_seed_2026113003/tail_31_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_31_seed_2026113004",
+      "precursor_sha256": "be0c0b5d4f400b7c2cd414c3fe04c519ea5e342b5a27266cf11411b640b61886",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_31_seed_2026113004/runs/boltz_results_tail_31_seed_2026113004/predictions/tail_31_seed_2026113004/tail_31_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_32_seed_2026113003",
+      "precursor_sha256": "b10b7fdef75efc91da8aea9113b8fd9c3dc47dd4f28435f2e648b236175e15c2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_32_seed_2026113003/runs/boltz_results_tail_32_seed_2026113003/predictions/tail_32_seed_2026113003/tail_32_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_32_seed_2026113004",
+      "precursor_sha256": "b10b7fdef75efc91da8aea9113b8fd9c3dc47dd4f28435f2e648b236175e15c2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_32_seed_2026113004/runs/boltz_results_tail_32_seed_2026113004/predictions/tail_32_seed_2026113004/tail_32_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_33_seed_2026113003",
+      "precursor_sha256": "ca343d1655c68df51178f652db967412bb68543a8cbcc96af80287959fd8cb09",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_33_seed_2026113003/runs/boltz_results_tail_33_seed_2026113003/predictions/tail_33_seed_2026113003/tail_33_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_33_seed_2026113004",
+      "precursor_sha256": "ca343d1655c68df51178f652db967412bb68543a8cbcc96af80287959fd8cb09",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_33_seed_2026113004/runs/boltz_results_tail_33_seed_2026113004/predictions/tail_33_seed_2026113004/tail_33_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_34_seed_2026113003",
+      "precursor_sha256": "f4cd658d5ca6174da7c559bc083576ed25f42ed03a21a12af5e39076acda01e1",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_34_seed_2026113003/runs/boltz_results_tail_34_seed_2026113003/predictions/tail_34_seed_2026113003/tail_34_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_34_seed_2026113004",
+      "precursor_sha256": "f4cd658d5ca6174da7c559bc083576ed25f42ed03a21a12af5e39076acda01e1",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_34_seed_2026113004/runs/boltz_results_tail_34_seed_2026113004/predictions/tail_34_seed_2026113004/tail_34_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_35_seed_2026113003",
+      "precursor_sha256": "6dcb253b11f5f0fbac6a4b87ca831ef2c11959caf22924d8123fb7bd3a5a40c4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_35_seed_2026113003/runs/boltz_results_tail_35_seed_2026113003/predictions/tail_35_seed_2026113003/tail_35_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_35_seed_2026113004",
+      "precursor_sha256": "6dcb253b11f5f0fbac6a4b87ca831ef2c11959caf22924d8123fb7bd3a5a40c4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_35_seed_2026113004/runs/boltz_results_tail_35_seed_2026113004/predictions/tail_35_seed_2026113004/tail_35_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_36_seed_2026113003",
+      "precursor_sha256": "b3dc61b4f7b7defa4b982046bd4fa7d4d925ef647c5b9f1e802655f1a6fcb27b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_36_seed_2026113003/runs/boltz_results_tail_36_seed_2026113003/predictions/tail_36_seed_2026113003/tail_36_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_36_seed_2026113004",
+      "precursor_sha256": "b3dc61b4f7b7defa4b982046bd4fa7d4d925ef647c5b9f1e802655f1a6fcb27b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_36_seed_2026113004/runs/boltz_results_tail_36_seed_2026113004/predictions/tail_36_seed_2026113004/tail_36_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_37_seed_2026113003",
+      "precursor_sha256": "abb00389d030afaee10526d78551a10b089197d25827d4328262e6135ba28642",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_37_seed_2026113003/runs/boltz_results_tail_37_seed_2026113003/predictions/tail_37_seed_2026113003/tail_37_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_37_seed_2026113004",
+      "precursor_sha256": "abb00389d030afaee10526d78551a10b089197d25827d4328262e6135ba28642",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_37_seed_2026113004/runs/boltz_results_tail_37_seed_2026113004/predictions/tail_37_seed_2026113004/tail_37_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_38_seed_2026113003",
+      "precursor_sha256": "0d14012804aff9ac663b6273bc18740716c7e8f1e27acc6b7a097476abe1035f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_38_seed_2026113003/runs/boltz_results_tail_38_seed_2026113003/predictions/tail_38_seed_2026113003/tail_38_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_38_seed_2026113004",
+      "precursor_sha256": "0d14012804aff9ac663b6273bc18740716c7e8f1e27acc6b7a097476abe1035f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_38_seed_2026113004/runs/boltz_results_tail_38_seed_2026113004/predictions/tail_38_seed_2026113004/tail_38_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_39_seed_2026113003",
+      "precursor_sha256": "018172d1a4477cb01ff108928919c486d2d8362fdde6b2a916c025252edff026",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_39_seed_2026113003/runs/boltz_results_tail_39_seed_2026113003/predictions/tail_39_seed_2026113003/tail_39_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_39_seed_2026113004",
+      "precursor_sha256": "018172d1a4477cb01ff108928919c486d2d8362fdde6b2a916c025252edff026",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_39_seed_2026113004/runs/boltz_results_tail_39_seed_2026113004/predictions/tail_39_seed_2026113004/tail_39_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_40_seed_2026113003",
+      "precursor_sha256": "fb2c0e7570c9aa69f5b01d3de9060b59e3996378ce4702c8dba6fbaaf7eecdd8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_40_seed_2026113003/runs/boltz_results_tail_40_seed_2026113003/predictions/tail_40_seed_2026113003/tail_40_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_40_seed_2026113004",
+      "precursor_sha256": "fb2c0e7570c9aa69f5b01d3de9060b59e3996378ce4702c8dba6fbaaf7eecdd8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_40_seed_2026113004/runs/boltz_results_tail_40_seed_2026113004/predictions/tail_40_seed_2026113004/tail_40_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_41_seed_2026113003",
+      "precursor_sha256": "e38212c886c654bb3e03596b61d1c7ee3cff66dae62613e905c9ded84d81dfda",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_41_seed_2026113003/runs/boltz_results_tail_41_seed_2026113003/predictions/tail_41_seed_2026113003/tail_41_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_41_seed_2026113004",
+      "precursor_sha256": "e38212c886c654bb3e03596b61d1c7ee3cff66dae62613e905c9ded84d81dfda",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_41_seed_2026113004/runs/boltz_results_tail_41_seed_2026113004/predictions/tail_41_seed_2026113004/tail_41_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_42_seed_2026113003",
+      "precursor_sha256": "57e23bfed5cbd69943d0b3ba9585816672f2f58440fd8ff1038c8d635b8e6006",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_42_seed_2026113003/runs/boltz_results_tail_42_seed_2026113003/predictions/tail_42_seed_2026113003/tail_42_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_42_seed_2026113004",
+      "precursor_sha256": "57e23bfed5cbd69943d0b3ba9585816672f2f58440fd8ff1038c8d635b8e6006",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_42_seed_2026113004/runs/boltz_results_tail_42_seed_2026113004/predictions/tail_42_seed_2026113004/tail_42_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_43_seed_2026113003",
+      "precursor_sha256": "398d82a2c0d190942336d3dabacc29c94da3d9897e1b8b73245ad3ce0a8cb4b2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_43_seed_2026113003/runs/boltz_results_tail_43_seed_2026113003/predictions/tail_43_seed_2026113003/tail_43_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_43_seed_2026113004",
+      "precursor_sha256": "398d82a2c0d190942336d3dabacc29c94da3d9897e1b8b73245ad3ce0a8cb4b2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_43_seed_2026113004/runs/boltz_results_tail_43_seed_2026113004/predictions/tail_43_seed_2026113004/tail_43_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_44_seed_2026113003",
+      "precursor_sha256": "cdc599374362559539bfcf0eb1163f8890b3ad2ab61d2323d1d9a4b223344228",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_44_seed_2026113003/runs/boltz_results_tail_44_seed_2026113003/predictions/tail_44_seed_2026113003/tail_44_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_44_seed_2026113004",
+      "precursor_sha256": "cdc599374362559539bfcf0eb1163f8890b3ad2ab61d2323d1d9a4b223344228",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_44_seed_2026113004/runs/boltz_results_tail_44_seed_2026113004/predictions/tail_44_seed_2026113004/tail_44_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_45_seed_2026113003",
+      "precursor_sha256": "a12afd825447e3433867b764f186ae0232d3f64a07b2f8c4f6f2fa68beff7bdf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_45_seed_2026113003/runs/boltz_results_tail_45_seed_2026113003/predictions/tail_45_seed_2026113003/tail_45_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_45_seed_2026113004",
+      "precursor_sha256": "a12afd825447e3433867b764f186ae0232d3f64a07b2f8c4f6f2fa68beff7bdf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_45_seed_2026113004/runs/boltz_results_tail_45_seed_2026113004/predictions/tail_45_seed_2026113004/tail_45_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_46_seed_2026113003",
+      "precursor_sha256": "e32578e4f996803273a075a9234ac5a0cf357bcb551d7b6d5da06ebb812ee810",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_46_seed_2026113003/runs/boltz_results_tail_46_seed_2026113003/predictions/tail_46_seed_2026113003/tail_46_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_46_seed_2026113004",
+      "precursor_sha256": "e32578e4f996803273a075a9234ac5a0cf357bcb551d7b6d5da06ebb812ee810",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_46_seed_2026113004/runs/boltz_results_tail_46_seed_2026113004/predictions/tail_46_seed_2026113004/tail_46_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_47_seed_2026113003",
+      "precursor_sha256": "5e69c6c4019e804a400a5cffc795caa09d275ec5a3c7bb225f00c147f892f74e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_47_seed_2026113003/runs/boltz_results_tail_47_seed_2026113003/predictions/tail_47_seed_2026113003/tail_47_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_47_seed_2026113004",
+      "precursor_sha256": "5e69c6c4019e804a400a5cffc795caa09d275ec5a3c7bb225f00c147f892f74e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_47_seed_2026113004/runs/boltz_results_tail_47_seed_2026113004/predictions/tail_47_seed_2026113004/tail_47_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_48_seed_2026113003",
+      "precursor_sha256": "adcbef6c1f669860eed8e401ed0e1aa9b6c0d95fdfce92adbec9ca1f96f8f115",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_48_seed_2026113003/runs/boltz_results_tail_48_seed_2026113003/predictions/tail_48_seed_2026113003/tail_48_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "tail48",
+      "case": "tail_48_seed_2026113004",
+      "precursor_sha256": "adcbef6c1f669860eed8e401ed0e1aa9b6c0d95fdfce92adbec9ca1f96f8f115",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/tail_48_seed_2026113004/runs/boltz_results_tail_48_seed_2026113004/predictions/tail_48_seed_2026113004/tail_48_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "WT_seed_2026113003",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113003/runs/boltz_results_WT_seed_2026113003/predictions/WT_seed_2026113003/WT_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "WT_seed_2026113004",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113004/runs/boltz_results_WT_seed_2026113004/predictions/WT_seed_2026113004/WT_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_01_seed_2026113003",
+      "precursor_sha256": "f5e0cd4c3448b081451ab052e9f0a008e083b8523e939ce6e51d32ddb7cc320e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_01_seed_2026113003/runs/boltz_results_fullctl_01_seed_2026113003/predictions/fullctl_01_seed_2026113003/fullctl_01_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_01_seed_2026113004",
+      "precursor_sha256": "f5e0cd4c3448b081451ab052e9f0a008e083b8523e939ce6e51d32ddb7cc320e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_01_seed_2026113004/runs/boltz_results_fullctl_01_seed_2026113004/predictions/fullctl_01_seed_2026113004/fullctl_01_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_02_seed_2026113003",
+      "precursor_sha256": "c9d56459fc516818ade2a59445187ff8530e9596b0b8ad2ed7ecee0230b39148",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_02_seed_2026113003/runs/boltz_results_fullctl_02_seed_2026113003/predictions/fullctl_02_seed_2026113003/fullctl_02_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_02_seed_2026113004",
+      "precursor_sha256": "c9d56459fc516818ade2a59445187ff8530e9596b0b8ad2ed7ecee0230b39148",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_02_seed_2026113004/runs/boltz_results_fullctl_02_seed_2026113004/predictions/fullctl_02_seed_2026113004/fullctl_02_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_03_seed_2026113003",
+      "precursor_sha256": "601f06049d0b9d3e5cd02c40521475457101d95ef8f874b6aae6da505d3ec75f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_03_seed_2026113003/runs/boltz_results_fullctl_03_seed_2026113003/predictions/fullctl_03_seed_2026113003/fullctl_03_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_03_seed_2026113004",
+      "precursor_sha256": "601f06049d0b9d3e5cd02c40521475457101d95ef8f874b6aae6da505d3ec75f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_03_seed_2026113004/runs/boltz_results_fullctl_03_seed_2026113004/predictions/fullctl_03_seed_2026113004/fullctl_03_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_04_seed_2026113003",
+      "precursor_sha256": "53d78112de61107c41304492906bb4417a5811d1652abc8886f3120becfc05c3",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_04_seed_2026113003/runs/boltz_results_fullctl_04_seed_2026113003/predictions/fullctl_04_seed_2026113003/fullctl_04_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_04_seed_2026113004",
+      "precursor_sha256": "53d78112de61107c41304492906bb4417a5811d1652abc8886f3120becfc05c3",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_04_seed_2026113004/runs/boltz_results_fullctl_04_seed_2026113004/predictions/fullctl_04_seed_2026113004/fullctl_04_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_05_seed_2026113003",
+      "precursor_sha256": "b631a1cd35af3d7a8d6c2533a3f3c6b05a767b41ee6d93d148494460343b8ac4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_05_seed_2026113003/runs/boltz_results_fullctl_05_seed_2026113003/predictions/fullctl_05_seed_2026113003/fullctl_05_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_05_seed_2026113004",
+      "precursor_sha256": "b631a1cd35af3d7a8d6c2533a3f3c6b05a767b41ee6d93d148494460343b8ac4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_05_seed_2026113004/runs/boltz_results_fullctl_05_seed_2026113004/predictions/fullctl_05_seed_2026113004/fullctl_05_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_06_seed_2026113003",
+      "precursor_sha256": "1b9c9068cd6cf049fee6d6788d15b6a15ebb6c56e6a2d3f73b241ccfc0ce4f93",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_06_seed_2026113003/runs/boltz_results_fullctl_06_seed_2026113003/predictions/fullctl_06_seed_2026113003/fullctl_06_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_06_seed_2026113004",
+      "precursor_sha256": "1b9c9068cd6cf049fee6d6788d15b6a15ebb6c56e6a2d3f73b241ccfc0ce4f93",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_06_seed_2026113004/runs/boltz_results_fullctl_06_seed_2026113004/predictions/fullctl_06_seed_2026113004/fullctl_06_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_07_seed_2026113003",
+      "precursor_sha256": "3dec8db2f9aa6f44fb82c4dbc1676ac7c6f9080aca0b739ac1edbc9450b7e796",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_07_seed_2026113003/runs/boltz_results_fullctl_07_seed_2026113003/predictions/fullctl_07_seed_2026113003/fullctl_07_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_07_seed_2026113004",
+      "precursor_sha256": "3dec8db2f9aa6f44fb82c4dbc1676ac7c6f9080aca0b739ac1edbc9450b7e796",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_07_seed_2026113004/runs/boltz_results_fullctl_07_seed_2026113004/predictions/fullctl_07_seed_2026113004/fullctl_07_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_08_seed_2026113003",
+      "precursor_sha256": "bb714bc09a7ebfea8e312ce50daefe717f8b3ac151dc34d68f6d66b23b8a4dcf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_08_seed_2026113003/runs/boltz_results_fullctl_08_seed_2026113003/predictions/fullctl_08_seed_2026113003/fullctl_08_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "combined8",
+      "case": "fullctl_08_seed_2026113004",
+      "precursor_sha256": "bb714bc09a7ebfea8e312ce50daefe717f8b3ac151dc34d68f6d66b23b8a4dcf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/upstream/cases/fullctl_08_seed_2026113004/runs/boltz_results_fullctl_08_seed_2026113004/predictions/fullctl_08_seed_2026113004/fullctl_08_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "WT_seed_2026113003",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113003/runs/boltz_results_WT_seed_2026113003/predictions/WT_seed_2026113003/WT_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "WT_seed_2026113004",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_tail_pilot_20261129/upstream/cases/WT_seed_2026113004/runs/boltz_results_WT_seed_2026113004/predictions/WT_seed_2026113004/WT_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_01_seed_2026113004",
+      "precursor_sha256": "0bbcb2987ddf673043d795e58233b48787cc21d4c6bf43be2b68e04cf414d225",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_01_seed_2026113004/runs/boltz_results_full_01_seed_2026113004/predictions/full_01_seed_2026113004/full_01_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_02_seed_2026113003",
+      "precursor_sha256": "e114abb78b10f99d07c3dc695508ad3d5f7deb82ce6293940f47f4127b5da0c4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_02_seed_2026113003/runs/boltz_results_full_02_seed_2026113003/predictions/full_02_seed_2026113003/full_02_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_02_seed_2026113004",
+      "precursor_sha256": "e114abb78b10f99d07c3dc695508ad3d5f7deb82ce6293940f47f4127b5da0c4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_02_seed_2026113004/runs/boltz_results_full_02_seed_2026113004/predictions/full_02_seed_2026113004/full_02_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_03_seed_2026113003",
+      "precursor_sha256": "8e12a24b91add042f57ce88470b24c5adcf896c7771ece5e11d3b36f7199c7ea",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_03_seed_2026113003/runs/boltz_results_full_03_seed_2026113003/predictions/full_03_seed_2026113003/full_03_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_03_seed_2026113004",
+      "precursor_sha256": "8e12a24b91add042f57ce88470b24c5adcf896c7771ece5e11d3b36f7199c7ea",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_03_seed_2026113004/runs/boltz_results_full_03_seed_2026113004/predictions/full_03_seed_2026113004/full_03_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_04_seed_2026113003",
+      "precursor_sha256": "0ea2a2fda92e89475403f9c5126c5d54cfae7562d6b45410bacd5f28134717f2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_04_seed_2026113003/runs/boltz_results_full_04_seed_2026113003/predictions/full_04_seed_2026113003/full_04_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_04_seed_2026113004",
+      "precursor_sha256": "0ea2a2fda92e89475403f9c5126c5d54cfae7562d6b45410bacd5f28134717f2",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_04_seed_2026113004/runs/boltz_results_full_04_seed_2026113004/predictions/full_04_seed_2026113004/full_04_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_05_seed_2026113003",
+      "precursor_sha256": "8ab74c08dcb42eeca3f9cab6c0961a85ad1761473c9c230fa7339734ad1b94bb",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_05_seed_2026113003/runs/boltz_results_full_05_seed_2026113003/predictions/full_05_seed_2026113003/full_05_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_05_seed_2026113004",
+      "precursor_sha256": "8ab74c08dcb42eeca3f9cab6c0961a85ad1761473c9c230fa7339734ad1b94bb",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_05_seed_2026113004/runs/boltz_results_full_05_seed_2026113004/predictions/full_05_seed_2026113004/full_05_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_06_seed_2026113003",
+      "precursor_sha256": "552249ed2d254bfda8f3c2ebf196234322bbbd6a3fcb8618906aaa6b6481a69f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_06_seed_2026113003/runs/boltz_results_full_06_seed_2026113003/predictions/full_06_seed_2026113003/full_06_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_06_seed_2026113004",
+      "precursor_sha256": "552249ed2d254bfda8f3c2ebf196234322bbbd6a3fcb8618906aaa6b6481a69f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_06_seed_2026113004/runs/boltz_results_full_06_seed_2026113004/predictions/full_06_seed_2026113004/full_06_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_07_seed_2026113003",
+      "precursor_sha256": "f185a15cfca586f90c7481b91b1a4cd56bfe0a480ea1599071712de26ee6365e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_07_seed_2026113003/runs/boltz_results_full_07_seed_2026113003/predictions/full_07_seed_2026113003/full_07_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_07_seed_2026113004",
+      "precursor_sha256": "f185a15cfca586f90c7481b91b1a4cd56bfe0a480ea1599071712de26ee6365e",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_07_seed_2026113004/runs/boltz_results_full_07_seed_2026113004/predictions/full_07_seed_2026113004/full_07_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_08_seed_2026113003",
+      "precursor_sha256": "a88d6079779d0237d16cabc0cbefe892c1844f9c01c31476506935ee662f9f55",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_08_seed_2026113003/runs/boltz_results_full_08_seed_2026113003/predictions/full_08_seed_2026113003/full_08_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_08_seed_2026113004",
+      "precursor_sha256": "a88d6079779d0237d16cabc0cbefe892c1844f9c01c31476506935ee662f9f55",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_08_seed_2026113004/runs/boltz_results_full_08_seed_2026113004/predictions/full_08_seed_2026113004/full_08_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_09_seed_2026113003",
+      "precursor_sha256": "290b0d3f8efe0ba6ac6b17e390fcbad29ca12d599eb7ed1db9f9f3419bbe3224",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_09_seed_2026113003/runs/boltz_results_full_09_seed_2026113003/predictions/full_09_seed_2026113003/full_09_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_09_seed_2026113004",
+      "precursor_sha256": "290b0d3f8efe0ba6ac6b17e390fcbad29ca12d599eb7ed1db9f9f3419bbe3224",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_09_seed_2026113004/runs/boltz_results_full_09_seed_2026113004/predictions/full_09_seed_2026113004/full_09_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_10_seed_2026113003",
+      "precursor_sha256": "bd83392301425de5d026e09ddd334d21fd1bca36bd5ffa58d43f25c0423c30b8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_10_seed_2026113003/runs/boltz_results_full_10_seed_2026113003/predictions/full_10_seed_2026113003/full_10_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_10_seed_2026113004",
+      "precursor_sha256": "bd83392301425de5d026e09ddd334d21fd1bca36bd5ffa58d43f25c0423c30b8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_10_seed_2026113004/runs/boltz_results_full_10_seed_2026113004/predictions/full_10_seed_2026113004/full_10_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_11_seed_2026113003",
+      "precursor_sha256": "2aee026908b155b8a4a6f1c148e2eee2ee4b086f3c65c81358a121ac77dccd6b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_11_seed_2026113003/runs/boltz_results_full_11_seed_2026113003/predictions/full_11_seed_2026113003/full_11_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_11_seed_2026113004",
+      "precursor_sha256": "2aee026908b155b8a4a6f1c148e2eee2ee4b086f3c65c81358a121ac77dccd6b",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_11_seed_2026113004/runs/boltz_results_full_11_seed_2026113004/predictions/full_11_seed_2026113004/full_11_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_12_seed_2026113003",
+      "precursor_sha256": "cdd25096ff36d809101af11f12e40a704bb33eff1d266552ed03a57fd291fba4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_12_seed_2026113003/runs/boltz_results_full_12_seed_2026113003/predictions/full_12_seed_2026113003/full_12_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_12_seed_2026113004",
+      "precursor_sha256": "cdd25096ff36d809101af11f12e40a704bb33eff1d266552ed03a57fd291fba4",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_12_seed_2026113004/runs/boltz_results_full_12_seed_2026113004/predictions/full_12_seed_2026113004/full_12_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_13_seed_2026113003",
+      "precursor_sha256": "70a021c26bc2391b85bea588e467618ef47aff869886ea625a46f1b98d45d46a",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_13_seed_2026113003/runs/boltz_results_full_13_seed_2026113003/predictions/full_13_seed_2026113003/full_13_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_13_seed_2026113004",
+      "precursor_sha256": "70a021c26bc2391b85bea588e467618ef47aff869886ea625a46f1b98d45d46a",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_13_seed_2026113004/runs/boltz_results_full_13_seed_2026113004/predictions/full_13_seed_2026113004/full_13_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_14_seed_2026113003",
+      "precursor_sha256": "33afb0203576f6a1ee9a83a865a004b7f807cb58fff2d2c38d6b9643bd630487",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_14_seed_2026113003/runs/boltz_results_full_14_seed_2026113003/predictions/full_14_seed_2026113003/full_14_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_14_seed_2026113004",
+      "precursor_sha256": "33afb0203576f6a1ee9a83a865a004b7f807cb58fff2d2c38d6b9643bd630487",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_14_seed_2026113004/runs/boltz_results_full_14_seed_2026113004/predictions/full_14_seed_2026113004/full_14_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_15_seed_2026113003",
+      "precursor_sha256": "8d2755e8c93185af78fe684d43ff0a421a34759b4c776cde5a6cf6db6a2e4ce0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_15_seed_2026113003/runs/boltz_results_full_15_seed_2026113003/predictions/full_15_seed_2026113003/full_15_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_15_seed_2026113004",
+      "precursor_sha256": "8d2755e8c93185af78fe684d43ff0a421a34759b4c776cde5a6cf6db6a2e4ce0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_15_seed_2026113004/runs/boltz_results_full_15_seed_2026113004/predictions/full_15_seed_2026113004/full_15_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_16_seed_2026113003",
+      "precursor_sha256": "78d66131e352b8326fb1ccb0fa7d7f46e5dfb51c34024a97db4ac560e41420b0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_16_seed_2026113003/runs/boltz_results_full_16_seed_2026113003/predictions/full_16_seed_2026113003/full_16_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "core314_16",
+      "case": "full_16_seed_2026113004",
+      "precursor_sha256": "78d66131e352b8326fb1ccb0fa7d7f46e5dfb51c34024a97db4ac560e41420b0",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/full_variability_expansion_20261130/core314_comparison/upstream/cases/full_16_seed_2026113004/runs/boltz_results_full_16_seed_2026113004/predictions/full_16_seed_2026113004/full_16_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "relay_prot101_06_seed_20261126",
+      "precursor_sha256": "93cb39ee77516d156e70863c824bab5674b65b135e50e1d3970cf33f5ed982fd",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/relay_prot101_06_seed_20261126/runs/boltz_results_relay_prot101_06_seed_20261126/predictions/relay_prot101_06_seed_20261126/relay_prot101_06_seed_20261126_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "relay_prot101_06_seed_20261127",
+      "precursor_sha256": "93cb39ee77516d156e70863c824bab5674b65b135e50e1d3970cf33f5ed982fd",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/relay_prot101_06_seed_20261127/runs/boltz_results_relay_prot101_06_seed_20261127/predictions/relay_prot101_06_seed_20261127/relay_prot101_06_seed_20261127_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "relay_prot101_03_seed_20261126",
+      "precursor_sha256": "5f39a2c8ef7c5e763a248e0a11a6b3e226640a21745033b9ada331c970537cdf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/relay_prot101_03_seed_20261126/runs/boltz_results_relay_prot101_03_seed_20261126/predictions/relay_prot101_03_seed_20261126/relay_prot101_03_seed_20261126_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "relay_prot101_03_seed_20261127",
+      "precursor_sha256": "5f39a2c8ef7c5e763a248e0a11a6b3e226640a21745033b9ada331c970537cdf",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/relay_prot101_03_seed_20261127/runs/boltz_results_relay_prot101_03_seed_20261127/predictions/relay_prot101_03_seed_20261127/relay_prot101_03_seed_20261127_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "WT_seed_20261126",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/WT_seed_20261126/runs/boltz_results_WT_seed_20261126/predictions/WT_seed_20261126/WT_seed_20261126_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_matched_20261127",
+      "case": "WT_seed_20261127",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_matched_20261127/prediction/cases/WT_seed_20261127/runs/boltz_results_WT_seed_20261127/predictions/WT_seed_20261127/WT_seed_20261127_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "WT_seed_2026112801",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/WT_seed_2026112801/runs/boltz_results_WT_seed_2026112801/predictions/WT_seed_2026112801/WT_seed_2026112801_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "WT_seed_2026112802",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/WT_seed_2026112802/runs/boltz_results_WT_seed_2026112802/predictions/WT_seed_2026112802/WT_seed_2026112802_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "relay_prot101_05_seed_2026112801",
+      "precursor_sha256": "04b988c576dfe6c331f8321410bcf71b7af920bc2c572f30ecfbf0c3f9cdf8ed",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/relay_prot101_05_seed_2026112801/runs/boltz_results_relay_prot101_05_seed_2026112801/predictions/relay_prot101_05_seed_2026112801/relay_prot101_05_seed_2026112801_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "relay_prot101_05_seed_2026112802",
+      "precursor_sha256": "04b988c576dfe6c331f8321410bcf71b7af920bc2c572f30ecfbf0c3f9cdf8ed",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/relay_prot101_05_seed_2026112802/runs/boltz_results_relay_prot101_05_seed_2026112802/predictions/relay_prot101_05_seed_2026112802/relay_prot101_05_seed_2026112802_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "relay_prot101_07_seed_2026112801",
+      "precursor_sha256": "39e775e8cc5c8829f22b9136e7ccc1a669647fd0e111cc0605b1d974ae1e453f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/relay_prot101_07_seed_2026112801/runs/boltz_results_relay_prot101_07_seed_2026112801/predictions/relay_prot101_07_seed_2026112801/relay_prot101_07_seed_2026112801_model_0.cif"
+    },
+    {
+      "cohort": "original_backbone_followup_0507_20261128",
+      "case": "relay_prot101_07_seed_2026112802",
+      "precursor_sha256": "39e775e8cc5c8829f22b9136e7ccc1a669647fd0e111cc0605b1d974ae1e453f",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/broader_pilot/original_backbone_followup_0507_20261128/prediction/cases/relay_prot101_07_seed_2026112802/runs/boltz_results_relay_prot101_07_seed_2026112802/predictions/relay_prot101_07_seed_2026112802/relay_prot101_07_seed_2026112802_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "WT_seed_2026113001",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/WT_seed_2026113001/runs/boltz_results_WT_seed_2026113001/predictions/WT_seed_2026113001/WT_seed_2026113001_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "WT_seed_2026113002",
+      "precursor_sha256": "f89cb100bb9f9530907fece564012b8787fa61ac1cd501261f41ce478fbede81",
+      "WT": true,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/WT_seed_2026113002/runs/boltz_results_WT_seed_2026113002/predictions/WT_seed_2026113002/WT_seed_2026113002_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "relay20261129_22_seed_2026113001",
+      "precursor_sha256": "08f17029d0fb57e464ab8dd0d5975e70bdc5eb3ecc2a2ed5b3fb3668b8dddd5a",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/relay20261129_22_seed_2026113001/runs/boltz_results_relay20261129_22_seed_2026113001/predictions/relay20261129_22_seed_2026113001/relay20261129_22_seed_2026113001_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "relay20261129_22_seed_2026113002",
+      "precursor_sha256": "08f17029d0fb57e464ab8dd0d5975e70bdc5eb3ecc2a2ed5b3fb3668b8dddd5a",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/relay20261129_22_seed_2026113002/runs/boltz_results_relay20261129_22_seed_2026113002/predictions/relay20261129_22_seed_2026113002/relay20261129_22_seed_2026113002_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "relay20261129_04_seed_2026113001",
+      "precursor_sha256": "adc27c47efc4d53bd4645773af00a949bf7b8ea2c1094db76eae97ce3eaa9480",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/relay20261129_04_seed_2026113001/runs/boltz_results_relay20261129_04_seed_2026113001/predictions/relay20261129_04_seed_2026113001/relay20261129_04_seed_2026113001_model_0.cif"
+    },
+    {
+      "cohort": "three_state_selected2",
+      "case": "relay20261129_04_seed_2026113002",
+      "precursor_sha256": "adc27c47efc4d53bd4645773af00a949bf7b8ea2c1094db76eae97ce3eaa9480",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/six_model_controls_20261129/predictions/relay20261129_04_seed_2026113002/runs/boltz_results_relay20261129_04_seed_2026113002/predictions/relay20261129_04_seed_2026113002/relay20261129_04_seed_2026113002_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_001_seed_2026113003",
+      "precursor_sha256": "3544f67b7c3ea328009c6fb1def17889c78bf36771ba8bf571d922c87c1eaed3",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_001_seed_2026113003/runs/boltz_results_balanced_001_seed_2026113003/predictions/balanced_001_seed_2026113003/balanced_001_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_001_seed_2026113004",
+      "precursor_sha256": "3544f67b7c3ea328009c6fb1def17889c78bf36771ba8bf571d922c87c1eaed3",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_001_seed_2026113004/runs/boltz_results_balanced_001_seed_2026113004/predictions/balanced_001_seed_2026113004/balanced_001_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_002_seed_2026113003",
+      "precursor_sha256": "38ec4b1a6f70778ecbd3ea5a4d3814f90e0b0a8f29bb3d8218fb6a39ecd21900",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_002_seed_2026113003/runs/boltz_results_balanced_002_seed_2026113003/predictions/balanced_002_seed_2026113003/balanced_002_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_002_seed_2026113004",
+      "precursor_sha256": "38ec4b1a6f70778ecbd3ea5a4d3814f90e0b0a8f29bb3d8218fb6a39ecd21900",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_002_seed_2026113004/runs/boltz_results_balanced_002_seed_2026113004/predictions/balanced_002_seed_2026113004/balanced_002_seed_2026113004_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_003_seed_2026113003",
+      "precursor_sha256": "e9c2daceffa8cef9ae8e1c5eaeef07c9268f8aa4ae430d0fae6a40e12a00f0a8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_003_seed_2026113003/runs/boltz_results_balanced_003_seed_2026113003/predictions/balanced_003_seed_2026113003/balanced_003_seed_2026113003_model_0.cif"
+    },
+    {
+      "cohort": "balanced144",
+      "case": "balanced_003_seed_2026113004",
+      "precursor_sha256": "e9c2daceffa8cef9ae8e1c5eaeef07c9268f8aa4ae430d0fae6a40e12a00f0a8",
+      "WT": false,
+      "native_file": "/data/jpc/covalent-enzyme-design/design/nyl12_balanced_expansion_20261201/upstream/cases/balanced_003_seed_2026113004/runs/boltz_results_balanced_003_seed_2026113004/predictions/balanced_003_seed_2026113004/balanced_003_seed_2026113004_model_0.cif"
+    }
+  ],
+  "interpretation": "Native files include chemically rejected outputs; unique precursor counts exclude WT and do not multiply sites or seeds."
+}

@@ -1,5 +1,44 @@
 # Nyl12 execution plan from December 2026
 
+**1 December 21:10 UTC recovery audit:** the first targeted sampling gate had
+stopped after successful native canaries because diagnostics looked for a
+campaign-root receipt in the wrong directory. A versioned path adapter adopted
+the existing trajectories; no dynamics were rerun. Native acceptance and the
+actual204-bias export/cache/merge integration now pass, and all12 Verbena Sander
+workers are verified running under release03/collection02. The next eligible
+point needs10ps production per new history after7–9ps excluded preparation;
+early12-way throughput is1.67–1.72ps/hour. The first usable point PMF is
+provisionally2December03–09EST, including fit time; this is not a convergence
+deadline. Native release03 and authoritative collection05 are running; the
+actual12-source export and204-bias integration pass with no failed histories.
+
+The independent192-history halves each contain79,200 observations and both
+MBAR fits are connected. BGP maxima are26.0893/26.3609kcal/mol (difference0.2715);
+this is temporal stability of the maximum, not proof of joint support or a
+validated activation barrier. Exact192 uncertainty remains active on Azalea
+with four CPU workers; it is not GPU enzyme design.
+
+Balanced144 downstream02 stopped on an incompatible native scoring receipt.
+A source03 continuation adopts all six accepted Amber endpoints and routes the
+native scorer to the actual predictor receipt; its first repaired scoring job
+passes. Automatic canary release remains in place. New relaxed balanced003 has
+one TierA site and paired A/B counts2/4 and3/4; no new AAAA model is established.
+Three new designs have been modeled in six seeds, bringing the indexed recent
+inventory to78 designed precursors and162 distinct native files (includingWT
+controls/rejected outputs), while144 fresh sequences have been generated.
+Use `nyl12_balanced144_downstream03_20261201` for current followthrough.
+
+Resource audit: DGX SSH works with the existing aster key, but onlyGPU4 is free;
+its installed Boltz runtime differs from the qualified cohort. Verbena has two
+idle A6000 GPUs but only the CPU Amber runtime; exact approved Boltz runtime
+staging/qualification is a separate bounded task before redistribution. Do not
+mutate the live Violet UUID partition or duplicate assigned cases. Marigold has
+no model server running; Lavender's unverified host key is not bypassed. Exact
+approved Boltz environment/interpreter/checkpoint/MSA staging is now running
+under `verbena_official_stage02_20261201`, followed by two cached-WT GPU
+qualification cases. This does not yet authorize moving live case ownership.
+
+
 **1 December — evidence-directed late sampling and design expansion:** all192
 relay histories are complete (158,400 retained observations). The new point
 maximum is26.2429kcal/mol at s=0.6875; the matched200-refit uncertainty calculation

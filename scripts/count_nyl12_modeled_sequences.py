@@ -123,6 +123,23 @@ def main() -> None:
                 seqs[case["candidate"]],
                 files[0],
             )
+    root = ROOT / "design/nyl12_balanced_expansion_20261201"
+    cohort = read(root / "upstream/cohort_all.json")
+    seqs = {}
+    for candidate in cohort["candidates"]:
+        record = read(Path(candidate["record"]))
+        seqs[candidate["candidate"]] = (
+            record["alpha_sequence"] + record["beta_sequence"]
+        )
+    present = {p.name for p in (root / "upstream/cases").iterdir() if p.is_dir()}
+    for case in cohort["cases"]:
+        if case["candidate"] == "WT" or case["identity"] not in present:
+            continue
+        files = list(Path(case["work"]).glob("runs/*/predictions/*/*model_0.cif"))
+        if len(files) > 1:
+            raise ValueError("Ambiguous balanced native prediction")
+        if files:
+            add("balanced144", case["identity"], seqs[case["candidate"]], files[0])
     totals = {}
     for cohort in sorted({x["cohort"] for x in observations}):
         rows = [x for x in observations if x["cohort"] == cohort]
@@ -131,7 +148,7 @@ def main() -> None:
             unique_designs=len({x["precursor_sha256"] for x in rows if not x["WT"]}),
         )
     result = dict(
-        scope="Six explicitly indexed recent TS redesign cohorts; not all historical modeling projects",
+        scope="Seven explicitly indexed recent TS redesign cohorts; not all historical modeling projects",
         unique_modeled_design_sequences=len(
             {x["precursor_sha256"] for x in observations if not x["WT"]}
         ),
