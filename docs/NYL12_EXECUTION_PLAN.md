@@ -1,5 +1,16 @@
 # Nyl12 execution plan from December 2026
 
+**30 November evening movie publication:** `vmd_progress/current/view_path.vmd`
+now resolves to `verified_expanded178_representative120_20261130_evening`.
+The 120 unchanged native snapshots represent the accepted 178-history,
+155,200-observation pool. Actual DCD frame 0 is independently verified bound
+E–S (OG1–C 3.166 Å, amide C–N 1.372 Å, OG1–HG1 0.942 Å); smooth BGP ordering
+has zero backsteps. Independent-history geometric jumps remain explicit; this
+is an illustrative ensemble montage, not kinetics. Full Tcl/style and actual
+filtered-pull/checksum tests pass; native VMD rendering is unavailable on Violet.
+The pull script includes the frozen-checkpoint receipt. US is unchanged.
+
+
 **30 November evening audit:** the twelve
 Azalea activation/late continuations completed their adopted jobs normally;
 their absence is not evidence of failed dynamics. Six repaired late controls

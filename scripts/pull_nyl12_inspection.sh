@@ -1172,7 +1172,7 @@ if ssh "$remote" test -f "$control_source/MANIFEST.sha256"; then
     fi
 fi
 
-# Current N-terminal relay publications: main57 and supplemental4 stay separate.
+# Current N-terminal relay publications: expanded178 representative120 and supplemental4.
 # Source immutable reviewed checkpoints; laptop logical current paths stay stable.
 relay_current_source=/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K
 relay_current_destination="$destination/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K"
@@ -1205,6 +1205,7 @@ for movie_relative in vmd_progress/current additional_sampling_20261126/vmd_prog
             --include='/qm_indices.json' --include='/view_path.vmd' \
             --include='/view_all_samples.vmd' --include='/selection_manifest.json' \
             --include='/complete_native_source_manifest.json' \
+            --include='/frozen_checkpoint_acceptance.json' \
             --include='/write_topology.in' --include='/write_topology.log' \
             --include='/write_trajectory.in' --include='/write_trajectory.log' \
             --include='/SHA256SUMS.txt' --exclude='*' \

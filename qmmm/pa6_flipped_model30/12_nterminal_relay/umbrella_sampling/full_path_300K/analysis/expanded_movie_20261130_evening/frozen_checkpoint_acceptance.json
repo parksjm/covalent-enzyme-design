@@ -1,0 +1,252 @@
+{
+  "process_complete": true,
+  "states": 178,
+  "frames": 155200,
+  "scope": "first_new_eligible_point_only",
+  "combination_gate": {
+    "accepted": true,
+    "status": "accepted",
+    "descriptor": "/data/jpc/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/sander_crossbuild_equivalence_20261130/combination_acceptance.json",
+    "descriptor_sha256": "57fe5e704218bf3dd9603b78d392dc40cc760af965d462af49cf2729f981c130",
+    "proof": {
+      "schema_version": 1,
+      "status": "accepted",
+      "accepted": true,
+      "physical_hamiltonian_sha256": "927a6e26d45b5db018db2dbb2b9bf5ce12b4f25e4b7e91b10a4d615903f9f5f0",
+      "engine_sha256": {
+        "azalea": "f8b7e69ed0f45535746b92b7046a45b6630d37e8c34e7ce3ac27dbe544e6b8e4",
+        "verbena": "66323629c6d540a8038f8f8fe7557acf391f6797d88898844da708989de6a97e"
+      },
+      "input_sha256": {
+        "topology": "448560852cfe65e86e6ef094f2bfc9551029dd1b3cf9847b17fb1a89116a8f63",
+        "coordinates_Nalpha": "95156505ac6d0b8297806900b185106c78c6903461e535f0a784a7b2d4ae8589",
+        "coordinates_leave": "33e15411f387b54ae7c5c4cc03d39e28cacda74c3d91dc07a04e58f063e19181",
+        "scientific_settings": "53023c159d62c43fdf9d33af8a30100f4c36eed79a7b0192e94351f59cfe2ee9"
+      },
+      "parameter_sha256": {
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-C.skf": "dfda7b773cb7891e2275ff284c87daac11167a105ba90bafd783b289715cda0f",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-H.skf": "8d5c6aabecfc72271e7a3f56a238cb8cc77fb552685c79b9381412d32e5609f1",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-N.skf": "3455aea77ce55e836db4165397871726080d52e813a268432f999f4de4ee07cd",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/C-O.skf": "f95f3af65b0f9b7daff8073df90326e795e746e72c91ee7c88792f8b1b684ccc",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-C.skf": "950f61115cf701988b752960b9a56929b090ca66fe4bbdcea46b3272d20027e0",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-H.skf": "acdc130b5ac73a9d51c5091b61e448f1de0723648dfb66d4b5cf1ab71bea0b66",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-N.skf": "4782c582e5a39d5f8ef56c3b5bd7b47aee78b43ec421608db8d2cbf930b1d15c",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/H-O.skf": "b77a51b690caccfa00bbbb2c3d83073d04dab59a7853ac96586d13138ebd4891",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-C.skf": "f0b04e6bcee02be99d4f1b2068488f5e62157d8cd41c8424813b6ce21a6f1257",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-H.skf": "c25aa3eaf8d05f4ee3b97d750b4c37c74b00d44f427750162bee58031f104e03",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-N.skf": "f96f6a07430f4d472cc21e0614cda8478c82a25d3d7734331cd65149f0d58906",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/N-O.skf": "31ab322d2dc25ae28f1e567d1e25c7485c2d38732327c754db33208022b05bec",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-C.skf": "cbfbf6f0058ca42c9fd8b2ba6db0a3a0e694260abe3f3ea032608d3714212ba0",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-H.skf": "911b8644b0a0d6bbd193064ffb962a658c2dc77e911a563194476e5dddf96f45",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-N.skf": "785a2dcab1575282eb6d5d85eaa65a4157c55edf2e7cd6771340dae4176e72dc",
+        "/data/jpc/code/ambertools26/venv/dat/slko/3ob-3-1/O-O.skf": "3b377938f48ebf8b5a1b79da5befcfe42074ec5b4908cc2e6eb1193f9d748a91"
+      },
+      "comparison": {
+        "energy_abs_difference_kcal_mol": 0.0,
+        "force_max_abs_difference_kcal_mol_A": 0.0,
+        "force_rms_difference_kcal_mol_A": 0.0
+      },
+      "tolerances": {
+        "energy_abs_difference_kcal_mol": 0.0001,
+        "force_max_abs_difference_kcal_mol_A": 0.001,
+        "force_rms_difference_kcal_mol_A": 0.0001
+      },
+      "per_state_repeat": [
+        {
+          "state": "Nalpha",
+          "repeat": 1,
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "state": "Nalpha",
+          "repeat": 2,
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "state": "leave",
+          "repeat": 1,
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "state": "leave",
+          "repeat": 2,
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        }
+      ],
+      "same_host_repeat_noise": [
+        {
+          "host": "azalea",
+          "state": "Nalpha",
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "host": "verbena",
+          "state": "Nalpha",
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "host": "azalea",
+          "state": "leave",
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        },
+        {
+          "host": "verbena",
+          "state": "leave",
+          "active": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          },
+          "qm": {
+            "energy_abs_difference_kcal_mol": 0.0,
+            "force_max_abs_difference_kcal_mol_A": 0.0,
+            "force_rms_difference_kcal_mol_A": 0.0
+          }
+        }
+      ],
+      "force_scope": {
+        "measured_movable_atoms": 4165,
+        "measured_QM_atoms": 98,
+        "fulltopology_atoms": 104922,
+        "frozen_exterior_components": "Unmeasured; zero-padding excluded from comparison",
+        "original_active_region_A": 12
+      },
+      "initial_coordinate_identity": "ExactNetCDF input equality, oneenergy/force/geometryframe; nativeASCII renderdelta1.24707e-7A within1e-6A representationbound",
+      "method": "ExistingNativeSanderEvaluator CLI; actualMDQMblock+MMphysicaloptions; sameDFTB3charge-2/SK16/masks; native physicalpotential without umbrella bias",
+      "force_output_quantization": "Nativepath_force prints7decimalplaces before established calibratedscale; zero differences are atnativeoutputprecision",
+      "evidence_sha256": {
+        "release02/collected/azalea/host_report.json": "d16ed51a0fd16b8c24c2eb5267a56263568ccc381cbdb21cfd537e7f1eb6263c",
+        "release02/collected/azalea/scientific_settings.json": "53023c159d62c43fdf9d33af8a30100f4c36eed79a7b0192e94351f59cfe2ee9",
+        "release02/collected/azalea/input_manifest.json": "cf1039b3dbd9c049422de4fdd1b501bc030d0c6a11d12f22e7b6105627b59041",
+        "release02/collected/azalea/job/status.json": "c3238f054ed72500ee98079c538802c8f9ec1833917eaad887a4026cc44fac8e",
+        "release02/collected/azalea/Nalpha_r1/physical_forces.npz": "c9c6d484f2fca3142a29dd3b3f9f094d0838b9cd59f4e8f7b0043bd6f714a487",
+        "release02/collected/azalea/Nalpha_r2/physical_forces.npz": "c9c6d484f2fca3142a29dd3b3f9f094d0838b9cd59f4e8f7b0043bd6f714a487",
+        "release02/collected/azalea/leave_r1/physical_forces.npz": "9d741b964fc9b68835e3b79e0e3a76e069e7da777d7ddf44f719a70e59a09109",
+        "release02/collected/azalea/leave_r2/physical_forces.npz": "9d741b964fc9b68835e3b79e0e3a76e069e7da777d7ddf44f719a70e59a09109",
+        "release02/collected/verbena/host_report.json": "415940d491043eb63eda8314e9b973bd6da8491ef17b8de272700089b4cf8e53",
+        "release02/collected/verbena/scientific_settings.json": "53023c159d62c43fdf9d33af8a30100f4c36eed79a7b0192e94351f59cfe2ee9",
+        "release02/collected/verbena/input_manifest.json": "cf1039b3dbd9c049422de4fdd1b501bc030d0c6a11d12f22e7b6105627b59041",
+        "release02/collected/verbena/job/status.json": "02d7f1e3e276ef6ab86b004e86f01a72261087862e2132a7b7fc346e1f0f0957",
+        "release02/collected/verbena/Nalpha_r1/physical_forces.npz": "c9c6d484f2fca3142a29dd3b3f9f094d0838b9cd59f4e8f7b0043bd6f714a487",
+        "release02/collected/verbena/Nalpha_r2/physical_forces.npz": "c9c6d484f2fca3142a29dd3b3f9f094d0838b9cd59f4e8f7b0043bd6f714a487",
+        "release02/collected/verbena/leave_r1/physical_forces.npz": "9d741b964fc9b68835e3b79e0e3a76e069e7da777d7ddf44f719a70e59a09109",
+        "release02/collected/verbena/leave_r2/physical_forces.npz": "9d741b964fc9b68835e3b79e0e3a76e069e7da777d7ddf44f719a70e59a09109",
+        "postprocess01/compare.py": "cfffd90a179adf2bc4fb880056c7488470fabf92d47105b3f9064ed920fdc50e"
+      },
+      "scope": "Bounded numerical equivalence on two selected protonstates; sampling convergence not established"
+    }
+  },
+  "source_prefix_signature": "3ad992c561564d976ecc2e86b30f0c524f2bfece81f9a5c1c4abe932ecf1c5c2",
+  "production_prefixes": {
+    "late_direct_qdel_controls_azalea/late_center1_before": 3,
+    "late_direct_qdel_controls_azalea/late_center1_after": 3,
+    "late_direct_qdel_controls_azalea/late_center2_before": 3,
+    "late_direct_qdel_controls_azalea/late_center2_after": 3,
+    "joint_controls/activation_05_Nalpha": 3,
+    "joint_controls/activation_06_Nalpha": 3,
+    "joint_controls/activation_05_OG1": 3,
+    "joint_controls/activation_06_OG1": 3,
+    "joint_controls/activation_07_Nalpha": 3,
+    "joint_controls/activation_04_OG1": 3,
+    "joint_controls/activation_04_Nalpha": 3,
+    "joint_controls/activation_07_OG1": 3,
+    "late_joint_20261130/late_joint_01_before": 2,
+    "late_joint_20261130/late_joint_01_after": 1,
+    "late_joint_20261130/late_joint_02_before": 2,
+    "late_joint_20261130/late_joint_02_after": 1,
+    "late_joint_20261130/late_joint_03_before": 2,
+    "late_joint_20261130/late_joint_03_after": 2,
+    "expanded_joint_20261130/late_Nalpha_01_primary": 0,
+    "expanded_joint_20261130/late_Nalpha_01_validation": 0,
+    "expanded_joint_20261130/late_Nalpha_02_primary": 0,
+    "expanded_joint_20261130/late_Nalpha_02_validation": 0,
+    "expanded_joint_20261130/late_Nalpha_03_primary": 0,
+    "expanded_joint_20261130/late_Nalpha_03_validation": 0,
+    "expanded_joint_20261130/bridge_joint_01_Nalpha": 0,
+    "expanded_joint_20261130/bridge_joint_01_leave": 0,
+    "expanded_joint_20261130/bridge_joint_02_Nalpha": 0,
+    "expanded_joint_20261130/bridge_joint_02_leave": 0,
+    "expanded_joint_20261130/bridge_joint_03_Nalpha": 0,
+    "expanded_joint_20261130/bridge_joint_03_leave": 0
+  },
+  "native_bias_matrix_shape": [
+    178,
+    155200
+  ],
+  "all_eligible_three_CV_biases_included": true,
+  "prefix_replacement": true,
+  "once_only_discard_ps": 5,
+  "bootstrap_eligible": false,
+  "new_histories_included": 4,
+  "sampling_converged": false,
+  "scientific_acceptance": false,
+  "conditional_CI": "Pending exactfinal192 original200refit gate",
+  "source_sha256": {
+    "point.json": "4865789aaf3655f3343111bbf464e7a16a035a774e8ddca1aac78c7176a70770",
+    "pool.npz": "4936af344da818a2e190de1a5036a1cf212a36f51719c6bbcdf3f9ce8131a744",
+    "canonical_sources.json": "96d47a94112ee806c942f461023976855444d4a9e3ed948dff2f18252c86c3f5"
+  }
+}
