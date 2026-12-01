@@ -1882,3 +1882,21 @@ sites in both relaxed models, matching WT site recovery. Native ligand
 confidence remained below WT, and no improved catalytic efficiency is inferred.
 The remaining cases and the separate 314-variable-position cohort are retained
 in the audit rather than silently excluded or combined across unequal protocols.
+
+### Late-region support and expanded redesign sampling
+
+The completed192-history relay pool contains158,400 retained observations and
+has a projected BGP maximum of26.2429kcal/mol at s=0.6875. This remains a
+diagnostic PMF maximum rather than a validated physical activation barrier.
+Late-region weight concentration persists despite additional trajectories.
+The recent opposite-start histories converge to leaving-N HG1 ownership in
+the retained data but seldom visit the joint coordinates contributing the
+largest target-state weights; targeted stronger joint umbrellas were therefore
+prepared rather than uniformly extending all histories.
+
+The original314-variable-position pilot did not yield reproducible paired-seed
+A/B recovery. A new balanced144-sequence campaign samples the established227-,
+228- and237-variable-position masks across two qualified original TS parents.
+Two matched prediction seeds and the qualified official-Boltz/server workflow
+are retained. The expansion is a prospective structural screen and does not
+assume that increased sample count ensures catalytic improvement.

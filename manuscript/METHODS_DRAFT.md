@@ -2936,3 +2936,26 @@ risk for variants of the alpha-subunit tail. Matched MD is reserved for a few
 leads and WT; QM/MM PMFs are not prerequisites for experimental testing.
 The executable protocol and qualifications are documented in
 `docs/NYL12_DESIGN_SELECTION_PROTOCOL.md`.
+
+### Targeted late-region umbrella sampling
+
+Following the192-history analysis, we inspected chronological trajectory halves,
+proton ownership and joint distributions of q_acyl, q_act and q_del rather than
+using smoothness of the projected PMF as a convergence criterion. HG1 ownership
+was assigned from native distances with the same atom mapping and proton inventory.
+All18 recent late histories retained HG1 on the leaving nitrogen after the fixed
+5ps exclusion; this biased observation is not an equilibrium protonation estimate.
+The weak bins instead received disproportionate target-state weight from poorly
+represented joint-coordinate configurations. Their effective sample sizes were
+3.615 and6.324, with the largest single-frame weights50.88% and33.57%.
+
+A prospective targeted release uses three joint-coordinate centers,
+(0.75,1.30,0.40), (0.95,1.20,0.40) and (1.10,1.10,0.40) Å, with Amber quadratic
+coefficients75,100,100kcal/mol/Å² (no1/2 prefactor). Two native source lineages
+and two native proton-start configurations per center supply12 histories.
+The stronger restraints change sampling biases, not the underlying DFTB3/MM
+Hamiltonian. Exact native bias values and all mixed-bias cross evaluations must
+pass the exporter/collector checks before entering MBAR. New histories retain
+the same once-only5ps exclusion; completed older prefixes remain unchanged.
+The launch records distinguish canary qualification, production execution and
+sampling convergence. Matching uncertainty is recomputed for each accepted pool.

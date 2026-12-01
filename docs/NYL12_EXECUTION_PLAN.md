@@ -1,5 +1,52 @@
 # Nyl12 execution plan from December 2026
 
+**1 December — evidence-directed late sampling and design expansion:** all192
+relay histories are complete (158,400 retained observations). The new point
+maximum is26.2429kcal/mol at s=0.6875; the matched200-refit uncertainty calculation
+continues on Azalea. Opposite-start analysis of all18 recent late histories
+finds HG1 on the leaving nitrogen in every retained frame, with no ownership
+transitions. The remaining low ESS is associated with poorly populated joint
+coordinates, not two retained proton-owner populations. In the two weak bins,
+weight ESS is3.615/6.324 and maximum single-frame contributions50.88%/33.57%.
+The dominant joint geometries are not visited frequently by the existing runs.
+The independent chronological-half MBAR comparison runs in tmux
+`relay192_halves_20261201`; do not interpret its pending result as agreement.
+
+The PI authorized targeted sampling. A new bounded12-history three-coordinate
+release is running its qualification gate on Verbena for centers (0.75,1.30,0.40), (0.95,1.20,0.40),
+(1.10,1.10,0.40) Å in (q_acyl,q_act,q_del), two native source lineages and two
+native proton starts. Prospectively approved Amber quadratic coefficients are75/100/100
+kcal/mol/Å² without a1/2 prefactor, compared with25/50/25 previously. Stronger
+joint umbrellas must pass actual native bias/export/collector parity before
+production. The durable tmux `relay_target12_gate02_20261201` automatically advances from
+canary to production and10/15ps collection after acceptance; production is
+still gated in the13:31UTC observation. The physical DFTB3/MM Hamiltonian, charge, parameters and12Å shell
+remain unchanged; every new bias enters the global cross-bias matrix. Each new
+history targets15ps production with the same once-only5ps discard. Preserve the
+completed192 pool and its matching uncertainty; do not attach old intervals to
+a future204-history pool. See the native diagnosis and forthcoming launch record
+under `analysis/late_support_diagnosis_20261201` in the relay campaign.
+
+All144 unique sequences were generated and pass the protection/tie audits,
+with no overlap against the indexed75 designs orWT. A missing receipt-directory
+publication failure was repaired by adopting all six completed native generation
+jobs; no sequences were resampled and the original failure remains on disk.
+Official/server MSA preparation for the six-model canary is active.
+The144-sequence design campaign is running in tmux
+`nyl12_balanced144_resume02_20261201`, with followthrough in
+`nyl12_balanced144_downstream02_20261201`. Three48-design waves balance masks
+v227/v228/v237 across the two qualified original TS parents,24 draws per
+mask/parent stratum, and use two matched prediction seeds. Native/Amber workflow
+canaries precede full release; a correctly measured zero-A/B canary is a valid
+negative workflow result, not an activity requirement. The fixed shared deadline
+is4December13:23:07UTC (08:23EST). Use official Boltz with ColabFold-server MSAs;
+Lightning/local remains unqualified. No RFD3 or new dependencies are introduced.
+The indexed inventory verifies75 unique modeled design precursors plusWT across
+six recent TS cohorts, with156 distinct native files; generated but unmodeled
+sequences, repeated seeds/copies and rejected-model acceptance are separate.
+This is not a complete inventory of all historical modeling projects.
+
+
 **Sequence selection and resumed core314 campaign:** use the prespecified
 [sequence-level selection protocol](NYL12_DESIGN_SELECTION_PROTOCOL.md), not
 manual sorting of repeated site/stage rows. The repaired score-first gate

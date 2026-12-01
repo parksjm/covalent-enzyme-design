@@ -1,0 +1,20 @@
+{
+  "allowlist": [
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection01/collect.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection01/gate.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection01/runtime.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection01/block_cache.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection01/test_block_cache.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/release02/prepare_expansion.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/release02/run_native.py",
+    "qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/release02/qualify_runtime.py"
+  ],
+  "excluded": [
+    "native structures and trajectories",
+    "topology",
+    "all private input/source snapshots",
+    "baseline and cache arrays",
+    "native source manifests and proton-coordinate receipts"
+  ],
+  "source_pins_sha256": "f687ccef13d04c72d7ae088a9c474bb9d95d8f651dc4cd067d86ac33b3912889"
+}

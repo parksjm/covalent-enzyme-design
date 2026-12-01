@@ -1,0 +1,18 @@
+# Balanced144 automatic downstream
+
+Observation: 2026-12-01 13:29 UTC. Native scientific execution is pending generation.
+
+- Active tmux: `nyl12_balanced144_downstream02_20261201`.
+- Native process receipt: `controller_job02/status.json`; retained stdout/stderr: `controller_job02/job.log`.
+- Frozen release: `source02`; frozen source/input hashes: `launch_manifest02.json`.
+- Common nonrenewable deadline: 2026-12-04 13:23:07.129419 UTC. No MD authorized.
+- Inputs: `../upstream/cohort_all.json`, 144 distinct generated precursors, 288 native seed cases plus two adopted WT cases. Upstream predicts in three waves; downstream consumes one fixed 290-case cohort.
+- Actual canary: balanced_001/002/003 × seeds2026113003/004, plus two adopted WT. All six new native models pass native chemical/physical QC before Amber, force convergence, endpoint chemistry/assembly, native ipSAE2 mapping, all48 amide/site evaluations under unchanged positive-phi definition, common-parent RMSD, latest native contact-chain-union scores and all six alpha pairs. A chemically valid zero-A/B outcome qualifies the workflow. Invalid native chemistry holds full release.
+- Release handshake: `canary_acceptance.json` requires `accepted:true` and seven independent process/scientific/metric completion fields. The full plan adopts six accepted canary endpoints, rather than repeating them. Every remaining declared native model automatically follows through; failed/missing cases stay explicit.
+- Controller states contain artifact hashes and receipt paths, without copying large scientific receipts into every stage. All original full scientific evidence remains on disk.
+- Native source score closure: copied qualified upstream ipSAE2 commit01b8a0e, `protein_min_d0=1A`, contact-chain unions5A/8A, all8protein chains, allindividuals and both directions; six alpha/alpha pairs retain exact native ipTM directions. Never assign PAE to Amber coordinates.
+- Endpoints: `canary01/metrics` and `release01/metrics`. Sequence-level `ranking_authoritative.json` uses qualified all-amide best-tier selection and paired seeds, with missingness explicit. `combined_ranking_authoritative.json` joins the qualified tail48 contract and new balanced144 contract, adopting WT once; historical cohorts remain outside that comparison. Protection/diversity evidence still requires generation-receipt review before nomination.
+- Compute: Violet single-threaded preparation/scoring callbacks; two verified Azalea GPUs with exact Blackwell SPFP executable/hash/library closure from `docs/AMBER_WORKSTATION_RUNTIME.md`; native CUDA holder guard before first canary launch. Azalea four CPU CI workers remain untouched. NVML driver/library mismatch is known; native CUDA guard is authoritative for compatibility. No engine signals or software updates.
+- Verification: 56 focused pipeline/budget/builder/sequence-ranking tests passed; two actual-negative-endpoint gate tests passed; real tail90 native/Amber/contact-union replay reproduces six eligible and42 rejected designs; duplicate-WT combined replay also reproduces six. Ruff passed. New-code coverage unmeasured.
+- Failure preserved: `source`/`launch_manifest.json`/`controller_job01` failed before scientific execution because the historical release05 closure omitted `design_queue_drain`. `source02` explicitly adds that module and passes complete controller-import smoke. No old frozen files were edited.
+- Publication allowlist: counts, profile names, method/source/runtime metadata, aggregate confidence/geometry/RMSD, nonsequence aliases and receipt hashes. Private sequence strings stay local.
