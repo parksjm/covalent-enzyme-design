@@ -2052,3 +2052,46 @@ visit this progress bin. Thus the similar projected profile does not imply
 that the newly sampled data were omitted; their joint-coordinate coverage
 remains poorly matched to the configurations carrying most reweighted probability.
 Targeted joint-tail sampling is the prospective correction.
+
+
+### Direct-peak targeting and hydration update, 2 December evening
+
+The direct profile's fifteen maximum-bin configurations all occur in the early
+retained half, with none in the late half. They originate from windows 27, 28
+and 30. Their median (q_acyl,q_act,q_del) is approximately
+(−0.129,−0.671,1.089) Å, while q_h has median 0.396 Å. Thus the earlier window26
+midpoint tests do not directly target the observed maximum-bin population.
+The abrupt coefficient-50 test also exposes a numerical preparation failure:
+HG1 moves away from all three monitored donor/acceptor atoms before the first
+unconverged SCC step. A zero MD exit status does not validate these forces.
+Those data remain excluded from production evidence. A new, explicitly
+diagnostic three-coordinate test targets the measured peak features, using
+qualified full native starting contexts, gradual preparation and a smaller
+time step. It does not recreate unavailable full coordinates from sparse
+historical peak records or establish a transition state by construction.
+
+The extended product-state hydration comparison still has zero near-attack
+configurations in 1,800 accepted saved production frames (20 ps per retained
+replica and 25 ps per removed replica). Closest water approaches range from
+4.15 to 4.65 Å and retain unsuitable attack angles. Product removal has not
+yet supplied an attacking-water starting geometry. A bounded matched extension
+continues the comparison without changing the water QM/MM treatment.
+
+
+The matching 204-history relay uncertainty calculation subsequently completed.
+All 204 history lineages, including the twelve new histories, enter 200 global
+block-bootstrap refits. Source/input binding and point/weight parity passed.
+The maximum-bin BGP conditional interval is 25.8845–26.5665 kcal/mol. Its close
+agreement with the earlier interval does not indicate reuse: 39 of 40 BGP
+interval bins changed. This conditional precision remains distinct from the
+unresolved physical support and concentrated weights in the late region.
+
+
+The expanded paired structural screen identifies eight sequences with four
+positive-phi Tier A sites in both prediction seeds, compared with four and
+three Tier A sites for WT. Seven candidates select 3+1 registers and one
+selects 2+2. Two new candidates retain worse-seed protein-interface ipTM above
+WT, but ligand contact-union ipSAE2 remains below WT for all eight. These
+results support structural prioritization while leaving expression, precursor
+maturation, substrate persistence and hydrolytic activity unresolved. The SI
+table reports registered aliases, actual substitutions and matched metrics.

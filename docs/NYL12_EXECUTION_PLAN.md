@@ -1,5 +1,85 @@
 # Nyl12 execution plan from December 2026
 
+**Evening native checkpoint, 2 December 2026, approximately 18:00 EST
+(23:00 UTC).** The earlier dated observations below are historical.
+
+- Relay original 57 windows have completed 100 ps each. Four joint-tail
+  histories are actively sampling their second 5 ps production blocks;
+  their first 5 ps passed acceptance. Do not restart the completed main band
+  uniformly or call the corrective histories stopped. The next common 10 ps
+  checkpoint provides the first post-discard samples from these four histories.
+- Direct still has only the 65 ps common analysis: 15 peak frames, all in the
+  early half and none in the late half. Forty main workers continue toward
+  100 ps, but this alone has not repaired peak support. Those 15 configurations
+  originate from windows 27/28/30, not the earlier window26 diagnostic center.
+  Their median (q_acyl,q_act,q_del) is approximately
+  (−0.129,−0.671,1.089) Å; q_h median is 0.396 Å. The observed HG1 is nearest
+  the leaving nitrogen. Sparse historical coordinates cannot reconstruct a full
+  native peak snapshot; new starts retain qualified full native configurations.
+- The previous abrupt coefficient-50 OG-origin canary has genuine unresolved
+  SCC integration steps, despite an MD exit at 100 steps. Its production gate
+  correctly stopped. HG1 left all three potential donor/acceptor atoms before
+  the first failure, supporting a force-kick diagnosis, not a claimed collision.
+  Preserve this negative result. The new `direct_actualpeak09_20261202` runs
+  three native-context canaries on Azalea cores 2–4, targeting
+  (q_acyl,q_h,q_act)=(−0.13,0.40,−0.67) Å. It retains the original Hamiltonian,
+  first two coefficients 100/100, and third coefficient 25; qualified gradual
+  center/stiffness preparation and 0.25 fs steps replace the abrupt switch at
+  the previous 0.5 fs. Initial shared/shared/Nalpha proton assignments remain
+  explicit. All native SCC/inventory gates precede the queued 15 ps production.
+  It has a finite 36 h wall limit; failed and superseded attempts are preserved.
+- Hydration: retained replicas have accepted 20 ps each and are finishing 25 ps;
+  removed replicas have accepted 25 ps each. All 1,800 saved production frames
+  fail the near-attack criterion. Closest distances are 4.15–4.65 Å with poor
+  attack angles. New immutable attempt06 queues another 25 ps per replica on
+  the same cores, after accepted parent completion, with unchanged chemistry
+  and fresh thermostat streams. Candidate holds and native failures stop blind
+  continuation. This is a bounded 50 ps comparison, not indefinite hydration.
+- Redesign: the original 144-sequence batch completed all 288 new predictions
+  plus two reused WT tasks. At 22:50 UTC, 252 Amber endpoints were accepted,
+  four native predictions rejected and 34 cases remained downstream. The fixed
+  216-design ranking has 183 complete pairs; eight sequences are AAAA in both
+  seeds; the full registered aliases and matched metrics are tabulated in the
+  SI and the evening redesign checkpoint. Seven select 3+1 and one selects 2+2.
+  These are geometric candidates, not proven improvements.
+- A new bounded 96-design continuation has generated 96 unique sequences,
+  using the unchanged six strata, two parents, three qualified masks,
+  temperature 0.1 and four-copy ties. The generation guard checks all prior
+  available precursor identities. Official Boltz/server remains the qualified
+  workflow; Lightning/local remains unqualified. This finite expansion yields
+  312 ranking entries and up to 624 distinct mature-chain queries; about 315
+  designs would have modeling evidence after completion. These scopes differ
+  from the entire historical archive. Native cache reuse/backoff and bounded
+  MSA concurrency remain mandatory; no further expansion is authorized by
+  this continuation without reviewing the local-MSA qualification gate.
+
+
+
+**Evening execution verification (23:03 UTC).** Three direct actual-peak
+ramp engines are active in immutable attempt10, after adopting the accepted
+attempt09 native canaries with exact input/RNG/raw-output hashes. Corrected
+derived timing uses the actual 0.25 fs native grid: 20,000 steps per 5 ps,
+100 saved frames per 5 ps, and once-only first-100-frame production discard.
+The preceding export failure was a hard-coded 0.5 fs parser assumption, not
+a native SCC failure; it is preserved separately. All final-target canaries
+still gate production. Source controls and next gates are in
+`analysis/evening_us_checkpoint_20261202/actual_peak10_handoff.json`.
+
+The matching 204-history relay CI completed at 21:04 UTC and passed exact
+point/pool binding and numerical parity. All 204 lineages, including the twelve
+additions, enter the 200 block-bootstrap refits. The BGP maximum-bin conditional
+95% interval is 25.8845–26.5665 kcal/mol; this does not cure weak late-bin ESS
+or establish convergence. New and old intervals are close but not identical;
+39/40 BGP interval bins changed. No older CI was substituted.
+
+New96 generation is accepted; two official Boltz predictions are active;
+separate 312-design ranking and canonical-inspection publishers run without
+modifying the earlier 216-design reports. The new downstream controller waits
+for old144 resource leases to drain, then automatically qualifies its canary
+plan before full processing. All new redesign phases share the finite 4 December
+22:53 UTC deadline. Existing Amber scientific rejection criteria remain intact.
+See `design/nyl12_balanced_continuation96_20261202/HANDOFF.md`.
+
 **Native checkpoint: 2 December 2026, approximately 09:45 EST (14:45 UTC).**
 Retain existing direct US, hydration and redesign. Matched WT/design MD remains
 explicitly deferred. Static counts below identify this observation, not live state.

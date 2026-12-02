@@ -2088,3 +2088,50 @@ V_bias = sum_i k_i (q_i − q_i,target)^2 in the central harmonic region,
 with k = (75,100,100) kcal mol−1 Å−2 and no factor of one half.
 This prospective design addresses observed joint-tail support, without changing
 the underlying QM/MM Hamiltonian or retrospectively excluding an inconvenient frame.
+
+
+The evening direct-peak diagnostic targets (q_acyl,q_h,q_act) =
+(−0.13,0.40,−0.67) Å with central Amber coefficients (100,100,25)
+kcal mol−1 Å−2. The first two coefficients retain the established direct
+protocol. New diagnostic integration uses 0.25 fs rather than the preceding
+0.5 fs, with gradual coordinate/stiffness preparation to avoid the observed
+abrupt proton acceleration. The three full native starting contexts are
+classified by measured initial proton ownership; source names alone do not
+imply three different deep proton basins. All nine audited QM N/O hydrogens
+remain in the inventory. Preparatory ramps, excluded equilibration and
+production are separate; the first five production ps are discarded once.
+The initial and final-target native canaries must pass every-step SCC and
+chemical/frozen-coordinate acceptance before production. The failed preceding
+coefficient-50 canary is retained as a negative diagnostic and is never pooled.
+These diagnostic histories are not automatically combined with a global PMF.
+
+
+### Paired-seed AAAA candidates at the 2 December evening checkpoint
+
+All eight candidates have positive-phi Tier A geometry at all four sites in
+each of two matched prediction seeds. Counts in aliases are allowed mutable
+positions, whereas the substitution column reports actual precursor differences
+from WT. RMSD and protein ipTM use the worse seed; ligand ipSAE2 is the
+existing protein-aligned contact-chain-union mean, again at the worse seed.
+Native confidence and post-Amber geometry refer to different modeling stages.
+
+|Registered alias|Actual substitutions|Acyl+leaving products|Signed phi range (degrees)|Worst catalytic RMSD (Å)|Worst protein ipTM|Worst contact-union ipSAE2|
+|---|---:|---|---:|---:|---:|---:|
+|N12-v237-T9var-L235var-balanced_012|106|2+2|+91.98 to +102.24|1.248|0.646|0.02041|
+|N12-v228-T9fix-L235var-balanced_047|102|3+1|+86.46 to +109.95|1.316|0.622|0.01869|
+|N12-v237-T9var-L235var-balanced_048|115|3+1|+88.45 to +98.49|1.454|0.633|0.01972|
+|N12-v228-T9fix-L235var-balanced_074|105|3+1|+81.71 to +89.54|1.393|0.652|0.02034|
+|N12-v228-T9fix-L235var-balanced_077|107|3+1|+78.44 to +100.85|1.490|0.626|0.02133|
+|N12-v237-T9var-L235var-balanced_087|113|3+1|+81.65 to +103.98|1.213|0.644|0.02338|
+|N12-v227-T9fix-L235fix-balanced_112|101|3+1|+88.24 to +108.06|1.237|0.672|0.02033|
+|N12-v237-T9var-L235var-balanced_120|105|3+1|+82.62 to +109.72|1.365|0.688|0.01997|
+
+The cached WT comparison has four/three Tier A sites and four/four A/B sites
+in the same two seeds. Its worse-seed catalytic RMSD is 1.328 Å, protein
+ipTM 0.663 and contact-union ipSAE2 0.02945. Some new designs match or exceed
+WT's protein-interface score, but none of these eight exceeds WT's worse-seed
+ligand contact-union mean. No improved affinity, maturation or catalytic
+efficiency is established. Models with changes in the precursor tail require
+an explicit experimental maturation check.
+
+Source numeric checkpoint SHA-256: `4f8175049f99a00e1968fd82c31046a193bd5ddd32255ea00bb47d9ada5f50d4`.
