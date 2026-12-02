@@ -119,8 +119,23 @@ pull_current_designs() {
         echo "Canonical design inspection: $target/model_metrics.csv"
     fi
 }
+pull_tier_a_review() {
+    local source=/data/jpc/covalent-enzyme-design/analysis/tier_a_review_20261201
+    local target="$destination/analysis/tier_a_review_20261201"
+    local files
+    files=$(ssh "$remote" cat "$source/TRANSFER_FILES.txt")
+    local args=(-rtpvz --safe-links)
+    if [[ $dry_run -eq 1 ]]; then args+=(--dry-run); else mkdir -p "$target"; fi
+    rsync "${args[@]}" --files-from=<(printf '%s\n' "$files") "$remote:$source/" "$target/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$target" && "${checksum[@]}" MANIFEST.sha256)
+        echo "Three/four-site Tier A comparison: $target/report.md"
+    fi
+}
+
 if [[ $designs_only -eq 1 ]]; then
     pull_current_designs
+    pull_tier_a_review
     exit 0
 fi
 
@@ -1518,9 +1533,10 @@ fi
 
 # All current qualified design models, private curated immutable snapshot.
 pull_current_designs
+pull_tier_a_review
 
 
-# Source-validated direct-seeded common55ps point, overlap and matched halves.
+# Historical source-validated direct55ps point, overlap, halves and completed200-refit CI.
 direct55_relative=qmmm/pa6_flipped_model30/05_neutral_reaction_path/07_dimer_ts_img07_img08_seed_20261113/irc_0K/new_neb/trace_seed_25img_step005_max4000_20261113/umbrella_sampling/analysis/current55ps_20261201
 direct55_source="/data/jpc/covalent-enzyme-design/$direct55_relative"
 direct55_destination="$destination/$direct55_relative"
@@ -1531,5 +1547,65 @@ rsync "${relay_current_rsync_args[@]}" \
     "$remote:$direct55_source/" "$direct55_destination/"
 if [[ $dry_run -eq 0 ]]; then
     (cd "$direct55_destination" && "${checksum[@]}" DOWNLOAD.sha256)
-    echo "Direct-seeded55ps conditional PMF (fresh uncertainty pending): $direct55_destination/direct55_pmf_review.png"
+    echo "Historical direct55ps conditional PMF (200-refit uncertainty complete): $direct55_destination/direct55_pmf_review.png"
+fi
+
+# Latest complete DIRECT60–100ps packet; source index binds point and CI hashes.
+direct_auto_index=/data/jpc/covalent-enzyme-design/analysis/direct_auto_checkpoints_20261202/run01/latest_complete.json
+if ssh "$remote" test -f "$direct_auto_index"; then
+    direct_auto_packet=$(ssh "$remote" python3 - "$direct_auto_index" <<'PY'
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+index = Path(sys.argv[1])
+latest = json.loads(index.read_text())
+horizon = latest["horizon_ps"]
+if type(horizon) is not int or horizon not in range(60, 101, 5):
+    raise ValueError("Unapproved DIRECT checkpoint horizon")
+source = Path(latest["publication"])
+if source.resolve() != (index.parent / f"returned_{horizon:03d}ps").resolve():
+    raise ValueError("DIRECT publication is outside its indexed checkpoint")
+
+def sha(path: Path) -> str:
+    """Hash one manifest-listed publication payload."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+manifest_path = source / "publication_manifest.json"
+if sha(manifest_path) != latest["manifest_sha256"]:
+    raise ValueError("DIRECT latest manifest identity differs")
+files = json.loads(manifest_path.read_text())
+for name, expected in files.items():
+    if Path(name).name != name or sha(source / name) != expected:
+        raise ValueError("DIRECT publication payload differs: " + name)
+acceptance = json.loads((source / "acceptance.json").read_text())
+if (acceptance["horizon_ps"] != horizon or acceptance["replicates"] != 200
+        or acceptance["point_sha256"] != latest["point_sha256"]
+        or acceptance["CI_sha256"] != latest["CI_sha256"]
+        or files["point.json"] != latest["point_sha256"]
+        or files["ci200.json"] != latest["CI_sha256"]):
+    raise ValueError("DIRECT point/CI acceptance identities differ")
+print(source)
+print(horizon)
+for name, expected in {**files, "publication_manifest.json": sha(manifest_path),
+                       "acceptance.json": sha(source / "acceptance.json")}.items():
+    print(expected + "  " + name)
+PY
+)
+    direct_auto_source=$(printf '%s\n' "$direct_auto_packet" | sed -n '1p')
+    direct_auto_horizon=$(printf '%s\n' "$direct_auto_packet" | sed -n '2p')
+    direct_auto_relative=${direct_auto_source#/data/jpc/covalent-enzyme-design/}
+    direct_auto_destination="$destination/$direct_auto_relative"
+    if [[ $dry_run -eq 0 ]]; then mkdir -p "$direct_auto_destination"; fi
+    rsync "${relay_current_rsync_args[@]}" \
+        --files-from=<(printf '%s\n' "$direct_auto_packet" | awk 'NR > 2 {print $2}') \
+        "$remote:$direct_auto_source/" "$direct_auto_destination/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$direct_auto_destination" && "${checksum[@]}" \
+            <(printf '%s\n' "$direct_auto_packet" | tail -n +3))
+        echo "Latest complete DIRECT${direct_auto_horizon}ps point/overlap/halves/200-refit CI: $direct_auto_destination/direct_conditional_CI.png"
+    fi
+else
+    echo "Automatic DIRECT60–100ps complete publication pending; historical55ps remains available."
 fi

@@ -1927,3 +1927,42 @@ Both 2+2 and 3+1 configurations are retained as prospective design targets.
 Neither register is disqualified by the structural screen. This allows
 assessment of dimer- and monomer-producing cleavage hypotheses without
 inferring turnover or product selectivity from binding geometry alone.
+
+### Completed acylenzyme hydration and the product-access hypothesis
+
+The completed branches provide 151 distinct ps (150 ps at 300 K plus 1 ps
+heating), with shared trajectory prefixes counted once. None meets the stated
+water near-attack geometry screen. A 101-QM-atom nonreactive relaxation retained
+the acylenzyme and electronic convergence but did not reach the stationary-point
+force criterion; its selected water receded to 5.171 Å / 83.04°. The retained
+amine-ended product is fully movable and has a neutral NH2 head but a net −1
+formal charge owing to its carboxylate terminus. Product occlusion remains a
+hypothesis; it is not established by the negative hydration screen. Controlled
+product-clearance and separately equilibrated product-released models are
+prospective tests, not completed reaction pathways or free-energy calculations.
+
+### Reproducible geometry recovery in the expanded sequence screen
+
+At the pinned 1 December 22:15 EST inspection checkpoint, 26 models from
+24 sequences had at least three post-relaxation Tier A sites, including
+16 AAAA models. These are counts in the published inspection subset, not a
+campaign-wide success rate. N12-v237-T9var-L235var-balanced_012 recovered
+AAAA in both seeds; N12-v228-T9fix-L235var-28 recovered AABA and AAAA.
+The same two cached WT controls recovered AAAA and BAAA, with four A/B
+sites in each. Reuse of those controls across cohorts is not additional WT
+replication, and four sites within one tetramer are correlated observations.
+
+The balanced012 models select 2+2 cleavage configurations at every site;
+tail28 and WT select 3+1. All selected signed phi values are positive.
+Median catalytic heavy-atom RMSD to the common maximum-bin parent is
+1.241–1.248 Å for balanced012, 1.281–1.469 Å for tail28 and 1.282–1.328 Å
+for WT across two seeds. Both designs have lower native ligand ipTM and
+protein-aligned substrate/contact-chain-union ipSAE2 than WT. Stronger main
+alpha–alpha interface scores coexist with weaker alpha/beta scores; there
+is no uniform confidence improvement. These mixed metrics support further
+structural/dynamic assessment rather than a claim of enhanced catalytic
+activity. Confidence belongs to the native prediction; geometry belongs to
+the relaxed structure. Full directional scores, normalization counts, atom
+names, ligand assignments and register measurements are retained in the
+private source-hashed review. No calibrated confidence cutoff or activity
+model is inferred from these selected examples.

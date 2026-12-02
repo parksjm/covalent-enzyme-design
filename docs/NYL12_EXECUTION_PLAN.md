@@ -1,5 +1,64 @@
 # Nyl12 execution plan from December 2026
 
+**1 December evening review — current decision priorities.** The design audit
+pins snapshot `20261202T031510996681Z` (22:15 EST): 53 published design models,
+26 with at least three Tier A sites from 24 sequences; 16 models are AAAA.
+Only tail28 (3/4 A sites across seeds) and balanced012 (4/4) meet the three-A
+criterion in both seeds. WT has 4/3 A sites and four A/B sites in both seeds.
+Both lead designs have weaker native ligand confidence/contact-union ipSAE2
+than WT despite strong pose recovery; no activity improvement is established.
+The complete readable audit and all site/interface/register values are in
+`analysis/tier_a_review_20261201/report.md` and companion tables, also included
+in both ordinary and `--designs-only` laptop pulls. The masks identify allowed
+positions, not actual substitutions. Keep the bounded 144-design campaign and
+its automatic relaxation/scoring running; do not promote isolated best seeds
+or silently omit missing/failed companions.
+
+The 192-history relay point and matching 200-refit conditional uncertainty are
+published and hash-verified. Twelve additional joint histories on Verbena are
+still sampling; common 10/15 ps analysis gates, then matching final uncertainty,
+run automatically. The new release must be assessed for opposite-start/joint
+support, concentrated weights and physical endpoint basins before claiming
+convergence. A narrow conditional interval is not enough. Re-evaluate the
+maximum/shoulder redesign ensemble after this fit rather than changing parents
+solely to follow a small one-dimensional peak shift.
+
+The direct continuation now has 60 ps accepted at all 63 windows, with 40
+workers continuing toward 100 ps. The old analysis was fixed at 55 ps and its
+watcher had expired. The separate finite `direct_auto_watch01_20261202` follower
+now automatically analyzes 60/65/70/75/80/85/90/95/100 ps after all native gates.
+The 60 ps point/ordered overlap/halves have completed on Azalea; 200 matching
+5 ps-block bootstrap refits are running on two low-priority CPUs. Native export
+retains all 69,300 eligible frames, with no censoring; all 375 qualified modules
+match, and Violet/Azalea PMF and overlap parity passed 1e-7. The 60 ps projected
+maximum is 51.3501 kcal/mol; its peak still has only 15 frames (ESS 10.39), so
+uniform continuation has not replenished that population. Automatic publication
+requires matching point/CI/halves hashes; the pull script uses the atomic
+`analysis/direct_auto_checkpoints_20261202/run01/latest_complete.json` index.
+See its `HANDOFF.md` and `first_fit_observation.json`. Old sources stay frozen.
+Six opposite-start diagnostic histories remain separate from pooled direct
+statistics pending their own support and native Amber-build equivalence gates;
+MBAR cross-host numerical parity does not qualify Sander Hamiltonian identity.
+
+Next design gate: finish matched seed comparisons, protection/maturation and
+assembly checks, then select a small diverse MD set (up to two designs and WT)
+with explicit neutral Nalpha/Asp protonation, mutation-dependent charge/ions
+and existing RESP/GAFF2 parameters. MD is a separately scripted comparison;
+static scores do not establish improved catalysis. Final experimental panels
+require expression, maturation and product/activity checks, with purified WT
+and a few leads where feasible. Do not wait for design QM/MM PMFs before PI
+nomination if structural/dynamic evidence supports testing.
+
+Hydration is complete at 151 distinct ps with zero near-attack frames. Four
+Verbena physical cores are currently outside the 12 relay-core allocation.
+The next proposed water experiment is a matched retained-product versus
+separately prepared post-release hydration comparison, not an indefinite
+extension. Its topology/QM/link/charge gates and interpretation are defined
+below; no new deacylation dynamics has been launched by this review.
+
+Earlier dated blocks below retain historical evidence and are not live job
+status. Use native JSON states linked from the latest workstream audit.
+
 **Register/direction audit and direct opposite-start checks:** reuse the pinned
 `redesigner-agent` carboxylate-rooted graph helpers, not atom-name heuristics.
 The whole-L4 source graph identifies C55/C54/C52 as carboxyl-end amides 1/2/3,
@@ -475,95 +534,87 @@ nomination. Purified WT plus a few candidates can test expression, maturation
 and activity. Crude-lysate values, especially discordant K59E, are provisional
 calibration evidence rather than precise kinetic ground truth.
 
-## Deacylation needs a distinct scientific preparation step
+## Deacylation: test product access before extending hydration
 
-Accepted distinct hydration sampling is **111 ps**: 101 ps main plus 5 ps new
-sampling per fork, not 178 ps obtained by counting shared prefixes twice.
-One ps is initial heating: the completed main branch contains 100 ps at
-300 K. Each fork is authorized for **25 new ps**, not 5 ps; 5 ps is the
-accepted progress at this audit. Each continues through five 5 ps blocks.
-The planned total is 150 distinct ps at 300 K plus the initial 1 ps heating.
-Both forks are actively progressing toward their finite 25 ps allocations. All accepted segments have been analyzed.
-No frame passes O_water–C_acyl≤3.5 Å and O_water–C_acyl–O_carbonyl=95–125°.
-The closest observed water is 3.9436 Å/80.08° and lacks a suitable direct base
-contact. All waters remain MM; these runs search hydration and cannot model
-water attack or water proton transfer.
+**Updated 1 December 2026.** All existing hydration branches have finished:
+main 101 ps plus 25 new ps per fork = **151 distinct ps**, including 1 ps
+heating and 150 ps at 300 K. Shared 26/41 ps prefixes are counted once.
+All 31 accepted blocks are verified. No saved frame meets the joint
+O_water–C_acyl <=3.5 Å / attack-angle 95–125° screen. The best original
+water approach remains 3.9436 Å / 80.08°. Waters were MM throughout these
+hydration runs, so they cannot demonstrate water attack or proton transfer.
+See `analysis/deacylation_review_20261201/summary.json` and its evidence hashes.
 
-Finish the current finite branches or stop at their existing candidate/failure
-gates. If still negative, do not extend unbiased hydration indefinitely.
-The next preparation decision is controlled water preorganization/access,
-including possible one-/two-water relays and the position of the amine product.
-Retain the amine/proton inventory in the primary branch; product departure is
-a separately defined state, not deletion of atoms to improve a profile.
+The retained leaving fragment comprises 40 atoms (39 product-topology atoms
+plus transferred HG1), formal composition C12H23N2O3−. Its newly formed NH2
+head is neutral, but its terminal carboxylate makes the whole fragment −1.
+All 40 atoms are movable; nine are in QM. Product freezing therefore does not
+explain its residence. Steric obstruction of water and constraints from the
+surrounding fixed 12 Å exterior remain hypotheses requiring structural tests.
+Carrier RESP partial-charge sums are not formal QM-fragment charges.
 
-A real candidate water must be promoted to QM before testing chemistry.
-One neutral water would nominally change 98→101 real QM atoms, preserve eight
-link H and charge −2, subject to explicit topology/proton/electron audits.
-Use QM/MM for the covalent acylenzyme; no classical Thr-acyl force field is
-available. Reoptimize and qualify native energy/forces, SCC and atom mapping
-for the new subsystem. Include water-entry/preorganization free-energy cost
-when interpreting chemistry. Only after credible endpoints, proton balance
-and a connected pathway exist should a deacylation US campaign be released.
-Do not concatenate the 98- and 101-QM-atom PMFs or directly compare their
-absolute energies: use a common Hamiltonian or a defined reference/free-energy
-cycle. The prepared closest-water model preserves 104,922 atoms, all hydrogens,
-4,165 movable atoms, eight link cuts and charge −2; adding the neutral water
-changes 98→101 real QM atoms and 368→378 QM electrons including link H.
-The builder passed topology/proton/electron/mapping checks. A subsequent native
-Geranium zero-step evaluation passed energy and SCC checks with unchanged
-coordinates and finite native RMS/GMAX. The input did not export the complete
-analytic force array, so direct full-vector finiteness remains unverified. The 3.9436 Å/80.08° water is
-explicitly a nonreactive preorganization starting point. A single bounded
-250-cycle, 900-second unrestrained seed-relaxation diagnostic was started on
-Geranium, then explicitly redirected by the PI to an idle bsd-a100 CPU.
-Only the verified Geranium Sander process was signalled; its artifacts and
-interruption receipt are retained. The isolated DGX attempt uses the audited
-runtime and preserves its exact source-start identity. It is running in tmux
-deacyl_qm101_relax250_bsd_20261129 on physical CPU 10 (SMT sibling 138),
-one thread, nice 15, zero GPUs; the eight relay cores 2–9 are unchanged.
-The DGX expanded-QM energy/SCC preflight also passed, with coordinates/box
-unchanged and a 3.6×10⁻¹¹ kcal/mol SCF-energy difference from Geranium.
-The restart is from the original 90.2 ps hydration frame, not a resumed
-optimizer history. A separate bounded collector
-deacyl_qm101_terminal_20261129 runs on Violet: 60-second read-only polls for
-at most 20 minutes, automatic final-receipt retrieval and one completion/error
-notification attempt using existing email plumbing. It uses zero LLM calls,
-does not submit follow-on science, and preserves ambiguous mail outcomes
-without retries. Its first native poll succeeded; final scientific acceptance
-remains pending. No chemical driving or deacylation MD/US is released.
-See the dated water-QM preparation and native evaluation receipts.
-The deacylation PMF is **not production ready**.
+The 101-real-QM-atom seed adds one intact neutral water to the original 98,
+retains eight link atoms, QM charge −2 and 378 electrons including links.
+Its bounded 250-cycle DGX relaxation completed with SCC and acyl/proton
+retention, but did **not** meet the stationary-point force tolerance. The water
+moved to 5.1705 Å / 83.04°, so this is not a reaction-ready water minimum.
+The full analytic force vector was not exported; no full-vector acceptance is
+claimed. Force convergence for a stationary point is distinct from adequate
+native force/SCC/chemical checks for an MD preparation.
 
-## Operating with approximately one tenth of the GPT interaction
+The lead recommendation is a **paired product-state hydration test**: a
+retained-product control and a separately equilibrated post-product-release
+model, initially two short independent histories per state on the four free
+Verbena physical cores after native preparation gates. This supersedes the
+inventory audit's provisional intact-clearance-first preference. It tests the
+practical consequence of product residence before investing in an uncertain
+exit route through the fixed environment. Use current relay acylenzyme endpoint
+conformations as additional seeds only after explicit bond/proton/state matching;
+the original correlated hydration forks do not sample independent conformations.
+No new deacylation dynamics or product removal has been launched by this review.
 
-Run `./scripts/nyl12_status.sh` for the deterministic current checkpoint.
-The tmux watcher `nyl12_december_milestones_20261129_v2` reads native evidence
-every 30 minutes for up to 14 days. It uses **zero LLM calls**. Existing
-mechanism-agent email plumbing sends only new completion/decision/error events;
-the already-known baseline was primed without email. It retains notification
-intents and avoids blind retries. No model server is needed.
+For the released-product model, remove the *entire* disconnected 40-atom
+fragment and rebuild/equilibrate local solvent while retaining QM treatment of
+the covalent acylenzyme. Recompute QM atoms/electrons/formal charge, links,
+full-system charge and counterions. Do not infer the new QM charge by subtracting
+the whole fragment's −1 because only nine fragment atoms were QM. Do not
+protonate the NH2 head or add a proton without an explicit donor/microstate.
+No unvalidated classical Thr-acyl force field is introduced for equilibration.
+A hydration difference tests the product's combined steric/electrostatic effect,
+not steric occlusion alone. Screen water attack orientation and contacts with
+possible bases, not only the closest water–carbon distance.
 
-Normal execution, monitoring, acceptance checks, analysis and bounded queues
-run as scripts. Use GPT for one short milestone review, not repeated status
-polling. Supply `latest.json`, this plan and only the referenced decision
-artifacts. Read historical handoffs only for an unresolved question. A useful
-review instruction is: "Read the current deterministic checkpoint; address
-only new decisions/failures; preserve accepted protocols and running jobs;
-report changes and the next gate concisely."
+If product release opens a credible water/base configuration, a subsequent
+mild, staged, clash-checked **whole-fragment displacement** test can connect
+product residence and clearance without deleting atoms. Preserve proton
+inventory and acyl connectivity; stop if the route meets frozen solvent,
+induces unintended chemistry or fails SCC. Release approach restraints and
+check retention. Pulling work is not an equilibrium free-energy barrier.
+Do not extend the existing unbiased seed indefinitely simply to wait for water.
 
-Release decisions remain with the PI/lead: new chemical states or coordinates,
-subsystem/protonation/parameter changes, changed stopping criteria, expensive
-candidate promotion and experimental nomination. Nemotron/RAG may retrieve
-and summarize evidence; it is not qualified for autonomous scientific planning,
-acceptance or job dispatch. Scripts cannot resolve an unknown mechanism by
-themselves. Routine operation is now less interactive; newly qualified
-continuations and deacylation chemistry still require their explicit gates.
+The product-released branch measures chemistry conditional on departure.
+Neither its absolute QM/MM energies nor its PMF zero may be concatenated with
+the retained-product acylation PMF. A complete catalytic free-energy diagram
+requires a defined thermodynamic connection, including release/preorganization
+and concentration/reference-state terms where relevant. Deacylation may occur
+before or after product release; the paired test does not establish ordering.
 
-Evidence: [sampling audit](../qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/low_interaction_readiness_20261129/sampling/sampling_audit.md),
-[water audit](../analysis/low_interaction_readiness_20261129/deacylation/README.md),
-[generation/scoring release](../design/nyl12_relay_ts_ensemble_20261126/three_state_generation_20261129/attempt02/README.md),
-[notification/reporting plan](../configs/nyl12_continuation_20261129_release02.json).
+Use neutral Thr233 Nalpha as a primary water-base hypothesis and compare
+Asp272/Asp274 or water relays only when joint native geometry supports them;
+none is established for Nyl12. Require whole QM water(s), balanced proton
+inventory, finite native forces, SCC acceptance and a qualified reaction bias
+before chemistry. Monitor water addition, water-to-base proton transfer,
+C_acyl–OG1 cleavage and eventual OG1 reprotonation. One water–carbon distance
+alone is inadequate. A genuine local minimum or TI is not imposed as a gate
+if the chemistry instead follows a concerted pathway.
 
+Published precedents support treating these as distinct prepared states:
+[Burgin et al., Communications Chemistry 7,65 (2024)](https://doi.org/10.1038/s42004-024-01154-x)
+removed the first product and re-equilibrated before deacylation; this is
+precedent, not evidence for Nyl12 product-release ordering.
+[Human asparaginase III multiscale study (JCIM)](https://doi.org/10.1021/acs.jcim.3c00900)
+examined the N-terminal Thr amino group as the water-activating base, providing
+a testable family-level analogy rather than proof of the Nyl12 base.
 
 ## Deacylation resource and preparation decision — 29 November, 17:35 EST
 

@@ -1,0 +1,19 @@
+{
+  "allowlist": [
+    "analysis/direct_auto_checkpoints_20261202/release01/contracts.py",
+    "analysis/direct_auto_checkpoints_20261202/release01/bundle.py",
+    "analysis/direct_auto_checkpoints_20261202/release01/analyze.py",
+    "analysis/direct_auto_checkpoints_20261202/release01/watch.py",
+    "analysis/direct_auto_checkpoints_20261202/release01/source_pins.json",
+    "analysis/direct_auto_checkpoints_20261202/release01/qualified_closure_proof.json",
+    "analysis/direct_auto_checkpoints_20261202/release01/runtime_comparison.json",
+    "tests/test_direct_auto_checkpoint_contracts.py",
+    "scripts/pull_nyl12_inspection.sh",
+    "analysis/direct_auto_checkpoints_20261202/HANDOFF.md"
+  ],
+  "excluded": [
+    "run01 compact raw observation bundles, returned scientific outputs and job logs",
+    "private source paths retained only in provenance; no generated sequences or models"
+  ],
+  "frozen_dependency_snapshot": "375 exact qualified modules preserved locally underrelease01/source/src; source_pins covers byte identities; snapshot not included in this minimal source publication list"
+}
