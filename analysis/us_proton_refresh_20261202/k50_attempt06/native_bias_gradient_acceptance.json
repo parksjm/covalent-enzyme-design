@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "comparisons": [
+    {
+      "owner": "OG",
+      "q_act_A": -2.0721740682196073,
+      "energy_difference_error_kcal_mol": 2.8966500323690525e-05,
+      "max_gradient_difference_error_kcal_mol_A": 0.0002613147585890374,
+      "finite_difference_max_error": 4.064995096086932e-08,
+      "native_settings": "exactlegacyDIRECT; only coefficient10to50",
+      "accepted": true
+    },
+    {
+      "owner": "Nalpha",
+      "q_act_A": 1.0659897446785003,
+      "energy_difference_error_kcal_mol": 1.2940525195404007e-05,
+      "max_gradient_difference_error_kcal_mol_A": 0.0002221870384602198,
+      "finite_difference_max_error": 8.943629836721811e-09,
+      "native_settings": "exactlegacyDIRECT; only coefficient10to50",
+      "accepted": true
+    }
+  ],
+  "backend_source_manifest_sha256": "acb8645da2b6967fb03f86c23a09c37b4469ca20967eaa723c747e5ac6975e0e",
+  "prospective_energy_tolerance": 0.0001,
+  "prospective_gradient_tolerance": 0.001
+}

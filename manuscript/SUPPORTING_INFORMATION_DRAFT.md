@@ -2030,3 +2030,61 @@ Any reused preparatory stage retains its original source, seed and acceptance
 identity. Matched product states may share a declared stage-seed schedule,
 while independent replicas have disjoint streams. No initial-temperature or
 seed correction is applied silently to a source-pinned running release.
+
+
+### Explicit proton assignments and endpoint water-access screen (2 December)
+
+The direct diagnostic comparison uses the complete nine-hydrogen inventory
+initially attached to real QM nitrogen/oxygen atoms, rather than HG1 alone.
+Shared assignments and nearest-owner excursions remain explicit; a nearest-owner
+change without deep attachment is not counted as a completed proton transfer.
+All ten histories provide 200 saved frames after the once-only production
+discard. Report opposite-start distributions, three-coordinate histogram
+intersections at fixed 0.2 Å bin width, target attainment within 0.3 Å, and
+separate first/second retained halves. Agreement caused by both starts relaxing
+into the same off-target basin does not qualify a proton-transfer bridge.
+
+For the twelve new relay histories, 15 ps production minus the once-only 5 ps
+discard provides 200 frames per history. All 2,400 frames retain HG1 on the
+leaving nitrogen, with unchanged ownership of the other eight audited QM
+hydrogens. Opposite-start mean q_del differences are at most 0.0072 Å; the
+largest first/second-half shift is 0.0106 Å. This demonstrates agreement within
+the observed leaving-N proton basin, without establishing reversible exchange
+or convergence of orthogonal structural coordinates.
+
+The auxiliary hydration access screen samples hypothetical oxygen positions
+about the acyl carbon at four first-production-block endpoints. The grid has
+4,032 points per endpoint: O–C distances 2.8–3.5 Å, O–C–O attack angles
+95–125 degrees and 5-degree azimuthal spacing. Native Amber Rmin/2 radii define
+steric contacts; a clash occurs below a scale factor times the sum of the two
+radii. Factors 0.75, 0.80 and 0.85 are reported as sensitivity checks, without
+selecting a factor to favor a hypothesis. The attacked carbon is excluded from
+clash testing. Heavy-atom blockers within the complete local search neighborhood
+are classified by product/acyl/protein identity and movable/frozen membership.
+No atom is displaced and no oxygen site is inserted into the dynamics.
+
+At scale 0.80, retained endpoints have 2/4,032 and 0/4,032 clear oxygen positions;
+removed endpoints have 65/4,032 and 86/4,032. At 0.85 these become 0, 0, 8 and
+12, respectively. These counts describe endpoint geometry, not cavity volume,
+connected solvent access, hydration probability or free energy. Water hydrogen
+orientation, acid/base competence and relaxation are absent from this screen.
+Source-coordinate hashes, atom identities, native radii and clash shortfalls
+are retained in the hydration assessment's attack_cone.json and endpoint
+manifest. The comparison alone cannot separate direct product occlusion from
+accompanying local conformational changes.
+
+
+The relay weak-bin audit evaluates the frozen BGP projection and existing
+MBAR weights, without a new fit or deletion of dominant configurations. It
+retains bin membership, all state/frame identities, within-bin normalized
+weights and the full three-coordinate covariance for each added history.
+q_acyl = d(C_acyl,N_leaving) − d(C_acyl,OG1),
+q_act = d(OG1,HG1) − d(Nalpha,HG1), and
+q_del = d(Nalpha,HG1) − d(N_leaving,HG1), all in Å.
+The targeted follow-up center (0.975, 1.30, 0.375) Å is distinct from the
+existing centers (0.75,1.30,0.40), (0.95,1.20,0.40) and (1.10,1.10,0.40) Å.
+Its coefficients retain the qualified Amber convention
+V_bias = sum_i k_i (q_i − q_i,target)^2 in the central harmonic region,
+with k = (75,100,100) kcal mol−1 Å−2 and no factor of one half.
+This prospective design addresses observed joint-tail support, without changing
+the underlying QM/MM Hamiltonian or retrospectively excluding an inconvenient frame.

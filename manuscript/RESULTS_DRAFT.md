@@ -2007,3 +2007,48 @@ Changing the frozen exterior by up to3.815e−6Å produced small but detectable
 energy/force changes and failed prospectively fixed sensitivity tolerances.
 The original exterior is retained, frozen forces are not claimed measured,
 and the diagnostic proton histories are not automatically pooled.
+
+
+### Updated proton and hydration diagnostics, 2 December 2026
+
+All ten direct diagnostic histories completed 15 ps production, leaving 10 ps
+per history after the once-only 5 ps discard. The four additional q_act-biased
+histories retained HG1 on Nalpha in every saved production frame. None reached
+within 0.3 Å of its intended midpoint target. Agreement between opposite starts
+therefore reflects occupancy of the same Nalpha basin; it does not demonstrate
+reversible exchange across the proton-transfer region. The original shared and
+Nalpha starts remain separated. All nine real QM N/O-bound hydrogens were
+examined, retaining ambiguous shared assignments explicitly.
+
+The new relay point combines 204 histories and 160,800 retained frames. Its
+BGP projected maximum remains 26.243 kcal/mol; the weakest bin still has weight
+ESS 3.76 and a largest single-frame contribution of 50.87%. Additional sampling
+has not yet resolved this local support deficiency. The matching confidence
+analysis is pending. The direct 65 ps analysis uses a different, hard-polyline
+projection and retains a sparsely sampled maximum; its numerical height is
+not presented as a matched, converged mechanistic barrier comparison.
+
+In the four matched retained/removed-product hydration replicas, the first
+5 ps production provides 100 saved configurations per replica after excluded
+heating and equilibration. No water meets the joint distance/attack-angle
+criterion, even with the product removed. The closest water remains 4.66–4.78 Å
+from the acyl carbon in the four replicas; angles at these closest approaches
+are 61–77 degrees. Occasional product-NH donation to water is distinct from
+general-base acceptance of a water proton. A static attack-cone screen reveals
+some additional geometric space after product removal, but acyl-chain and
+protein atoms continue to obstruct most candidate positions. These short
+trajectories support further assessment of access and acyl orientation, without
+establishing an equilibrium product effect or a deacylation pathway.
+
+
+A one-bin analysis at BGP progress 0.75–0.775 distinguishes a lack of raw
+configurations from a lack of statistical support. Although the bin contains
+1,563 saved configurations, its weight ESS is only 3.76. Its largest contribution
+is a new target1 validation trajectory frame, with joint coordinates
+(q_acyl, q_act, q_del) = (0.9730, 1.3053, 0.3794) Å. This is a rare tail of the
+new target1 population, whose mean coordinates are approximately
+(0.82–0.84, 1.21–1.23, 0.473–0.483) Å. The other two new target groups do not
+visit this progress bin. Thus the similar projected profile does not imply
+that the newly sampled data were omitted; their joint-coordinate coverage
+remains poorly matched to the configurations carrying most reweighted probability.
+Targeted joint-tail sampling is the prospective correction.

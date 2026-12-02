@@ -1,0 +1,2038 @@
+{
+  "observed_utc": "2026-12-02T14:43:07.471846+00:00",
+  "excluded_equilibration_ps": 5,
+  "production_discard_once_ps": 5,
+  "coordinate_order": [
+    "q_acyl",
+    "q_act",
+    "q_del"
+  ],
+  "accepted_for_pooling": false,
+  "sampling_converged": false,
+  "histories": {
+    "pair26_Nalpha": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.4481891302559774,
+          0.9279263395488374,
+          -1.444224294543132
+        ],
+        [
+          -0.36942546848445557,
+          1.0858578357582687,
+          -1.0562296084752179
+        ],
+        [
+          -0.28193922895343354,
+          1.4401893428665562,
+          -0.8653365564327555
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.37238962525633307,
+        1.091154756627314,
+        -1.0704143313279075
+      ],
+      "late_half_q3_mean_A": [
+        -0.36347016589299924,
+        1.1353075714876213,
+        -1.0957200647793621
+      ],
+      "half_mean_drift_A": [
+        0.008919459363333826,
+        0.0441528148603072,
+        -0.025305733451454593
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 199,
+            "shared": 1
+          },
+          "nearest_owner_counts": {
+            "13905": 199,
+            "14559": 1
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 99,
+            "shared": 1
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8161311117625891,
+        "cn_og1_hpool": 0.053726047468725835,
+        "cn_nalpha_hpool": 2.2059622129794185
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 199,
+          "14559": 1
+        }
+      }
+    },
+    "pair26_Nleave": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.46209194456671676,
+          -2.010747100567049,
+          1.2537394351183773
+        ],
+        [
+          -0.3714476780248124,
+          -1.6632060623308944,
+          1.6447580579687964
+        ],
+        [
+          -0.27495738692100424,
+          -1.3199495071835707,
+          1.952870264280145
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.3623963263781369,
+        -1.575165962799522,
+        1.549291058480249
+      ],
+      "late_half_q3_mean_A": [
+        -0.38072507065166405,
+        -1.7553845556588252,
+        1.7249346640656895
+      ],
+      "half_mean_drift_A": [
+        -0.018328744273527153,
+        -0.1802185928593032,
+        0.17564360558544045
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "shared": 200
+          },
+          "nearest_owner_counts": {
+            "13916": 138,
+            "19929": 62
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "shared": 100
+          },
+          "late_half": {
+            "shared": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 1.2284797804270187,
+        "cn_og1_hpool": 0.5215041691496083,
+        "cn_nalpha_hpool": 1.5513752050541834
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      }
+    },
+    "pair26_OG": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.4828580052398404,
+          -1.954353601422378,
+          1.0223703562117803
+        ],
+        [
+          -0.38266397543009145,
+          -1.5442943426319582,
+          1.5278722539504603
+        ],
+        [
+          -0.2580862170442267,
+          -0.9994515566190892,
+          1.8741843771970308
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.3883922427530254,
+        -1.6467836510111358,
+        1.609585249276778
+      ],
+      "late_half_q3_mean_A": [
+        -0.3664888298282481,
+        -1.3835505603799823,
+        1.378789572746337
+      ],
+      "half_mean_drift_A": [
+        0.02190341292477732,
+        0.2632330906311535,
+        -0.23079567653044086
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "shared": 200
+          },
+          "nearest_owner_counts": {
+            "13916": 121,
+            "19929": 79
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "shared": 100
+          },
+          "late_half": {
+            "shared": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 1.2354845240876298,
+        "cn_og1_hpool": 0.5100188199504622,
+        "cn_nalpha_hpool": 1.5466380361776992
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      }
+    },
+    "pair27_Nalpha": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.4041075487137617,
+          0.9609861316153414,
+          -1.2017464065821954
+        ],
+        [
+          -0.31539567574786365,
+          1.1059103063647648,
+          -0.9909678740355387
+        ],
+        [
+          -0.23201085409319966,
+          1.329976414956254,
+          -0.8360352559348043
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.32097387165903013,
+        1.1132243215143511,
+        -0.9958181725976918
+      ],
+      "late_half_q3_mean_A": [
+        -0.3089636175555245,
+        1.125028712517705,
+        -1.0162692337215633
+      ],
+      "half_mean_drift_A": [
+        0.012010254103505646,
+        0.011804391003353842,
+        -0.020451061123871517
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 199,
+            "shared": 1
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 99,
+            "shared": 1
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8197707651628404,
+        "cn_og1_hpool": 0.051794286775377237,
+        "cn_nalpha_hpool": 2.21434272806891
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      }
+    },
+    "pair27_Nleave": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.36698257042552773,
+          -1.7570793917412209,
+          0.983294211395788
+        ],
+        [
+          -0.2786370589819015,
+          -1.3961400007103926,
+          1.4931854962977662
+        ],
+        [
+          -0.17895359116303727,
+          -0.8024429631321911,
+          1.8498744025615461
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.2741988544166273,
+        -1.3396701607983301,
+        1.459799956870579
+      ],
+      "late_half_q3_mean_A": [
+        -0.2810398380792021,
+        -1.3254976193855104,
+        1.4544415477286854
+      ],
+      "half_mean_drift_A": [
+        -0.0068409836625747955,
+        0.014172541412819761,
+        -0.005358409141893672
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "shared": 178,
+            "19929": 22
+          },
+          "nearest_owner_counts": {
+            "19929": 193,
+            "13916": 7
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "shared": 92,
+            "19929": 8
+          },
+          "late_half": {
+            "shared": 86,
+            "19929": 14
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 1.2942510090414752,
+        "cn_og1_hpool": 0.39915022453978805,
+        "cn_nalpha_hpool": 1.5506100579176672
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      }
+    },
+    "pair27_OG": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "production_discard_once_ps": 5,
+        "retained_ps": 10,
+        "scientific_acceptance": false,
+        "sampling_converged": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.40877250998782305,
+          -1.0636444296127257,
+          -1.1487547687225927
+        ],
+        [
+          -0.3223080910673033,
+          1.0578287363057897,
+          -0.940223635034309
+        ],
+        [
+          -0.234428873210957,
+          1.254034563678046,
+          1.1611703956275552
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.31888464635194436,
+        0.4794173218133932,
+        -0.36530748469757124
+      ],
+      "late_half_q3_mean_A": [
+        -0.3248772146602634,
+        1.0735110803185421,
+        -0.9554275599965186
+      ],
+      "half_mean_drift_A": [
+        -0.005992568308319068,
+        0.5940937585051489,
+        -0.5901200752989474
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 199,
+            "shared": 1
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 99,
+            "shared": 1
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "shared": 30,
+            "13905": 170
+          },
+          "nearest_owner_counts": {
+            "19929": 29,
+            "13916": 1,
+            "13905": 170
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "shared": 30,
+            "13905": 70
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.9058178997361377,
+        "cn_og1_hpool": 0.10698673091639858,
+        "cn_nalpha_hpool": 2.1094166801332936
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      }
+    },
+    "qact_minus03_Nalpha": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "discard_once_ps": 5,
+        "retained_ps": 10,
+        "sampling_converged": false,
+        "accepted_for_pooling": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.46249840969537004,
+          0.5933222169979415,
+          -0.8928346185912749
+        ],
+        [
+          -0.3766508646590373,
+          0.7291523644947039,
+          -0.762541708525313
+        ],
+        [
+          -0.2833455368732539,
+          0.8480211238757254,
+          -0.6350977980371811
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.373146953133856,
+        0.7136267928403314,
+        -0.7484196327373909
+      ],
+      "late_half_q3_mean_A": [
+        -0.3786104901844544,
+        0.7395226259273595,
+        -0.7799124006216909
+      ],
+      "half_mean_drift_A": [
+        -0.005463537050598433,
+        0.02589583308702814,
+        -0.0314927678843
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 199,
+            "shared": 1
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 99,
+            "shared": 1
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8506977938189295,
+        "cn_og1_hpool": 0.10540348352175208,
+        "cn_nalpha_hpool": 2.1391161732488273
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      },
+      "q_act_target_A": -0.3,
+      "fraction_within_0p3A_target": 0.0,
+      "additional_bias_mean_kcal_mol": 10.595097960804896
+    },
+    "qact_minus03_OG": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "discard_once_ps": 5,
+        "retained_ps": 10,
+        "sampling_converged": false,
+        "accepted_for_pooling": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.4621595174694245,
+          0.5603835729932483,
+          -0.8879397575829923
+        ],
+        [
+          -0.3711329166697649,
+          0.7257734080791152,
+          -0.7467620309917924
+        ],
+        [
+          -0.2712724427516241,
+          0.8552538903231233,
+          -0.6064447547346614
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.36951126129649525,
+        0.7190438028141481,
+        -0.7431280441908311
+      ],
+      "late_half_q3_mean_A": [
+        -0.37597941772141263,
+        0.7237208365189072,
+        -0.7576046245758102
+      ],
+      "half_mean_drift_A": [
+        -0.006468156424917382,
+        0.004677033704759026,
+        -0.01447658038497912
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8588985692015527,
+        "cn_og1_hpool": 0.10613037191977105,
+        "cn_nalpha_hpool": 2.1373042275283076
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      },
+      "q_act_target_A": -0.3,
+      "fraction_within_0p3A_target": 0.0,
+      "additional_bias_mean_kcal_mol": 10.50216715407565
+    },
+    "qact_plus03_Nalpha": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "discard_once_ps": 5,
+        "retained_ps": 10,
+        "sampling_converged": false,
+        "accepted_for_pooling": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.4487844350602462,
+          0.730905115510468,
+          -1.0237030835710934
+        ],
+        [
+          -0.36419467754013657,
+          0.8717093054102807,
+          -0.8707214039558805
+        ],
+        [
+          -0.261549429430747,
+          1.0181790955449126,
+          -0.7483297445040863
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.35948080793228676,
+        0.871357062619922,
+        -0.8730889437497997
+      ],
+      "late_half_q3_mean_A": [
+        -0.36272523267199314,
+        0.8732455075512711,
+        -0.878287506787472
+      ],
+      "half_mean_drift_A": [
+        -0.0032444247397063752,
+        0.001888444931349098,
+        -0.005198563037672299
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8375964794368094,
+        "cn_og1_hpool": 0.08046352514839045,
+        "cn_nalpha_hpool": 2.173036447920984
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      },
+      "q_act_target_A": 0.3,
+      "fraction_within_0p3A_target": 0.0,
+      "additional_bias_mean_kcal_mol": 3.3493529835699496
+    },
+    "qact_plus03_OG": {
+      "native_state": {
+        "process_state": "completed_15ps",
+        "production_ps": 15,
+        "discard_once_ps": 5,
+        "retained_ps": 10,
+        "sampling_converged": false,
+        "accepted_for_pooling": false
+      },
+      "frames": 200,
+      "retained_ps": 10,
+      "q3_quantiles_05_50_95_A": [
+        [
+          -0.47736204888675915,
+          0.7416732338323683,
+          -0.9748287477346458
+        ],
+        [
+          -0.38778948401784175,
+          0.8478361597099882,
+          -0.8589582705580586
+        ],
+        [
+          -0.294995957089159,
+          0.9635437708831277,
+          -0.7387261167089635
+        ]
+      ],
+      "early_half_q3_mean_A": [
+        -0.38192002664911906,
+        0.8593774903864135,
+        -0.8653549706914835
+      ],
+      "late_half_q3_mean_A": [
+        -0.39258990358580376,
+        0.8399620244848062,
+        -0.8508304257037228
+      ],
+      "half_mean_drift_A": [
+        -0.010669876936684697,
+        -0.019415465901607365,
+        0.01452454498776068
+      ],
+      "hydrogens": {
+        "1639": {
+          "deep_or_shared_counts": {
+            "1638": 200
+          },
+          "nearest_owner_counts": {
+            "1638": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "1638": 100
+          },
+          "late_half": {
+            "1638": 100
+          }
+        },
+        "2733": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "2734": {
+          "deep_or_shared_counts": {
+            "2732": 200
+          },
+          "nearest_owner_counts": {
+            "2732": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "2732": 100
+          },
+          "late_half": {
+            "2732": 100
+          }
+        },
+        "13906": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13907": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13917": {
+          "deep_or_shared_counts": {
+            "13905": 200
+          },
+          "nearest_owner_counts": {
+            "13905": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13905": 100
+          },
+          "late_half": {
+            "13905": 100
+          }
+        },
+        "13921": {
+          "deep_or_shared_counts": {
+            "13920": 200
+          },
+          "nearest_owner_counts": {
+            "13920": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13920": 100
+          },
+          "late_half": {
+            "13920": 100
+          }
+        },
+        "13931": {
+          "deep_or_shared_counts": {
+            "13930": 200
+          },
+          "nearest_owner_counts": {
+            "13930": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "13930": 100
+          },
+          "late_half": {
+            "13930": 100
+          }
+        },
+        "19937": {
+          "deep_or_shared_counts": {
+            "19929": 200
+          },
+          "nearest_owner_counts": {
+            "19929": 200
+          },
+          "deep_owner_changes_through_shared": {},
+          "early_half": {
+            "19929": 100
+          },
+          "late_half": {
+            "19929": 100
+          }
+        }
+      },
+      "real_NO_bound_QM_hydrogens": 9,
+      "coordination_mean": {
+        "cn_nleave_hpool": 0.8321133197862547,
+        "cn_og1_hpool": 0.08351189501385764,
+        "cn_nalpha_hpool": 2.183365876510363
+      },
+      "tracked_h1_h2_owner_counts": {
+        "nalpha_h1_owner": {
+          "13905": 200
+        },
+        "nalpha_h2_owner": {
+          "13905": 200
+        }
+      },
+      "q_act_target_A": 0.3,
+      "fraction_within_0p3A_target": 0.0,
+      "additional_bias_mean_kcal_mol": 3.0692261361286843
+    }
+  },
+  "joint_intersections": [
+    {
+      "left": "pair26_Nalpha",
+      "right": "pair26_Nleave",
+      "full3D_fixed0p2A_intersection": 0.0
+    },
+    {
+      "left": "pair26_Nalpha",
+      "right": "pair26_OG",
+      "full3D_fixed0p2A_intersection": 0.0
+    },
+    {
+      "left": "pair26_Nleave",
+      "right": "pair26_OG",
+      "full3D_fixed0p2A_intersection": 0.6799999999999999
+    },
+    {
+      "left": "pair27_Nalpha",
+      "right": "pair27_Nleave",
+      "full3D_fixed0p2A_intersection": 0.0
+    },
+    {
+      "left": "pair27_Nalpha",
+      "right": "pair27_OG",
+      "full3D_fixed0p2A_intersection": 0.77
+    },
+    {
+      "left": "pair27_Nleave",
+      "right": "pair27_OG",
+      "full3D_fixed0p2A_intersection": 0.135
+    },
+    {
+      "left": "qact_minus03_Nalpha",
+      "right": "qact_minus03_OG",
+      "full3D_fixed0p2A_intersection": 0.9150000000000001
+    },
+    {
+      "left": "qact_plus03_Nalpha",
+      "right": "qact_plus03_OG",
+      "full3D_fixed0p2A_intersection": 0.7949999999999999
+    }
+  ]
+}

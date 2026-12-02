@@ -1,0 +1,59 @@
+{
+  "observed_utc": "2026-12-02T14:43:07.471846+00:00",
+  "direct": {
+    "horizon_ps": 65,
+    "states": 63,
+    "frames": 75600,
+    "projection": "hard extended-polyline; NOT BGP",
+    "maximum_kcal_mol": 51.39897344599575,
+    "peak_frames": 15,
+    "peak_frame_ESS": 10.387420592667448,
+    "global_ESS": 12.326832217467556,
+    "peak_bin_CI": [
+      null,
+      null
+    ],
+    "peak_CI_support_fraction": 0.965,
+    "matching_refits": 200,
+    "publication_manifest_all_hashes_verified": true
+  },
+  "relay": {
+    "states": 204,
+    "frames": 160800,
+    "all12_new_histories_completed_production_ps": 15,
+    "once_only_production_discard_ps": 5,
+    "BGP_maximum_kcal_mol": 26.242926400082776,
+    "weakest_positive_bin_ESS": 3.7563672270903266,
+    "maximum_single_frame_weight_fraction": 0.5087113020993805,
+    "matching_CI": "running; no progress artifact or evidence-based ETA",
+    "native_CI_processes": [
+      "1316189   62812  0.0 /usr/bin/timeout --signal=TERM --kill-after=60s 85h /data/jpc/projects/covalent-enzyme-design/.venv/bin/python -B /data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection05/collect.py ci",
+      "1316190   62812  0.7 /data/jpc/projects/covalent-enzyme-design/.venv/bin/python -B /data/jpc/projects/covalent-enzyme-design/qmmm/pa6_flipped_model30/12_nterminal_relay/umbrella_sampling/full_path_300K/analysis/targeted_late_joint_support_20261201/collection05/collect.py ci"
+    ],
+    "old192CI_applies_to204": false
+  },
+  "proton": {
+    "all10_completed_production_ps": 15,
+    "retained_ps_each": 10,
+    "frames_each": 200,
+    "QM_NO_hydrogens": 9,
+    "new4_target_reach_fraction_within0p3A": 0.0,
+    "new4_all_HG1_deep_Nalpha_frames": 800,
+    "joint_start_intersections": [
+      0.915,
+      0.795
+    ],
+    "interpretation": "Both starts reach same Nalpha basin; no sampled midpoint bridge or reversible deep-owner exchange.",
+    "single_H2_nearest_owner_excursion": "pair26_Nalpha: 1 of200 frames nearest14559 classifiedshared;199deep13905; no deep substitution"
+  },
+  "matched_BGP_comparison_available": false,
+  "sampling_converged": false,
+  "scientific_acceptance": false,
+  "plots": {
+    "/data/jpc/covalent-enzyme-design/analysis/direct_auto_checkpoints_20261202/run01/returned_065ps/direct_conditional_CI.png": "f48a8397f5d5c54007a8d5898d7ed1dbc4a9a9d83a1327fa644aee87e84b76bf",
+    "/data/jpc/covalent-enzyme-design/analysis/direct_auto_checkpoints_20261202/run01/returned_065ps/direct_overlap.png": "95727c5df51442493976566ee45d1bcdb4fc3abe389487f1507bae99dc4bcfa3",
+    "/data/jpc/covalent-enzyme-design/analysis/us_proton_refresh_20261202/relay204/checkpoint_15ps/relay_full_path.png": "06a0ba7e5d22b0ae7617c385c9976bc8bef6ba4b4d3a82d81153b45aaeb2ad6d",
+    "/data/jpc/covalent-enzyme-design/analysis/us_proton_refresh_20261202/relay204_overlap.png": "08dde06bb526cf5afd1ee901a731c3f4c646a6d06a52630aa7ce98df75a47a1e",
+    "/data/jpc/covalent-enzyme-design/analysis/us_proton_refresh_20261202/direct_opposite_start_joint.png": "990f5780f9d9de950d962a21f809fb123fcfdd5cde00487b92ea47a4e3b862fb"
+  }
+}

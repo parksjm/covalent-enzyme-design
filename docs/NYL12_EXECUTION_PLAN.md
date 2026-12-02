@@ -1,53 +1,102 @@
 # Nyl12 execution plan from December 2026
 
-**Current PI-authorized work (1 December request; native records dated
-2 December UTC).** Relay/direct US and redesign remain running. Matched design
-MD is deferred until more high-quality candidates are available.
+**Native checkpoint: 2 December 2026, approximately 09:45 EST (14:45 UTC).**
+Retain existing direct US, hydration and redesign. Matched WT/design MD remains
+explicitly deferred. Static counts below identify this observation, not live state.
 
-- **Four hydration histories are running/queued on Verbena.** Both states use
-  the accepted 101 ps acylenzyme parent and preserve common-atom mobility.
-  Retained: 98 real QM atoms, 8 links, charge −2, 274 DFTB valence electrons.
-  Removed: 89 real QM atoms, 7 links, charge −2, 254 valence electrons.
-  Whole-product deletion, one distant Na+ deletion, the explicit QM-carrier
-  ledger and native effective neutrality passed audit. Actual native heaters
-  are on physical cores 12–15; relay cores 0–11 remain intact. Continuation
-  `hydration_product_pair_20261202/attempt05` is waiting to adopt accepted
-  heating, then runs 5 ps equilibration and 25 ps production per replica.
-  Each future segment has a recorded, distinct thermostat seed. The completed
-  old thermal checks, active heating and queued adopters are separate states.
-  See `qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_product_pair_20261202/README.md`.
-  All waters remain MM during this access screen. A separate sidecar screens
-  the retained product amine as a possible base/network participant as well as
-  an obstruction. No reaction, attacking-water minimum or free energy is claimed.
-- **Relay support remains unresolved.** Collector05 and its CI waiter are
-  healthy; a copied older collection04 failure is explicitly classified.
-  Three histories have only their first 5 ps accepted, with no common eligible
-  post-discard data from all 12 yet. Early, nonpooled q_del means 0.473–0.525 Å
-  are closer to the 0.4 Å target than the older 0.63–0.83 Å population. This
-  is not reversible mixing or adequate MBAR support. Keep automatic 10/15 ps
-  gates and evaluate the actual new 204-state support, halves and uncertainty.
-- **Four DIRECT proton-coordinate histories are running on Azalea.** The six
-  earlier opposite-start histories show separated shared/Nalpha populations,
-  including the full nine-QM-H inventory. Eighteen native evaluations verified
-  compiled-build/repeat and tighter-SCF agreement at three geometries. A
-  different serialized frozen exterior failed prospective sensitivity limits;
-  it is not substituted or pooled. The new four histories preserve the exact
-  old exterior/two restraints and add q_act centers −0.3/+0.3 Å at coefficient
-  10, with two opposite starts per center. Native SCC, uncensored 67-state
-  bias-cache integration and stage seeds passed. They use audited physical
-  cores 2–5 and test midpoint feasibility, not whole-path convergence.
-  See `analysis/direct_proton_bridge_20261202/HANDOFF.md` and
-  `analysis/mechanism_support_review_20261202/report.md`. Diagnostic histories
-  do not automatically enter the published PMF.
-- **Paired ranking refreshes automatically.** The qualified finite follower
-  reranks only changed accepted inputs. Its first live checkpoint has 216
-  sequences, 92 complete pairs, 16 broad paired pose-recovery designs, nine
-  with at least three A/B sites per seed and two with at least three A sites
-  per seed. Eight designs share Pareto front 1; none is an established improved
-  catalyst. Use `analysis/paired_design_ranking_20261202/follower_release01/current/report.md`.
-  The laptop pull includes this current report. Source/acceptance manifests
-  retain missing/failed companions. The follower stops at the original
-  4 December 13:23:07 UTC deadline and never dispatches MD or other science jobs.
+- **Relay: new 204-history point is available.** All twelve new joint-coordinate
+  histories finished 15 ps production; discard the first 5 ps once per history.
+  The pooled fit has 160,800 retained frames. Its BGP projected maximum is
+  26.2429 kcal/mol, but the weakest bin has weight ESS 3.76 and one frame still
+  carries 50.87% of its weight. That frame comes from the NEW target1 sampling;
+  this is not persistence of the same old frame. There are 1,563 raw frames in
+  the bin, but their weights give ESS 3.76. Its joint features are approximately
+  (0.973, 1.305, 0.379) Å, in a rare tail of target1 rather than its bulk.
+  The added histories have not repaired that bottleneck. All 2,400 new retained frames have HG1 on the leaving N; paired
+  mean q_del differences are at most 0.0072 Å and half shifts at most 0.0106 Å.
+  This supports that basin, not reversible exchange or orthogonal convergence.
+  Prepare four bounded histories at (0.975, 1.30, 0.375) Å with existing
+  coefficients (75, 100, 100), opposite starts and independent streams; retain
+  the qualified ramps, 5 ps excluded equilibration and 15 ps production.
+  Discard the first 5 production ps once; assess at 10/15 ps before pooling.
+  Matching 200-refit uncertainty is running; do not reuse the old
+  192-history confidence interval. Inspect the new histories' proton coordinates,
+  opposite starts and halves before deciding another sampling allocation.
+  Current evidence: `analysis/us_proton_refresh_20261202/status.json` and
+  `relay204/checkpoint_15ps/` beneath the same directory.
+- **Direct: 65 ps at all 63 windows has a complete analysis packet.** The
+  75,600 retained frames give a hard-polyline projected maximum of 51.3990
+  kcal/mol. Only 15 frames support that peak (weight ESS 10.39). The peak's
+  bootstrap support is 0.965, below the publication threshold, so its interval
+  is unavailable. This is not a validated activation barrier. Direct uses hard
+  progress and relay's displayed point uses BGP; do not claim a matched-coordinate
+  numerical barrier comparison. Forty Violet engines continue toward 100 ps;
+  the finite follower analyzes subsequent common 5 ps checkpoints automatically.
+  Use `analysis/direct_auto_checkpoints_20261202/run01/latest_complete.json`.
+- **Proton location is explicit; mixing is unresolved.** All six original and
+  four added direct diagnostic histories finished 15 ps production, with 10 ps
+  retained each. Evaluate all nine real QM N/O-bound hydrogens, preserving shared
+  states. The four added midpoint histories have HG1 on Nalpha in every retained
+  frame and zero target attainment within 0.3 Å. Opposite-start agreement here
+  means collapse into the same basin, not reversible proton exchange. At q_act
+  target −0.3 Å, the coefficient-10 restraint retains about 10.5 kcal/mol of
+  bias energy; the target is algebraically compatible with the original two CVs.
+  The authorized next bounded test changes only that coefficient to 50 for two
+  opposite starts, contingent on native force/energy, SCC and inventory canaries.
+  Keep these diagnostics separate from the global PMF. See
+  `analysis/us_proton_refresh_20261202/report.md`.
+- **Four matched product-state hydration replicas are in production on Verbena.**
+  Attempt05 successfully adopted heating; 5 ps equilibration is excluded.
+  At the matched first 5 ps, all four have zero near-attack waters. The closest
+  water remains 4.66–4.78 Å from the acyl carbon with closest-frame attack angles
+  61–77 degrees. Product removal has not yet produced catalytic hydration.
+  The retained product occasionally donates a hydrogen bond to water; this is
+  not evidence that it accepts the water proton as a general base. An endpoint
+  attack-cone screen shows a small accessible region after product removal,
+  with active acyl-chain/Thr/Asn atoms dominating the remaining steric obstruction.
+  This geometric diagnostic is not a free energy calculation. Preserve the
+  two retained and two removed 25 ps runs, exact charge/link audits, distinct
+  stage seeds and four-core allocation. All waters remain MM. Evidence:
+  `analysis/hydration_assessment_20261202/README.md` and `ATTACK_CONE.md`.
+- **Design ranking has improved in paired seeds.** Of 216 designs in the fixed
+  ranking universe, 109 pairs are complete, 100 pending and seven failed;
+  21 have paired pose recovery, eleven have at least three A/B sites per seed,
+  and four have at least three A sites per seed. Balanced012, balanced047 and
+  balanced048 have AAAA in both seeds; tail28 has three/four A sites. The first
+  uses the 2+2 register, the latter two the 3+1 register, all with approved
+  positive phi. These are structural candidates, not activity predictions.
+  Use the live, finite `analysis/paired_design_ranking_20261202/follower_release01/current/`
+  report and common inspection directory. Audit actual prediction/Amber workers
+  independently of the ranking follower; missing downstream capacity must not
+  be mistaken for an active relaxation queue.
+
+**Execution follow-up, 2 December 15:03 UTC (10:03 EST).** Two paired native
+canaries for the new four-history relay joint-tail release are running on
+Verbena (`relay_jointtail4_gate01_20261202`, cores 0–3). Four 15 ps histories
+remain conditional on native qualification; they are not already production.
+The four matching relay CI workers were moved to separate physical cores 4–7,
+leaving hydration on 12–15. No scientific process was stopped for this change.
+On Azalea, four native evaluations verified the k10→k50 proton-bias energy and
+gradient differences at both starts; maximum gradient residual is below
+2.7e−4 kcal mol−1 Å−1. Two native 100-step canaries are running on cores 2/3
+in `direct_k50_audit_canary06_20261202`; the finite separate
+`direct_k50_prod_gate06_20261202` waits for acceptance before 15 ps production.
+Parser-failed earlier audit attempts are preserved and contribute no samples.
+See `analysis/us_proton_refresh_20261202/k50_handoff.json`.
+
+Redesign prediction continues on both Violet GPUs. The downstream bottleneck
+was repeated validation of identical frozen inputs plus an entire-journal
+verification for every pending-resource event. The separate source05 controller
+now deduplicates input verification within each sweep, preserves fresh artifact
+checks and hash-conflict failures, and batches routine audit records into a
+synced append-only trace with a main-journal digest. Actual scientific launches
+retain separate logging gates; logging failure aborts the sweep. Thirteen
+focused tests and a copied-native-state no-dispatch qualification passed.
+`nyl12_balanced144_downstream05_20261202` preserves the original science plan
+and deadline. Only verified superseded controller processes were replaced;
+independent prediction, preparation and Amber jobs were preserved. At this
+observation, 236/290 prediction tasks and 102 Amber/endpoint stages were complete
+in this downstream campaign. These task counts differ from paired-design counts.
 
 Burgin et al. PETase is now cited as R69 in the manuscript; ATESA and the
 committor-histogram reference are R70/R71. Retain current US/MBAR, use the new
