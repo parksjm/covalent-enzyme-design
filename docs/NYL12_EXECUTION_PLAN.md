@@ -1,5 +1,64 @@
 # Nyl12 execution plan from December 2026
 
+**Current PI-authorized work (1 December request; native records dated
+2 December UTC).** Relay/direct US and redesign remain running. Matched design
+MD is deferred until more high-quality candidates are available.
+
+- **Four hydration histories are running/queued on Verbena.** Both states use
+  the accepted 101 ps acylenzyme parent and preserve common-atom mobility.
+  Retained: 98 real QM atoms, 8 links, charge −2, 274 DFTB valence electrons.
+  Removed: 89 real QM atoms, 7 links, charge −2, 254 valence electrons.
+  Whole-product deletion, one distant Na+ deletion, the explicit QM-carrier
+  ledger and native effective neutrality passed audit. Actual native heaters
+  are on physical cores 12–15; relay cores 0–11 remain intact. Continuation
+  `hydration_product_pair_20261202/attempt05` is waiting to adopt accepted
+  heating, then runs 5 ps equilibration and 25 ps production per replica.
+  Each future segment has a recorded, distinct thermostat seed. The completed
+  old thermal checks, active heating and queued adopters are separate states.
+  See `qmmm/pa6_flipped_model30/13_deacylation_pilot/hydration_product_pair_20261202/README.md`.
+  All waters remain MM during this access screen. A separate sidecar screens
+  the retained product amine as a possible base/network participant as well as
+  an obstruction. No reaction, attacking-water minimum or free energy is claimed.
+- **Relay support remains unresolved.** Collector05 and its CI waiter are
+  healthy; a copied older collection04 failure is explicitly classified.
+  Three histories have only their first 5 ps accepted, with no common eligible
+  post-discard data from all 12 yet. Early, nonpooled q_del means 0.473–0.525 Å
+  are closer to the 0.4 Å target than the older 0.63–0.83 Å population. This
+  is not reversible mixing or adequate MBAR support. Keep automatic 10/15 ps
+  gates and evaluate the actual new 204-state support, halves and uncertainty.
+- **Four DIRECT proton-coordinate histories are running on Azalea.** The six
+  earlier opposite-start histories show separated shared/Nalpha populations,
+  including the full nine-QM-H inventory. Eighteen native evaluations verified
+  compiled-build/repeat and tighter-SCF agreement at three geometries. A
+  different serialized frozen exterior failed prospective sensitivity limits;
+  it is not substituted or pooled. The new four histories preserve the exact
+  old exterior/two restraints and add q_act centers −0.3/+0.3 Å at coefficient
+  10, with two opposite starts per center. Native SCC, uncensored 67-state
+  bias-cache integration and stage seeds passed. They use audited physical
+  cores 2–5 and test midpoint feasibility, not whole-path convergence.
+  See `analysis/direct_proton_bridge_20261202/HANDOFF.md` and
+  `analysis/mechanism_support_review_20261202/report.md`. Diagnostic histories
+  do not automatically enter the published PMF.
+- **Paired ranking refreshes automatically.** The qualified finite follower
+  reranks only changed accepted inputs. Its first live checkpoint has 216
+  sequences, 92 complete pairs, 16 broad paired pose-recovery designs, nine
+  with at least three A/B sites per seed and two with at least three A sites
+  per seed. Eight designs share Pareto front 1; none is an established improved
+  catalyst. Use `analysis/paired_design_ranking_20261202/follower_release01/current/report.md`.
+  The laptop pull includes this current report. Source/acceptance manifests
+  retain missing/failed companions. The follower stops at the original
+  4 December 13:23:07 UTC deadline and never dispatches MD or other science jobs.
+
+Burgin et al. PETase is now cited as R69 in the manuscript; ATESA and the
+committor-histogram reference are R70/R71. Retain current US/MBAR, use the new
+coordinate/state diagnostics and hydration controls now, and prepare a bounded
+unbiased committor qualification after support/basin checks. A full TPS/iLMax
+rollout and transmission-coefficient estimates remain prospective. There is
+no new software dependency or restarted production PMF campaign.
+
+The dated blocks below preserve earlier checkpoints. Current native JSON and
+handoff records above determine execution state.
+
 **1 December evening review — current decision priorities.** The design audit
 pins snapshot `20261202T031510996681Z` (22:15 EST): 53 published design models,
 26 with at least three Tier A sites from 24 sequences; 16 models are AAAA.
@@ -40,14 +99,14 @@ Six opposite-start diagnostic histories remain separate from pooled direct
 statistics pending their own support and native Amber-build equivalence gates;
 MBAR cross-host numerical parity does not qualify Sander Hamiltonian identity.
 
-Next design gate: finish matched seed comparisons, protection/maturation and
-assembly checks, then select a small diverse MD set (up to two designs and WT)
-with explicit neutral Nalpha/Asp protonation, mutation-dependent charge/ions
-and existing RESP/GAFF2 parameters. MD is a separately scripted comparison;
-static scores do not establish improved catalysis. Final experimental panels
-require expression, maturation and product/activity checks, with purified WT
-and a few leads where feasible. Do not wait for design QM/MM PMFs before PI
-nomination if structural/dynamic evidence supports testing.
+Next design gate: complete paired-seed ranking, protection/maturation and
+assembly assessment as the existing bounded campaign finishes. **PI update:
+matched MD for WT and leads is deferred until more high-quality candidates are
+available.** Do not submit or prepare matched design MD automatically from a
+Tier A or Pareto result. Its future preparation needs matched protonation,
+mutation-dependent charge/ions and existing RESP/GAFF2 parameters. Final
+experimental panels still require expression, maturation and activity/product
+checks. Design QM/MM PMFs are not mandatory before PI nomination.
 
 Hydration is complete at 151 distinct ps with zero near-attack frames. Four
 Verbena physical cores are currently outside the 12 relay-core allocation.
@@ -571,7 +630,8 @@ practical consequence of product residence before investing in an uncertain
 exit route through the fixed environment. Use current relay acylenzyme endpoint
 conformations as additional seeds only after explicit bond/proton/state matching;
 the original correlated hydration forks do not sample independent conformations.
-No new deacylation dynamics or product removal has been launched by this review.
+The PI subsequently authorized and launched the four-history comparison;
+consult the latest execution block and native continuation05 records above.
 
 For the released-product model, remove the *entire* disconnected 40-atom
 fragment and rebuild/equilibrate local solvent while retaining QM treatment of

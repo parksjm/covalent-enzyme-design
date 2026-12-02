@@ -117,3 +117,20 @@ command manifest, but do not feed long provenance paths to Fortran OPEN.
 The current repair uses an isolated source overlay; backport the tested small
 argv correction to the central relaxation module after active source bindings
 are retired or confirmed unaffected. Do not edit a file pinned by live US.
+
+
+## Segmented stochastic trajectories: explicit seed audit
+
+Sander initializes its random stream for each invocation; do not infer RNG
+continuity from `irest=1` or a coordinate/velocity NetCDF restart. Preserve the
+exact native source/runtime evidence. Use deterministic, distinct positive
+`ig` values per replica and segment, with a recorded seed table and collision
+checks across the entire continuous history. Paired experimental states may
+share an explicitly declared seed schedule; independent replicas must not.
+Do not repeat one fixed thermostat seed at every 5 ps restart. Keep existing
+source-pinned inputs unchanged; correct future work in a versioned continuation.
+A copied workflow's seed semantics must be checked before production, not
+inferred from its master-seed label. Source checks and actual MDIN audits for
+all original20 direct production blocks and the new proton diagnostics are
+retained in `analysis/mechanism_support_review_20261202/thermostat_seed_audit.json`.
+The new hydration continuation independently qualifies its stage seed schedule.

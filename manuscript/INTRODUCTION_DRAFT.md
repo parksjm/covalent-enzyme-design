@@ -41,9 +41,9 @@ methods provide complementary approaches to this task [R3,R12,R13].
 
 The present workflow is being developed to connect product-defined substrate
 chemistry, audited covalent-state models and QM/MM reaction geometries to
-structure-conditioned sequence design. Catalytic motifs will guide focused
-LigandMPNN redesign and, where required, RFdiffusion3 backbone diversification
-[R10,R11]. Candidate sequences will be assessed in both covalent and independent
+structure-conditioned sequence design. Catalytic geometries guide symmetry-tied LigandMPNN redesign on existing
+MD/QM/MM backbones [R10]. RFdiffusion3 is outside the current production
+protocol; optional future backbone diversification requires separate validation. Candidate sequences will be assessed in both covalent and independent
 noncovalent complexes, accounting for the four equivalent active sites of the
 mature Nyl12 assembly. Additional checks on acyl-enzyme hydrolysis and product
 accessibility will test whether improvement around the first transition state
@@ -139,3 +139,9 @@ embedded pathway geometries. Numerical convergence, intermediate stability and
 biochemical plausibility will be assessed separately; an asynchronous or
 energetically unfavorable driven path is not by itself evidence of optimizer
 failure or of the native catalytic mechanism.
+
+A methodological precedent is the DFTB3/MM PETase study of Burgin et al.,
+which combined transition-path sampling, learned reaction coordinates,
+committor validation and umbrella/MBAR free energies [R69]. It motivates
+separate evaluation of pathway connectivity, dynamical bottlenecks and
+acylenzyme hydration rather than selection by projected PMF smoothness alone.

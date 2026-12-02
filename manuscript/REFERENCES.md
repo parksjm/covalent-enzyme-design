@@ -494,3 +494,26 @@ a joint multistate optimization objective.
   assembly validation; not evidence that catalytic geometry or activity survives
   complete Nyl12 redesign. Related official inference/model documentation:
   https://github.com/dauparas/LigandMPNN
+
+
+## Reaction-coordinate validation and polymer-hydrolase precedent (reviewed 1 December 2026)
+
+- **R69.** Burgin, T.; Pollard, B. C.; Knott, B. C.; Mayes, H. B.;
+  Crowley, M. F.; McGeehan, J. E.; Beckham, G. T.; Woodcock, H. L.
+  *The reaction mechanism of the Ideonella sakaiensis PETase enzyme*.
+  Communications Chemistry **2024**, 7, 65.
+  https://doi.org/10.1038/s42004-024-01154-x .
+  Full primary published PDF reviewed, especially Methods pages8–10:
+  https://pure.port.ac.uk/ws/portalfiles/portal/84796797/The_reaction_mechanism_of_the_Ideonella_sakaiensis_PETase_enzyme.pdf .
+  PETase mechanistic precedent; does not establish the Nyl12 reaction coordinate.
+- **R70.** Burgin, T.; Ellis, S.; Mayes, H. B.
+  *ATESA: An Automated Aimless Shooting Workflow*.
+  Journal of Chemical Theory and Computation **2023**, 19 (1), 235–244.
+  https://doi.org/10.1021/acs.jctc.2c00543 . Online15December2022;
+  issue10January2023. Primary indexed abstract and official software reviewed:
+  https://github.com/team-mayes/atesa . Installation/deployment is prospective;
+  the present workstation jobs do not use ATESA.
+- **R71.** Peters, B. *Using the histogram test to quantify reaction coordinate
+  error*. Journal of Chemical Physics **2006**, 125, 241101.
+  https://doi.org/10.1063/1.2409924 . Finite-shooting noise must be distinguished
+  from the intrinsic spread of committors at a proposed dividing surface.

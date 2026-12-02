@@ -133,9 +133,32 @@ pull_tier_a_review() {
     fi
 }
 
+pull_paired_design_ranking() {
+    local root=/data/jpc/covalent-enzyme-design/analysis/paired_design_ranking_20261202/follower_release01
+    local pinned
+    pinned=$(ssh "$remote" readlink -f "$root/current")
+    if [[ $pinned != "$root"/cycles/checkpoint_* ]]; then
+        echo "Unexpected paired-ranking snapshot path: $pinned" >&2
+        return 1
+    fi
+    local target="$destination/analysis/paired_design_ranking_20261202/current"
+    local files
+    files=$(ssh "$remote" cat "$pinned/TRANSFER_FILES.txt")
+    local args=(-rtpvz --safe-links)
+    if [[ $dry_run -eq 1 ]]; then args+=(--dry-run); else mkdir -p "$target"; fi
+    rsync "${args[@]}" \
+        --files-from=<(printf '%s\nMANIFEST.sha256\nTRANSFER_FILES.txt\n' "$files") \
+        "$remote:$pinned/" "$target/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$target" && "${checksum[@]}" MANIFEST.sha256)
+        echo "Current paired-seed ranking: $target/report.md"
+    fi
+}
+
 if [[ $designs_only -eq 1 ]]; then
     pull_current_designs
     pull_tier_a_review
+    pull_paired_design_ranking
     exit 0
 fi
 
@@ -1534,6 +1557,7 @@ fi
 # All current qualified design models, private curated immutable snapshot.
 pull_current_designs
 pull_tier_a_review
+pull_paired_design_ranking
 
 
 # Historical source-validated direct55ps point, overlap, halves and completed200-refit CI.

@@ -1966,3 +1966,44 @@ the relaxed structure. Full directional scores, normalization counts, atom
 names, ligand assignments and register measurements are retained in the
 private source-hashed review. No calibrated confidence cutoff or activity
 model is inferred from these selected examples.
+
+### Methodological implications of the PETase precedent
+
+Burgin et al. examined both half-reactions and removed the first product before
+re-equilibrating their deacylation model [R69]. Their results also illustrate
+that a tetrahedral geometry need not be a metastable intermediate. These
+observations motivate a retained/released-product hydration comparison and
+validation of the Nyl12 transition region, without transferring PETase's
+catalytic residues, reaction coordinate or numerical barrier to Nyl12.
+
+The present projected maxima and selected redesign parents remain conditional
+on the sampled reaction states. Persistent proton-state initialization effects
+require explicit joint-coordinate assessment. A narrow MBAR interval, two
+geometrically connected endpoints or a smooth projection cannot certify a
+transition-state ensemble. No committor, transition-path-sampling or dynamical
+transmission-coefficient result is claimed for the current Nyl12 campaign.
+
+### Opposite-start tests expose a hidden proton coordinate
+
+In the direct-seeded window026 diagnostics, retained shared-proton starts and
+Nalpha-protonated starts have disjoint empirical joint-coordinate histograms.
+At window027 one shared start moves toward Nalpha, without repeated deep-state
+exchange. All nine qualified N/O-bound QM hydrogens were audited; the two
+original Nalpha hydrogens remain attached, so the difference is not a hidden
+substitution of which proton reaches the leaving nitrogen. These initial
+5ps retained histories do not establish equilibrium populations. Four new
+midpoint histories therefore resolve q_act while preserving the old two
+bias terms and exact exterior. Their launch and native acceptance do not
+constitute improved global PMF convergence.
+
+Early, excluded preparation/first-discard blocks of the new relay histories
+approach q_del=.473–.525Å, closer to the target.4Å than the older population.
+No common10ps checkpoint yet exists for those12 histories; these observations
+are geometric diagnostics, not samples in a new204-state free-energy fit.
+
+Compiled-build and tighter-SCF comparisons at three direct native geometries
+showed identical energies and all12495 measured active-force components.
+Changing the frozen exterior by up to3.815e−6Å produced small but detectable
+energy/force changes and failed prospectively fixed sensitivity tolerances.
+The original exterior is retained, frozen forces are not claimed measured,
+and the diagnostic proton histories are not automatically pooled.

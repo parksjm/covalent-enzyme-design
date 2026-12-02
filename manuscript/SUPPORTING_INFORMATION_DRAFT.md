@@ -1971,3 +1971,62 @@ excluded target approach/equilibration, fresh recorded300K thermostat seeds,
 and the same once-only5ps production discard. Contributing frames are not
 censored by HG1 owner. Metadata, numerical and chemical acceptance are separate
 from trajectory-distribution agreement and sampling convergence.
+
+### Prospective transition-region checks and product-state hydration controls
+
+For subsequent committor qualification record the exact candidate-frame IDs,
+chemical basin definitions, independent velocity seeds, temperature, dynamics,
+frozen atoms, force/SCC precision and maximum trajectory length. Report
+per-configuration committed/uncommitted counts and uncertainty; the histogram
+width includes finite-shot noise [R71]. No numeric success cutoff, favorable
+subset or low barrier will be selected retrospectively.
+
+The newly authorized hydration comparison contains two product-retained and
+two product-removed histories from a common accepted 101 ps acylenzyme parent,
+with paired independent velocity seeds, matched 1 ps heating, 5 ps equilibration
+and 25 ps production in 5 ps blocks. All waters remain classical during the
+access screen; chemical water activation requires a separately audited whole
+QM water. Product removal includes transferred HG1 and the entire disconnected
+amine-ended fragment. Its formal net −1 differs from its neutral NH2 head.
+A neutral capped QM fragment is removed, preserving QM charge −2 while real
+QM atoms/links/electrons change from 98/8/368 to 89/7/342. Record full native
+charge/counterion and carrier-bookkeeping audits rather than substituting a
+RESP charge sum for a formal quantum charge. Actual native acceptance and
+launch records determine whether each branch proceeded; preparation alone
+is not a completed hydration or free-energy result.
+
+Formal electron counts above use nuclear atomic numbers plus link hydrogens
+minus formal charge. DFTB uses valence electrons: the retained/removed region
+inventories correspond to 274/254 valence electrons, respectively. Removing
+the neutral capped C2H7N fragment removes 26 formal all-electron or20 valence
+electrons. Native code did not print an independently parsed electron scalar;
+that field remains unavailable rather than claiming direct solver confirmation.
+
+The removed-product carrier topology additionally deletes one distant Na+
+selected using minimum-image solute distances in the truncated-octahedral box.
+The original Thr HG1 carrier partial charge is +0.407e; removing that atom
+with its product fragment requires an explicit +0.407e bookkeeping entry on
+the retained QM OG1 carrier atom before topology stripping. This is not a
+new physical Thr-acyl partial-charge parameter: native QMMM zeroes those QM
+carrier charges, while adjust_q=2 uses their sum to conserve total charge.
+The native small-residual correction and final effective system charge are
+audited for each state. An alternative placement of the same ledger amount
+on another QM carrier atom gives identical native SCC energy and all printed
+energy components (component resolution 0.0001 kcal/mol). That is not a claim
+of tighter component-energy precision. Neither an MM ion nor an MM solvent
+partial charge is fractionalized to compensate. Common-atom movable membership
+is preserved exactly; deleting40 movable product atoms changes 4165 to4125
+movable atoms without reducing the original12 Å shell. Surrounding TIP3P
+waters are retained and equilibrate into the vacated cavity.
+
+Thermal acceptance is stage-specific. A first short, 100-step initialization
+from newly minimized coordinates cooled from near300 K to171–174 K; it failed
+the stationary-temperature check despite passing SCC, chemical and boundary
+checks. Those outputs are retained. The continuation uses the qualified1 ps
+25→300 K heating stage, then5 ps equilibration before25 ps production.
+Thermostat streams are explicitly distinct per replica/segment; restart files
+are not assumed to carry Sander's process-local random generator state.
+Any reused preparatory stage retains its original source, seed and acceptance
+identity. Matched product states may share a declared stage-seed schedule,
+while independent replicas have disjoint streams. No initial-temperature or
+seed correction is applied silently to a source-pinned running release.

@@ -2990,3 +2990,34 @@ These assignments describe the modeled oligomer; experimental activity and
 product distributions require separate measurements.
 The acyl-side fragment remains enzyme-bound after acylation and is released
 only upon deacylation; the leaving-side fragment is the amine product.
+
+### Prospective validation of the Nyl12 transition region
+
+ATESA automates aimless shooting, coordinate inference and committor testing
+[R70]; this is a methodological option, not the software used in current runs.
+We retain the established US/MBAR Hamiltonian and statistical procedure.
+After joint support and endpoint-basin checks, a bounded prospective test will
+sample distinct maximum-bin and shoulder configurations with newly drawn
+thermal velocities and no umbrella forces. Chemical basins must be defined
+from independent bond/proton inventories before shooting. Commitment to each
+basin and unresolved trajectories will be reported separately with binomial
+uncertainty; short trajectories that fail to commit will not be relabeled as
+reactants or products. A coarse initial shooting set is a diagnostic, not a
+fully resolved committor histogram [R71]. This validation has not yet run.
+
+Any later coordinate-learning model must use actual unbiased shooting outcomes,
+with held-out parent configurations/histories. Umbrella centers, projected s
+values or correlated neighboring frames are not independent commitment labels.
+Velocity-dependent inference additionally requires qualified velocity records.
+A changed projection can be applied to existing MBAR weights only where those
+samples provide support; it cannot create missing joint-coordinate populations.
+New pathway-confining restraints would define a new sampling/conditioning
+protocol and must enter the bias accounting explicitly. No such restraint is
+added merely to make a direct/relay comparison look smoother.
+
+Rate estimates require a justified reactant reference and dividing surface.
+The illustrative Eyring table uses an assumed transmission coefficient, not a
+measured Nyl12 dynamical correction. A future transmission-coefficient estimate
+requires reactive-flux/recrossing analysis and cannot be copied from PETase.
+A full TPS/inertial-likelihood campaign is a separate optional escalation if
+bounded coordinate validation fails; current US is not restarted for it.

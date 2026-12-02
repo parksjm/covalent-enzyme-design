@@ -605,3 +605,25 @@ The student `evidence/pka/source_mapping.json` records exact source hashes
 and filtered precursor rows. Manuscript pKa Methods/Results retain corrected
 values, unmodified precursor-mutation caveats and explicit MCCE rejection
 status. No new pKa calculation was performed for this consolidation.
+
+
+## PETase reaction-coordinate precedent — reviewed 1 December 2026
+
+R69 (Burgin et al., Communications Chemistry2024,7,65; DOI
+10.1038/s42004-024-01154-x) was reviewed in the published primary PDF,
+especially Methods pages8–10, through the Portsmouth institutional repository.
+The publisher and PMC interfaces failed through automated access; this did
+not prevent full PDF review. Source:
+https://pure.port.ac.uk/ws/portalfiles/portal/84796797/The_reaction_mechanism_of_the_Ideonella_sakaiensis_PETase_enzyme.pdf .
+The manuscript distinguishes its methodological precedent from the Nyl12
+results and from prospective new methods. R70 ATESA bibliographic metadata
+was checked against PubMed36520006 and its official software README; the
+software has not been installed or used. R71 histogram-test DOI/metadata
+were checked against PubMed17199332. The cited finite-shooting uncertainty
+principle does not certify a small Nyl12 pilot as a converged committor test.
+
+The current Nyl12 actions preserve existing US/statistical methods, add a
+source-pinned product-state hydration comparison and quantify direct proton
+mixing. Matched design MD is explicitly deferred by the PI. Any future TPS,
+inertial-likelihood or transmission-coefficient calculation needs its own
+qualified native implementation and is not represented as completed work.
