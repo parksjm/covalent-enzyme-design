@@ -2108,3 +2108,27 @@ Thirty-one sequences retain at least three A/B sites in both seeds. The
 matched WT controls yield four and three Tier A sites, with four A/B sites
 in both seeds. Selection therefore uses paired geometry, catalytic
 alignment, protein and substrate interface metrics and sequence diversity.
+
+### Additional umbrellas sample the projected bins but leave weights concentrated
+
+Adding four 15 ps relay histories to the 204-history fit increases the
+s = 0.7625 bin count from 1,563 to 1,577. The Kish weight ESS falls from
+3.76 to 1.31. A new configuration at s = 0.77374 in the same bin accounts for
+87.3% of its weight. The 208-history BGP maximum remains 26.24 kcal/mol.
+The newly sampled configuration lies in a joint-coordinate tail of the
+added umbrellas. This bin requires more support from independent histories.
+
+In the direct-seeded analysis, three targeted 15 ps histories contribute
+120 post-discard peak-bin frames in addition to the original fifteen.
+All three settle with HG1 nearest the leaving nitrogen. The conditional
+66-history peak is 52.93 kcal/mol, and weight ESS falls from 10.38 to 3.07.
+The two largest contributions are original frames in different proton
+coordinate regions. A restraint centered between them can populate the
+projected bin while leaving the high-weight regions poorly sampled.
+The relay and direct points retain their respective BGP and hard projections
+and should be interpreted within those definitions.
+
+None of 4,000 saved production configurations from the two retained-product
+and two removed-product 50 ps hydration replicas has a near-attack water
+with a qualifying base interaction. This local comparison motivates
+examining alternative acylenzyme conformations and solvent access.

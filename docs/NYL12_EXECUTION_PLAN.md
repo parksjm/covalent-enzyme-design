@@ -1,11 +1,15 @@
 # Nyl12 execution plan from December 2026
 
 **3 December checkpoint.** The four relay joint-tail histories completed 15 ps
-per history. A separate 208-history diagnostic fit is running on Verbena after
-native acceptance and cross-bias verification. Compare BGP weight ESS,
-maximum frame share, opposite-start chemistry, and early/late support around
-s = 0.7625 before allocating additional dynamics. The completed 204-history
-profile and matching uncertainty remain separately identified.
+per history. The accepted 208-history refit has 161,600 retained frames and a
+connected overlap graph. The four new histories added 14 raw frames to the
+s = 0.7625 bin. Its Kish weight ESS fell from 3.76 to 1.31, while the largest
+frame share rose from 50.9% to 87.3%. The dominant frame is from
+tail_validation_Nalpha at BGP s = 0.77374 and joint coordinates
+(q_acyl,q_act,q_del) = (1.171,1.247,0.291) Å. The projected maximum remains
+26.24 kcal/mol. The diagnostic point and ordered-overlap plots were recovered
+from the unchanged native fit after a plot-only missing-metadata error.
+The 204-history confidence band is separate.
 
 The direct continuation reached 75 ps across all 63 windows and continues
 toward 100 ps. The current projected maximum is 51.79 kcal/mol with 15 saved
@@ -20,10 +24,15 @@ passed exact topology and frozen-exterior checks. Its projected maximum is
 histories broadly agree on proton ownership while weights remain concentrated.
 The original 75 ps publication retains its own confidence analysis. The
 66-history point requires separate uncertainty and additional support before
-promotion.
+promotion. The two principal peak contributors are original configurations
+from windows 27 and 30 at q_act approximately −1.52 and −0.14 Å, respectively.
+Four new Azalea histories are in preparation in
+`direct_actualmodes11_20261203`: two measured target centers with two distinct
+native starts each. Native target canaries gate any production. See
+`analysis/sampling_checkpoint_20261203` for the two diagnostic fits and plots.
 
-The four product-state hydration histories completed 50 ps each. The latest
-2,000 frames have no near-attack water, water-to-base hydrogen bond or joint
+The four product-state hydration histories completed 50 ps each. All
+4,000 frames have no near-attack water, water-to-base hydrogen bond or joint
 candidate. Closest approaches were 4.09–4.62 Å in the continuation with
 angles 73–83 degrees at the respective minima. All waters remain MM. Inspect
 water access and local acylenzyme shape before choosing a new hydration
