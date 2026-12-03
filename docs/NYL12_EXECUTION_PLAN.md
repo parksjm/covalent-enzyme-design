@@ -10,6 +10,12 @@ tail_validation_Nalpha at BGP s = 0.77374 and joint coordinates
 26.24 kcal/mol. The diagnostic point and ordered-overlap plots were recovered
 from the unchanged native fit after a plot-only missing-metadata error.
 The 204-history confidence band is separate.
+Two new histories target this dominant neighborhood at (1.17,1.25,0.29) Å
+with the original 75/100/100 coefficients, opposite native proton contexts
+and independent seeds. Verbena session `relay_actualpeak2_gate02_20261203`
+uses physical cores 4 and 5. Verify native canaries, target occupancy,
+neighboring bins and both retained halves before evaluating new weighted
+support. Production is gated and automatic pooling is disabled.
 
 The direct continuation reached 75 ps across all 63 windows and continues
 toward 100 ps. The current projected maximum is 51.79 kcal/mol with 15 saved
