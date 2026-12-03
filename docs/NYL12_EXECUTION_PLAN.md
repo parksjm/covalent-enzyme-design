@@ -1,5 +1,44 @@
 # Nyl12 execution plan from December 2026
 
+**3 December checkpoint.** The four relay joint-tail histories completed 15 ps
+per history. A separate 208-history diagnostic fit is running on Verbena after
+native acceptance and cross-bias verification. Compare BGP weight ESS,
+maximum frame share, opposite-start chemistry, and early/late support around
+s = 0.7625 before allocating additional dynamics. The completed 204-history
+profile and matching uncertainty remain separately identified.
+
+The direct continuation reached 75 ps across all 63 windows and continues
+toward 100 ps. The current projected maximum is 51.79 kcal/mol with 15 saved
+frames, all from the early half, and weight ESS 10.38. The missing conditional
+interval at this peak reflects inadequate bootstrap support. The three new
+actual-peak diagnostics each completed 15 ps. After one 5 ps discard, the
+three histories supplied 24, 48, and 48 peak-bin frames, all with HG1 nearest
+the leaving nitrogen. These counts establish successful population of the
+targeted region. The completed conditional 66-history fit used all cross-bias energies and
+passed exact topology and frozen-exterior checks. Its projected maximum is
+52.93 kcal/mol, with 135 raw peak frames but weight ESS 3.07. The targeted
+histories broadly agree on proton ownership while weights remain concentrated.
+The original 75 ps publication retains its own confidence analysis. The
+66-history point requires separate uncertainty and additional support before
+promotion.
+
+The four product-state hydration histories completed 50 ps each. The latest
+2,000 frames have no near-attack water, water-to-base hydrogen bond or joint
+candidate. Closest approaches were 4.09–4.62 Å in the continuation with
+angles 73–83 degrees at the respective minima. All waters remain MM. Inspect
+water access and local acylenzyme shape before choosing a new hydration
+strategy or promoting a water to QM.
+
+The 96-design continuation completed 192 accepted models and yielded 17
+individual AAAA models, with zero paired AAAA sequences. The combined
+312-design ranking has 11 paired AAAA and 31 designs passing at least three
+A/B sites per seed. The next milestone is a 12-variant primary panel plus
+reserves reviewed against WT, with both substrate registers represented
+where supported. Use the registered selection protocol and the new private
+inspection bundles under `analysis/design_review_20261203`. Review current
+candidates before allocating another generation batch.
+
+
 **Evening native checkpoint, 2 December 2026, approximately 18:00 EST
 (23:00 UTC).** The earlier dated observations below are historical.
 

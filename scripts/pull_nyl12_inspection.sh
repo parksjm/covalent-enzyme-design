@@ -155,10 +155,31 @@ pull_paired_design_ranking() {
     fi
 }
 
+pull_design_review() {
+    local package=$1
+    local source=/data/jpc/covalent-enzyme-design/analysis/design_review_20261203/$package
+    local target="$destination/analysis/design_review_20261203/$package"
+    local files
+    files=$(ssh "$remote" cat "$source/TRANSFER_FILES.txt")
+    local args=(-rtpvz --safe-links)
+    if [[ $dry_run -eq 1 ]]; then args+=(--dry-run); else mkdir -p "$target"; fi
+    rsync "${args[@]}" --files-from=<(printf '%s\n' "$files") "$remote:$source/" "$target/"
+    if [[ $dry_run -eq 0 ]]; then
+        (cd "$target" && "${checksum[@]}" MANIFEST.sha256)
+        if [[ $package == pymol ]]; then
+            echo "All AAAA plus WT PyMOL: $target/load_all.pml"
+        else
+            echo "WT and design metrics: $target/model_metrics.csv"
+        fi
+    fi
+}
+
 if [[ $designs_only -eq 1 ]]; then
     pull_current_designs
     pull_tier_a_review
     pull_paired_design_ranking
+    pull_design_review pymol
+    pull_design_review tables
     exit 0
 fi
 
@@ -1558,6 +1579,8 @@ fi
 pull_current_designs
 pull_tier_a_review
 pull_paired_design_ranking
+pull_design_review pymol
+pull_design_review tables
 
 
 # Historical source-validated direct55ps point, overlap, halves and completed200-refit CI.

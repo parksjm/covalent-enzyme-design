@@ -2095,3 +2095,16 @@ WT, but ligand contact-union ipSAE2 remains below WT for all eight. These
 results support structural prioritization while leaving expression, precursor
 maturation, substrate persistence and hydrolytic activity unresolved. The SI
 table reports registered aliases, actual substitutions and matched metrics.
+
+### Paired structural screen after the 96-design continuation
+
+The latest 312-design comparison has 297 complete seed pairs. Eleven
+sequences achieve positive-phi Tier A at all four sites in both seeds
+(3.5% of generated designs in this ranking and 3.7% of complete pairs).
+Seventy-two of 606 accepted design models achieve AAAA individually.
+The 96-sequence continuation contributes 192 accepted models, including
+17 individual AAAA models, with no AAAA sequence reproduced in both seeds.
+Thirty-one sequences retain at least three A/B sites in both seeds. The
+matched WT controls yield four and three Tier A sites, with four A/B sites
+in both seeds. Selection therefore uses paired geometry, catalytic
+alignment, protein and substrate interface metrics and sequence diversity.

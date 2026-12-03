@@ -165,3 +165,31 @@ acceptance evidence. Existing core314 automation independently writes its
 geometric ranking after the native/Amber/assembly canary and final collection;
 that geometric report must not be presented as a complete cross-cohort Pareto
 comparison until the confidence and sequence evidence contracts match.
+
+### First-panel sufficiency, 3 December 2026
+
+The 312-design ranking includes 297 complete pairs and 31 designs with at
+least three positive-phi A/B sites in both seeds. Eleven designs are AAAA
+in both seeds. The 96-sequence continuation has 192 accepted model cases,
+17 individual AAAA models and zero paired AAAA designs. Use this difference
+between single-seed and paired yield to judge future generation strategies.
+
+For the first 12-variant panel, start with the set having at least three
+positive-phi A/B sites in each seed. Require verified protection, native
+stereochemistry and assembly, accepted Amber endpoints, and interpretable
+matched WT comparisons. Review the worst seed, all four binding registers,
+catalytic RMSD and interface confidence before picking a sequence-diverse
+subset. Compare both directed ipSAE2 scores for alpha/alpha, alpha/beta and
+protein/ligand contacts, and prioritize consistent geometry and intact
+interfaces over small confidence-score differences. Inspect maturation-risk
+substitutions around the precursor cleavage site. Keep both 2+2 and 3+1
+registers represented when supported. Include WT and assay controls separately.
+
+An adequate pool for a 12-variant pilot means 12 distinct, visually reviewed
+candidates with documented gates and reserves for preparation failures.
+A 24–48-variant panel needs a correspondingly larger reviewed pool. Include
+soluble expression, precursor processing and PA6 product assays before
+interpreting apparent activity differences. Current geometric counts justify
+triaging the existing pool. They do not establish that 12 sequences have
+passed manual nomination review or that another identical batch will
+increase the paired high-quality yield.

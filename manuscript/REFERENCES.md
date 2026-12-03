@@ -517,3 +517,13 @@ a joint multistate optimization objective.
   error*. Journal of Chemical Physics **2006**, 125, 241101.
   https://doi.org/10.1063/1.2409924 . Finite-shooting noise must be distinguished
   from the intrinsic spread of committors at a proposed dividing surface.
+
+- **R72.** Bürgi, H. B.; Dunitz, J. D.; Lehn, J. M.; Wipff, G.
+  *Stereochemistry of reaction paths at carbonyl centres*. Tetrahedron 30,
+  1563–1572 (1974). https://doi.org/10.1016/S0040-4020(01)90678-7
+- **R73.** Du, S. et al. *Conformational ensembles reveal the origins of
+  serine protease catalysis*. Science 387, eado5068 (2025).
+  https://doi.org/10.1126/science.ado5068
+- **R74.** Gilski, M.; Pokrywka, K.; Jaskolski, M. *Stereochemical aspects of
+  the nucleophilic attack in different classes of L-asparaginases*. IUCrJ 13,
+  132–145 (2026). https://doi.org/10.1107/S2052252525010826

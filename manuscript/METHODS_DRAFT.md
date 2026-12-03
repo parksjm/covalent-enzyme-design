@@ -3021,3 +3021,48 @@ measured Nyl12 dynamical correction. A future transmission-coefficient estimate
 requires reactive-flux/recrossing analysis and cannot be copied from PETase.
 A full TPS/inertial-likelihood campaign is a separate optional escalation if
 bounded coordinate validation fails; current US is not restarted for it.
+
+### Structural inspection and sequence nomenclature
+
+A design is one unique uncleaved 328-residue precursor. Prediction models use
+the mature alpha (1–232) and beta (233–328) subunits in each of four protomers.
+For visualization the two subunits share a protomer chain ID A–D, with a TER
+record at the cleavage boundary. Ligands retain chains I–L. Distinct prediction
+seeds represent technical repeats of a sequence.
+
+In the alias `N12-v227-T9fix-L235fix-balanced_112`, `N12` identifies the Nyl12
+scaffold and `v227` is the number of mutable positions per precursor.
+`T9fix` indicates that positions 221–229 were fixed and `L235fix` indicates
+that position 235 was fixed. The corresponding `var` suffix permits variation.
+The final token identifies the generation cohort and design. A model adds
+`_seed_<integer>`. Actual substitutions are counted over the full precursor
+against WT and reported separately from mask size. All four copies use the
+same designed sequence. The uncleaved sequence is supplied in the private
+inspection table.
+
+The geometric site screen compares the Thr233 OG1–scissile C distance (d1),
+Phe113 N–carbonyl O (d2), Asn186 ND2–carbonyl O (d3), the OG1–C–O
+Bürgi–Dunitz angle, and signed projected Herschlag phi. Tier A uses upper
+distance limits 3.2/3.8/3.8 Å and angle intervals 90–120 and 70–110 degrees.
+Tier B expands these to 3.5/4.0/4.0 Å, 85–125 and 60–125 degrees. Tier C
+uses 3.8/4.2/4.2 Å, 80–130 and 45–140 degrees. The geometric implementation
+tests the absolute dihedral, then counts a pose toward design acceptance
+only with the approved positive sign. In the projected torsion, the carbonyl
+carbon is projected into the plane of the carbonyl oxygen, leaving amide N,
+and acyl-adjacent carbon. The torsion order is OG1, O, projected C and
+acyl-adjacent C. Positive phi identifies the locally preferred face under
+this mapping. The substrate register is recorded independently.
+
+These intervals are screening tolerances for preorganization, motivated by
+carbonyl addition geometry and analogous hydrolase structural ensembles
+[R72–R74]. The corrected-shell QM/MM ASP272/ASH274 E–S minimum has distances
+3.077/3.067/2.945 Å, angle 116.81 degrees and phi +97.93 degrees. A bound
+reactant-side configuration sampled in the relay umbrellas has distances
+3.166/3.083/2.889 Å, angle 110.32 degrees and phi +88.83 degrees. Both
+fall inside Tier A. The two matched WT Amber seeds support seven Tier A and
+one Tier B sites, with the latter having phi +111.9 degrees. The B range
+therefore captures a small change around the A boundary in a matched control.
+The d2/d3 cutoffs are donor-heavy-atom proximity checks. Donor-H geometry
+and persistence are separate hydrogen-bond diagnostics. Tier C is retained
+for structural diagnosis. The thresholds require prospective benchmarking
+against activity and maturation before use as predictors of catalytic efficiency.
