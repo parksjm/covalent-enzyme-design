@@ -36,6 +36,19 @@ def test_complete_accepted_export_includes_both_wt_seeds() -> None:
         "2026113003",
         "2026113004",
     }
+    verified = {
+        r["candidate"]: r["protection_status"]
+        for r in read_csv(HERE / "input_snapshot/all_sequence_status.csv")
+    }
+    assert all(
+        row["protection_status"]
+        == (
+            "not_applicable_WT"
+            if row["candidate"] == "WT"
+            else verified[row["candidate"]]
+        )
+        for row in rows
+    )
     expected = {r["case"]: r for r in source}
     for row in rows:
         assert len(row["precursor_sequence_1_328"]) == 328

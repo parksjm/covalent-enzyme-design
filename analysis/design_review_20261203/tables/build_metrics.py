@@ -251,11 +251,15 @@ def build(ranking: Path, output: Path, root: Path) -> None:
                     "force_converged",
                     "chemical_accepted",
                     "assembly_accepted",
-                    "protection_status",
                     "Amber_backbone_RMSD_maximum_bin_primary_01",
                     "catalytic_RMSD_median",
                 )
             }
+            row["protection_status"] = (
+                "not_applicable_WT"
+                if case["candidate"] == "WT"
+                else statuses[case["candidate"]]["protection_status"]
+            )
             row.update(
                 precursor_sequence_1_328=seq,
                 sequence_sha256=hashlib.sha256(seq.encode()).hexdigest(),
