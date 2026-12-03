@@ -14,6 +14,7 @@ cmd.bg_color("white")
 cmd.set("valence", 0)
 cmd.set("stick_radius", 0.16)
 cmd.set("label_color", "black")
+cmd.select("mutation_sites", "none", enable=0)
 for model in MODELS:
     name = model["object"]
     logging.getLogger(__name__).info("Loading %s", name)
@@ -25,15 +26,31 @@ for model in MODELS:
             f"{name} and chain {chain} and resi 232 and name C",
             f"{name} and chain {chain} and resi 233 and name N",
         )
-    if name != REFERENCE:
-        # Explicit identity matching prevents substitutions changing atom pairing.
-        mobile = f"{name} and chain A+B+C+D and name CA"
+    mobile = f"{name} and chain A+B+C+D and name CA"
+    atoms = cmd.get_model(mobile).atom
+    if name == REFERENCE:
+        reference_atoms = atoms
+    else:
+        # Canonical C-alpha identity handles alignment and sequence comparison
+        # independently of substitutions and the maturation break.
         fixed = f"{REFERENCE} and chain A+B+C+D and name CA"
-        mobile_ids = [(a.chain, a.resi, a.name) for a in cmd.get_model(mobile).atom]
-        fixed_ids = [(a.chain, a.resi, a.name) for a in cmd.get_model(fixed).atom]
-        assert mobile_ids == fixed_ids
-        assert len(mobile_ids) == 1312
+        assert [(a.chain, a.resi, a.name) for a in atoms] == [
+            (a.chain, a.resi, a.name) for a in reference_atoms
+        ]
+        assert len(atoms) == 1312
         cmd.fit(mobile, fixed, matchmaker=-1, cycles=0, quiet=1)
+        changed = [
+            str(a.index)
+            for a, wt in zip(atoms, reference_atoms, strict=True)
+            if a.resn != wt.resn
+        ]
+        if changed:
+            cmd.select(
+                "mutation_sites",
+                f"byres ({name} and index {'+'.join(changed)})",
+                merge=1,
+                enable=0,
+            )
     cmd.hide("everything", name)
     cmd.show(
         "sticks", f"{name} and ((chain A+B+C+D and resi 113+186+233) or chain I+J+K+L)"
@@ -45,6 +62,7 @@ for model in MODELS:
     cmd.group(model["group"], name)
     cmd.disable(name)
 cmd.enable(REFERENCE)
+cmd.disable("mutation_sites")
 # Protein landmarks define the PI's shared Thr-down, Phe-left, Asn-right camera.
 phe = np.array(cmd.get_atom_coords(f"{REFERENCE} and chain A and resi 113 and name CA"))
 asn = np.array(cmd.get_atom_coords(f"{REFERENCE} and chain A and resi 186 and name CG"))

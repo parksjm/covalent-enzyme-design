@@ -2132,3 +2132,18 @@ None of 4,000 saved production configurations from the two retained-product
 and two removed-product 50 ps hydration replicas has a near-attack water
 with a qualifying base interaction. This local comparison motivates
 examining alternative acylenzyme conformations and solvent access.
+
+
+In the relay BGP projection, the sharp early rise spans 4.132 to
+11.827 kcal/mol between s = 0.2875 and 0.3125 in the 208-history point fit.
+Weight ESS is 89.8 and 144.5, respectively. The corresponding conditional
+intervals from the separate 204-history fit are 3.931–4.328 and
+11.568–12.044 kcal/mol. The point stability after adding late-region
+histories and the narrow resampling intervals quantify reproducibility
+within the sampled states. The first bin after the rise has a history-weight
+ESS of 2.02 when the weights are summed by trajectory before computing ESS.
+One trajectory provides 68.5% of the bin weight. Independent runs from
+Thr233 OG1- and N-terminal N-protonated starts at the same umbrella center
+will test whether the two starting populations yield concordant joint
+distributions. The late region around s = 0.7625 has a frame-weight ESS of
+1.31 and is sensitive to individual configurations. [R65]

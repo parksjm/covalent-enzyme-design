@@ -1,5 +1,65 @@
 # Nyl12 execution plan from December 2026
 
+**3 December evening priorities.** First resolve full relay sampling and
+prepare a chemically defensible starting geometry for deacylation. Then
+complete the full direct path. Preserve active direct windows and the targeted
+two-mode tests during this prioritization.
+
+- At relay BGP s = 0.2875 and 0.3125, the 208-history point rises from 4.132 to
+  11.827 kcal/mol. The two bins contain 22,738 and 11,293 saved frames and their
+  weight ESS values are 89.8 and 144.5. The separate 204-history bootstrap
+  intervals at those bins have widths 0.40 and 0.48 kcal/mol. These intervals
+  quantify precision conditional on sampled populations. Earlier chemically
+  resolved analysis found a projection switch in the same region. Evaluate
+  same-bias opposite starts, local joint-coordinate overlap and block stability.
+  The first post-rise bin has history-weight ESS 2.02 and one history supplies
+  68.5% of its mass. Replicate the existing (-1.75,+1.00) Å q_acyl/q_act
+  bias from independent OG1- and Nalpha-proton starts without adding a q_del
+  restraint. Both replicas challenge the same sampled population. Native
+  startup canaries are running on Verbena cores 6 and 7 in
+  `activation_replication01_20261203`. Target canaries gate excluded
+  equilibration and 15 ps of accepted production per replica. Evaluate
+  support using equal production prefixes and time-block stability.
+  The late s = 0.7625 bin has weight ESS 1.31 and remains the clearest
+  concentration bottleneck. The two native late relay canaries have passed
+  and both histories are in production on Verbena.
+- The original direct run has accepted 80 ps per window. The newer four direct
+  histories target the two measured high-weight geometries underlying s = 0.4.
+  They use distinct initial proton contexts per center. Two of four target
+  canaries have passed. The other two histories are still approaching their
+  targets. Production awaits the four-history gate. Compare fully accepted
+  blocks, owner transitions, overlap with adjacent windows and peak frame
+  weight dominance in an isolated refit before accepting this peak.
+- The design target is now approximately 25 distinct sequences with AAAA in
+  both matched prediction seeds, with all prior protection and physical gates
+  retained. There are 11 at the current pinned checkpoint. The latest batch
+  produced 17 single-seed AAAA and zero paired AAAA among 96 sequences. A new
+  48-sequence batch uses the same six qualified mask/parent strata and new
+  random seeds with deduplication. The 48 sequences passed sequence, tie and
+  protected-position acceptance. Production modeling awaits local MSA
+  qualification. The installed Lightning local-MSA writer assigns separate
+  complex IDs to the alpha and beta chains, whereas the native ColabFold
+  control groups them under one complex ID. A bounded local WT search tests
+  the pairing hypothesis before changing the inference workflow. A tmux
+  postcheck validates shared homolog keys, coverage and orphan keys after
+  native A3M-to-CSV parsing. Next compare matched local and server WT
+  controls before using the local workflow for design predictions.
+
+- Among the 4,000 accepted hydration frames, the best joint proxy is
+  retained_seed02, attempt06 production_01 frame 1 (zero-based). Its water
+  O–C is 4.646 Å and its attack angle is 86.69 degrees. The 3.10 Å
+  proximity to the leaving-product amine has poor donor orientation and
+  does not identify a catalytic base. The closest approach is removed_seed01,
+  attempt06 production_01 frame 15, at 4.090 Å and 73.45 degrees.
+  Both observed inputs and source trajectory receipts are under
+  `analysis/deacylation_start_20261203`. At the closest frame, the
+  clash-free cone does not reach the Thr233 N-terminal nitrogen. A
+  separate product-removed configuration from removed_seed02, attempt05,
+  supplied a constructed neutral-water start. Test local relaxation
+  and verify water retention after restraint release. Evaluate the QM
+  atom inventory, links and charge before changing the QM region.
+
+
 **3 December checkpoint.** The four relay joint-tail histories completed 15 ps
 per history. The accepted 208-history refit has 161,600 retained frames and a
 connected overlap graph. The four new histories added 14 raw frames to the
