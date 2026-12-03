@@ -15,8 +15,8 @@ two-mode tests during this prioritization.
   The first post-rise bin has history-weight ESS 2.02 and one history supplies
   68.5% of its mass. Replicate the existing (-1.75,+1.00) Å q_acyl/q_act
   bias from independent OG1- and Nalpha-proton starts without adding a q_del
-  restraint. Both replicas challenge the same sampled population. Native
-  startup canaries are running on Verbena cores 6 and 7 in
+  restraint. Both replicas challenge the same sampled population. Both
+  native startup canaries passed on Verbena cores 6 and 7 in
   `activation_replication01_20261203`. Target canaries gate excluded
   equilibration and 15 ps of accepted production per replica. Evaluate
   support using equal production prefixes and time-block stability.
@@ -55,9 +55,14 @@ two-mode tests during this prioritization.
   `analysis/deacylation_start_20261203`. At the closest frame, the
   clash-free cone does not reach the Thr233 N-terminal nitrogen. A
   separate product-removed configuration from removed_seed02, attempt05,
-  supplied a constructed neutral-water start. Test local relaxation
-  and verify water retention after restraint release. Evaluate the QM
-  atom inventory, links and charge before changing the QM region.
+  supplied a constructed start (water O–C 3.10 Å, attack angle 120°,
+  H···Nα 2.33 Å). Only the three atoms of a native neutral MM water
+  were moved. The revised Verbena preparation (`mmwater_preparation02`)
+  began native DFTB3/MM energy evaluation after correcting an input-card
+  ordering error in the first attempt. Restrained minimization gates an
+  unrestrained retention check. The existing 89-atom QM region, −2 QM
+  charge and links remain in use. Evaluate the QM atom inventory, links
+  and charge before changing the QM region.
 
 
 **3 December checkpoint.** The four relay joint-tail histories completed 15 ps
