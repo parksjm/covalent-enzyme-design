@@ -3020,7 +3020,11 @@ The illustrative Eyring table uses an assumed transmission coefficient, not a
 measured Nyl12 dynamical correction. A future transmission-coefficient estimate
 requires reactive-flux/recrossing analysis and cannot be copied from PETase.
 A full TPS/inertial-likelihood campaign is a separate optional escalation if
-bounded coordinate validation fails; current US is not restarted for it.
+bounded coordinate validation fails. For the interim umbrella analysis,
+opposite-start histories test whether explicit proton coordinates resolve
+separate ensembles at common bias centers. This checks equilibrium mixing
+within the umbrella protocol. The PETase-style unbiased shooting test
+independently evaluates commitment from a proposed dividing surface [R69].
 
 ### Structural inspection and sequence nomenclature
 

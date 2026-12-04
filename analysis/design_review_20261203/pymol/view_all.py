@@ -34,15 +34,13 @@ for model in MODELS:
         # Canonical C-alpha identity handles alignment and sequence comparison
         # independently of substitutions and the maturation break.
         fixed = f"{REFERENCE} and chain A+B+C+D and name CA"
-        assert [(a.chain, a.resi, a.name) for a in atoms] == [
-            (a.chain, a.resi, a.name) for a in reference_atoms
-        ]
-        assert len(atoms) == 1312
+        mobile_keys = [(a.chain, a.resi, a.name) for a in atoms]
+        reference_keys = [(a.chain, a.resi, a.name) for a in reference_atoms]
+        if len(mobile_keys) != 1312 or mobile_keys != reference_keys:
+            raise ValueError(f"{name}: canonical C-alpha identities differ from WT")
         cmd.fit(mobile, fixed, matchmaker=-1, cycles=0, quiet=1)
         changed = [
-            str(a.index)
-            for a, wt in zip(atoms, reference_atoms, strict=True)
-            if a.resn != wt.resn
+            str(a.index) for a, wt in zip(atoms, reference_atoms) if a.resn != wt.resn
         ]
         if changed:
             cmd.select(

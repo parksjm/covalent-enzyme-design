@@ -1,5 +1,37 @@
 # Nyl12 execution plan from December 2026
 
+**3 December late checkpoint (EST).** Verbena and Azalea rebooted during
+the targeted umbrella runs. The original direct continuation on Violet remains
+active, with 80 ps accepted across all 63 windows. The following recovery
+releases preserve prior accepted stages and use the original Hamiltonian and
+biases.
+
+- Verbena resumed the same-bias OG1/Nα early-relay pair near projected
+  s = 0.30 and the late-relay pair near s = 0.76. The early runs have both
+  startup canaries and one target canary accepted. The late runs retain 5 ps
+  of accepted production each. Compare equal retained prefixes and proton
+  populations before refitting. Judge whole-path convergence by joint support,
+  overlap, weight concentration by frame and history, and time-block
+  stability. Extend beyond 100 ps where independent histories overlap but
+  uncertainty or drift persists. Resolve disconnected proton populations with
+  targeted states before committing resources to uniform extensions.
+- The Azalea direct recovery reuses 39 accepted preparation stages, including
+  three target canaries. Resume the fourth history from its last accepted
+  ramp. Compare the two sampled joint-coordinate modes underlying the
+  projected s = 0.40 maximum and require all four target canaries before
+  production. Refit isolated checkpoints before changing the canonical PMF.
+- The Nα-directed neutral water missed the donor and attack-angle gates after
+  restrained minimization. Four alternate Asp oxygen screens yielded one
+  Asp272-directed candidate (O–C 3.40 Å, attack angle 120°, H···O 2.27 Å).
+  A new Verbena preparation tests its retention. Preserve the 89-atom QM
+  region and neutral MM water. The geometric screen does not establish an
+  Asp272 catalytic role.
+- The local WT alignment recovers 6,952 shared homolog pairs after explicitly
+  demoting 1,101 orphan pair keys to unpaired rows. Every effective sequence
+  and deletion row is retained. Native eight-chain features and matched WT
+  prediction quality remain the release gates for the 48 new designs.
+  The ranked cohort still has 11 distinct paired-seed AAAA sequences.
+
 **3 December evening priorities.** First resolve full relay sampling and
 prepare a chemically defensible starting geometry for deacylation. Then
 complete the full direct path. Preserve active direct windows and the targeted
