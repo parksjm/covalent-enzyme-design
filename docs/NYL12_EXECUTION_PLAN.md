@@ -17,11 +17,21 @@ production redesign in parallel with the active acylation US campaigns.
   yielded five constructed candidates. If none survives restraint release,
   `deacyl_hydration_contingency_gate01` conditionally starts two independent
   5 ps unrestrained continuations from the accepted 56 ps checkpoints.
+  The first accepted restraint-free pose is `native01_pocket05_base13905`
+  on Verbena. WAT23283 retained O–C 3.272 Å and attack angle 115.64°,
+  with H···Nα 2.491 Å and donor angle 155.49° after 50 restraint-free
+  minimization cycles. Acyl connectivity, SCC and the frozen exterior
+  passed. This qualifies retention for the QM expansion audit.
+  Separate force convergence and expanded-QM chemistry checks remain.
 - After unrestrained retention, audit and promote the whole water. The
   product-removed model changes from 89 to 92 real QM atoms with seven
   unchanged link cuts, charge −2 and ten additional QM electrons. Preserve
   the native solvent and counterion inventory. Require a native finite-force
-  and SCC probe before unrestrained expanded-QM reoptimization. Retain the
+  and SCC probe before unrestrained expanded-QM reoptimization. The audited
+  WAT23283 release was used in Verbena session
+  `deacyl_water92QM_prep01_20261203`, with neutral water O/H/H as child
+  atoms 85394–85396 and the same topology, movable atoms and frozen exterior.
+  The native probe gates up to 1,000 unrestrained optimization cycles. Retain the
   specific base and mobile proton in the QM subsystem. Do not splice energies
   across the MM-water and QM-water models.
 - On surviving optimization, drive water O–acyl C formation, water-to-base
