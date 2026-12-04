@@ -23,14 +23,18 @@ biases.
 - The Nα-directed neutral water missed the donor and attack-angle gates after
   restrained minimization. Four alternate Asp oxygen screens yielded one
   Asp272-directed candidate (O–C 3.40 Å, attack angle 120°, H···O 2.27 Å).
-  A new Verbena preparation tests its retention. Preserve the 89-atom QM
-  region and neutral MM water. The geometric screen does not establish an
-  Asp272 catalytic role.
+  Native restrained minimization preserved its Asp272 hydrogen bond
+  (H···O 1.70 Å, 160.7°) and passed SCC and inventory checks. Water O–C
+  increased to 3.56 Å, above the 3.50 Å preparation gate, and release was
+  held. Screen distinct accepted acylenzyme pocket conformations before
+  further minimization. Keep the 89-atom QM region and neutral MM water
+  during preorganization.
 - The local WT alignment recovers 6,952 shared homolog pairs after explicitly
   demoting 1,101 orphan pair keys to unpaired rows. Every effective sequence
-  and deletion row is retained. Native eight-chain features and matched WT
-  prediction quality remain the release gates for the 48 new designs.
-  The ranked cohort still has 11 distinct paired-seed AAAA sequences.
+  and deletion row is retained. The actual eight-chain/four-ligand predictor
+  dataset preserved all 6,952 shared homolog pairs and the native dummy
+  template features. Matched WT prediction quality remains the release gate
+  for the 48 new designs. The ranking still has 11 paired-seed AAAA sequences.
 
 **3 December evening priorities.** First resolve full relay sampling and
 prepare a chemically defensible starting geometry for deacylation. Then
