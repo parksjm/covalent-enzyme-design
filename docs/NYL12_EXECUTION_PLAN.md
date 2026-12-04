@@ -13,7 +13,10 @@ production redesign in parallel with the active acylation US campaigns.
   atoms in each of eight selected pockets from 20 accepted endpoints. It
   runs eligible limited native preparations and restraint-free checks.
   `deacyl_candidate_handoff01_20261203` records the exact mapping, hashes
-  and native gate when one succeeds.
+  and native gate when one succeeds. The first 40 geometric screens
+  yielded five constructed candidates. If none survives restraint release,
+  `deacyl_hydration_contingency_gate01` conditionally starts two independent
+  5 ps unrestrained continuations from the accepted 56 ps checkpoints.
 - After unrestrained retention, audit and promote the whole water. The
   product-removed model changes from 89 to 92 real QM atoms with seven
   unchanged link cuts, charge −2 and ten additional QM electrons. Preserve
@@ -30,7 +33,10 @@ production redesign in parallel with the active acylation US campaigns.
 - Proceed with modeling the 48 sequence-accepted designs. Run their local
   paired-MSA searches concurrently with the two matched WT predictions.
   The 48-design local search and automatic pairing checks run on Violet in
-  `nyl12_continued48_localMSA01_20261203`.
+  `nyl12_continued48_localMSA01_20261203`. The two persistent model workers
+  queue 96 provisional predictions with automatic native structural checks.
+  The Amber and merged-ranking adapter must ingest this new cohort's native
+  receipts rather than the previous controller's fixed cohort manifests.
   Preserve two independent prediction seeds, native stereochemistry and
   assembly checks, matched Amber relaxation, and positive-phi Tier A at all
   four sites. Count unique precursors passing both seeds toward the target
