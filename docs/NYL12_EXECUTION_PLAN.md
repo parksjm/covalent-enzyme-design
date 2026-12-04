@@ -28,10 +28,13 @@ production redesign in parallel with the active acylation US campaigns.
   unchanged link cuts, charge −2 and ten additional QM electrons. Preserve
   the native solvent and counterion inventory. Require a native finite-force
   and SCC probe before unrestrained expanded-QM reoptimization. The audited
-  WAT23283 release was used in Verbena session
-  `deacyl_water92QM_prep01_20261203`, with neutral water O/H/H as child
-  atoms 85394–85396 and the same topology, movable atoms and frozen exterior.
-  The native probe gates up to 1,000 unrestrained optimization cycles. Retain the
+  WAT23283 release was used with neutral water O/H/H as child atoms
+  85394–85396 and the same topology, movable atoms and frozen exterior.
+  The first zero-cycle probe passed the electronic checks but returned an
+  empty force file. In `deacyl_water92QM_prep02_20261203`, the zero-step
+  energy/SCC probe and separate one-step force-output canary passed.
+  The unrestrained optimizer starts from the original accepted release,
+  with a 1,000-cycle cap. Retain the
   specific base and mobile proton in the QM subsystem. Do not splice energies
   across the MM-water and QM-water models.
 - On surviving optimization, drive water O–acyl C formation, water-to-base
@@ -45,8 +48,9 @@ production redesign in parallel with the active acylation US campaigns.
   The 48-design local search and automatic pairing checks run on Violet in
   `nyl12_continued48_localMSA01_20261203`. The two persistent model workers
   queue 96 provisional predictions with automatic native structural checks.
-  The Amber and merged-ranking adapter must ingest this new cohort's native
-  receipts rather than the previous controller's fixed cohort manifests.
+  The first native physical pass triggers the receipt binder and a single
+  Amber preparation check. That check gates later engine execution and
+  merged ranking. The binder was verified against the prior WT receipt.
   Preserve two independent prediction seeds, native stereochemistry and
   assembly checks, matched Amber relaxation, and positive-phi Tier A at all
   four sites. Count unique precursors passing both seeds toward the target
