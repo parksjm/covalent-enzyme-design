@@ -1,5 +1,42 @@
 # Nyl12 execution plan from December 2026
 
+**3 December follow-through (EST).** Continue the deacylation search and
+production redesign in parallel with the active acylation US campaigns.
+
+- Screen distinct accepted acylenzyme pocket conformations for the joint
+  attack and base geometry. Constructed water poses enter local
+  accommodation checks separately from spontaneously observed hydration.
+  Candidate acceptance requires the same neutral water and acyl connectivity
+  after release of approach restraints in the established 12 Å movable
+  region. If unsuccessful, diversify conformation and water histories.
+  Verbena session `deacyl_diverse_pockets01_20261203` screens five base
+  atoms in each of eight selected pockets from 20 accepted endpoints. It
+  runs eligible limited native preparations and restraint-free checks.
+  `deacyl_candidate_handoff01_20261203` records the exact mapping, hashes
+  and native gate when one succeeds.
+- After unrestrained retention, audit and promote the whole water. The
+  product-removed model changes from 89 to 92 real QM atoms with seven
+  unchanged link cuts, charge −2 and ten additional QM electrons. Preserve
+  the native solvent and counterion inventory. Require a native finite-force
+  and SCC probe before unrestrained expanded-QM reoptimization. Retain the
+  specific base and mobile proton in the QM subsystem. Do not splice energies
+  across the MM-water and QM-water models.
+- On surviving optimization, drive water O–acyl C formation, water-to-base
+  proton transfer and Thr OG1–acyl C cleavage with separately monitored
+  coordinates. Audit Thr OG1 reprotonation and product proton balance before
+  endpoint release. Use restrained driving only to generate candidate US
+  starts. Require connected chemistry and forward/reverse checks before an
+  umbrella campaign.
+- Proceed with modeling the 48 sequence-accepted designs. Run their local
+  paired-MSA searches concurrently with the two matched WT predictions.
+  The 48-design local search and automatic pairing checks run on Violet in
+  `nyl12_continued48_localMSA01_20261203`.
+  Preserve two independent prediction seeds, native stereochemistry and
+  assembly checks, matched Amber relaxation, and positive-phi Tier A at all
+  four sites. Count unique precursors passing both seeds toward the target
+  of at least 25. Reuse the ranking after each batch to direct further design
+  and modeling. Current qualified count is 11.
+
 **3 December late checkpoint (EST).** Verbena and Azalea rebooted during
 the targeted umbrella runs. The original direct continuation on Violet remains
 active, with 80 ps accepted across all 63 windows. The following recovery
