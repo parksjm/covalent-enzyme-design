@@ -7,7 +7,8 @@ raw closure and the 4 December continuation outputs are on Verbena. Violet
 hosts fresh independent replicas in `relay_early_violet_20261205` and
 `relay_late_violet_20261205` on physical cores 8–11. These retain the prior
 early s≈0.30 and late s≈0.76 centers, unchanged Hamiltonian and distinct
-thermostat seeds. Start and target canaries precede 15 ps of production.
+thermostat seeds. Startup canaries passed and the four bias ramps are active.
+Target canaries precede 15 ps of production.
 When the older host returns, keep exact history identities in the fit and
 include shared ancestors only once.
 
@@ -15,9 +16,13 @@ All 63 original direct windows have native and augmentation acceptance at
 100 ps. The original analysis watcher timed out at the 85 ps publication.
 The unchanged native export and conditional 200-refit analysis are running
 in `direct_grid100_refit_20261205`; the new output root is
-`analysis/direct_dec05_grid100`. The four targeted 15 ps histories
+`analysis/direct_dec05_grid100`. The original-grid point peaks at 52.001
+kcal/mol in the same s=0.4125 bin as the 85 ps fit, with 16 saved frames
+and weight ESS 11.38 there. Conditional uncertainty is pending. The four
+targeted 15 ps histories
 completed on Azalea. A separate combined analysis uses the same once-only
-5 ps discard and verifies all native and cross-state biases before comparing
+5 ps discard in `direct67_dec05_refit02` and verifies all native and
+cross-state biases before comparing
 mode-specific geometric and weighted support near s≈0.4. Keep the original
 100 ps and augmented fits independently labelled. Choose further native
 sampling using the combined fit, first/second halves and joint support.
@@ -31,6 +36,8 @@ enriches the source of the previous paired success while retaining maximum
 controls. All 48 new sequences passed deduplication against the prior 360.
 The chain from local MSAs to both matched prediction seeds and an Amber
 preparation gate is queued under `design/nyl12_shoulder_enriched48_20261205`.
+Violet local MSA is active; a dependent Azalea engine canary gates two
+Amber/scoring lanes for all 96 predictions.
 Only accepted two-seed post-Amber AAAA geometries enter the target count.
 
 **4 December recovery checkpoint (EST).** Both Verbena relay pairs are
