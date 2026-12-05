@@ -1,5 +1,55 @@
 # Nyl12 execution plan from December 2026
 
+**5 December checkpoint (EST).** Verbena is offline; retain its relay and
+deacylation series for later reconciliation without guessing completion.
+The most recent published relay fit remains the 208-history result. Its
+raw closure and the 4 December continuation outputs are on Verbena. Violet
+hosts fresh independent replicas in `relay_early_violet_20261205` and
+`relay_late_violet_20261205` on physical cores 8–11. These retain the prior
+early s≈0.30 and late s≈0.76 centers, unchanged Hamiltonian and distinct
+thermostat seeds. Start and target canaries precede 15 ps of production.
+When the older host returns, keep exact history identities in the fit and
+include shared ancestors only once.
+
+All 63 original direct windows have native and augmentation acceptance at
+100 ps. The original analysis watcher timed out at the 85 ps publication.
+The unchanged native export and conditional 200-refit analysis are running
+in `direct_grid100_refit_20261205`; the new output root is
+`analysis/direct_dec05_grid100`. The four targeted 15 ps histories
+completed on Azalea. A separate combined analysis uses the same once-only
+5 ps discard and verifies all native and cross-state biases before comparing
+mode-specific geometric and weighted support near s≈0.4. Keep the original
+100 ps and augmented fits independently labelled. Choose further native
+sampling using the combined fit, first/second halves and joint support.
+
+The previous 48-sequence campaign yielded 12 single-model AAAAs from 96
+qualified Amber relaxations and one paired AAAA, `continued_018`.
+Twelve unique paired sequences now count toward the target of at least 25.
+The next 48-sequence campaign uses 36 shoulder-parent and 12 maximum-bin
+draws across the same three protection profiles at T=0.1. This prospectively
+enriches the source of the previous paired success while retaining maximum
+controls. All 48 new sequences passed deduplication against the prior 360.
+The chain from local MSAs to both matched prediction seeds and an Amber
+preparation gate is queued under `design/nyl12_shoulder_enriched48_20261205`.
+Only accepted two-seed post-Amber AAAA geometries enter the target count.
+
+**4 December recovery checkpoint (EST).** Both Verbena relay pairs are
+running again in `relay_activation_paths02_20261204` and
+`relay_late_paths02_20261204`, cores 4–7. Four completed blocks were
+revalidated and adopted. The first recovery pointed the derived trajectory
+analysis at the original history roots. The new release binds the actual
+recovery roots and retains the previous native method and biases. Refit only
+after accepted common prefixes and support checks. Direct US remains active
+on Violet and Azalea.
+
+The 92-QM WAT23283 retry (`qm_water92_preparation03`) used the same
+DFTB3/MM model, all-steepest-descent minimization and a smaller initial step.
+It finished at cycle 217 with RMS force 0.0991 kcal mol⁻¹ Å⁻¹ and zero
+recovered SCC trials. Water O–C (3.230 Å) and attack angle (115.63°) retained
+the near-attack geometry. Water H···Nα increased from 2.491 to 2.678 Å and
+missed the 2.50 Å criterion. The gated coordinate-drive worker therefore
+stopped before launch. Do not use the rejected restart as a reaction seed.
+
 **3 December follow-through (EST).** Continue the deacylation search and
 production redesign in parallel with the active acylation US campaigns.
 
