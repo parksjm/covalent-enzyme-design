@@ -1923,10 +1923,12 @@ corner pileup occurs in the maximum itself. These findings motivate targeted
 proton-coordinate/opposite-start diagnostics, rather than smoothing the curve
 or treating moderately sized frame ESS as evidence of convergence.
 
-Both 2+2 and 3+1 configurations are retained as prospective design targets.
-Neither register is disqualified by the structural screen. This allows
-assessment of dimer- and monomer-producing cleavage hypotheses without
-inferring turnover or product selectivity from binding geometry alone.
+These models establish that the structural screen can recover both central
+(2+2) and terminal (3+1) registers. Subsequent maximum-bin-template redesign
+batches will aim for equal representation of the two registers among
+qualified relaxed models, using their observed positive-phi site
+assignments. This balance is a prospective sampling target. Experimental
+turnover and product selectivity remain to be measured.
 
 ### Completed acylenzyme hydration and the product-access hypothesis
 

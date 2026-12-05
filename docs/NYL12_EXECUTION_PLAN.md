@@ -1,5 +1,23 @@
 # Nyl12 execution plan from December 2026
 
+**5 December redesign decision (EST).** Use qualified, distinct snapshots
+from the relay PMF maximum bin as the primary templates for new design
+batches. Retain shoulder-template data for historical comparison, and finish
+the source-pinned shoulder-enriched batch already in progress. Record the
+PMF version, bin bounds, source histories and snapshot identities at template
+selection. Maximum-bin snapshots remain provisional transition-region models.
+
+Aim for a 1:1 model count between the central L4 → L2 + L2 register
+(4/2, or 2+2) and the terminal L4 → L3 + L1 register (3/1). Keep PA6
+predictions unguided and assign each site's register after matched Amber
+relaxation from its selected positive-phi Tier A/B amide. Count each
+sequence–seed model once in a pure-register group when its qualifying sites
+agree. Report mixed-register and unassigned models separately. Retain the
+ordered acyl/leaving fragment sizes and all four site assignments. Use the
+observed counts to direct additional predictions toward the less represented
+register. Keep the same quality gates and retain surplus qualifying models.
+Track the target of at least 25 unique two-seed AAAA sequences separately.
+
 **5 December checkpoint (EST).** Verbena is offline; retain its relay and
 deacylation series for later reconciliation without guessing completion.
 The most recent published relay fit remains the 208-history result. Its
@@ -36,7 +54,7 @@ labelled while their separate conditional intervals finish.
 The previous 48-sequence campaign yielded 12 single-model AAAAs from 96
 qualified Amber relaxations and one paired AAAA, `continued_018`.
 Twelve unique paired sequences now count toward the target of at least 25.
-The next 48-sequence campaign uses 36 shoulder-parent and 12 maximum-bin
+The already launched 48-sequence campaign uses 36 shoulder-parent and 12 maximum-bin
 draws across the same three protection profiles at T=0.1. This prospectively
 enriches the source of the previous paired success while retaining maximum
 controls. All 48 new sequences passed deduplication against the prior 360.

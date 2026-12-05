@@ -2983,11 +2983,23 @@ is evaluated using OG1, O, projected C and the acyl-adjacent C. Positive phi is
 the approved flipped local pose. This local pose label is separate from
 carboxyl-to-amino substrate order and cleavage-product directionality.
 
-Both central (2+2) and terminal (3+1) L4 cleavage configurations are eligible
-for structural screening, with no register-specific rank preference. Ordered
-fragment counts distinguish monomer release on the acyl and leaving sides.
-These assignments describe the modeled oligomer; experimental activity and
-product distributions require separate measurements.
+For subsequent redesign batches, qualified snapshots from the projected
+relay PMF maximum bin are the primary LigandMPNN templates. Record the PMF
+version, bin limits, and source trajectory and frame for each parent.
+Previously generated shoulder-template models provide a historical comparison.
+
+The prospective sampling target is a 1:1 count of chemically and structurally
+accepted relaxed models in the central L4 → L2 + L2 register (4/2, or 2+2)
+and the terminal L4 → L3 + L1 register (3/1). Predict both registers with the
+same unguided substrate protocol, paired seeds and post-Amber screening.
+Assign registers independently at all four sites. Count a model once in a
+pure-register group when it has at least one qualifying positive-phi Tier A/B
+site and all qualifying sites agree. Tabulate mixed and unassigned models
+separately. Use sequential batches to improve representation of the smaller
+group while retaining all qualifying outputs and the same quality criteria.
+Ordered fragment counts distinguish the acyl and leaving sides of terminal
+cleavage. These assignments describe the modeled oligomer. Experimental
+activity and product distributions require separate measurements.
 The acyl-side fragment remains enzyme-bound after acylation and is released
 only upon deacylation; the leaving-side fragment is the amine product.
 
