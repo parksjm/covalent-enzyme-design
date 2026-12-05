@@ -2989,7 +2989,7 @@ version, bin limits, and source trajectory and frame for each parent.
 Previously generated shoulder-template models provide a historical comparison.
 
 The prospective sampling target is a 1:1 count of chemically and structurally
-accepted relaxed models in the central L4 → L2 + L2 register (4/2, or 2+2)
+accepted relaxed models in the central L4 → L2 + L2 register (2/2)
 and the terminal L4 → L3 + L1 register (3/1). Predict both registers with the
 same unguided substrate protocol, paired seeds and post-Amber screening.
 Assign registers independently at all four sites. Count a model once in a

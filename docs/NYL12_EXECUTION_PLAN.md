@@ -8,7 +8,7 @@ PMF version, bin bounds, source histories and snapshot identities at template
 selection. Maximum-bin snapshots remain provisional transition-region models.
 
 Aim for a 1:1 model count between the central L4 → L2 + L2 register
-(4/2, or 2+2) and the terminal L4 → L3 + L1 register (3/1). Keep PA6
+(2/2) and the terminal L4 → L3 + L1 register (3/1). Keep PA6
 predictions unguided and assign each site's register after matched Amber
 relaxation from its selected positive-phi Tier A/B amide. Count each
 sequence–seed model once in a pure-register group when its qualifying sites
@@ -17,6 +17,19 @@ ordered acyl/leaving fragment sizes and all four site assignments. Use the
 observed counts to direct additional predictions toward the less represented
 register. Keep the same quality gates and retain surplus qualifying models.
 Track the target of at least 25 unique two-seed AAAA sequences separately.
+
+The next 48-sequence queue is `design/nyl12_maximum_only48_20261205`.
+LigandMPNN uses maximum_bin_primary_01, with 16 draws for each qualified
+mask and deduplication against 408 prior sequences. The other two
+maximum-bin structures have earlier native forward evidence. Their
+current protection profiles need separate qualification. Violet generation
+waits for the current prediction workers to release the GPUs. The new
+Azalea Amber stage waits for the ongoing shoulder-cohort Amber controller.
+The completed continuation48 pilot recovered 0 2/2 and 8 3/1 at its primary
+maximum parent, versus 12 of each at the later shoulder. These are
+post-Amber sequence–seed model counts. All remaining models were unassigned
+in this cohort. The later-shoulder sequence `continued_018` was 2/2 and AAAA
+in both seeds. Use this baseline to evaluate the new 1:1 target.
 
 **5 December checkpoint (EST).** Verbena is offline; retain its relay and
 deacylation series for later reconciliation without guessing completion.
