@@ -2147,3 +2147,16 @@ Thr233 OG1- and N-terminal N-protonated starts at the same umbrella center
 will test whether the two starting populations yield concordant joint
 distributions. The late region around s = 0.7625 has a frame-weight ESS of
 1.31 and is sensitive to individual configurations. [R65]
+
+### Direct-route sampling at 100 ps per original window
+
+The 63-window MBAR fit estimated a projected maximum of 52.001 kcal/mol
+at s=0.4125, with 16 frames and a weight ESS of 11.38 in that bin. An
+independent 67-history fit included four qualified targeted trajectories
+and used the same once-only 5 ps discard per history. The projected maximum
+was 51.446 kcal/mol in the same bin, with 270 frames and a weight ESS of
+42.70. Its neighboring bins at s=0.3875 and 0.4375 had weight ESS values of
+2.77 and 4.13. The largest frame weights were 59.7% and 46.8% of their bin
+totals. The added histories improve peak-bin support, but equilibration and
+adjacent-bin support remain unresolved. Conditional uncertainty estimates for
+both fits were pending at this checkpoint.

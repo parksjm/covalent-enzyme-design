@@ -23,9 +23,15 @@ targeted 15 ps histories
 completed on Azalea. A separate combined analysis uses the same once-only
 5 ps discard in `direct67_dec05_refit02` and verifies all native and
 cross-state biases before comparing
-mode-specific geometric and weighted support near s≈0.4. Keep the original
-100 ps and augmented fits independently labelled. Choose further native
-sampling using the combined fit, first/second halves and joint support.
+mode-specific geometric and weighted support near s≈0.4. The resulting
+67-state point estimate peaks at 51.446 kcal/mol, with 270 frames and weight
+ESS 42.70 at s=0.4125. The adjacent s=0.3875 and s=0.4375 bins have weight
+ESS 2.77 and 4.13 and highest-frame fractions 59.7% and 46.8%. Target the
+two distinct measured configurations from window027 frame54 of block03 and
+window037 frame23 of block02. The stage-ready original mode1 extension is
+held because it targets the central bin already improved by the four new
+histories. Keep the original 100 ps and augmented fits independently
+labelled while their separate conditional intervals finish.
 
 The previous 48-sequence campaign yielded 12 single-model AAAAs from 96
 qualified Amber relaxations and one paired AAAA, `continued_018`.
